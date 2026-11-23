@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "action_scale_m": 0.011192421322018087,
+  "samples": 467,
+  "relative_rmse_held_out": 0.309825168071181,
+  "axis_samples": [
+    153,
+    111,
+    216
+  ],
+  "axis_scales_m": [
+    0.010151114051931146,
+    0.011009782936154506,
+    0.011990689378252263
+  ],
+  "reason": "accepted_approximation",
+  "note": "Empirical approximation, not a robust safety certificate; rotation and contact cause tracking errors.",
+  "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+  "source_run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/calibration",
+  "source_plan_sha256": "a28205ab9606d25727fbbce6998d575deb387215ba83a1e176c427cf3be1c918",
+  "selection": "No robot/environment contact; not grasping; rotation norm < 0.3; translation norm > 0.05",
+  "controller_nominal_scale_m": 0.05
+}

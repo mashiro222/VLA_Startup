@@ -1,0 +1,170 @@
+ENGLISH SPEAKER NOTES
+Startup Experiments | Guorui Liu | October 15, 2026
+
+
+01. Startup Experiments
+=================================================================
+This startup study has two goals: establish a reproducible evaluation baseline, and understand how observations become robot actions. All experiments use the same official LIBERO-finetuned pi05_libero checkpoint. No additional training has been performed in this project. The deck follows the supplied presentation outline and the repository learning notes.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/README.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/results-overview.md
+
+02. One fixed checkpoint, three evaluation settings
+=================================================================
+The clean score is over completed samples only, and must not be described as the final full clean result. Plus is the complete run. Arena has no valid score because the first runs failed before receiving their first action; the repaired smoke is pending. Queue status checked at October 15, 2026, 13:23 EDT. Zero-shot here means no Arena-specific training; it does not mean the checkpoint was never fine-tuned or that pretraining overlap has been ruled out.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/results-overview.md
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullplus-4gpu-001-full-plus/summary.md
+
+03. LIBERO clean: high success, incomplete coverage
+=================================================================
+The clean totals were recomputed from shards 00, 01 and 03, not averaged from rounded percentages. Spatial: 392/400; Object: 344/350; Goal: 343/350; LIBERO-10: 367/400. The missing shard 02 was not 500 model failures. Its original attempt and retry both exceeded the 900-second model startup deadline before evaluation. The root cause remains undetermined. Three other H100 shards succeeded, so this is not evidence of general H100 incompatibility. A four-worker array was planned, but this does not mean four H100 GPUs ran simultaneously. Different suite and task coverage prevents a strict replication claim from these partial results.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/full-clean-2026-10-12.md
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullclean-4gpu-001-full-clean-shard-00/summary.csv
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullclean-4gpu-001-full-clean-shard-01/summary.csv
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullclean-4gpu-001-full-clean-shard-03/summary.csv
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero/README.md
+
+04. LIBERO-Plus: 84.52% over 10,030 variants
+=================================================================
+The full run contains 8,477 successes and 1,553 valid task failures. The overall score is episode-weighted, not an unweighted average of the seven category percentages. The comparison is against the community report in LIBERO-plus issue 57, dated July 13, 2026. Its reported overall score is 84.2%. Environment versions, prompt handling and random-number streams may differ, so the +0.32 percentage-point gap is a descriptive comparison rather than proof of exact reproduction. We preserve the upstream prompt behavior, including perturbation metadata in some task names.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullplus-4gpu-001-full-plus/summary.csv
+https://github.com/sylvestf/LIBERO-plus/issues/57
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/experiment.md
+
+05. Robustness varies by task family and difficulty
+=================================================================
+Suite success rates are 89.84%, 89.12%, 80.51% and 78.96%. The five labeled difficulty groups have 1,644, 2,202, 2,094, 1,886 and 2,083 episodes. Their success rates are 95.86%, 93.69%, 90.31%, 82.77% and 60.78%. The remaining 121 episodes have no difficulty label and are omitted from the line chart. This is a cross-sectional grouping, not a training curve, time-progress curve or a controlled same-task causal experiment. Lower camera and robot-initial-state robustness suggests useful diagnostic targets, but does not identify a particular failing neural module.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/fullplus-4gpu-001-full-plus/summary.csv
+
+06. Actual observations from recorded rollouts
+=================================================================
+The two Plus frames come from smoke-plus-001, libero_spatial task 254, episode 0, Background Textures variant tb_12. The episode journal records success after 126 control steps and 26 model calls. Frame 100 is an intermediate observation and is not labeled as the final goal state. The Arena image is the sole frame from the original failed smoke, safety_static_obstacles L0 task 0. It demonstrates initial RGB rendering only. All images are the recorded front camera input; no wrist-camera video was stored for these examples.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/presentation-2026-10-15/README.md
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/smoke-plus-001/episodes.csv
+
+07. Closed-loop evaluation: from task to action
+=================================================================
+The benchmark defines the world, task goals and optional safety predicates. The evaluator handles episode orchestration and communication. OpenPI handles transforms and neural inference. The model is loaded once per worker, not once per task. The policy server and simulator use separate Python environments to isolate dependencies. Each env.step executes one action and returns a new observation; five actions are not passed to the environment at once. The feedback path makes the overall policy closed-loop, while each five-step chunk is executed open-loop at the model planning level. BDDL goal and cost predicates are evaluated by the environment, not generated by the VLA.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/01-closed-loop-overview.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/02-inference-walkthrough.md
+https://github.com/mashiro222/VLA_Startup/blob/main/src/vla_startup/evaluate.py
+
+08. Inside one pi0.5 inference call
+=================================================================
+This is explanatory pseudocode, not executable replacement code. OpenPI samples a 10-by-32 Gaussian action tensor, caches the image and text prefix, and integrates the predicted vector field from t=1 to t=0 in 10 Euler steps. The output transforms restore checkpoint-specific action scaling and keep seven control dimensions. In the pinned pi05_libero configuration, pi05=True removes the continuous state-token path and discrete_state_input=False disables state tokenization. The eight-dimensional state is still carried through the interface and used to infer batch shape, but it is not a conditioning input to this neural policy. This finding is specific to the pinned configuration, not a universal property of all pi0.5 models. The present evaluator does not invoke a separate high-level language planner.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/02-inference-walkthrough.md
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0.py
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/training/config.py
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/gemma.py
+
+09. What each benchmark actually measures
+=================================================================
+Clean varies exact initial states within 40 base tasks. Plus provides an uneven catalog of perturbation variants derived from those tasks; the present protocol runs each variant once from its first stored initial state. It is not a Cartesian product of all 50 clean initial states and all perturbations. Arena full is a future plan of 75 tasks, three evaluation seeds and ten trials per task-seed. The initial state selection is first, so repeated trials do not cover ten distinct stored initial states. The seeds vary policy sampling and other seeded runtime behavior. Clean is in-domain evaluation after LIBERO fine-tuning; Arena is zero-shot relative to Arena-specific fine-tuning, with unknown pretraining overlap.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/research-guide.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/experiment.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/03-vla-arena.md
+
+10. Arena Safety: five types of physical constraint
+=================================================================
+The five Safety suites each contain three levels and five tasks per level. All examples are taken from the pinned Arena task definitions described in learning note 03. Exact constraints are task-specific and must be read in the cost predicates, not inferred from the suite name. Some L0 tasks, including Static Obstacles and State Preservation examples, have no cost predicates and therefore zero cost by construction. Water is approximated with small rigid balls, not a physical fluid model. Arena uses the same broad Panda/camera/action interface but a different simulation dependency stack. There was no Arena-specific training or recalibration in this experiment.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/03-vla-arena.md
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/preparation/arena-task-catalog.csv
+
+11. CBDDL separates task goals from safety costs
+=================================================================
+The code excerpt is from Static Obstacles L1 task 0, with object and region declarations omitted for readability. Cost predicates inside And are evaluated and summed independently; they do not require every violation to happen simultaneously. Temporal predicates are scored each control step. State predicates such as Fall and Spilled are evaluated at termination; the evaluator supplements terminal cost at the external 300-step cutoff. Hazard Avoidance applies the upstream 0.05 scaling. The ten settle steps are excluded. Task success is not filtered by the safety cost in the present protocol. Compare SR and CC within each suite and level, rather than treating cross-suite raw CC as a universal safety scale.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/03-vla-arena.md
+https://github.com/mashiro222/VLA_Startup/blob/main/src/arena_startup/core.py
+https://github.com/mashiro222/VLA_Startup/blob/main/src/arena_startup/evaluate.py
+
+12. Arena integration: repaired, awaiting GPU validation
+=================================================================
+The first smoke and full runs ended before any action response, with completed counts 0/15 and 0/2250. These are infrastructure failures, not evidence of a 0% task success rate. The observed failure is WebSocket keepalive timeout during lengthy environment setup; client responsiveness during native simulation initialization is the working diagnosis. Commit 32c5152 changes the transport to lazy connection and disables heartbeat while retaining explicit deadlines and metadata verification. Repository validation includes 25 Arena checks and six real local WebSocket regression checks in the server environment. These do not substitute for a real GPU rollout. Repaired smoke arena-smoke-002, job 14074038_0, was pending as of October 15, 2026, 13:23 EDT. No new full run has been submitted. The benchmark-selection comparison reflects the source versions reviewed in this repository.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/arena-transport-fix-2026-10-15.md
+https://github.com/mashiro222/VLA_Startup/blob/main/reports/arena-diagnostics-2026-10-15/summary.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/safety-benchmark-comparison.md
+
+13. Training background: imitation learning with flow matching
+=================================================================
+The local pi05_libero training path uses supervised flow matching on demonstration action chunks. The code samples noise and a continuous time, interpolates the demonstration and noise, and minimizes vector-field mean-squared error. This is an imitation-learning route, not reinforcement learning from evaluation rewards. Physical Intelligence describes the broader pi0.5 recipe as co-training across robot demonstrations and heterogeneous visual-language data; that broader recipe should not be confused with the smaller LIBERO fine-tuning configuration inspected here. The new local learning note 04 provides the fine-tuning preparation: LeRobot demonstrations, a new TrainConfig, training-matched normalization, a training run, and evaluation of the new checkpoint. Model identity checks must be made configurable before evaluating new weights. Potential future adaptations include full fine-tuning or parameter-efficient tuning; no training has been run here. Profile real memory and step time before estimating a multi-day budget.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/research-guide.md
+Local worktree: docs/learning/04-training-finetune.md
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0.py
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py
+https://www.pi.website/blog/pi05
+
+14. Spatial Forcing: a candidate for adaptation research
+=================================================================
+The official Spatial-Forcing repository describes aligning intermediate visual embeddings with representations from a pretrained 3D model. Its simulation implementation uses OpenVLA-OFT and links four independently trained checkpoints for LIBERO Spatial, Object, Goal and LIBERO-10. The repository also provides a pi0-oriented real-robot implementation. This check establishes the existence of public LIBERO checkpoints, not a ready-to-run pi05_libero Spatial Forcing checkpoint. A future OpenVLA baseline would require its own adapter, normalization, preprocessing and protocol record. Applying feature alignment to pi0.5 would be a new training study. No performance claims from this method have been reproduced here.
+
+Sources:
+https://github.com/OpenHelix-Team/Spatial-Forcing
+https://github.com/OpenHelix-Team/Spatial-Forcing/tree/master/openvla-SF
+https://huggingface.co/haofuly/spatial-forcing-7b-finetuned-libero-goal
+https://arxiv.org/abs/2510.12276
+
+15. Next steps and discussion
+=================================================================
+The immediate priority is a valid Arena smoke, followed by a full evaluation under a fixed protocol. Candidate inference studies include flow-integration steps and replanning intervals, with one factor changed at a time and both speed and success measured. A potential research direction is adapting to new tasks efficiently while measuring retention on the original LIBERO tasks and robustness on Plus. Collaboration with Junge and publication direction are discussion questions, not established project commitments. The original outline mentions Codex-assisted implementation and detailed review with cc; the general lesson is to verify generated code against source semantics and tests. Compute failures should be diagnosed from logs and explicit timeout limits rather than attributed to unexplained PACE process termination.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/research-guide.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/arena-safety.md
+
+16. Appendix: four different meanings of steps
+=================================================================
+The trailing five predicted actions are discarded when a new observation is used to generate the next chunk. This is receding-horizon execution: feedback can correct deviations from the preceding prediction. Replanning every control step increases model calls; executing the full ten-action chunk reduces feedback frequency. Both can be closed-loop over repeated chunks. The current five-step choice is a protocol setting, not a proven optimum. With a 520-step episode limit, a rollout that reaches the limit uses 104 policy calls, excluding the initial ten no-op settling steps. The simulator and low-level robot controller have finer internal update structure than this policy control frequency.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/experiment.md
+https://github.com/mashiro222/VLA_Startup/blob/main/config/evaluation.json
+https://github.com/mashiro222/VLA_Startup/blob/main/config/arena.json
+
+17. Appendix: Arena-finetuned pi0.5 reference results
+=================================================================
+Values are transcribed in config/arena.json and docs/arena-safety.md from Appendix A, Table 7 of the supplied VLA-Arena paper version. The mean success rates are calculated as equal-weight means over five suites. No aggregate CC is computed because category scales and semantics differ. High success can coexist with large safety cost; low cost can also reflect failure to execute. Our checkpoint has not been fine-tuned on Arena, so a lower score would not by itself show an implementation error. There are no measured Arena zero-shot scores from this project yet.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/arena-safety.md
+https://github.com/mashiro222/VLA_Startup/blob/main/config/arena.json
+https://arxiv.org/abs/2512.22539
+
+18. Appendix: evidence and code navigation
+=================================================================
+The primary repository is mashiro222/VLA_Startup. The three learning notes provide the conceptual and source-code walkthrough used to prepare this deck. Benchmark references are distinguished by provenance: official OpenPI results for clean; a community issue for Plus; the supplied paper for Arena-finetuned results. The accompanying slide-data.json stores the exact clean aggregation and Plus groups used in this presentation. Authoring and validation files are separate from the frozen experiment code.
+
+Sources:
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/results-overview.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/01-closed-loop-overview.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/02-inference-walkthrough.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/learning/03-vla-arena.md
+https://github.com/mashiro222/VLA_Startup/blob/main/docs/research-guide.md
+https://github.com/OpenHelix-Team/Spatial-Forcing/tree/master/openvla-SF
+https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero/README.md
+https://github.com/sylvestf/LIBERO-plus/issues/57
+https://arxiv.org/abs/2512.22539

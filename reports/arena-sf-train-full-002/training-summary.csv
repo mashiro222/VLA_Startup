@@ -1,0 +1,2 @@
+arm,completed_steps,mean_seconds_per_step,global_batch,gpus,projected_60000_steps_at_global32_hours,peak_allocated_gib,peak_reserved_gib
+baseline,5952,14.290283457109448,32,2,238.17139095182415,16.792283058166504,17.365234375

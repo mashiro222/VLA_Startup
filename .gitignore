@@ -16,3 +16,7 @@ logs/
 *.pth
 *.zip
 .DS_Store
+.mpl-cache/
+.lock
+# Local review embeds rollout videos; publish the Markdown report and metrics instead.
+/reports/arena-baseline-official-20261119-001/review.html

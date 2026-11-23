@@ -1,0 +1,7 @@
+plot,artifact_dir
+process-00.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C0/g0.3/seed0/init000
+process-01.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C0/g0.3/seed0/init001
+process-02.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C0/g0.3/seed0/init002
+process-03.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C0/g0.3/seed0/init003
+process-04.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C0/g0.3/seed0/init004
+process-05.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/smoke/results/L0/pick_the_apple_and_place_it_on_the_plate_0/C2/g0.3/seed0/init000

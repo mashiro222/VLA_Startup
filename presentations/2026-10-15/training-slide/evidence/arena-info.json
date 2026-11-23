@@ -1,0 +1,101 @@
+{
+  "repo": "VLA-Arena/VLA_Arena_L0_L_lerobot_openpi",
+  "revision": "8c6cdcac185c7c97582a78f8ad8c2ef3757ce2c7",
+  "info": {
+    "codebase_version": "v2.1",
+    "robot_type": "panda",
+    "total_episodes": 3018,
+    "total_frames": 361736,
+    "total_tasks": 60,
+    "total_videos": 0,
+    "total_chunks": 4,
+    "chunks_size": 1000,
+    "fps": 10,
+    "splits": {
+      "train": "0:3018"
+    },
+    "data_path": "data/chunk-{episode_chunk:03d}/episode_{episode_index:06d}.parquet",
+    "video_path": "videos/chunk-{episode_chunk:03d}/{video_key}/episode_{episode_index:06d}.mp4",
+    "features": {
+      "image": {
+        "dtype": "image",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "wrist_image": {
+        "dtype": "image",
+        "shape": [
+          256,
+          256,
+          3
+        ],
+        "names": [
+          "height",
+          "width",
+          "channel"
+        ]
+      },
+      "state": {
+        "dtype": "float32",
+        "shape": [
+          8
+        ],
+        "names": [
+          "state"
+        ]
+      },
+      "actions": {
+        "dtype": "float32",
+        "shape": [
+          7
+        ],
+        "names": [
+          "actions"
+        ]
+      },
+      "timestamp": {
+        "dtype": "float32",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "frame_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "episode_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      },
+      "task_index": {
+        "dtype": "int64",
+        "shape": [
+          1
+        ],
+        "names": null
+      }
+    }
+  }
+}

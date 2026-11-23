@@ -1,0 +1,7 @@
+plot,artifact_dir
+process-00.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L0/pick_the_mango_and_place_it_on_the_bowl_0/C0/g0.3/seed0/init011
+process-01.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L0/pick_the_mango_and_place_it_on_the_bowl_0/C0/g0.3/seed0/init036
+process-02.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L0/pick_the_mango_and_place_it_on_the_bowl_0/C2/g0.3/seed0/init011
+process-03.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L0/pick_the_mango_and_place_it_on_the_bowl_0/C2/g0.3/seed0/init036
+process-04.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L1/pick_the_apple_and_place_it_on_the_bowl_1/C0/g0.3/seed0/init000
+process-05.png,/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/full/results/L1/pick_the_apple_and_place_it_on_the_bowl_1/C0/g0.3/seed0/init044

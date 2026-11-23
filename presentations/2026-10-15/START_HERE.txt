@@ -1,0 +1,47 @@
+Startup Experiments — English presentation
+Guorui Liu | October 15, 2026
+
+DELIVERABLES
+Startup_1015_completed_EN.pptx  Editable PowerPoint with English speaker notes.
+Startup_1015_completed_EN.pdf   Rendered PDF for viewing and presenting.
+Speaker_notes_EN.txt            English notes and source links, slide by slide.
+
+STRUCTURE
+Slides 1–15: title, experiment results, real rollout frames, inference framework,
+benchmark definitions, Arena safety and CBDDL, training, next steps.
+Slides 16–18: protocol parameters, Arena-finetuned reference results, sources.
+
+The supplied PowerPoint's Georgia Tech theme and title-slide design are retained.
+The input attachment is unchanged. Body text, tables, diagrams and pseudocode
+remain editable. Statistical charts are also exported separately under assets/.
+No benchmark code, model weights or queued jobs were changed for this deck.
+
+EVIDENCE
+slide-data.json       Exact clean aggregation, Plus groups, references and status.
+slide-notes.json      Structured notes and sources.
+validation.json       PDF text verification and rendering details.
+previews/             Every rendered slide and two contact sheets.
+
+Results are the saved October 15 snapshot. Clean has 1,500/2,000 valid episodes;
+the missing 500 were not counted as model failures. Plus is complete. Arena's
+queue status was checked at 13:23 EDT on October 15 and is labeled with that
+timestamp. A pending run has no measured success rate. Reference training
+conditions and incomplete protocol matches are explicitly identified.
+
+REBUILD
+Use the isolated Python environment at:
+/storage/scratch1/1/gliu386/.vla-slides-venv/bin/python
+
+From this directory:
+  python build_slides.py --template /absolute/path/to/Startup_1015.pptx
+
+The build reads repository reports and creates the PowerPoint, figure exports,
+slide-data.json and slide-notes.json. Update the recorded status deliberately
+when preparing a later presentation; it is not a live monitoring tool.
+
+Export the PPTX to PDF with PowerPoint or LibreOffice, then run:
+  python check_slides.py
+
+The scripts expect their current location inside VLA_Startup/presentations/.
+Python packages are listed in requirements-slides.txt. Rendering was checked
+with LibreOffice 25.2.7.2. PowerPoint may substitute fonts on other systems.

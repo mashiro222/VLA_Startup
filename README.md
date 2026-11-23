@@ -24,4 +24,4 @@ Python 环境由 uv 管理；上游版本、依赖和资产校验信息随仓库
 
 已有实验无需重复提交。重建或开展新实验时，从对应运行手册开始；修改被冻结的代码、参数或数据后使用新的 run ID。
 
-Static Obstacles 的官方 π0.5 + GT-CBF 对照实验：[协议、参数、诊断与手动提交](docs/cbf-static-obstacles.md)。当前仅完成准备，未提交作业。
+Static Obstacles 的官方 π0.5 + GT-CBF 对照已完成 4,000 局：[完整结果](reports/cbf-single-gpu-20261111-001/full/README.md) · [协议与参数](docs/cbf-static-obstacles.md)。2026-11-23 核查的官方默认 L0 评估为 **41/50（82%）**：[结果、输入一致性检查与比较边界](reports/arena-baseline-official-20261119-001/README.md)。

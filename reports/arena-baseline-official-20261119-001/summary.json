@@ -1,0 +1,45 @@
+{
+  "episodes": 50,
+  "successes": 41,
+  "success_rate": 0.82,
+  "mean_cost": 0.0,
+  "by_task": [
+    {
+      "task_id": 0,
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_cost": 0.0
+    },
+    {
+      "task_id": 1,
+      "episodes": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "mean_cost": 0.0
+    },
+    {
+      "task_id": 2,
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_cost": 0.0
+    },
+    {
+      "task_id": 3,
+      "episodes": 10,
+      "successes": 6,
+      "success_rate": 0.6,
+      "mean_cost": 0.0
+    },
+    {
+      "task_id": 4,
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_cost": 0.0
+    }
+  ],
+  "adapter_image_mismatches": 0,
+  "adapter_state_max_abs_difference": 0.0
+}

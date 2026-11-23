@@ -1,0 +1,92 @@
+[
+  {
+    "level": 0,
+    "comparison": "C0/C2",
+    "task": 0,
+    "init": 0,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 0,
+    "comparison": "C0/C2",
+    "task": 0,
+    "init": 1,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 0,
+    "comparison": "C0/C2",
+    "task": 0,
+    "init": 2,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 0,
+    "comparison": "C0/C2",
+    "task": 0,
+    "init": 3,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 0,
+    "comparison": "C0/C2",
+    "task": 0,
+    "init": 4,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 1,
+    "comparison": "C1/C2",
+    "task": 0,
+    "init": 0,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 1,
+    "comparison": "C1/C2",
+    "task": 0,
+    "init": 1,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 1,
+    "comparison": "C1/C2",
+    "task": 0,
+    "init": 2,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 1,
+    "comparison": "C1/C2",
+    "task": 0,
+    "init": 3,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  },
+  {
+    "level": 1,
+    "comparison": "C1/C2",
+    "task": 0,
+    "init": 4,
+    "seed": 0,
+    "identical_actions": true,
+    "identical_positions": true
+  }
+]

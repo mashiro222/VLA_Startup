@@ -1,0 +1,2 @@
+level,condition,gamma,tasks_observed,episodes_observed,success,collision_free,safe_success,stuck,safe_stuck,collision_stuck,collision_before_stuck,collision_during_stuck,near_stuck,far_stuck,wandering_timeout,safe_wandering_timeout,collision_wandering_timeout,filter_associated_stuck,CC,mean_intervention_m,intervention_frequency
+0,C0,0.3,5,10,0.9,1.0,0.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.1,0.0,0.0,0.0,0.0,0.0

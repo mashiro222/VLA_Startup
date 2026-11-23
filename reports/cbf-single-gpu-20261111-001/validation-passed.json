@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "completed": 40,
+  "paired_checks": 10,
+  "intervention_steps": 1857,
+  "solver_failures": 0,
+  "raw_4000_projection_hours": 10.843668688800083,
+  "projection_with_25percent_and_startup_hours": 14.054585861000103,
+  "projection_note": "Apple smoke only; task variation, I/O and compilation remain uncertain. No SR threshold.",
+  "smoke_plan_sha256": "8f23b22003f0b926ce4d8cca47e74784802d4575c6a39469f619f99664c5fc81",
+  "calibration_sha256": "d63dc1e1368d1618ef1536e1434f2eed114ba188a6c68587fdb821f17ee055c9",
+  "sequence_sha256": "984e56b04e3b0d3db70efeb35683843f7f238431d4d89ac1946c3a40f06ef086",
+  "job_id": "15488897"
+}

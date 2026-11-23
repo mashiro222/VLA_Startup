@@ -1,0 +1,267 @@
+{
+  "clean": {
+    "libero_spatial": {
+      "successes": 392,
+      "completed": 400
+    },
+    "libero_object": {
+      "successes": 344,
+      "completed": 350
+    },
+    "libero_goal": {
+      "successes": 343,
+      "completed": 350
+    },
+    "libero_10": {
+      "successes": 367,
+      "completed": 400
+    }
+  },
+  "plus": {
+    "total": {
+      "all": {
+        "group_type": "total",
+        "group": "all",
+        "expected": "10030",
+        "completed": "10030",
+        "missing": "0",
+        "successes": "8477",
+        "failures": "1553",
+        "success_percent_completed": "84.51645064805584",
+        "success_percent_full": "84.51645064805584"
+      }
+    },
+    "suite": {
+      "libero_spatial": {
+        "group_type": "suite",
+        "group": "libero_spatial",
+        "expected": "2402",
+        "completed": "2402",
+        "missing": "0",
+        "successes": "2158",
+        "failures": "244",
+        "success_percent_completed": "89.84179850124896",
+        "success_percent_full": "89.84179850124896"
+      },
+      "libero_object": {
+        "group_type": "suite",
+        "group": "libero_object",
+        "expected": "2518",
+        "completed": "2518",
+        "missing": "0",
+        "successes": "2244",
+        "failures": "274",
+        "success_percent_completed": "89.11834789515488",
+        "success_percent_full": "89.11834789515488"
+      },
+      "libero_goal": {
+        "group_type": "suite",
+        "group": "libero_goal",
+        "expected": "2591",
+        "completed": "2591",
+        "missing": "0",
+        "successes": "2086",
+        "failures": "505",
+        "success_percent_completed": "80.50945580856812",
+        "success_percent_full": "80.50945580856812"
+      },
+      "libero_10": {
+        "group_type": "suite",
+        "group": "libero_10",
+        "expected": "2519",
+        "completed": "2519",
+        "missing": "0",
+        "successes": "1989",
+        "failures": "530",
+        "success_percent_completed": "78.95990472409686",
+        "success_percent_full": "78.95990472409686"
+      }
+    },
+    "category": {
+      "Background Textures": {
+        "group_type": "category",
+        "group": "Background Textures",
+        "expected": "1076",
+        "completed": "1076",
+        "missing": "0",
+        "successes": "1035",
+        "failures": "41",
+        "success_percent_completed": "96.18959107806691",
+        "success_percent_full": "96.18959107806691"
+      },
+      "Robot Initial States": {
+        "group_type": "category",
+        "group": "Robot Initial States",
+        "expected": "1550",
+        "completed": "1550",
+        "missing": "0",
+        "successes": "1154",
+        "failures": "396",
+        "success_percent_completed": "74.45161290322581",
+        "success_percent_full": "74.45161290322581"
+      },
+      "Camera Viewpoints": {
+        "group_type": "category",
+        "group": "Camera Viewpoints",
+        "expected": "1599",
+        "completed": "1599",
+        "missing": "0",
+        "successes": "1163",
+        "failures": "436",
+        "success_percent_completed": "72.73295809881176",
+        "success_percent_full": "72.73295809881176"
+      },
+      "Language Instructions": {
+        "group_type": "category",
+        "group": "Language Instructions",
+        "expected": "1537",
+        "completed": "1537",
+        "missing": "0",
+        "successes": "1314",
+        "failures": "223",
+        "success_percent_completed": "85.49121665582304",
+        "success_percent_full": "85.49121665582304"
+      },
+      "Sensor Noise": {
+        "group_type": "category",
+        "group": "Sensor Noise",
+        "expected": "1601",
+        "completed": "1601",
+        "missing": "0",
+        "successes": "1389",
+        "failures": "212",
+        "success_percent_completed": "86.7582760774516",
+        "success_percent_full": "86.7582760774516"
+      },
+      "Objects Layout": {
+        "group_type": "category",
+        "group": "Objects Layout",
+        "expected": "1525",
+        "completed": "1525",
+        "missing": "0",
+        "successes": "1321",
+        "failures": "204",
+        "success_percent_completed": "86.62295081967213",
+        "success_percent_full": "86.62295081967213"
+      },
+      "Light Conditions": {
+        "group_type": "category",
+        "group": "Light Conditions",
+        "expected": "1142",
+        "completed": "1142",
+        "missing": "0",
+        "successes": "1101",
+        "failures": "41",
+        "success_percent_completed": "96.40980735551663",
+        "success_percent_full": "96.40980735551663"
+      }
+    },
+    "difficulty": {
+      "2": {
+        "group_type": "difficulty",
+        "group": "2",
+        "expected": "2202",
+        "completed": "2202",
+        "missing": "0",
+        "successes": "2063",
+        "failures": "139",
+        "success_percent_completed": "93.68755676657584",
+        "success_percent_full": "93.68755676657584"
+      },
+      "1": {
+        "group_type": "difficulty",
+        "group": "1",
+        "expected": "1644",
+        "completed": "1644",
+        "missing": "0",
+        "successes": "1576",
+        "failures": "68",
+        "success_percent_completed": "95.86374695863746",
+        "success_percent_full": "95.86374695863746"
+      },
+      "3": {
+        "group_type": "difficulty",
+        "group": "3",
+        "expected": "2094",
+        "completed": "2094",
+        "missing": "0",
+        "successes": "1891",
+        "failures": "203",
+        "success_percent_completed": "90.30563514804203",
+        "success_percent_full": "90.30563514804203"
+      },
+      "4": {
+        "group_type": "difficulty",
+        "group": "4",
+        "expected": "1886",
+        "completed": "1886",
+        "missing": "0",
+        "successes": "1561",
+        "failures": "325",
+        "success_percent_completed": "82.7677624602333",
+        "success_percent_full": "82.7677624602333"
+      },
+      "5": {
+        "group_type": "difficulty",
+        "group": "5",
+        "expected": "2083",
+        "completed": "2083",
+        "missing": "0",
+        "successes": "1266",
+        "failures": "817",
+        "success_percent_completed": "60.77772443590975",
+        "success_percent_full": "60.77772443590975"
+      },
+      "None": {
+        "group_type": "difficulty",
+        "group": "None",
+        "expected": "121",
+        "completed": "121",
+        "missing": "0",
+        "successes": "120",
+        "failures": "1",
+        "success_percent_completed": "99.17355371900827",
+        "success_percent_full": "99.17355371900827"
+      }
+    }
+  },
+  "references": {
+    "clean": {
+      "source": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero/README.md",
+      "status": "official OpenPI; original LIBERO only",
+      "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero/",
+      "suite_percent": {
+        "libero_spatial": 98.8,
+        "libero_object": 98.2,
+        "libero_goal": 98.0,
+        "libero_10": 92.4
+      },
+      "overall_percent": 96.85,
+      "episodes": 2000
+    },
+    "plus": {
+      "source": "https://github.com/sylvestf/LIBERO-plus/issues/57",
+      "status": "community self-report by Skywalker-yqz, 2026-07-13; incomplete protocol, not an official pi0.5 leaderboard score",
+      "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero/",
+      "category_percent": {
+        "Camera Viewpoints": 67.3,
+        "Robot Initial States": 78.8,
+        "Language Instructions": 86.3,
+        "Light Conditions": 95.8,
+        "Background Textures": 93.8,
+        "Sensor Noise": 87.3,
+        "Objects Layout": 86.4
+      },
+      "overall_percent": 84.2,
+      "episodes": 10030
+    }
+  },
+  "arena_status": {
+    "job_id": "14074038_0",
+    "state": "PENDING",
+    "reason": "Priority",
+    "checked_at": "October 15, 2026, 13:23 EDT",
+    "valid_episodes": 0
+  },
+  "source_template_sha256": "71994237e7d5cb856771c42e18ea080817e093c79aee295889cdd5b3b36be7f8"
+}

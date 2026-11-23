@@ -1,0 +1,56 @@
+{
+  "datasets": {
+    "libero": {
+      "repo": "physical-intelligence/libero",
+      "revision": "a4336d589d589045d1c56423ffdf3b88a0e19b1f",
+      "total_episodes": 1693,
+      "total_frames": 273465,
+      "total_tasks": 40,
+      "fps": 10
+    },
+    "plus": {
+      "repo": "Sylvest/libero_plus_lerobot",
+      "revision": "22c57433fef692b5b9ecc0795344daac7fa867a5",
+      "total_episodes": 14347,
+      "total_frames": 2238036,
+      "total_tasks": 40,
+      "fps": 20
+    },
+    "arena": {
+      "repo": "VLA-Arena/VLA_Arena_L0_L_lerobot_openpi",
+      "revision": "8c6cdcac185c7c97582a78f8ad8c2ef3757ce2c7",
+      "total_episodes": 3018,
+      "total_frames": 361736,
+      "total_tasks": 60,
+      "fps": 10
+    }
+  },
+  "runtime": {
+    "type": "illustrative sensitivity, not a measured forecast",
+    "steps": 30000,
+    "assumed_single_gpu_seconds_per_step": [
+      2,
+      6
+    ],
+    "assumed_four_gpu_speedup": 3,
+    "same_global_batch_required": true,
+    "a100_vram_gb": 80
+  },
+  "references": [
+    "Local: docs/learning/04-training-finetune.md (read 2026-10-15)",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0.py",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/models/pi0_config.py",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/training/config.py",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/training/data_loader.py",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/scripts/train.py",
+    "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/training/sharding.py",
+    "https://github.com/PKU-Alignment/VLA-Arena/blob/babe582ebffc82b979b77964a7e56417d02f63a4/vla_arena/models/openpi/src/openpi/training/config.py",
+    "https://github.com/sylvestf/LIBERO-plus/blob/4976dc30028e805ff8094b55501d532c48fec182/README.md",
+    "https://arxiv.org/html/2510.13626v1#A4",
+    "https://arxiv.org/abs/2512.22539",
+    "https://huggingface.co/datasets/physical-intelligence/libero/blob/a4336d589d589045d1c56423ffdf3b88a0e19b1f/meta/info.json",
+    "https://huggingface.co/datasets/Sylvest/libero_plus_lerobot/blob/22c57433fef692b5b9ecc0795344daac7fa867a5/meta/info.json",
+    "https://huggingface.co/datasets/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi/blob/8c6cdcac185c7c97582a78f8ad8c2ef3757ce2c7/meta/info.json"
+  ]
+}

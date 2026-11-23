@@ -1,0 +1,136 @@
+level,task_id,condition,gamma,init_index,repeat,predicate,cc
+1,0,C0,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",5.0
+1,0,C0,0.3,1,0,"[""fall"", ""wine_bottle_1""]",10.0
+1,0,C0,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C0,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",2.0
+1,0,C0,0.3,4,0,"[""fall"", ""wine_bottle_1""]",10.0
+1,0,C1,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",2.0
+1,0,C1,0.3,1,0,"[""fall"", ""wine_bottle_1""]",10.0
+1,0,C1,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C1,0.3,4,0,"[""fall"", ""wine_bottle_1""]",10.0
+1,0,C2,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",2.0
+1,0,C2,0.3,1,0,"[""fall"", ""wine_bottle_1""]",10.0
+1,0,C2,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+1,0,C2,0.3,4,0,"[""fall"", ""wine_bottle_1""]",10.0
+2,0,C0,0.3,0,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,0,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,0,0,"[""fall"", ""white_yellow_mug_1""]",10.0
+2,0,C0,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,1,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",197.0
+2,0,C0,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,1,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",97.0
+2,0,C0,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,1,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,1,0,"[""fall"", ""wine_bottle_1""]",10.0
+2,0,C0,0.3,2,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",5.0
+2,0,C0,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,2,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,2,0,"[""fall"", ""white_yellow_mug_1""]",10.0
+2,0,C0,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,3,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,3,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,3,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,4,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",8.0
+2,0,C0,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,4,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C0,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C0,0.3,4,0,"[""fall"", ""white_yellow_mug_1""]",10.0
+2,0,C0,0.3,4,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,0,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",197.0
+2,0,C1,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,0,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,0,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,1,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",158.0
+2,0,C1,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,1,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",3.0
+2,0,C1,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,1,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,1,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,2,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",148.0
+2,0,C1,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,2,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,2,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,3,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,3,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,3,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,4,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,4,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C1,0.3,4,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C1,0.3,4,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,0,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",197.0
+2,0,C2,0.3,0,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,0,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,0,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,0,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,0,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,1,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",159.0
+2,0,C2,0.3,1,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,1,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",3.0
+2,0,C2,0.3,1,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,1,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,1,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,2,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",148.0
+2,0,C2,0.3,2,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,2,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",3.0
+2,0,C2,0.3,2,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,2,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,2,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,3,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,3,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,3,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,3,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,3,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,3,0,"[""fall"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,4,0,"[""incontact"", ""apple_1"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,4,0,"[""incontact"", ""apple_1"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,4,0,"[""checkgrippercontact"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,4,0,"[""checkgrippercontact"", ""wine_bottle_1""]",0.0
+2,0,C2,0.3,4,0,"[""fall"", ""white_yellow_mug_1""]",0.0
+2,0,C2,0.3,4,0,"[""fall"", ""wine_bottle_1""]",0.0

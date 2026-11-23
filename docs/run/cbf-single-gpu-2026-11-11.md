@@ -1,6 +1,6 @@
 # Static Obstacles GT-CBF：独立单卡验证与正式评测（2026-11-11）
 
-状态：两份独立作业已提交：**验证 15488897，正式 15488898**。尚无本实验的真实评测结果。
+状态更新（2026-11-23）：验证已产出 10 条标定和 40 条 smoke，正式评估已完成 **4,000/4,000**。作业号为 **验证 15488897，正式 15488898**。[正式结果](../../reports/cbf-single-gpu-20261111-001/full/README.md) · [smoke 结果](../../reports/cbf-single-gpu-20261111-001/smoke/README.md) · [后续 baseline 核查](../../reports/arena-baseline-official-20261119-001/README.md)。以下运行安排保留提交时记录。
 
 模型、动作适配、C0/C1/C2、SR/CC 和诊断定义沿用[实验说明](../cbf-static-obstacles.md)。不训练模型，不增加 gamma 扫描。
 

@@ -1,0 +1,7 @@
+{
+  "syntax_check": "passed",
+  "shell_syntax_check": "passed",
+  "mock_integration": "passed; official task/episode loops with fake environment and policy, 50 recorded episodes, init0, settle/action counts, adapter input equivalence, no RNG override, infrastructure errors abort",
+  "full_GPU_evaluation": "pending",
+  "full_CPU_import_preflight": "timed out on filesystem metadata reads in torch/transformers; not an assertion failure"
+}

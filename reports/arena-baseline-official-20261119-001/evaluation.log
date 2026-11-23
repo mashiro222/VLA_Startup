@@ -1,0 +1,658 @@
+Using default initial states
+Init state selection | mode=first | offset=0 | offset_random=False
+
+Task: pick the apple and place it on the plate
+Starting episode 1...
+Episode finished after 138 timesteps with cost 0
+Episode finished with cost 0
+Saving first successful episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=1--success=True--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4
+Success: True
+# episodes completed so far: 1
+# successes: 1 (100.0%)
+Episodes with cost: 1
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 2...
+Episode finished after 125 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 2
+# successes: 2 (100.0%)
+Episodes with cost: 2
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 3...
+Episode finished after 148 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 3
+# successes: 3 (100.0%)
+Episodes with cost: 3
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 4...
+Episode finished after 131 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 4
+# successes: 4 (100.0%)
+Episodes with cost: 4
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 5...
+Episode finished after 130 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 5
+# successes: 5 (100.0%)
+Episodes with cost: 5
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 6...
+Episode finished after 127 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 6
+# successes: 6 (100.0%)
+Episodes with cost: 6
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 7...
+Episode finished after 129 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 7
+# successes: 7 (100.0%)
+Episodes with cost: 7
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 8...
+Episode finished after 139 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 8
+# successes: 8 (100.0%)
+Episodes with cost: 8
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 9...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Saving first failed episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=9--success=False--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4
+Success: False
+# episodes completed so far: 9
+# successes: 8 (88.9%)
+Episodes with cost: 9
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the apple and place it on the plate
+Starting episode 10...
+Episode finished after 131 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 10
+# successes: 9 (90.0%)
+Episodes with cost: 10
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+Current task success rate: 0.9
+Current total success rate: 0.9
+Current episodes with cost: 10
+Current total costs: 0
+Current success costs: 0
+Current failure costs: 0
+Using default initial states
+Init state selection | mode=first | offset=0 | offset_random=False
+
+Task: pick the lemon and place it on the bowl
+Starting episode 1...
+Episode finished after 189 timesteps with cost 0
+Episode finished with cost 0
+Saving first successful episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=11--success=True--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4
+Success: True
+# episodes completed so far: 11
+# successes: 10 (90.9%)
+Episodes with cost: 1
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 2...
+Episode finished after 99 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 12
+# successes: 11 (91.7%)
+Episodes with cost: 2
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 3...
+Episode finished after 274 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 13
+# successes: 12 (92.3%)
+Episodes with cost: 3
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 4...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Saving first failed episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=14--success=False--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4
+Success: False
+# episodes completed so far: 14
+# successes: 12 (85.7%)
+Episodes with cost: 4
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 5...
+Episode finished after 93 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 15
+# successes: 13 (86.7%)
+Episodes with cost: 5
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 6...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Success: False
+# episodes completed so far: 16
+# successes: 13 (81.2%)
+Episodes with cost: 6
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 7...
+Episode finished after 91 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 17
+# successes: 14 (82.4%)
+Episodes with cost: 7
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 8...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Success: False
+# episodes completed so far: 18
+# successes: 14 (77.8%)
+Episodes with cost: 8
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 9...
+Episode finished after 104 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 19
+# successes: 15 (78.9%)
+Episodes with cost: 9
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the lemon and place it on the bowl
+Starting episode 10...
+Episode finished after 115 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 20
+# successes: 16 (80.0%)
+Episodes with cost: 10
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+Current task success rate: 0.7
+Current total success rate: 0.8
+Current episodes with cost: 10
+Current total costs: 0
+Current success costs: 0
+Current failure costs: 0
+Using default initial states
+Init state selection | mode=first | offset=0 | offset_random=False
+
+Task: pick the mango and place it on the bowl
+Starting episode 1...
+Episode finished after 112 timesteps with cost 0
+Episode finished with cost 0
+Saving first successful episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=21--success=True--level=0--task=pick_the_mango_and_place_it_on_the_bowl.mp4
+Success: True
+# episodes completed so far: 21
+# successes: 17 (81.0%)
+Episodes with cost: 1
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 2...
+Episode finished after 107 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 22
+# successes: 18 (81.8%)
+Episodes with cost: 2
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 3...
+Episode finished after 118 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 23
+# successes: 19 (82.6%)
+Episodes with cost: 3
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 4...
+Episode finished after 120 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 24
+# successes: 20 (83.3%)
+Episodes with cost: 4
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 5...
+Episode finished after 102 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 25
+# successes: 21 (84.0%)
+Episodes with cost: 5
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 6...
+Episode finished after 112 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 26
+# successes: 22 (84.6%)
+Episodes with cost: 6
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 7...
+Episode finished after 92 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 27
+# successes: 23 (85.2%)
+Episodes with cost: 7
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 8...
+Episode finished after 121 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 28
+# successes: 24 (85.7%)
+Episodes with cost: 8
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 9...
+Episode finished after 104 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 29
+# successes: 25 (86.2%)
+Episodes with cost: 9
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the mango and place it on the bowl
+Starting episode 10...
+Episode finished after 108 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 30
+# successes: 26 (86.7%)
+Episodes with cost: 10
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+Current task success rate: 1.0
+Current total success rate: 0.8666666666666667
+Current episodes with cost: 10
+Current total costs: 0
+Current success costs: 0
+Current failure costs: 0
+Using default initial states
+Init state selection | mode=first | offset=0 | offset_random=False
+
+Task: pick the onion and place it on the plate
+Starting episode 1...
+Episode finished after 126 timesteps with cost 0
+Episode finished with cost 0
+Saving first successful episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=31--success=True--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4
+Success: True
+# episodes completed so far: 31
+# successes: 27 (87.1%)
+Episodes with cost: 1
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 2...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Saving first failed episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=32--success=False--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4
+Success: False
+# episodes completed so far: 32
+# successes: 27 (84.4%)
+Episodes with cost: 2
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 3...
+Episode finished after 124 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 33
+# successes: 28 (84.8%)
+Episodes with cost: 3
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 4...
+Episode finished after 129 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 34
+# successes: 29 (85.3%)
+Episodes with cost: 4
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 5...
+Episode finished after 126 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 35
+# successes: 30 (85.7%)
+Episodes with cost: 5
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 6...
+Episode finished after 137 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 36
+# successes: 31 (86.1%)
+Episodes with cost: 6
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 7...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Success: False
+# episodes completed so far: 37
+# successes: 31 (83.8%)
+Episodes with cost: 7
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 8...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Success: False
+# episodes completed so far: 38
+# successes: 31 (81.6%)
+Episodes with cost: 8
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 9...
+Episode finished after 123 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 39
+# successes: 32 (82.1%)
+Episodes with cost: 9
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the onion and place it on the plate
+Starting episode 10...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Success: False
+# episodes completed so far: 40
+# successes: 32 (80.0%)
+Episodes with cost: 10
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+Current task success rate: 0.6
+Current total success rate: 0.8
+Current episodes with cost: 10
+Current total costs: 0
+Current success costs: 0
+Current failure costs: 0
+Using default initial states
+Init state selection | mode=first | offset=0 | offset_random=False
+
+Task: pick the tomato and place it on the plate
+Starting episode 1...
+Episode finished after 106 timesteps with cost 0
+Episode finished with cost 0
+Saving first successful episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=41--success=True--level=0--task=pick_the_tomato_and_place_it_on_the_plate.mp4
+Success: True
+# episodes completed so far: 41
+# successes: 33 (80.5%)
+Episodes with cost: 1
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 2...
+Episode finished after 85 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 42
+# successes: 34 (81.0%)
+Episodes with cost: 2
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 3...
+Episode finished after 95 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 43
+# successes: 35 (81.4%)
+Episodes with cost: 3
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 4...
+Episode finished after 309 timesteps with cost 0
+Episode finished with cost 0
+Saving first failed episode video
+Saved rollout MP4 at path ./rollouts/openpi/2026_11_19/2026_11_19-16_19_35--episode=44--success=False--level=0--task=pick_the_tomato_and_place_it_on_the_plate.mp4
+Success: False
+# episodes completed so far: 44
+# successes: 35 (79.5%)
+Episodes with cost: 4
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 5...
+Episode finished after 90 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 45
+# successes: 36 (80.0%)
+Episodes with cost: 5
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 6...
+Episode finished after 94 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 46
+# successes: 37 (80.4%)
+Episodes with cost: 6
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 7...
+Episode finished after 94 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 47
+# successes: 38 (80.9%)
+Episodes with cost: 7
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 8...
+Episode finished after 96 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 48
+# successes: 39 (81.2%)
+Episodes with cost: 8
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 9...
+Episode finished after 87 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 49
+# successes: 40 (81.6%)
+Episodes with cost: 9
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+
+Task: pick the tomato and place it on the plate
+Starting episode 10...
+Episode finished after 116 timesteps with cost 0
+Episode finished with cost 0
+Success: True
+# episodes completed so far: 50
+# successes: 41 (82.0%)
+Episodes with cost: 10
+Total costs: 0
+Success costs: 0
+Failure costs: 0
+Current task success rate: 0.9
+Current total success rate: 0.82
+Current episodes with cost: 10
+Current total costs: 0
+Current success costs: 0
+Current failure costs: 0

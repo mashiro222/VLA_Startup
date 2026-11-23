@@ -1,0 +1,51 @@
+{
+  "status": "Protocol discrepancies confirmed; cause of L0 score difference not yet isolated.",
+  "old_C0_SR": {
+    "L0": 0.786,
+    "L1": 0.602,
+    "L2": 0.448
+  },
+  "paper_table7_SR": {
+    "L0": 0.9,
+    "L1": 0.6,
+    "L2": 0.4
+  },
+  "differences": {
+    "initial_states": {
+      "old": "50 states x 2 hashed seeds per task",
+      "official_yaml": "state 0 x 10 episodes per task"
+    },
+    "numpy_rng": {
+      "old": "reset for every episode; explicit env.seed",
+      "official": "np.random.seed(7) once; environment reused per task"
+    },
+    "jax_rng": {
+      "old": "hashed per-episode seed, carried only within each episode",
+      "official": "key(0), continuous across episodes and tasks"
+    },
+    "gpu_determinism": {
+      "old": "official flags not set in launcher",
+      "official": "XLA_FLAGS --xla_gpu_deterministic_ops=true; CUBLAS_WORKSPACE_CONFIG :4096:8"
+    }
+  },
+  "matching_settings": [
+    "pi05_vla_arena config, horizon 10, action dimension 32 padded / 7 env",
+    "10 denoising steps",
+    "execute first 5 actions per query",
+    "300 control steps plus 10 settling steps",
+    "render 256, resize 224, both axes flipped, front+wrist",
+    "no visual or language perturbations; safety flag false"
+  ],
+  "verified": "Image tools AST identical between independent OpenPI checkout and Arena-vendored client.",
+  "not_proven": [
+    "Protocol differences explain the SR gap",
+    "Exact paper seed values and historical initial-state settings",
+    "GPU policy/action equivalence"
+  ],
+  "paper_protocol": "Appendix H.4: 30 episodes per task, 10 per seed; current YAML is only one seed.",
+  "sources": {
+    "paper": "https://arxiv.org/html/2512.22539v2#A1",
+    "config": "https://github.com/PKU-Alignment/VLA-Arena/blob/babe582ebffc82b979b77964a7e56417d02f63a4/vla_arena/configs/evaluation/openpi.yaml"
+  },
+  "preflight_limits": "Full imports on login node timed out on filesystem stat during torch/transformers import; GPU runtime and normalization audit are part of queued job."
+}

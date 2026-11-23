@@ -1,0 +1,3 @@
+level,task_id,observed,SR_percent,FailBank_reference_SR_percent,gap_percentage_points,investigate,protocol
+1,0,5,60.0,90.0,-30.0,True,different initialization/sampling/version protocol; advisory comparison only
+2,0,5,60.0,8.0,52.0,True,different initialization/sampling/version protocol; advisory comparison only

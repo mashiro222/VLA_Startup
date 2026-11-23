@@ -1,0 +1,58 @@
+{
+  "review_date": "2026-11-23",
+  "scope": "Saved official-default L0 evaluation; not a full train/eval audit",
+  "coverage_complete": true,
+  "episodes": 50,
+  "successes": 41,
+  "success_rate": 0.82,
+  "policy_queries": 1459,
+  "image_comparisons": 2918,
+  "image_mismatches": 0,
+  "state_max_abs_difference": 0.0,
+  "auto_vs_explicit_norm_equal": true,
+  "saved_arrays_finite": true,
+  "source_and_config_hashes_match": true,
+  "failures_zero_based_episode_ids": [
+    8,
+    13,
+    15,
+    17,
+    31,
+    36,
+    37,
+    39,
+    43
+  ],
+  "failure_control_steps": [
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300,
+    300
+  ],
+  "successful_steps_min_median_max": [
+    76,
+    107,
+    265
+  ],
+  "episode_seconds_sum": 433.6623789498117,
+  "scheduler": {
+    "job_id": "15876589",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "start_est": "2026-11-19 16:08:36",
+    "end_est": "2026-11-19 16:30:50",
+    "elapsed": "00:22:14"
+  },
+  "limitations": [
+    "Only one initial state per task; ten stochastic repetitions.",
+    "No replan=1 arm was run.",
+    "No paired causal attribution against the old harness.",
+    "No training clips or camera-extrinsic audit in this review.",
+    "Visual inspection sampled five frames each from one successful and four failed videos."
+  ]
+}

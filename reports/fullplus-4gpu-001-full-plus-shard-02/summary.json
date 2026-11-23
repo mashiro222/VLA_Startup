@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "profile": "shard-full-plus",
+  "benchmark": "plus",
+  "manifest_sha256": "0ae65b607234b1d43587468c3eee5518743abf479498ead40119be271c02dc10",
+  "complete": true,
+  "totals": {
+    "expected": 2507,
+    "completed": 2507,
+    "missing": 0,
+    "successes": 2134,
+    "failures": 373,
+    "success_percent_completed": 85.12165935380933,
+    "success_percent_full": 85.12165935380933
+  },
+  "groups": {
+    "suite": {
+      "libero_spatial": {
+        "expected": 600,
+        "completed": 600,
+        "missing": 0,
+        "successes": 549,
+        "failures": 51,
+        "success_percent_completed": 91.5,
+        "success_percent_full": 91.5
+      },
+      "libero_object": {
+        "expected": 630,
+        "completed": 630,
+        "missing": 0,
+        "successes": 561,
+        "failures": 69,
+        "success_percent_completed": 89.04761904761905,
+        "success_percent_full": 89.04761904761905
+      },
+      "libero_goal": {
+        "expected": 647,
+        "completed": 647,
+        "missing": 0,
+        "successes": 522,
+        "failures": 125,
+        "success_percent_completed": 80.68006182380216,
+        "success_percent_full": 80.68006182380216
+      },
+      "libero_10": {
+        "expected": 630,
+        "completed": 630,
+        "missing": 0,
+        "successes": 502,
+        "failures": 128,
+        "success_percent_completed": 79.68253968253968,
+        "success_percent_full": 79.68253968253968
+      }
+    },
+    "category": {
+      "Background Textures": {
+        "expected": 268,
+        "completed": 268,
+        "missing": 0,
+        "successes": 258,
+        "failures": 10,
+        "success_percent_completed": 96.26865671641791,
+        "success_percent_full": 96.26865671641791
+      },
+      "Robot Initial States": {
+        "expected": 388,
+        "completed": 388,
+        "missing": 0,
+        "successes": 302,
+        "failures": 86,
+        "success_percent_completed": 77.83505154639175,
+        "success_percent_full": 77.83505154639175
+      },
+      "Camera Viewpoints": {
+        "expected": 400,
+        "completed": 400,
+        "missing": 0,
+        "successes": 289,
+        "failures": 111,
+        "success_percent_completed": 72.25,
+        "success_percent_full": 72.25
+      },
+      "Language Instructions": {
+        "expected": 383,
+        "completed": 383,
+        "missing": 0,
+        "successes": 331,
+        "failures": 52,
+        "success_percent_completed": 86.42297650130548,
+        "success_percent_full": 86.42297650130548
+      },
+      "Sensor Noise": {
+        "expected": 401,
+        "completed": 401,
+        "missing": 0,
+        "successes": 348,
+        "failures": 53,
+        "success_percent_completed": 86.78304239401496,
+        "success_percent_full": 86.78304239401496
+      },
+      "Objects Layout": {
+        "expected": 381,
+        "completed": 381,
+        "missing": 0,
+        "successes": 332,
+        "failures": 49,
+        "success_percent_completed": 87.13910761154855,
+        "success_percent_full": 87.13910761154855
+      },
+      "Light Conditions": {
+        "expected": 286,
+        "completed": 286,
+        "missing": 0,
+        "successes": 274,
+        "failures": 12,
+        "success_percent_completed": 95.8041958041958,
+        "success_percent_full": 95.8041958041958
+      }
+    },
+    "difficulty": {
+      "2": {
+        "expected": 528,
+        "completed": 528,
+        "missing": 0,
+        "successes": 495,
+        "failures": 33,
+        "success_percent_completed": 93.75,
+        "success_percent_full": 93.75
+      },
+      "1": {
+        "expected": 406,
+        "completed": 406,
+        "missing": 0,
+        "successes": 389,
+        "failures": 17,
+        "success_percent_completed": 95.8128078817734,
+        "success_percent_full": 95.8128078817734
+      },
+      "4": {
+        "expected": 460,
+        "completed": 460,
+        "missing": 0,
+        "successes": 382,
+        "failures": 78,
+        "success_percent_completed": 83.04347826086956,
+        "success_percent_full": 83.04347826086956
+      },
+      "3": {
+        "expected": 562,
+        "completed": 562,
+        "missing": 0,
+        "successes": 518,
+        "failures": 44,
+        "success_percent_completed": 92.17081850533808,
+        "success_percent_full": 92.17081850533808
+      },
+      "5": {
+        "expected": 521,
+        "completed": 521,
+        "missing": 0,
+        "successes": 320,
+        "failures": 201,
+        "success_percent_completed": 61.42034548944338,
+        "success_percent_full": 61.42034548944338
+      },
+      "None": {
+        "expected": 30,
+        "completed": 30,
+        "missing": 0,
+        "successes": 30,
+        "failures": 0,
+        "success_percent_completed": 100.0,
+        "success_percent_full": 100.0
+      }
+    }
+  },
+  "category_macro_percent": 86.0718615105535,
+  "reference": {
+    "source": "https://github.com/sylvestf/LIBERO-plus/issues/57",
+    "status": "community self-report by Skywalker-yqz, 2026-07-13; incomplete protocol, not an official pi0.5 leaderboard score",
+    "checkpoint": "gs://openpi-assets/checkpoints/pi05_libero/",
+    "category_percent": {
+      "Camera Viewpoints": 67.3,
+      "Robot Initial States": 78.8,
+      "Language Instructions": 86.3,
+      "Light Conditions": 95.8,
+      "Background Textures": 93.8,
+      "Sensor Noise": 87.3,
+      "Objects Layout": 86.4
+    },
+    "overall_percent": 84.2,
+    "episodes": 10030
+  },
+  "reference_comparison_enabled": false,
+  "comparisons": [],
+  "interpretation": "Partial coverage, diagnostic subset, or changed protocol: do not claim a benchmark reproduction."
+}

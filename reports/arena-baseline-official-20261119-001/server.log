@@ -1,0 +1,28 @@
+INFO:datasets:PyTorch version 2.7.1 available.
+INFO:datasets:Polars version 1.30.0 available.
+INFO:datasets:JAX version 0.5.3 available.
+INFO:root:Norm stats not found in /storage/scratch1/1/gliu386/VLA_Startup/assets/pi05_vla_arena/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi, skipping.
+WARNING:root:Norm stats missing in train config (repo_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi', asset_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi'). Falling back to checkpoint assets at /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets.
+WARNING:root:No norm stats at checkpoint exact fallback path: /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi
+INFO:root:Loaded norm stats from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena
+WARNING:root:Using fallback norm stats from unique checkpoint asset match: /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json
+INFO:root:Loading model...
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x15546fce39d0>
+INFO:absl:Restoring checkpoint from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 924.3 MiB/s (total bytes: 6.2 GiB) (time elapsed: 6 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 6.92 seconds from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/params.
+INFO:root:Norm stats not found in /storage/scratch1/1/gliu386/VLA_Startup/assets/pi05_vla_arena/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi, skipping.
+WARNING:root:Norm stats missing in train config (repo_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi', asset_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi'). Falling back to checkpoint assets at /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets.
+WARNING:root:No norm stats at checkpoint exact fallback path: /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi
+INFO:root:Loaded norm stats from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena
+WARNING:root:Using fallback norm stats from unique checkpoint asset match: /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json
+INFO:websockets.server:server listening on 127.0.0.1:51485
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 52188) opened
+2026-11-19 16:21:03.668618: E external/xla/xla/service/slow_operation_alarm.cc:73] Trying algorithm eng11{k2=3,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,1152,16,16]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10331, %bitcast.10584, %bitcast.10586), window={size=14x14 stride=14x14}, dim_labels=bf01_oi01->bf01, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+2026-11-19 16:21:03.687392: E external/xla/xla/service/slow_operation_alarm.cc:140] The operation took 1.018854858s
+Trying algorithm eng11{k2=3,k3=0} for conv %cudnn-conv-bias-activation.9 = (f32[1,1152,16,16]{3,2,1,0}, u8[0]{0}) custom-call(%bitcast.10331, %bitcast.10584, %bitcast.10586), window={size=14x14 stride=14x14}, dim_labels=bf01_oi01->bf01, custom_call_target="__cudnn$convBiasActivationForward", metadata={op_name="jit(fun)/jit(main)/_Module/embedding/conv_general_dilated" source_file="/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/flax/linen/linear.py" source_line=658}, backend_config={"operation_queue_id":"0","wait_on_operation_queues":[],"cudnn_conv_backend_config":{"conv_result_scale":1,"activation_mode":"kNone","side_input_scale":0,"leakyrelu_alpha":0},"force_earliest_schedule":false} is taking a while...
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 52188) closed

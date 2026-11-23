@@ -1,0 +1,25 @@
+{
+  "caveat": "Short smoke timing is a preliminary extrapolation, excluding queue time, conversion and checkpoint I/O. Projection scales linearly from the measured global batch to 32 at the same GPU count; this is approximate and is not a multi-GPU speedup claim.",
+  "results": [
+    {
+      "arm": "baseline",
+      "completed_steps": 3,
+      "global_batch": 4,
+      "gpus": 2,
+      "mean_seconds_per_step": 2.3083375954884104,
+      "peak_allocated_gib": 16.82318687438965,
+      "peak_reserved_gib": 20.201171875,
+      "projected_60000_steps_at_global32_hours": 307.7783460651214
+    },
+    {
+      "arm": "sf",
+      "completed_steps": 3,
+      "global_batch": 4,
+      "gpus": 2,
+      "mean_seconds_per_step": 2.5131854475475848,
+      "peak_allocated_gib": 20.404783725738525,
+      "peak_reserved_gib": 23.61328125,
+      "projected_60000_steps_at_global32_hours": 335.0913930063446
+    }
+  ]
+}

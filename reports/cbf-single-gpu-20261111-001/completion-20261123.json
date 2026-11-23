@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-11-23",
+  "timezone": "America/New_York",
+  "validation": {
+    "job_id": "15488897",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "start": "2026-11-12T20:28:13",
+    "end": "2026-11-12T21:07:45",
+    "elapsed": "00:39:32"
+  },
+  "full": {
+    "job_id": "15488898",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "start": "2026-11-12T21:08:09",
+    "end": "2026-11-13T06:25:54",
+    "elapsed": "09:17:45",
+    "episodes": 4000
+  }
+}
