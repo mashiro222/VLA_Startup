@@ -1,0 +1,54 @@
+[
+  {
+    "elapsed": 0.08271667547523975,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 5, 49140, 0"
+  },
+  {
+    "elapsed": 5.165776731446385,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 5, 49140, 0"
+  },
+  {
+    "elapsed": 10.238729590550065,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 5, 49140, 0"
+  },
+  {
+    "elapsed": 15.371654149144888,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 749, 49140, 2"
+  },
+  {
+    "elapsed": 20.43879104964435,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8689, 49140, 1"
+  },
+  {
+    "elapsed": 25.49530762154609,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8689, 49140, 0"
+  },
+  {
+    "elapsed": 30.578388798981905,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8939, 49140, 0"
+  },
+  {
+    "elapsed": 35.67927776277065,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8955, 49140, 0"
+  },
+  {
+    "elapsed": 40.876824050210416,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8989, 49140, 0"
+  },
+  {
+    "elapsed": 45.96207414381206,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8993, 49140, 0"
+  },
+  {
+    "elapsed": 51.046879849396646,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 8999, 49140, 0"
+  },
+  {
+    "elapsed": 56.13009016122669,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 9001, 49140, 7"
+  },
+  {
+    "elapsed": 61.20976382680237,
+    "gpu": "NVIDIA RTX 6000 Ada Generation, 9597, 49140, 0"
+  }
+]
