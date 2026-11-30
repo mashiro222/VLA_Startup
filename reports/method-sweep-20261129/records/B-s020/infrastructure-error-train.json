@@ -1,0 +1,4 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"/storage/scratch1/1/gliu386/VLA_Startup/src/cbf_dsrl_v2/runner.py\", line 434, in main\n    try:code=run_job(run,a.phase)\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"/storage/scratch1/1/gliu386/VLA_Startup/src/cbf_dsrl_v2/runner.py\", line 400, in run_job\n    if time.monotonic()-start>1800:raise TimeoutError('Policy startup >1800s')\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: Policy startup >1800s\n",
+  "time": 1796001576.8018453
+}

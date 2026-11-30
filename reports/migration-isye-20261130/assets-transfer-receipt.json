@@ -1,0 +1,11 @@
+{
+  "finished_unix": 1796060630.998415,
+  "source_root": "/storage/scratch1/1/gliu386/VLA_Startup",
+  "paths": [
+    "base checkpoint",
+    "pinned upstream Git metadata",
+    "native ImageMagick",
+    "tokenizer"
+  ],
+  "transfer": "rsync completed exit0; full base hashes checked in GPU smoke"
+}

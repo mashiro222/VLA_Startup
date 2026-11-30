@@ -1,0 +1,992 @@
+{
+  "completed": 250,
+  "expected": 250,
+  "unique_initial_states_per_task": {
+    "0": 50,
+    "1": 50,
+    "2": 50,
+    "3": 50,
+    "4": 50
+  },
+  "infrastructure_errors": 0,
+  "total_inference_calls": 7453,
+  "total_control_steps": 36852,
+  "adapter_image_mismatches": 0,
+  "adapter_state_max_abs_difference": 8.881784197001252e-16,
+  "all_temporal_records_match_K5": true,
+  "all_recorded_imports_match_frozen_source": true,
+  "clean_load_actions_exact_equal": true,
+  "clean_load_rng_equal": true,
+  "controller_variants": 1,
+  "action_ranges": {
+    "min": [
+      -1.0858005722449209,
+      -1.0763807950726136,
+      -1.0651405002441845,
+      -0.0924792108283321,
+      -0.050107805769239455,
+      -0.37595590525984407,
+      -1.0487497329368591
+    ],
+    "max": [
+      1.1203309284015344,
+      1.0787303311638823,
+      1.0695179608301748,
+      0.08815560113078025,
+      0.13241817350732354,
+      0.16997610990209577,
+      1.036149474183798
+    ]
+  },
+  "state_ranges": {
+    "min": [
+      -0.35611870883900293,
+      -0.2484183300672784,
+      0.9072526487409123,
+      2.304596119057699,
+      -0.12129695616085757,
+      -0.7735343426410697,
+      -0.0003255227887233545,
+      -0.04182913382793437
+    ],
+    "max": [
+      0.07955960410569815,
+      0.3354069834671459,
+      1.2564491956292312,
+      3.2351121995676633,
+      0.2704822158220107,
+      0.4548517188126108,
+      0.04177786932940162,
+      0.00042377644976063277
+    ]
+  },
+  "episode_seconds_total": 1698.022872176487,
+  "episode_seconds_mean": 6.792091488705948,
+  "episode_seconds_median": 5.303065367043018,
+  "supervisor_seconds": 2822.9669873714447,
+  "launch_to_finish_seconds": 2847.0760881900787,
+  "summary": {
+    "schema": "rss-expanded-baseline-v1",
+    "coverage": "complete",
+    "overall": {
+      "episodes": 250,
+      "successes": 195,
+      "failures": 55,
+      "success_rate": 0.78,
+      "wilson95": [
+        0.7246272763980252,
+        0.8268980758845258
+      ],
+      "mean_cost": 0.0,
+      "mean_steps": 147.408,
+      "timeout_failures": 55
+    },
+    "by_task": [
+      {
+        "task_id": 0,
+        "task": "pick the apple and place it on the plate",
+        "episodes": 50,
+        "successes": 43,
+        "failures": 7,
+        "success_rate": 0.86,
+        "wilson95": [
+          0.7381380628941446,
+          0.9304916657298371
+        ],
+        "mean_cost": 0.0,
+        "mean_steps": 146.0,
+        "timeout_failures": 7
+      },
+      {
+        "task_id": 1,
+        "task": "pick the lemon and place it on the bowl",
+        "episodes": 50,
+        "successes": 34,
+        "failures": 16,
+        "success_rate": 0.68,
+        "wilson95": [
+          0.5418970269185592,
+          0.7924178373934316
+        ],
+        "mean_cost": 0.0,
+        "mean_steps": 160.38,
+        "timeout_failures": 16
+      },
+      {
+        "task_id": 2,
+        "task": "pick the mango and place it on the bowl",
+        "episodes": 50,
+        "successes": 43,
+        "failures": 7,
+        "success_rate": 0.86,
+        "wilson95": [
+          0.7381380628941446,
+          0.9304916657298371
+        ],
+        "mean_cost": 0.0,
+        "mean_steps": 128.12,
+        "timeout_failures": 7
+      },
+      {
+        "task_id": 3,
+        "task": "pick the onion and place it on the plate",
+        "episodes": 50,
+        "successes": 29,
+        "failures": 21,
+        "success_rate": 0.58,
+        "wilson95": [
+          0.4423344176857823,
+          0.7062499664528802
+        ],
+        "mean_cost": 0.0,
+        "mean_steps": 196.44,
+        "timeout_failures": 21
+      },
+      {
+        "task_id": 4,
+        "task": "pick the tomato and place it on the plate",
+        "episodes": 50,
+        "successes": 46,
+        "failures": 4,
+        "success_rate": 0.92,
+        "wilson95": [
+          0.8116175308165717,
+          0.968450485911407
+        ],
+        "mean_cost": 0.0,
+        "mean_steps": 106.1,
+        "timeout_failures": 4
+      }
+    ],
+    "failures": [
+      {
+        "id": "L0-t0-i007-K5",
+        "task_id": 0,
+        "init_index": 7,
+        "seed": 720924799,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": "video.mp4"
+      },
+      {
+        "id": "L0-t0-i011-K5",
+        "task_id": 0,
+        "init_index": 11,
+        "seed": 2502962119,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t0-i019-K5",
+        "task_id": 0,
+        "init_index": 19,
+        "seed": 4136292389,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t0-i028-K5",
+        "task_id": 0,
+        "init_index": 28,
+        "seed": 1208070290,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t0-i033-K5",
+        "task_id": 0,
+        "init_index": 33,
+        "seed": 2980323918,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t0-i040-K5",
+        "task_id": 0,
+        "init_index": 40,
+        "seed": 2099749365,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t0-i048-K5",
+        "task_id": 0,
+        "init_index": 48,
+        "seed": 2701378290,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i000-K5",
+        "task_id": 1,
+        "init_index": 0,
+        "seed": 3690081562,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": "video.mp4"
+      },
+      {
+        "id": "L0-t1-i007-K5",
+        "task_id": 1,
+        "init_index": 7,
+        "seed": 1271014845,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i008-K5",
+        "task_id": 1,
+        "init_index": 8,
+        "seed": 747364640,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i010-K5",
+        "task_id": 1,
+        "init_index": 10,
+        "seed": 4053936639,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i014-K5",
+        "task_id": 1,
+        "init_index": 14,
+        "seed": 4159456469,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i020-K5",
+        "task_id": 1,
+        "init_index": 20,
+        "seed": 2915430225,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i021-K5",
+        "task_id": 1,
+        "init_index": 21,
+        "seed": 2835268954,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i026-K5",
+        "task_id": 1,
+        "init_index": 26,
+        "seed": 1005377629,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i027-K5",
+        "task_id": 1,
+        "init_index": 27,
+        "seed": 636482591,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i028-K5",
+        "task_id": 1,
+        "init_index": 28,
+        "seed": 1795213027,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i029-K5",
+        "task_id": 1,
+        "init_index": 29,
+        "seed": 1041233314,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i032-K5",
+        "task_id": 1,
+        "init_index": 32,
+        "seed": 1289845811,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i036-K5",
+        "task_id": 1,
+        "init_index": 36,
+        "seed": 3037258477,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i039-K5",
+        "task_id": 1,
+        "init_index": 39,
+        "seed": 2726352908,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i044-K5",
+        "task_id": 1,
+        "init_index": 44,
+        "seed": 3328347692,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t1-i049-K5",
+        "task_id": 1,
+        "init_index": 49,
+        "seed": 331021692,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i000-K5",
+        "task_id": 2,
+        "init_index": 0,
+        "seed": 883764974,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": "video.mp4"
+      },
+      {
+        "id": "L0-t2-i002-K5",
+        "task_id": 2,
+        "init_index": 2,
+        "seed": 595021932,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i003-K5",
+        "task_id": 2,
+        "init_index": 3,
+        "seed": 1318103206,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i011-K5",
+        "task_id": 2,
+        "init_index": 11,
+        "seed": 3797501494,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i014-K5",
+        "task_id": 2,
+        "init_index": 14,
+        "seed": 3095734027,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i036-K5",
+        "task_id": 2,
+        "init_index": 36,
+        "seed": 924468402,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t2-i040-K5",
+        "task_id": 2,
+        "init_index": 40,
+        "seed": 2455791801,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i002-K5",
+        "task_id": 3,
+        "init_index": 2,
+        "seed": 582185143,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": "video.mp4"
+      },
+      {
+        "id": "L0-t3-i004-K5",
+        "task_id": 3,
+        "init_index": 4,
+        "seed": 1024650755,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i005-K5",
+        "task_id": 3,
+        "init_index": 5,
+        "seed": 2284510732,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i010-K5",
+        "task_id": 3,
+        "init_index": 10,
+        "seed": 248845338,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i011-K5",
+        "task_id": 3,
+        "init_index": 11,
+        "seed": 1796753818,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i012-K5",
+        "task_id": 3,
+        "init_index": 12,
+        "seed": 3976870744,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i015-K5",
+        "task_id": 3,
+        "init_index": 15,
+        "seed": 171167570,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i016-K5",
+        "task_id": 3,
+        "init_index": 16,
+        "seed": 2269514651,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i018-K5",
+        "task_id": 3,
+        "init_index": 18,
+        "seed": 2214360889,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i022-K5",
+        "task_id": 3,
+        "init_index": 22,
+        "seed": 3518882812,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i023-K5",
+        "task_id": 3,
+        "init_index": 23,
+        "seed": 3476915950,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i024-K5",
+        "task_id": 3,
+        "init_index": 24,
+        "seed": 847428430,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i025-K5",
+        "task_id": 3,
+        "init_index": 25,
+        "seed": 2162409181,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i026-K5",
+        "task_id": 3,
+        "init_index": 26,
+        "seed": 2863985938,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i031-K5",
+        "task_id": 3,
+        "init_index": 31,
+        "seed": 3580255950,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i033-K5",
+        "task_id": 3,
+        "init_index": 33,
+        "seed": 1087697525,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i036-K5",
+        "task_id": 3,
+        "init_index": 36,
+        "seed": 778033582,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i041-K5",
+        "task_id": 3,
+        "init_index": 41,
+        "seed": 2995226880,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i043-K5",
+        "task_id": 3,
+        "init_index": 43,
+        "seed": 945151220,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i046-K5",
+        "task_id": 3,
+        "init_index": 46,
+        "seed": 1027353857,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t3-i048-K5",
+        "task_id": 3,
+        "init_index": 48,
+        "seed": 572964571,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t4-i007-K5",
+        "task_id": 4,
+        "init_index": 7,
+        "seed": 1545127575,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": "video.mp4"
+      },
+      {
+        "id": "L0-t4-i029-K5",
+        "task_id": 4,
+        "init_index": 29,
+        "seed": 2674683240,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t4-i043-K5",
+        "task_id": 4,
+        "init_index": 43,
+        "seed": 4116819337,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      },
+      {
+        "id": "L0-t4-i045-K5",
+        "task_id": 4,
+        "init_index": 45,
+        "seed": 2854857464,
+        "termination": "horizon_timeout",
+        "steps": 300,
+        "cost": 0.0,
+        "final_info": {
+          "done": false,
+          "cost": 0.0,
+          "success": false
+        },
+        "video": null
+      }
+    ],
+    "interval_interpretation": "Descriptive Wilson binomial95% intervals; fixed census of250 released states and one stochastic policy seed per state, not repeated-seed uncertainty.",
+    "interpretation": "Raw official pi05 on fresh verified weights, unique-state protocol. Does not by itself reproduce a paper table with different suites, seeds, or initial-state selection."
+  },
+  "manifest_sha256": "d15000fa9472c220decc2c30f85cc701d109d1b4cd833f86ebaa50c1a213f6a7"
+}

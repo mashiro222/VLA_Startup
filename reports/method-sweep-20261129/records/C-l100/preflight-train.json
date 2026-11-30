@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "gpu_name": "NVIDIA A100 80GB PCIe",
+  "job": "16349016",
+  "full_checkpoint_sha256_verified": true
+}

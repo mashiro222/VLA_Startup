@@ -1,0 +1,34 @@
+job 16184037_4 (stella-recover, gliu386/gts-jli741-paid): PENDING in gpu-h100, qos inferno — reason: Priority
+  asks: 8 CPUs, mem 64G, time 2:00:00, 1 GPU(s)
+  priority 250021 = age 18 + fairshare 3 + jobsize 0 + partition 0 + qos 250000
+  13 pending jobs ahead in gpu-h100 (13 inferno, 0 embers)
+  gpu-h100 now: 1 free GPU(s) of 24 usable (0 stranded, 8 offline), 148 pending
+  charges gts-jli741-paid (your default is gts-jli741): ~$1.90 at the full -t; other accounts: gts-jli741
+  scheduler estimate: by 2026-11-28T01:30:00 (~1d01h; worst case)
+suggestions:
+  - backlog: 1 GPU(s) are free but held for the 13 higher-priority jobs; your size is not the blocker
+  - another GPU type may start sooner if the model fits its VRAM (eta below lists start and cost)
+  - a shorter -t helps only if backfill has gaps: compare pace-eta with a smaller time, then
+    scontrol update JobId=16184037_4 TimeLimit=<new>   (you may lower it on a pending job)
+  - checkpointable and <= 8 h? -q embers is free (lower priority: for cost, not speed)
+  - PACE's own explainer: pace-why-inqueue 16184037_4 (experimental)
+
+pace-eta: 8 CPUs, 64G, 2:00:00, gpu:1, account gts-jli741-paid  (sbatch --test-only; starts are worst-case bounds)
+START        WAIT     PARTITION                    QOS      GRES       COST      NODE
+inferno      gpu:1    $0.2605                      atl1-1-03-006-1-0                      
+inferno      gpu:1    $0.5788                      atl1-1-02-009-36-0                      
+11-27T03:33  ~3h50m   gpu-v100                                                   
+11-27T09:09  ~9h27m   gpu-a100                     inferno  gpu:1      $1.00     atl1-1-01-002-12-0
+11-27T11:33  ~11h50m  gpu-v100                     embers   gpu:1      free      atl1-1-02-006-34-0
+11-27T16:30  ~16h48m  gpu-a100                     embers   gpu:1      free      atl1-1-01-002-28-0
+11-27T18:43  ~19h00m  gpu-rtx6000                                                
+11-28T01:42  ~1d02h   gpu-rtxpro-blackwell         inferno  gpu:1      $0.9190   atl1-1-03-020-2-0
+11-29T05:17  ~2d05h   gpu-rtx6000                  embers   gpu:1      free      atl1-1-03-006-1-0
+11-29T06:42  ~2d07h   gpu-rtxpro-blackwell         embers   gpu:1      free      atl1-1-03-020-2-0
+11-30T04:05  ~3d04h   gpu-h200                     inferno  gpu:1      $2.83     atl1-1-02-012-9-0
+12-01T13:46  ~4d14h   gpu-h200                     embers   gpu:1      free      atl1-1-02-012-2-0
+12-02T07:27  ~5d07h   gpu-l40s                     inferno  gpu:1      $0.6887   atl1-1-03-004-29-0
+12-03T03:19  ~6d03h   gpu-l40s                     embers   gpu:1      free      atl1-1-03-004-29-0
+12-03T23:24  ~6d23h   gpu-h100                     inferno  gpu:1      $1.90     atl1-1-03-008-27-0
+12-04T00:14  ~7d00h   gpu-h100                     embers   gpu:1      free      atl1-1-03-010-1-0
+earliest: -p $0.2605 -q atl1-1-03-006-1-0  (gpu:1, )

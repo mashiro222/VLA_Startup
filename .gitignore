@@ -1,4 +1,6 @@
 .runtime/
+.deploy/
+reports/**/wandb/
 .tools/
 .cache/
 .venv*/

@@ -1,0 +1,668 @@
+{
+  "schema": "pi05-policy-source-audit-v1",
+  "pinned_arena": "babe582ebffc82b979b77964a7e56417d02f63a4",
+  "tracked_openpi_python_files": 78,
+  "all_match_pinned_git": true,
+  "paired_manifest_covered_files": 78,
+  "all_covered_match_paired": true,
+  "records": [
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/evaluator.py",
+      "git_blob_sha1": "dfdda1ed5c24608d84f7de8b0a75b56130a90e38",
+      "sha256": "7d8ca8a194d65fb6b6e8a2b2d7880c8d52123f5823bc040f090da5672b9a35f8",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "7d8ca8a194d65fb6b6e8a2b2d7880c8d52123f5823bc040f090da5672b9a35f8",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/examples/convert_jax_model_to_pytorch.py",
+      "git_blob_sha1": "cb8750a2b97829cbfd6b013d6893842500cc989d",
+      "sha256": "7424c4f8482a99b24aa93583756778becc4b52a0f092ee9cca237dacad113133",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "7424c4f8482a99b24aa93583756778becc4b52a0f092ee9cca237dacad113133",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/examples/simple_client/main.py",
+      "git_blob_sha1": "62802b8e63d73fb9d78d53c277c58756e0530812",
+      "sha256": "863b9f6351491f8836ac438cb8a0889df68cd06337852a9088302b886183cb7f",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "863b9f6351491f8836ac438cb8a0889df68cd06337852a9088302b886183cb7f",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/__init__.py",
+      "git_blob_sha1": "2be5245ebc4c3a3e40ba28141d0551e96d0e3bc3",
+      "sha256": "7d6d4dd53720e38ab5be2b3ea1a47d04c05ccc0bc5444c1c490d207526837063",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "7d6d4dd53720e38ab5be2b3ea1a47d04c05ccc0bc5444c1c490d207526837063",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/action_chunk_broker.py",
+      "git_blob_sha1": "155a93a8a554d157c8620e68f7f1b971dd34b711",
+      "sha256": "58d04cee7d9fcf7483729ece2cca1f13cc50672337aeb2bb7400a719e1433532",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "58d04cee7d9fcf7483729ece2cca1f13cc50672337aeb2bb7400a719e1433532",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/base_policy.py",
+      "git_blob_sha1": "11386268ad49546723683b5a249fbc48a6a55065",
+      "sha256": "1893cbd72b3b6cd6dd1de4c378371e3f1368b88e424a23bb808921f191cc6135",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "1893cbd72b3b6cd6dd1de4c378371e3f1368b88e424a23bb808921f191cc6135",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/image_tools.py",
+      "git_blob_sha1": "52e82b2a411147dc03e85e9cb2f016ea5d8b7354",
+      "sha256": "9599dc40339b73fe6561d44972d377fac903a3cd25825de0fd55363c7cc3dd91",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "9599dc40339b73fe6561d44972d377fac903a3cd25825de0fd55363c7cc3dd91",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/image_tools_test.py",
+      "git_blob_sha1": "6d97f022939eba085c6740b22bf647c45df0dcd6",
+      "sha256": "ed6731564ee0d3244317dbd4470c20f8984df0117944e7f2056c082d2566f588",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ed6731564ee0d3244317dbd4470c20f8984df0117944e7f2056c082d2566f588",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/msgpack_numpy.py",
+      "git_blob_sha1": "94b93f81a46b76c3dee5932549b097ea2cf0cf65",
+      "sha256": "268205ea4600e2223a33d11b6bbc2a2820003ae7c195bb19105f5546f0ba9fc5",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "268205ea4600e2223a33d11b6bbc2a2820003ae7c195bb19105f5546f0ba9fc5",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/msgpack_numpy_test.py",
+      "git_blob_sha1": "8c30f11069eb3661bc02d735be0d8a36cdc8998b",
+      "sha256": "71fc46edcdc7baab37ac6d19f31bc1bb344435d462f7161b07743846c3f3633c",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "71fc46edcdc7baab37ac6d19f31bc1bb344435d462f7161b07743846c3f3633c",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/runtime/agent.py",
+      "git_blob_sha1": "04cef18e71a8dcd96a60f979ddce8f15403e7911",
+      "sha256": "e0be24ad4ede2c7fac3364d5c2d709678427ff704a02b5eb20cfbf5509e7a77b",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "e0be24ad4ede2c7fac3364d5c2d709678427ff704a02b5eb20cfbf5509e7a77b",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/runtime/agents/policy_agent.py",
+      "git_blob_sha1": "f16d938fcfdba06191fa48a5efa537925647a516",
+      "sha256": "16f57976ddd9df3b15bce87f9565da8031f600604f0cb477f2ba4d44ed24dd6a",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "16f57976ddd9df3b15bce87f9565da8031f600604f0cb477f2ba4d44ed24dd6a",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/runtime/environment.py",
+      "git_blob_sha1": "55a3ea83dbb7205cf3a90190237e5d920880be7c",
+      "sha256": "f119b98cae4da2e3d96bf9e03ba863608ba709750420fcd3e47e252176fe395b",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "f119b98cae4da2e3d96bf9e03ba863608ba709750420fcd3e47e252176fe395b",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/runtime/runtime.py",
+      "git_blob_sha1": "95e04fdf4337f5dd5f0fbad400b7cabbaf976c99",
+      "sha256": "6f7443be081e0fca978bdd3410067010ade9c3f0edeeb69d10cbd27681fe7cac",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "6f7443be081e0fca978bdd3410067010ade9c3f0edeeb69d10cbd27681fe7cac",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/runtime/subscriber.py",
+      "git_blob_sha1": "e009b95720cb3f5ee6a953d488ad6ff5a6508cd9",
+      "sha256": "eac005998f581455ce21285fce492d56ae8e865ce105e1a4c6f716beb89cdaf8",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "eac005998f581455ce21285fce492d56ae8e865ce105e1a4c6f716beb89cdaf8",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/websocket_client_policy.py",
+      "git_blob_sha1": "afe74173c131d1e9e70506312a19ddeb68135649",
+      "sha256": "69a880636f44f39e886db7c0c5dc244cf5ed18e50239037d90217799a6aea478",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "69a880636f44f39e886db7c0c5dc244cf5ed18e50239037d90217799a6aea478",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/__init__.py",
+      "git_blob_sha1": "fb51bf31d7edf3906b9b61882994de2eb5ec761a",
+      "sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/compute_norm_stats.py",
+      "git_blob_sha1": "512d6e4f25be397157efc7526055b22c72a8018c",
+      "sha256": "66c5e4e9c3f97fb3890cb203b2913ec996e6cad0f53e0e0d6a17caae7d6a678c",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "66c5e4e9c3f97fb3890cb203b2913ec996e6cad0f53e0e0d6a17caae7d6a678c",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/serve_policy.py",
+      "git_blob_sha1": "806deb8bcb3160f0f271e595854a5b15ecb35412",
+      "sha256": "0dd9710641fcb9b9c525f27e5c684fb9fca3a3d72e06ffcf1a2864ef4ceb9ee9",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "0dd9710641fcb9b9c525f27e5c684fb9fca3a3d72e06ffcf1a2864ef4ceb9ee9",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/train.py",
+      "git_blob_sha1": "49f2f4bbe940d392717298dd47c46e608c64a74a",
+      "sha256": "a6f0a9eb06bc575950e18c3790761fd70a514cfc8bee2f44b78ce2b303dcf111",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "a6f0a9eb06bc575950e18c3790761fd70a514cfc8bee2f44b78ce2b303dcf111",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/train_pytorch.py",
+      "git_blob_sha1": "89ed5ce688b3e2380960def3d409535d4deb3869",
+      "sha256": "ea59ca71057ea6b11b2743e095bf1735168571cb46c68536d798c627e12f25d9",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ea59ca71057ea6b11b2743e095bf1735168571cb46c68536d798c627e12f25d9",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/scripts/train_test.py",
+      "git_blob_sha1": "c5ab0428a45a5e7881fdbab5b0c79f635de457c7",
+      "sha256": "ed4a249667bdcb554e7f9fc6a736f6eadc71021063955aac2ff3b858a795a7e8",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ed4a249667bdcb554e7f9fc6a736f6eadc71021063955aac2ff3b858a795a7e8",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/__init__.py",
+      "git_blob_sha1": "fb51bf31d7edf3906b9b61882994de2eb5ec761a",
+      "sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/conftest.py",
+      "git_blob_sha1": "2281a71248eec2fc955ec8ab5c06d684d510acac",
+      "sha256": "4fd6d22b6ccc147af98fba8eb6b39e1a7b28271655ac03a0d5eb78bde4c6a2ef",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "4fd6d22b6ccc147af98fba8eb6b39e1a7b28271655ac03a0d5eb78bde4c6a2ef",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/__init__.py",
+      "git_blob_sha1": "fb51bf31d7edf3906b9b61882994de2eb5ec761a",
+      "sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/gemma.py",
+      "git_blob_sha1": "fa95561f968e3f625e215946f54a324b57e7dac8",
+      "sha256": "a5edd431d4576ecacd18f22b1e5d0fdd81de6d5ea9043f7a7dc7eed2274db336",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "a5edd431d4576ecacd18f22b1e5d0fdd81de6d5ea9043f7a7dc7eed2274db336",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/gemma_fast.py",
+      "git_blob_sha1": "1572197ce7aad89900b7d46208c27b615783eb2f",
+      "sha256": "2fcbd07543cee57ad30b8a8022c4dff6d3f9957d10f8e94f9049748c8c536e64",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "2fcbd07543cee57ad30b8a8022c4dff6d3f9957d10f8e94f9049748c8c536e64",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/lora.py",
+      "git_blob_sha1": "bc41525357adf72b65ed3295d5bb83e94ffdbc8b",
+      "sha256": "1b25973aab8ca67114d6a9e37f13c907b500c57dc6cb04cea8938bf6408720e9",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "1b25973aab8ca67114d6a9e37f13c907b500c57dc6cb04cea8938bf6408720e9",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/lora_test.py",
+      "git_blob_sha1": "ea4ccb1fcc5b47016b487dab761a7994cbdf8e7e",
+      "sha256": "f18c2807f812449ff88941b240bc0bab7c9c45ad9703c251b968320b53adf1f1",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "f18c2807f812449ff88941b240bc0bab7c9c45ad9703c251b968320b53adf1f1",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/model.py",
+      "git_blob_sha1": "0a3993e04c8fa7edda2f8b5b958e547bc104728f",
+      "sha256": "d96abd397af82c478d566069b1caef4901afbf4d60ebcd638f6abd796d662018",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "d96abd397af82c478d566069b1caef4901afbf4d60ebcd638f6abd796d662018",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/model_test.py",
+      "git_blob_sha1": "b9dc73d14514ae71321423df78c5aaf4fb283649",
+      "sha256": "84e06ca094830919e04bcb833caa935b154e5f8f408517580e37e376dfa0a33f",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "84e06ca094830919e04bcb833caa935b154e5f8f408517580e37e376dfa0a33f",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0.py",
+      "git_blob_sha1": "f107f4091578f67f3f5ac50c90d2d7daa1221a6b",
+      "sha256": "452506958f97affb8bb8c79ed960268808a609d23120bfe77308838b9679fa75",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "452506958f97affb8bb8c79ed960268808a609d23120bfe77308838b9679fa75",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0_config.py",
+      "git_blob_sha1": "18249c8a690e2fec5af9902f57567da00b59ebc4",
+      "sha256": "b30b0b505c2d0ba283bfd121904ec40dc45add651100b5658e1671ab881ed257",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "b30b0b505c2d0ba283bfd121904ec40dc45add651100b5658e1671ab881ed257",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0_fast.py",
+      "git_blob_sha1": "085ae0bb3c2ffb152edaf35e1557af3720b787bc",
+      "sha256": "bedd17975ededd74fafc982133e46ce2c2a6fab66433d4d82bbf6ae1b85971cc",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "bedd17975ededd74fafc982133e46ce2c2a6fab66433d4d82bbf6ae1b85971cc",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0_test.py",
+      "git_blob_sha1": "7cde4f4d88169b73389202bb4b82a32bb080b934",
+      "sha256": "b549bf9a29645fabf008eaab13014bb00336d694a43902096a553b52b779638e",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "b549bf9a29645fabf008eaab13014bb00336d694a43902096a553b52b779638e",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/siglip.py",
+      "git_blob_sha1": "ebf8dac0f0118b52e8003d33d275c30316af98f5",
+      "sha256": "f0e1f5939a3da5ff42ba5be10c6761590d8cb546dad56678ee79ed650ec00b5f",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "f0e1f5939a3da5ff42ba5be10c6761590d8cb546dad56678ee79ed650ec00b5f",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/tokenizer.py",
+      "git_blob_sha1": "752951a1a07fa951713700477a2dd66f2b552cb4",
+      "sha256": "6d6a998b3c12c1bcfa8d18184efa49ed5cbc2c55bcd39fd83a0077421cbdb969",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "6d6a998b3c12c1bcfa8d18184efa49ed5cbc2c55bcd39fd83a0077421cbdb969",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/tokenizer_test.py",
+      "git_blob_sha1": "bbad45a86880a2703d23b5677e7533abd699f20e",
+      "sha256": "530be2c8dc9ab8b7982c413decbe920ed7e2fd2d12c92125cd2a303eaaa1ccd7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "530be2c8dc9ab8b7982c413decbe920ed7e2fd2d12c92125cd2a303eaaa1ccd7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/utils/fsq_tokenizer.py",
+      "git_blob_sha1": "440badca3f2c7753f1eb9b988dee09ddb877503e",
+      "sha256": "2fffe7758d0101c22e947667b2ae13d7010ec3489b6de480258651e238f2f4b0",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "2fffe7758d0101c22e947667b2ae13d7010ec3489b6de480258651e238f2f4b0",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/vit.py",
+      "git_blob_sha1": "89dca86b006e4a13c75ec766043a3cdb5897def0",
+      "sha256": "bab0e435ae3b2b51bbf79289c3f9e6a4217130f5926b7d72f8c7a015ca94c240",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "bab0e435ae3b2b51bbf79289c3f9e6a4217130f5926b7d72f8c7a015ca94c240",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/gemma_pytorch.py",
+      "git_blob_sha1": "8e76fbb69e33df4794dab52bcd117e3a93d426cb",
+      "sha256": "4295af31eba28dcf37a45f773fb13c330ab4ba18661f3d635ead6c7100acb398",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "4295af31eba28dcf37a45f773fb13c330ab4ba18661f3d635ead6c7100acb398",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/pi0_pytorch.py",
+      "git_blob_sha1": "3e36552323def6ad8e83ae481674105a9cf4f325",
+      "sha256": "c054b99cfd7c42e00147cd544419e261e570227c09103e974ec29884f0ac4563",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "c054b99cfd7c42e00147cd544419e261e570227c09103e974ec29884f0ac4563",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/preprocessing_pytorch.py",
+      "git_blob_sha1": "3dfba649bac5f62e3896fd051a6d80e9f2320748",
+      "sha256": "6475606a8d229a252c5964dd1eb5cc85ec7c7fcdf3fc14881ef249fdfe5cf06c",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "6475606a8d229a252c5964dd1eb5cc85ec7c7fcdf3fc14881ef249fdfe5cf06c",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/configuration_gemma.py",
+      "git_blob_sha1": "867cba9cba34bd621579cc40069f79a9c897e42e",
+      "sha256": "f8de5b550ae420cef276baa68713e8aabee64fbac2b94b55d66903b9c632d8fc",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "f8de5b550ae420cef276baa68713e8aabee64fbac2b94b55d66903b9c632d8fc",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/transformers_replace/models/gemma/modeling_gemma.py",
+      "git_blob_sha1": "88d86a4185b3917f665bed306fab6059c55d6ace",
+      "sha256": "a34c52ce7eb461ce124cf38f761a06ba0b5ee38fdc4fd4df9672c8590a88e9e0",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "a34c52ce7eb461ce124cf38f761a06ba0b5ee38fdc4fd4df9672c8590a88e9e0",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/transformers_replace/models/paligemma/modeling_paligemma.py",
+      "git_blob_sha1": "e62aed0027ab0a47684c3e66f1c9275eb92a98a9",
+      "sha256": "107ef33e13a263602d632db551f6aa7e12fb7363fe188c9e567efa5924466b9d",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "107ef33e13a263602d632db551f6aa7e12fb7363fe188c9e567efa5924466b9d",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/check.py",
+      "git_blob_sha1": "22f15e81c73844834cb658a62cab4afd8c9523a1",
+      "sha256": "93edbc4f885a797e77ec6d5a9a3f02b00309eee369e6be08bf1ff5c72f86a40b",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "93edbc4f885a797e77ec6d5a9a3f02b00309eee369e6be08bf1ff5c72f86a40b",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models_pytorch/transformers_replace/models/siglip/modeling_siglip.py",
+      "git_blob_sha1": "3e052b794df2354ec34e7869cbec1b67b9d74dcd",
+      "sha256": "1b15a16a538a909e9670f586db591a60672d252db55fb2a9dd9a4013fb05cbd7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "1b15a16a538a909e9670f586db591a60672d252db55fb2a9dd9a4013fb05cbd7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/aloha_policy.py",
+      "git_blob_sha1": "3734b258156c0459e3e578a013914ffae76ddf48",
+      "sha256": "e9c00aeb2642fedea29780386c5574a1b81e82f1ac1cc8da0ce8814f71c64210",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "e9c00aeb2642fedea29780386c5574a1b81e82f1ac1cc8da0ce8814f71c64210",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/droid_policy.py",
+      "git_blob_sha1": "2139c34952a9691edc67aee897c30dede5599130",
+      "sha256": "e4718e8601a793a23d45b7099481816e99d330fc5bec219704af2c49cd864058",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "e4718e8601a793a23d45b7099481816e99d330fc5bec219704af2c49cd864058",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/libero_policy.py",
+      "git_blob_sha1": "0f1863f44cd0cb6ec7b69730fe712b1d6756a2b1",
+      "sha256": "dc1e743a4e8265e145c57720655346d50ddbfab8ecef23024769065547e8af8a",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "dc1e743a4e8265e145c57720655346d50ddbfab8ecef23024769065547e8af8a",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy.py",
+      "git_blob_sha1": "95aa5ed630916c7f33eb8b9a1c6749c5549594c8",
+      "sha256": "b321d39ef4a1dce4d57de47d22b131aeb7e3e935e5e7b07af01845538998df84",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "b321d39ef4a1dce4d57de47d22b131aeb7e3e935e5e7b07af01845538998df84",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy_config.py",
+      "git_blob_sha1": "f19395055681782b7c186e748a57c0bdaeda50f2",
+      "sha256": "b677ad06902165e861cc089155aaca287289fce8c5b94180ac2b41965aa1dba0",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "b677ad06902165e861cc089155aaca287289fce8c5b94180ac2b41965aa1dba0",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy_test.py",
+      "git_blob_sha1": "a101773a876573085b3ced1b5c1530745249c0db",
+      "sha256": "93a04fea4893891ee93afcd34faa6e9682700000eb205c0fda3f44f088cd0386",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "93a04fea4893891ee93afcd34faa6e9682700000eb205c0fda3f44f088cd0386",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/serving/websocket_policy_server.py",
+      "git_blob_sha1": "364068cc6ee9e6dba8aaf9724c8c4af19c7473fc",
+      "sha256": "2dca6b6817b41e326d27662878632c13e16a97b1b3f22472a769d40dd97b3575",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "2dca6b6817b41e326d27662878632c13e16a97b1b3f22472a769d40dd97b3575",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/__init__.py",
+      "git_blob_sha1": "fb51bf31d7edf3906b9b61882994de2eb5ec761a",
+      "sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "68a088520a7dd98c5e45ed838a50d7690e9f7006417fa13e0f33d5f1cd5fa0c7",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/array_typing.py",
+      "git_blob_sha1": "2a1567e35ef843f81eb36049a94b2291ece01ba7",
+      "sha256": "d483343bfc08bef8c2470d5d8322faffc35d2e3444a20e693eda711a00221540",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "d483343bfc08bef8c2470d5d8322faffc35d2e3444a20e693eda711a00221540",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/download.py",
+      "git_blob_sha1": "56b2de51fa38c26800cd3369c2b06bde20476704",
+      "sha256": "8a6833337171fc8cc9002f681cfe179f428495cfff66f08628e56bb9fae2e30b",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "8a6833337171fc8cc9002f681cfe179f428495cfff66f08628e56bb9fae2e30b",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/download_test.py",
+      "git_blob_sha1": "88a3854b4b6aa17d76682eff78131540f8782610",
+      "sha256": "e4d8977ba3bffb06587e007534422a527c86b75108ae1a9cd060b7a2fabad947",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "e4d8977ba3bffb06587e007534422a527c86b75108ae1a9cd060b7a2fabad947",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/image_tools.py",
+      "git_blob_sha1": "f37fd8ea001ca68069af55ac2d1cdf3954fd9e47",
+      "sha256": "43ca561925e5c69879dbec7308df781bd1ece044cd3ab8bd0f44bfb65debdd78",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "43ca561925e5c69879dbec7308df781bd1ece044cd3ab8bd0f44bfb65debdd78",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/image_tools_test.py",
+      "git_blob_sha1": "0d630f71619a05dc81cba8ccebcc26716d7ce815",
+      "sha256": "96b3d8b2554fe2d56fde8255785b9aa7c2c79abcb4aa983ec371ab8f3a01ad21",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "96b3d8b2554fe2d56fde8255785b9aa7c2c79abcb4aa983ec371ab8f3a01ad21",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/nnx_utils.py",
+      "git_blob_sha1": "4c1963e0f0b2322701540ad18d957daa46f356f6",
+      "sha256": "87742b76019560da9be4aa362d83daf6daf94b853eafd4e104bce252a0ac27c5",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "87742b76019560da9be4aa362d83daf6daf94b853eafd4e104bce252a0ac27c5",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/normalize.py",
+      "git_blob_sha1": "faa8fba4040940408dfe8d6358c238094c407f60",
+      "sha256": "1a4fe95504281ca498d1584c738c8fdade66296f75fba0471479165778e9f130",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "1a4fe95504281ca498d1584c738c8fdade66296f75fba0471479165778e9f130",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/shared/normalize_test.py",
+      "git_blob_sha1": "7b2721bc36cbbf71ad2a140ef85b3db98eeb8060",
+      "sha256": "ecceabdb2fd56751b4ba67367a68f27a3fc62a7cb3232140e53aa3be348d56f2",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ecceabdb2fd56751b4ba67367a68f27a3fc62a7cb3232140e53aa3be348d56f2",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/checkpoints.py",
+      "git_blob_sha1": "4e5affdf008c7ae9af79cf6846ea8dcfed2ba4e0",
+      "sha256": "8db947a9f5e415e58e1bfb321e161ad52a3c3b3429bac0444ad5843587a715fd",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "8db947a9f5e415e58e1bfb321e161ad52a3c3b3429bac0444ad5843587a715fd",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/config.py",
+      "git_blob_sha1": "d1967bd93dd0356aca8fece39a2db334febbe216",
+      "sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/data_loader.py",
+      "git_blob_sha1": "99e920121d19a245fa02ac53dc5a14fd824840e9",
+      "sha256": "171f9a4e5fd184e865b32077e49ac15907a5142bc9c7dae6a68b0ee24e46b0fc",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "171f9a4e5fd184e865b32077e49ac15907a5142bc9c7dae6a68b0ee24e46b0fc",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/data_loader_test.py",
+      "git_blob_sha1": "aafeca7b06d9ebc737756d55118edc3e81ec5dc2",
+      "sha256": "28e1df9d10cc8533cc93d5279146a11a1ac03430f9198ab761c491404d30b994",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "28e1df9d10cc8533cc93d5279146a11a1ac03430f9198ab761c491404d30b994",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/droid_rlds_dataset.py",
+      "git_blob_sha1": "de4a7b83fa3817091031396cad6d9ea866810d39",
+      "sha256": "875bc2e876bd4f8ea43e0c46d83de7acef15d3867c441b76ca85c413523a341e",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "875bc2e876bd4f8ea43e0c46d83de7acef15d3867c441b76ca85c413523a341e",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/misc/roboarena_config.py",
+      "git_blob_sha1": "9d02fc912e030ebbb031ddb136b776fa808d9caf",
+      "sha256": "c23d0097679a65badd71f4077918e4063b53119ce6f15fd832a54e472a0d3242",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "c23d0097679a65badd71f4077918e4063b53119ce6f15fd832a54e472a0d3242",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/optimizer.py",
+      "git_blob_sha1": "4dfdfcc2dbfe3cd2c6736e69d1af358595a9aaa8",
+      "sha256": "ce7ca26555367240d5c6da2f3dae79eb2c82b65eaae755dc91ea55dfc0738028",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ce7ca26555367240d5c6da2f3dae79eb2c82b65eaae755dc91ea55dfc0738028",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/sharding.py",
+      "git_blob_sha1": "de77d296e18b3b82723eb084c3d6e824f81aa8bb",
+      "sha256": "f7dc5c48e3d62aa1d613d29d3413dbbfe4b87d30685639a4dbfdd10e00733153",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "f7dc5c48e3d62aa1d613d29d3413dbbfe4b87d30685639a4dbfdd10e00733153",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/utils.py",
+      "git_blob_sha1": "8dbd1b232b5cee9f7f9bab296c6f70342b1910a7",
+      "sha256": "bfd3b6dc2f4980f44090f8f11afbaae2de543bd6cfb5821bee6d54230ce2e6a4",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "bfd3b6dc2f4980f44090f8f11afbaae2de543bd6cfb5821bee6d54230ce2e6a4",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/weight_loaders.py",
+      "git_blob_sha1": "2f2512a88a27f2ed173d1a1e7e50dcc7536fef3a",
+      "sha256": "e7cdde68a743db8dfe613481bbeff8b472f228b078e5e41fb7553b8ecda2a78d",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "e7cdde68a743db8dfe613481bbeff8b472f228b078e5e41fb7553b8ecda2a78d",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/transforms.py",
+      "git_blob_sha1": "7162b31a960d901c7c34bfbf7e774b03b7e33c38",
+      "sha256": "ea00ae1384ddac70577416bd1d5837d4f017b25c41b912ce0b94428c95547eb3",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "ea00ae1384ddac70577416bd1d5837d4f017b25c41b912ce0b94428c95547eb3",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/transforms_test.py",
+      "git_blob_sha1": "f5455327294e1d50c6f3fc249398934075f35028",
+      "sha256": "901ecbc02c45f0714bbeabad19677b4fa24c00da9225441dd3767a4c030a7c10",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "901ecbc02c45f0714bbeabad19677b4fa24c00da9225441dd3767a4c030a7c10",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/trainer.py",
+      "git_blob_sha1": "73b0a3b04f774a22ff8a13a4e03e7bdbf828b1e1",
+      "sha256": "7415940a3f00d37206b6b20c5fe9dc310d5f3b0f4349acaae6db638bb6d09ae2",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "7415940a3f00d37206b6b20c5fe9dc310d5f3b0f4349acaae6db638bb6d09ae2",
+      "matches_recorded_paired": true
+    },
+    {
+      "path": ".runtime/repos/vla_arena/vla_arena/models/openpi/workflow_utils.py",
+      "git_blob_sha1": "0665b34db462b20046755db2c54dc7baa4eaf3f1",
+      "sha256": "b1a7b889845b4221b19eb2d4ad84b3e6227a9f61c9cc22a148a58ae3bb453724",
+      "matches_pinned_git": true,
+      "recorded_paired_sha256": "b1a7b889845b4221b19eb2d4ad84b3e6227a9f61c9cc22a148a58ae3bb453724",
+      "matches_recorded_paired": true
+    }
+  ],
+  "import_resolution_without_execution": {
+    "paired_server": {
+      "vla_arena.models.openpi.src.openpi.models.pi0": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0.py",
+      "vla_arena.models.openpi.src.openpi.models.pi0_config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0_config.py",
+      "vla_arena.models.openpi.src.openpi.models.tokenizer": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/tokenizer.py",
+      "vla_arena.models.openpi.src.openpi.transforms": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/transforms.py",
+      "vla_arena.models.openpi.src.openpi.training.config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/config.py",
+      "vla_arena.models.openpi.src.openpi.policies.policy_config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy_config.py",
+      "vla_arena.models.openpi.src.openpi.policies.libero_policy": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/libero_policy.py",
+      "openpi_client.image_tools": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src/openpi_client/image_tools.py"
+    },
+    "cbf_static_dsrl_server": {
+      "vla_arena.models.openpi.src.openpi.models.pi0": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0.py",
+      "vla_arena.models.openpi.src.openpi.models.pi0_config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/pi0_config.py",
+      "vla_arena.models.openpi.src.openpi.models.tokenizer": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/models/tokenizer.py",
+      "vla_arena.models.openpi.src.openpi.transforms": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/transforms.py",
+      "vla_arena.models.openpi.src.openpi.training.config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/config.py",
+      "vla_arena.models.openpi.src.openpi.policies.policy_config": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy_config.py",
+      "vla_arena.models.openpi.src.openpi.policies.libero_policy": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/libero_policy.py",
+      "openpi_client.image_tools": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/openpi/packages/openpi-client/src/openpi_client/image_tools.py"
+    }
+  },
+  "image_tools": {
+    "arena_sha256": "9599dc40339b73fe6561d44972d377fac903a3cd25825de0fd55363c7cc3dd91",
+    "standalone_sha256": "d48b4bd7f44e79fe6db8a8e07c9161144fa250be686e1245014a8b47e6171977",
+    "function_names": [
+      "_resize_with_pad_pil",
+      "convert_to_uint8",
+      "resize_with_pad"
+    ],
+    "all_function_ast_equal": true
+  },
+  "diff_bytes": 0,
+  "limitations": "Import resolution reconstructed from launcher PYTHONPATH without importing ML frameworks; live imported __file__ should also be recorded in fresh GPU audit."
+}

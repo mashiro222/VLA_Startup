@@ -1,0 +1,818 @@
+{
+  "control_run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-legacy-loop-h200-20261126-001",
+  "summary": {
+    "episodes": 50,
+    "successes": 43,
+    "success_rate": 0.86,
+    "mean_cost": 0.0,
+    "by_task": [
+      {
+        "task_id": 0,
+        "episodes": 10,
+        "successes": 9,
+        "success_rate": 0.9,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 1,
+        "episodes": 10,
+        "successes": 7,
+        "success_rate": 0.7,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 2,
+        "episodes": 10,
+        "successes": 10,
+        "success_rate": 1.0,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 3,
+        "episodes": 10,
+        "successes": 7,
+        "success_rate": 0.7,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 4,
+        "episodes": 10,
+        "successes": 10,
+        "success_rate": 1.0,
+        "mean_cost": 0.0
+      }
+    ],
+    "adapter_image_mismatches": 0,
+    "adapter_state_max_abs_difference": 8.881784197001252e-16
+  },
+  "comparisons": {
+    "old_a100": {
+      "different_outcomes": [
+        2,
+        8,
+        14,
+        15,
+        31,
+        33,
+        39,
+        43
+      ],
+      "different_step_counts": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "per_episode": [
+        {
+          "episode": 0,
+          "control_steps": 131,
+          "prior_steps": 129,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 1,
+          "control_steps": 122,
+          "prior_steps": 116,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 2,
+          "control_steps": 300,
+          "prior_steps": 139,
+          "control_success": false,
+          "prior_success": true
+        },
+        {
+          "episode": 3,
+          "control_steps": 147,
+          "prior_steps": 122,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 4,
+          "control_steps": 112,
+          "prior_steps": 121,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 5,
+          "control_steps": 130,
+          "prior_steps": 118,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 6,
+          "control_steps": 109,
+          "prior_steps": 120,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 7,
+          "control_steps": 122,
+          "prior_steps": 130,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 8,
+          "control_steps": 133,
+          "prior_steps": 300,
+          "control_success": true,
+          "prior_success": false
+        },
+        {
+          "episode": 9,
+          "control_steps": 130,
+          "prior_steps": 122,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 10,
+          "control_steps": 90,
+          "prior_steps": 180,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 11,
+          "control_steps": 91,
+          "prior_steps": 90,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 12,
+          "control_steps": 86,
+          "prior_steps": 265,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 13,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 14,
+          "control_steps": 300,
+          "prior_steps": 84,
+          "control_success": false,
+          "prior_success": true
+        },
+        {
+          "episode": 15,
+          "control_steps": 86,
+          "prior_steps": 300,
+          "control_success": true,
+          "prior_success": false
+        },
+        {
+          "episode": 16,
+          "control_steps": 98,
+          "prior_steps": 82,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 17,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 18,
+          "control_steps": 286,
+          "prior_steps": 95,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 19,
+          "control_steps": 102,
+          "prior_steps": 106,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 20,
+          "control_steps": 107,
+          "prior_steps": 103,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 21,
+          "control_steps": 102,
+          "prior_steps": 98,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 22,
+          "control_steps": 94,
+          "prior_steps": 109,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 23,
+          "control_steps": 96,
+          "prior_steps": 111,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 24,
+          "control_steps": 91,
+          "prior_steps": 93,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 25,
+          "control_steps": 101,
+          "prior_steps": 103,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 26,
+          "control_steps": 106,
+          "prior_steps": 83,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 27,
+          "control_steps": 105,
+          "prior_steps": 112,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 28,
+          "control_steps": 98,
+          "prior_steps": 95,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 29,
+          "control_steps": 94,
+          "prior_steps": 99,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 30,
+          "control_steps": 125,
+          "prior_steps": 117,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 31,
+          "control_steps": 137,
+          "prior_steps": 300,
+          "control_success": true,
+          "prior_success": false
+        },
+        {
+          "episode": 32,
+          "control_steps": 125,
+          "prior_steps": 115,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 33,
+          "control_steps": 300,
+          "prior_steps": 120,
+          "control_success": false,
+          "prior_success": true
+        },
+        {
+          "episode": 34,
+          "control_steps": 117,
+          "prior_steps": 117,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 35,
+          "control_steps": 127,
+          "prior_steps": 128,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 36,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 37,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 38,
+          "control_steps": 113,
+          "prior_steps": 114,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 39,
+          "control_steps": 213,
+          "prior_steps": 300,
+          "control_success": true,
+          "prior_success": false
+        },
+        {
+          "episode": 40,
+          "control_steps": 252,
+          "prior_steps": 97,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 41,
+          "control_steps": 89,
+          "prior_steps": 76,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 42,
+          "control_steps": 93,
+          "prior_steps": 86,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 43,
+          "control_steps": 78,
+          "prior_steps": 300,
+          "control_success": true,
+          "prior_success": false
+        },
+        {
+          "episode": 44,
+          "control_steps": 76,
+          "prior_steps": 81,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 45,
+          "control_steps": 81,
+          "prior_steps": 85,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 46,
+          "control_steps": 87,
+          "prior_steps": 85,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 47,
+          "control_steps": 82,
+          "prior_steps": 87,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 48,
+          "control_steps": 103,
+          "prior_steps": 78,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 49,
+          "control_steps": 82,
+          "prior_steps": 107,
+          "control_success": true,
+          "prior_success": true
+        }
+      ]
+    },
+    "native_h200": {
+      "different_outcomes": [],
+      "different_step_counts": [],
+      "per_episode": [
+        {
+          "episode": 0,
+          "control_steps": 131,
+          "prior_steps": 131,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 1,
+          "control_steps": 122,
+          "prior_steps": 122,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 2,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 3,
+          "control_steps": 147,
+          "prior_steps": 147,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 4,
+          "control_steps": 112,
+          "prior_steps": 112,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 5,
+          "control_steps": 130,
+          "prior_steps": 130,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 6,
+          "control_steps": 109,
+          "prior_steps": 109,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 7,
+          "control_steps": 122,
+          "prior_steps": 122,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 8,
+          "control_steps": 133,
+          "prior_steps": 133,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 9,
+          "control_steps": 130,
+          "prior_steps": 130,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 10,
+          "control_steps": 90,
+          "prior_steps": 90,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 11,
+          "control_steps": 91,
+          "prior_steps": 91,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 12,
+          "control_steps": 86,
+          "prior_steps": 86,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 13,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 14,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 15,
+          "control_steps": 86,
+          "prior_steps": 86,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 16,
+          "control_steps": 98,
+          "prior_steps": 98,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 17,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 18,
+          "control_steps": 286,
+          "prior_steps": 286,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 19,
+          "control_steps": 102,
+          "prior_steps": 102,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 20,
+          "control_steps": 107,
+          "prior_steps": 107,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 21,
+          "control_steps": 102,
+          "prior_steps": 102,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 22,
+          "control_steps": 94,
+          "prior_steps": 94,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 23,
+          "control_steps": 96,
+          "prior_steps": 96,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 24,
+          "control_steps": 91,
+          "prior_steps": 91,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 25,
+          "control_steps": 101,
+          "prior_steps": 101,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 26,
+          "control_steps": 106,
+          "prior_steps": 106,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 27,
+          "control_steps": 105,
+          "prior_steps": 105,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 28,
+          "control_steps": 98,
+          "prior_steps": 98,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 29,
+          "control_steps": 94,
+          "prior_steps": 94,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 30,
+          "control_steps": 125,
+          "prior_steps": 125,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 31,
+          "control_steps": 137,
+          "prior_steps": 137,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 32,
+          "control_steps": 125,
+          "prior_steps": 125,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 33,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 34,
+          "control_steps": 117,
+          "prior_steps": 117,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 35,
+          "control_steps": 127,
+          "prior_steps": 127,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 36,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 37,
+          "control_steps": 300,
+          "prior_steps": 300,
+          "control_success": false,
+          "prior_success": false
+        },
+        {
+          "episode": 38,
+          "control_steps": 113,
+          "prior_steps": 113,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 39,
+          "control_steps": 213,
+          "prior_steps": 213,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 40,
+          "control_steps": 252,
+          "prior_steps": 252,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 41,
+          "control_steps": 89,
+          "prior_steps": 89,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 42,
+          "control_steps": 93,
+          "prior_steps": 93,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 43,
+          "control_steps": 78,
+          "prior_steps": 78,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 44,
+          "control_steps": 76,
+          "prior_steps": 76,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 45,
+          "control_steps": 81,
+          "prior_steps": 81,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 46,
+          "control_steps": 87,
+          "prior_steps": 87,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 47,
+          "control_steps": 82,
+          "prior_steps": 82,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 48,
+          "control_steps": 103,
+          "prior_steps": 103,
+          "control_success": true,
+          "prior_success": true
+        },
+        {
+          "episode": 49,
+          "control_steps": 82,
+          "prior_steps": 82,
+          "control_success": true,
+          "prior_success": true
+        }
+      ]
+    }
+  },
+  "limits": "Recovery uses a new H200 allocation, not the original physical GPU. A single control compares reported outcomes/steps. Native50 did not record exact inputs/actions. Do not claim GPU arithmetic alone caused any initial divergence."
+}

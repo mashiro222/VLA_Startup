@@ -1,0 +1,15 @@
+{
+  "server_module_count": 10,
+  "all_server_imports_match_frozen_sources": true,
+  "auto_vs_explicit_norm_equal": true,
+  "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+  "server_ready_unix": 1795475933.3435736,
+  "model_config": "Pi0Config(action_dim=32, action_horizon=10, max_token_len=200, dtype='bfloat16', paligemma_variant='gemma_2b', action_expert_variant='gemma_300m', pi05=True, discrete_state_input=False)",
+  "sample_kwargs": {},
+  "evaluation_status": "first environment construction",
+  "evaluator_module_count": 2,
+  "all_evaluator_imports_match_frozen_sources": true,
+  "clean_load_actions_exact_equal": true,
+  "clean_load_rng_equal": true,
+  "clean_load_max_abs_action_difference": 0.0
+}

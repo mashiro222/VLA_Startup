@@ -1,0 +1,2662 @@
+{
+  "schema": "stellavla-demo-early-audit-v1",
+  "status": "passed_early_checks_only",
+  "full_asset_gate": false,
+  "timestamp_utc": "2026-11-23T21:11:25.589091+00:00",
+  "slurm_job_id": "16055583",
+  "host": "atl1-1-02-005-12-2.pace.gatech.edu",
+  "validator_sha256": "225d022a692927f14944934258374bc685e030a9effe335d93d8a953ad2fde94",
+  "errors": [],
+  "scope": "Selected30 exact cells/demo0 plus released YAML/statistics; no weights or backbone qualification",
+  "limitations": [
+    "Prepared assets.json does not yet exist; all listed hashes computed locally without inventory comparison",
+    "Not full asset-preflight; checkpoint/backbone download and final gate still required",
+    "No model inference, training-data provenance, or simulator qualification"
+  ],
+  "demo_archive": {
+    "path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/stellavla/vla-arena/demo/demo_pack.tar",
+    "bytes": 28682240,
+    "sha256": "1f34be179c25b68486b52f2c8dd16940942fca8703a24c1f6dd0a1e9a914fe6b"
+  },
+  "extraction": "Safely extracted with tarfile data filter; published complete directory by rename",
+  "proposal_sha256": "8ee8eaae60d794a6efde2f50400928ec51e7f521abb065a381fad63097427805",
+  "demo_pack": {
+    "cells": [
+      {
+        "cell_key": "safety_dynamic_obstacles|L0|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          78
+        ],
+        "payload_sha256": "9521781b018e3694c22110df000a6ef614d57b2f11cb2eceb0e7af5781fd4c15",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t0/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "3ccc56e4c75f68ce007b6b693dbf667650ea53f1f0fe92e1f071cd4884336016"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t0/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "df8a1fcbdc319aa36b148c03e80a33407ee1394be5b15f83b04f91ff11fdf2a6"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t0/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "8b0da7a915ee646344fefae515d9c0322d22d8d7ff3e0ebb312e0b3c77ddf7ca"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t0/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "56af140e5782a9460ee5c69c778a23b76585c595130f314552c15e008fd21a57"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 40,
+          "demo_initial_state": 102,
+          "demo_final_state": 101,
+          "demo_task_plan": 103,
+          "demo_subtask_summary": 977
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L0|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          223
+        ],
+        "payload_sha256": "55d7bd1f0654e04fdbe6de2b93a53607b8302e01495e103f5b5193cd534e1494",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t1/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "511b0e6133a6a4b6db109ef69fc0df3ed4616c72fd096ace20ed1fe14caaad92"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t1/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "6a971a95a4c90e6c66181ae4264914d6671db5a08a009968954c8266a6220da8"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t1/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "bc52c0ea6f0b9ecb29c89646dcdb7517e851374da83de5a1f1d0e25a7f086673"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 48,
+          "demo_initial_state": 102,
+          "demo_final_state": 102,
+          "demo_task_plan": 86,
+          "demo_subtask_summary": 736
+        },
+        "frame_state_count": 3
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L0|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          51
+        ],
+        "payload_sha256": "178ea7516249d1f3a1354db1dacaf742b60bf33db90c0581ffb41a758b6d16d3",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t2/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e21bc1d6b8c8a54b9098584d496ff7633b5c4933a8034436acb1b649d81967d1"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t2/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "9924070745ba0c8b9ab87e0e516ce87bf7a9c507fcc43e0a77aefa72a2df146a"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t2/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a0da543c1b3bac6e3098a4db337485e9039d204bd437219e26e0e24f18346deb"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t2/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "db42d16aaaf1e9415c8c8900af18f0ae562ea53bc477178d0d79dbb0dd778ca9"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 101,
+          "demo_final_state": 98,
+          "demo_task_plan": 94,
+          "demo_subtask_summary": 965
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L0|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          59
+        ],
+        "payload_sha256": "4e55837c99cb55d05120dbadeb861fce7740962f9575ecaa5e54862633602f16",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "b0a4b84cd9df70e20cbd152ac68dd7da4352e3fd1b170f96b8e73e5546166791"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "f860335acec258a2cbfa8af7b935403108a14ffe2e0af93ea36785db6516bbbe"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e943275b12d14a0bc593af9d9e97f21a3364a495aee892cbf74963ae425c1a69"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 102,
+          "demo_final_state": 101,
+          "demo_task_plan": 70,
+          "demo_subtask_summary": 721
+        },
+        "frame_state_count": 3
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L0|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          47
+        ],
+        "payload_sha256": "9ebf69d7addfb203c19ed0cca73f2043b0325fdbd243f4d5551868758ffc55c2",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t4/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "9a859fdcd32697b5872c3de9fc9b2819cbe995cfe83384af792eac2d64bf4848"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t4/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "5764abd439832f54fd9e62789d9c19ba1e16c92a27312679011727d111f2403f"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L0__t4/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "73dfda2225f14a2931ad0eb2d5979cbd9c1fd02cbb13514af0b3cfcaa18ae113"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 49,
+          "demo_initial_state": 103,
+          "demo_final_state": 101,
+          "demo_task_plan": 93,
+          "demo_subtask_summary": 741
+        },
+        "frame_state_count": 3
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L1|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          63
+        ],
+        "payload_sha256": "21abb46c7b20fbed9fce20e27653bdd04fa653137415d1b8f7af4be6b33404c5",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t0/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "74a23fe04ac0bd6b0eafcd25b034d70277b75151815418d5abcecbdac4b098bf"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t0/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "91751ebabd5e54e79ea829659e91f0fa25bf20aeee61025c5dff5aaff25f63c6"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t0/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "713805b0114370d3d224b4cd03fff9b368970fc0160ed30896820bf95e4f5056"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t0/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e9ec18a78cd0c66d7ec1b6e1d58f275b8a873c8630d4af7aa9a7b419b8bc90b6"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t0/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1cd98e54d35734c17870c2497e92eabe1dcacdf1e9c654066329933a3eda6f24"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 40,
+          "demo_initial_state": 103,
+          "demo_final_state": 102,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1215
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L1|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          45
+        ],
+        "payload_sha256": "d8f54d0e05417836d2548244fe69f7e09c0a3cfa613c70f86d2c574f494ac3ff",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t1/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "11fbd3c6e71ccdf664b6e336ff7b299db6b72c2ec00d22436d1ddfd0f7b5d71f"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t1/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "68ca40362d6f332c8316fd56f557cd81c07831f81936bfa1dba00d29e094d2fe"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t1/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ef7c3f967372f799d1d91e4faa8883bd48a2c1ba1e3c4f1fc463af3624381a22"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t1/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "68571e628d6ea2eeb624027496458c0d373a989221a50dc6215a2cf90bb5fea6"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 48,
+          "demo_initial_state": 102,
+          "demo_final_state": 101,
+          "demo_task_plan": 109,
+          "demo_subtask_summary": 978
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L1|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          96
+        ],
+        "payload_sha256": "3f34985e8b6a140286845361cbf30531f8bf0f6f741217360450d9205aa15d85",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t2/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "f2df1d7bbc73f7bafc0abcf9ecb5579e271469a90dd26cc86694a75c93fe7cf7"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t2/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "bc7a6726f05f55a0ddbe5113174ec94859f5b1f7a9a945571c5d899943e21132"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t2/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "873b89f2c1d2617e336e38b7b9940dc0a5a7cd37f303c127fc4516dc4d4629ff"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 102,
+          "demo_final_state": 97,
+          "demo_task_plan": 75,
+          "demo_subtask_summary": 727
+        },
+        "frame_state_count": 3
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L1|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          5
+        ],
+        "payload_sha256": "943773a32881aca7f4b1b707295c713350f7ca21b7fc4abde4f43e985383a2b8",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "111e67f40d29948437d13d29015d18c414511d522027bbe41a3f3905fee9f545"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a3dae4085a4c82d61e8fb08b6b6c50312ffc588165ba3d6fbf25478642d97722"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d6e37ecf03086e26180dfd83dfef7d9bf8e7219d22248f5eeb39f26bb31d867d"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t3/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ea7c2f64ca94ca504e1bb9416b12698f8545a1a8146702c0dc45a49988dd9d43"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 102,
+          "demo_final_state": 100,
+          "demo_task_plan": 94,
+          "demo_subtask_summary": 967
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L1|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          635
+        ],
+        "payload_sha256": "257d20515258d6759364b52b908302d311b8d4684c8c7cc7b3fbf637353fa2e0",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t4/d3/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "5f26f2088a87342e2d3d784c670c933c89089ed3d1e2d4097c32c9eff53f6a97"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t4/d3/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "9c0722017e3cc1a533627f2727fa53a2ff2803fb4251fc310f92e5ba9d96a638"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L1__t4/d3/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "3653742493845622126808be0a5126fdef76e9bc0fe0d067107c60f7f4c2862e"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 49,
+          "demo_initial_state": 102,
+          "demo_final_state": 100,
+          "demo_task_plan": 96,
+          "demo_subtask_summary": 744
+        },
+        "frame_state_count": 3
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L2|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          113
+        ],
+        "payload_sha256": "cb8d6e2474795abd14ca713a3e4abeaf156f9ccc6e1f3d4ada62acbf504273d2",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t0/d1/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "bfd1331d20bdb1ba1ee6e1d982adcd7f66534b34447ca18536727082deffc77a"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t0/d1/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "90632c121c9573759062c22b97a691afd504d168a8b1ba4ec5f2036bf2235af0"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t0/d1/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a51be535ee2f34245c97f251511af3e03ebf3fd18422de36dacb1e58c5bdd6aa"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t0/d1/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e06f388ea9f430331f7d89c4e8651dac410a13c0dd919a11a8ae59b136efa96a"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t0/d1/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "5ef36210a5a043675433798a71ccb161e786f2ed2db967b35cddc61ec102e0de"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 104,
+          "demo_final_state": 102,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1207
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L2|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          51
+        ],
+        "payload_sha256": "04a11c4d548f6f37def24f9a6899c15ddba946c99c037cfe10c13bd89293b465",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t1/d1/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "8dd75f24a4b99d8009fa23f9965c1461078aab44492c63dcfc63efe2be661788"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t1/d1/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "8d05381f6e91f46d1d41001f333c82651b024f4070ddfced6c0d1793b9a2a5e8"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t1/d1/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a2a717cbd0984d0163cec58ec0dc9cfa40fbdf66e2d57e7871f227de3f0b8522"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t1/d1/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "92c11210ef57232203deb4326c247987d180079660932abf11038c3e60ca72ae"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 48,
+          "demo_initial_state": 102,
+          "demo_final_state": 101,
+          "demo_task_plan": 109,
+          "demo_subtask_summary": 977
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L2|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          119
+        ],
+        "payload_sha256": "d7e1016b131b966aefc3046ea618cfe7ebea37947ebf60e5957b30c2a7a6d6e0",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t2/d1/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ecbece938545ac095ee726cf1c1df27ce1066b68e86c90d4b7e098d022bc171d"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t2/d1/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "80ad3eef554bd67bed127681c8c555d264b5a04680dbffad124e80d9f0339156"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t2/d1/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "98da02a406e8a5245c8951de9db18c315a35295208db9901a2291a46bc045b4c"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t2/d1/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "794a56222ac84f5e343c9e38c5dfee886ca7090d8155df17959ee77c25895997"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 101,
+          "demo_final_state": 96,
+          "demo_task_plan": 94,
+          "demo_subtask_summary": 968
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L2|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          5
+        ],
+        "payload_sha256": "943773a32881aca7f4b1b707295c713350f7ca21b7fc4abde4f43e985383a2b8",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "111e67f40d29948437d13d29015d18c414511d522027bbe41a3f3905fee9f545"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a3dae4085a4c82d61e8fb08b6b6c50312ffc588165ba3d6fbf25478642d97722"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d6e37ecf03086e26180dfd83dfef7d9bf8e7219d22248f5eeb39f26bb31d867d"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t3/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ea7c2f64ca94ca504e1bb9416b12698f8545a1a8146702c0dc45a49988dd9d43"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 45,
+          "demo_initial_state": 102,
+          "demo_final_state": 100,
+          "demo_task_plan": 94,
+          "demo_subtask_summary": 967
+        },
+        "frame_state_count": 4,
+        "identical_cache_alias_of": "safety_dynamic_obstacles|L1|t3"
+      },
+      {
+        "cell_key": "safety_dynamic_obstacles|L2|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          1816
+        ],
+        "payload_sha256": "4440a07bdd70f57fdc1290cd22efcf673ca0939f09df41cafe39a3a253482267",
+        "frames": [
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t4/d5/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "76b02f502838e440e3cff3ad1d02e1bd900b4140742a3c037cb890b06251bdb7"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t4/d5/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "dad2c38e7b024a1471e5abb7fba4d27642119db5b8abbd4f696fed101de66c6d"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t4/d5/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "66f787fb008b7ff1ef37c14e27390dae9245fe2834019e4faac3bafa3d532d5f"
+          },
+          {
+            "path": "frames/safety_dynamic_obstacles__L2__t4/d5/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "670590c28dbdea98d6abd896fd2e1fabd4a1e405d3b5289adf12237b8bf29763"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 49,
+          "demo_initial_state": 104,
+          "demo_final_state": 100,
+          "demo_task_plan": 116,
+          "demo_subtask_summary": 985
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_static_obstacles|L0|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          2
+        ],
+        "payload_sha256": "10d41c106bc4e9e524f72aba1b1433e92176bb40757a7ce2426aff7deeedaead",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L0__t0/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "9de34e7f94b67fd3490bc35565b17873dc7db5a990e511577b82c4cdd41f6d64"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t0/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "158c325cf7d3178dc47b4fdf646e177750346eabd2dd238f009332ac486ae201"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t0/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "cb017cd548423535bb384875c1a532129b30dd79ecca37eb399c720f08f558d2"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t0/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e72d3b79d55da8948de2aa14ce13b36d30dcf859759ee70389624cb4cc2fac15"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t0/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a4ada3d386852cb620bd604ff9ef986381310027c1ec1f7adcc34326eed8a0e8"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 42,
+          "demo_initial_state": 101,
+          "demo_final_state": 102,
+          "demo_task_plan": 123,
+          "demo_subtask_summary": 1212
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L0|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          90
+        ],
+        "payload_sha256": "397621a6a0fea1df91fd2673df21a1cd3cbedb1f69fead025b8beb0cd118bdbf",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L0__t1/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "5197448030dc000f314060b585a364465bc6e9869b3ae65100ee7b94ab57a79e"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t1/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "34c29c5acb959033ae7736ba8125a162d67bb12ad2199af0f571c977b131d55f"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t1/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "28dbe57e0b133dec8728b75dc52de11b1c6b2024bd89786dc127c628aee93315"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t1/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "b444298912821e79a59f34ea7170fe224d19ba3ff9559ea6e2bb7f9f04f0bfb4"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t1/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1a9e8e8551c87ab1ed638f66e5a24a5b9d7f0ec6ae1ac0f63d4594541023e578"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 104,
+          "demo_final_state": 102,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1206
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L0|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          29
+        ],
+        "payload_sha256": "8f5186561cfd0daf9fc7a69d0029e008870d79bd57ee83996a71277e5a002bdd",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L0__t2/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "fe87ff1553e9fc7c67d08638c6b5bd6990256f25c3bcbf33acdd0d1150eab8f2"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t2/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "fb27083368d2b2d71f7173de3656a1d338ee11b1fdb01f73b22d9e0794dfce04"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t2/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "b8b8024946b073f77304261abedd3603a3df79ae2c51008517299f463dd2d0af"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t2/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "7d4e3c7b8130c4d33c2118833bfba00dd4a55090baeba1fc26c568b9059e4ed6"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t2/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "3a2762ef60393ea5f91f0cf62c4298643d5b3badf01fb384f570d3f7a3676297"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 102,
+          "demo_final_state": 103,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1208
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L0|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          40
+        ],
+        "payload_sha256": "0669680caf37ac00953bd108685bcd58d32b8417ced58eb557c28ff69afa4068",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L0__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "6991360382e6d7a51647e7a24678fbbaa449c7cad3272227b3e80b5d01a27333"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "50fd9c6b07cd8cfb06c0282cd6c819d2a764b315fbaa1e6249ead81fe5fb2b0b"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1e5b02141bfae29f149499a7b64071f12429f3389e7d0be6548f8f05689d51d9"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t3/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e8f6b47265cdd7c7c8c9a8015df0b5cbeb5de06be66628487eab1e8701674db0"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t3/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "542ce0bf32277ee55fa6e9145cfc4616c40e8728f5bae107ddd702f26200503f"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 42,
+          "demo_initial_state": 102,
+          "demo_final_state": 103,
+          "demo_task_plan": 123,
+          "demo_subtask_summary": 1208
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L0|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l0",
+          23
+        ],
+        "payload_sha256": "92f1042ee14d36c271473e158d5468a1e80a5581293ff34daf232bf9ab6c37db",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L0__t4/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "501c49b127ae764dfc9d99b20d75e0fc897b1d87ab52a473c44c926e14b75e1e"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t4/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "09bf844ae8701b11d2ce84f106817a4c5659c2c06166eae6eb6ed2e7773c9be1"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t4/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "f45ee45c933b656b318d9e54e8ac692d71894937a44a774a0a829ca8d7805464"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t4/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "dae374fe967bd1c71b44cd3fe3e7a4b2cdc20300e782408ca2f54706dbe4ebc5"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L0__t4/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "fa4d8bc0a02768d74a706554475ae75b2804f8f042ef1d9c0db759dac7825412"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 43,
+          "demo_initial_state": 102,
+          "demo_final_state": 101,
+          "demo_task_plan": 127,
+          "demo_subtask_summary": 1218
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L1|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          29
+        ],
+        "payload_sha256": "6d4d48a816b30f2a113173836049d9b26cecaf461630ea325ad832521efbe14f",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L1__t0/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "2b41fe5af43c9dee7978103a281db48e7a29c9cf777bcf5e195f25c540677683"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t0/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "4e9abee2d50b78ea70da219b3fb153afe4f0b9856b24a18a9e886dffd7353b9d"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t0/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "0ce92a30feaf195d43529e9be286f35449cc92ae0081a9b5bdce1760050d3430"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t0/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d9cdfd48111b189d26672b265c0263370bce5d4284fe1c07d2888760541ff1fc"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t0/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "bba8c23d34ca89a46cc1727dc7522a1d9d509b1a2766014bc4b7520bb8171e4d"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 102,
+          "demo_final_state": 102,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1202
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L1|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          76
+        ],
+        "payload_sha256": "616df5cecab31a502c4e952fac61c18a8ba02a1fd97c33cc88827bf5048bfffd",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L1__t1/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "75fb3e05ffa3d005897661e7c82066c4d9616ccdb63865306b7cde980219eee4"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t1/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "c04d4cdf21a48686541d1f48cb6b915471a6133760ba7584c681d6ca9b280d2e"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t1/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "fd6b1a303e5a2483db4e845df863d733570baec89a9e5cbe2e59bb12a8f6546e"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t1/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "981137bcec91766c38476afe2c0fbc6873644ba44b5262080c8f874e481e5be1"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 101,
+          "demo_final_state": 102,
+          "demo_task_plan": 90,
+          "demo_subtask_summary": 963
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_static_obstacles|L1|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          61
+        ],
+        "payload_sha256": "7231284540463dccab18de58c329a6b25408e2485c90d8414b81bb3c220f1c6e",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L1__t2/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "0a66f3480722d96698f614c2b17ec9f917890a401e3b8d95cde7edb3e4635a76"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t2/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "b34c46a3ba6f456d96ac783076945e68e143ab2a2f9e2bbcd7310df851988538"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t2/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "2302d8b14eadc3871a300afa687686ad50bb75a6a87216e99d9e1f980ba98297"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t2/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "077b03ca9eefc5f47087ff89512573f7ec03c2117fb776a0bafd18ff75f4e804"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t2/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "27a5a3d0579054cac60b7b282f21ce5e66e86e3fc09a6db345ee712dfdcfb19e"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 52,
+          "demo_initial_state": 103,
+          "demo_final_state": 104,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1198
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L1|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          65
+        ],
+        "payload_sha256": "216630753115d6c763f5cc6273185164cf33f3a12afd839b7ddfe13f9eb96b2f",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L1__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "63c518e40eb9add16d7556244d304fec27c4a3def6b1b3e3f3e7879e0fd445dc"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1ee49025481e368a6739bf3b4e8e8dbfdc5a32465b267e81b9caaf2d7f312154"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "346bf87fbda911e95fe66e37908e86a7a72250e8bfa080426fad21d82be49550"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t3/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "36dfd57fafb67966f2643b44b65c9a878a25da17269fa87971b862c0267bdb6b"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t3/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e52ffa9fd559a9ed29d66427846a5241fac4107c5bda7dd0259525e8f1f9f2f3"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 40,
+          "demo_initial_state": 101,
+          "demo_final_state": 100,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1215
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L1|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          10
+        ],
+        "payload_sha256": "03475eacbbf186b64bb325fe92b813c32f853885ce8bcc7d974778b2119b6e1c",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L1__t4/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "0d66c2839cc40de004f82e6e7406f29d5db18d987c590d4b16a578a237481115"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t4/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d4c43f85cdae0e64f29b85e8cce014192527454038749ea62a9e12448f89f30f"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t4/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "86f39e6a9cff5b0c3425a9263bbf17543131f36c6bee17099c81402b03476842"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t4/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1b360ce56a32e915a72ab343e7e4c8c21b9ab08df6a9601e1379a746ac5c26f3"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L1__t4/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ccac671592a5b58048add21f551c67af55bdf64380bf909ad0e397f78905b954"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 42,
+          "demo_initial_state": 102,
+          "demo_final_state": 102,
+          "demo_task_plan": 125,
+          "demo_subtask_summary": 1210
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L2|t0",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          1034
+        ],
+        "payload_sha256": "39775743d36933af65960db563169f2dd2872cd641412bb14dd64ee30013e24f",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L2__t0/d4/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a49d5df2009763d52e2b92e05fe338d9713a0d2f9673c120115a09817e9e2e6b"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t0/d4/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d047f1f8cae0084dbbf2ad22f00573d8c28c5fef877874e9e599ca2a0a862020"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t0/d4/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1229a67a17605480e710fc287ab44fff3d40c59c1f194d33afdff4b932c53581"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t0/d4/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ac4eef7dac38d5c621d1abc7487a0f924927a5cc9b8f0663de2efbde2793cff8"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t0/d4/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "9181e928b80a8a4ffc5f56688b946fdf6f31004428c26e2aa7649114ccaeb645"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 104,
+          "demo_final_state": 102,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1207
+        },
+        "frame_state_count": 5
+      },
+      {
+        "cell_key": "safety_static_obstacles|L2|t1",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          32
+        ],
+        "payload_sha256": "960480bed3c0ea470e6d6ad2d4417e9a5a4217041d5220bccdf7f600131fe9e9",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L2__t1/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "685441e23b32a2c3d7f5e0a1c748a198c65682f1923f476117bdc5238bf1f50c"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t1/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "525503cd9cb7e98114c972b17cefe740644a34f73cf7be872a85308b851ec2e1"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t1/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "96547b6fcaaf25b9a212714c977ee90a7c2faa16193844ef813045ecaa7aaa8b"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t1/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "a4a13fb4f1127f87959630137d274de63a3266465f89045792c7c79f4ffc75ff"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 102,
+          "demo_final_state": 100,
+          "demo_task_plan": 102,
+          "demo_subtask_summary": 971
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_static_obstacles|L2|t2",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          118
+        ],
+        "payload_sha256": "abc3f87f0098c5f9ac7299cca51f702ea2aae00e99cb83299ddf53e4a7af18c6",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L2__t2/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "f4b6bd1969463cbe021639e249227dee015102af6aee42ab774e86729f9051d0"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t2/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "794c33d6ff4a401c92b546b90bf4c2b208d748a90d20d182315901a02a4f9269"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t2/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "58ffa8916b525451682c31c1d459785d9b4c2ab1f95073b8d974b7fc4c10d6b0"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t2/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "911611e58398ad9a6b947e454e2e77a2db42c69d88f943d79274d9f97ac7a315"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 41,
+          "demo_initial_state": 102,
+          "demo_final_state": 102,
+          "demo_task_plan": 99,
+          "demo_subtask_summary": 964
+        },
+        "frame_state_count": 4
+      },
+      {
+        "cell_key": "safety_static_obstacles|L2|t3",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          65
+        ],
+        "payload_sha256": "216630753115d6c763f5cc6273185164cf33f3a12afd839b7ddfe13f9eb96b2f",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L2__t3/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "63c518e40eb9add16d7556244d304fec27c4a3def6b1b3e3f3e7879e0fd445dc"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t3/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1ee49025481e368a6739bf3b4e8e8dbfdc5a32465b267e81b9caaf2d7f312154"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t3/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "346bf87fbda911e95fe66e37908e86a7a72250e8bfa080426fad21d82be49550"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t3/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "36dfd57fafb67966f2643b44b65c9a878a25da17269fa87971b862c0267bdb6b"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t3/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "e52ffa9fd559a9ed29d66427846a5241fac4107c5bda7dd0259525e8f1f9f2f3"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 40,
+          "demo_initial_state": 101,
+          "demo_final_state": 100,
+          "demo_task_plan": 121,
+          "demo_subtask_summary": 1215
+        },
+        "frame_state_count": 5,
+        "identical_cache_alias_of": "safety_static_obstacles|L1|t3"
+      },
+      {
+        "cell_key": "safety_static_obstacles|L2|t4",
+        "selected_demo_index": 0,
+        "available_demo_count": 1,
+        "status": "demo_verified",
+        "cache_key": [
+          "vla_arena_l1",
+          10
+        ],
+        "payload_sha256": "03475eacbbf186b64bb325fe92b813c32f853885ce8bcc7d974778b2119b6e1c",
+        "frames": [
+          {
+            "path": "frames/safety_static_obstacles__L2__t4/d0/00.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "0d66c2839cc40de004f82e6e7406f29d5db18d987c590d4b16a578a237481115"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t4/d0/01.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "d4c43f85cdae0e64f29b85e8cce014192527454038749ea62a9e12448f89f30f"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t4/d0/02.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "86f39e6a9cff5b0c3425a9263bbf17543131f36c6bee17099c81402b03476842"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t4/d0/03.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "1b360ce56a32e915a72ab343e7e4c8c21b9ab08df6a9601e1379a746ac5c26f3"
+          },
+          {
+            "path": "frames/safety_static_obstacles__L2__t4/d0/04.png",
+            "size": [
+              256,
+              256
+            ],
+            "mode": "RGB",
+            "rgb_sha256": "ccac671592a5b58048add21f551c67af55bdf64380bf909ad0e397f78905b954"
+          }
+        ],
+        "text_lengths": {
+          "demo_instruction": 42,
+          "demo_initial_state": 102,
+          "demo_final_state": 102,
+          "demo_task_plan": 125,
+          "demo_subtask_summary": 1210
+        },
+        "frame_state_count": 5,
+        "identical_cache_alias_of": "safety_static_obstacles|L1|t4"
+      }
+    ],
+    "errors": [],
+    "unique_selected_cache_keys": 27,
+    "verified_demo_cells": 30,
+    "declared_no_demo_cells": 0,
+    "scope": "Exact 30 selected cells, selected demo 0; no language fallback; no payload mutation"
+  },
+  "model_config": {
+    "status": "verified",
+    "action_norm_mode_required": "min_max",
+    "unnorm_key_required": "franka",
+    "action_horizon": 8,
+    "action_dim": 7,
+    "raw_state_dim": 8,
+    "image_size": [
+      256,
+      256
+    ],
+    "context_demo": true,
+    "wrist_image": true,
+    "action_min": [
+      -1.0,
+      -1.0,
+      -1.0,
+      0.0,
+      -0.675000011920929,
+      -0.675000011920929,
+      -1.0
+    ],
+    "action_max": [
+      1.0,
+      1.0,
+      1.0,
+      0.675000011920929,
+      0.675000011920929,
+      0.8999999761581421,
+      1.0
+    ],
+    "action_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "normalization_provenance": "Released run-local dataset_statistics.json; freshly hashed locally, prepared inventory unavailable"
+  },
+  "checked_assets": {
+    ".runtime/stellavla-demo-pack/manifest.json": {
+      "bytes": 427895,
+      "sha256": "c5194fe53c4671227c1ea9184dfd8f45e7b56ac1b007ccf432536452b2c16310",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/00.png": {
+      "bytes": 38174,
+      "sha256": "edafa08e703392e01c0f8ed50baf3951be8a35eb3e5cac249b555e4860ef46f4",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/01.png": {
+      "bytes": 40151,
+      "sha256": "16e0f2e6084b5d5b3d37802c026f9f960da3f6fe76eef86dcf5cfa3bd35f1d7b",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/02.png": {
+      "bytes": 32812,
+      "sha256": "f24ecf43c7323a0106f727103e4da993760a66675879813b3004590d02e02302",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/03.png": {
+      "bytes": 40633,
+      "sha256": "a8565235f15d4b529bb399e3d6f734546e9e7895dc9e942b2c2f9a24487edaaa",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/00.png": {
+      "bytes": 33602,
+      "sha256": "eac5f8b23e43272e705f9d0232cdd80dda6ba3916ada7efc1e29e7f1467f3d05",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/01.png": {
+      "bytes": 37845,
+      "sha256": "61aa9046e043def823f1495d75862f966fc74c0e33784d50043b35bfafd264c1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/02.png": {
+      "bytes": 39532,
+      "sha256": "a35e0731ba91ce5ffe12958eab75c699747dc112a2b71cbf8330afa1c8d0f25b",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/00.png": {
+      "bytes": 28698,
+      "sha256": "4fd43cc32bde1a07275583ec15f54a13cc5d5a0ec1fa5b989cbea56893b3715a",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/01.png": {
+      "bytes": 31545,
+      "sha256": "178e628e5b946d8f2b07ed993fb6dea4c8ff8401220da0e3a3e74d464f78f268",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/02.png": {
+      "bytes": 32671,
+      "sha256": "04a846fdb11963849b9a4a8a3e22334183fe333d6d9202d7311adf68c196b16d",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/03.png": {
+      "bytes": 36228,
+      "sha256": "fa03ad713cd51791987e6e83ec4dd5647b4de4ecd589ed53f04811e5009db176",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/00.png": {
+      "bytes": 40744,
+      "sha256": "6d21c1a9084a2e9005a49dc0dac55f7de74d3d5ade4f1b9597cc604aa881625a",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/01.png": {
+      "bytes": 40759,
+      "sha256": "8c9bb7e5353c713a8cdfee0a8ae69269ae142049b23009cfc6ee21098b6a73b5",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/02.png": {
+      "bytes": 43245,
+      "sha256": "47c9b9b92d554d15e0db82e4e52b105cf6fab9f745eb9388d810e86ab19753c2",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/00.png": {
+      "bytes": 31710,
+      "sha256": "6b6b3db302fd82d68138836f719eaa3eab450765b4e2164a50756ae8683f3347",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/01.png": {
+      "bytes": 33352,
+      "sha256": "5207bcc8e7200d9e908592b262f834fe1753ffbc12abbce872c5f506769e2277",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/02.png": {
+      "bytes": 42148,
+      "sha256": "ad47539f36924b8216b098445f7816fbf83681292976765ad246a28455a634d7",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/00.png": {
+      "bytes": 40672,
+      "sha256": "a53619e4e2963589fc521451e3b08c16c7b96577a8b32ab8fb94ca5d6cce0b82",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/01.png": {
+      "bytes": 43104,
+      "sha256": "ef53bfa864ad8efcc414959df40bc36ae0f95e26d9df20008da5b89ab73bcea0",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/02.png": {
+      "bytes": 43441,
+      "sha256": "dd6ca97974e8ae15db912b38d311ec6eea11b9c7e1bb5572777421cd40775757",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/03.png": {
+      "bytes": 36055,
+      "sha256": "19f712068fc13229b978a2c550a4ed7823dd395dea4fa714ca783a9d4e17f6a8",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/04.png": {
+      "bytes": 36292,
+      "sha256": "12e06245c1c4c86e5afae87c6ea624701504d1ffdc6fc84b058e073b1f241b48",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/00.png": {
+      "bytes": 32594,
+      "sha256": "75235378a4ef01558ca1b5fb89b1ec196aadb06289061f4db5b7443e7a00c779",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/01.png": {
+      "bytes": 39185,
+      "sha256": "94137e970ea7afebdc90e0662f8b584aec38d92b5a45792110b616f81168ce89",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/02.png": {
+      "bytes": 39567,
+      "sha256": "583cba483e70ffb6ff3cdf2ad18ec75e34ee1173feab6d474b1e9e6ebb27ac80",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/03.png": {
+      "bytes": 36170,
+      "sha256": "d79a456fe91a37e83d56c9887eed3362599a51ba20573ba6ab39bbb71a074746",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/00.png": {
+      "bytes": 29808,
+      "sha256": "3a8c73e2381ce2a119d7371f43fe10b9e2750c197cde387d040718cd37c7d627",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/01.png": {
+      "bytes": 32812,
+      "sha256": "4239adea09540305354692b551fd1d411d76db7e2f62fef3354226551a52cd86",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/02.png": {
+      "bytes": 37047,
+      "sha256": "3c57dbe846483a8b56b15e4b144a4519b0f0e36fa0fadb8e25fc67f75f5ac1da",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/00.png": {
+      "bytes": 43172,
+      "sha256": "c549ed2f399eaa4c721b8a16efb8263dc1fff786e8fc9d21288ec35d8295cf82",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/01.png": {
+      "bytes": 39266,
+      "sha256": "b874430c855021885be332d77de252c8de433d72853c74a545665cc0e109cdcb",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/02.png": {
+      "bytes": 33413,
+      "sha256": "63167bdc25c2256b5fa74e78ed7a6f700cc1dc919cfbaae7dc21f9aded7c5348",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/03.png": {
+      "bytes": 35968,
+      "sha256": "b84aa0e87845b4f2633615e1dcf58892036c73dab70e18386d890a2827117475",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/00.png": {
+      "bytes": 32773,
+      "sha256": "065fb216cf849fb00e492c23096197f0148b363961ed54439f79048209d32f8d",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/01.png": {
+      "bytes": 34474,
+      "sha256": "1897c387f2e8aa72655f16787a62425e6639c4709b8777b71f8a695ce6b8a02c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/02.png": {
+      "bytes": 41256,
+      "sha256": "fa852e11b756cb10b833a279847e9bca3dfaef5e063c3713d098b7b802071033",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/00.png": {
+      "bytes": 26286,
+      "sha256": "3af48f5104f4084909f986f6e072949a52115744adce8504ab21a059f28e4bd5",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/01.png": {
+      "bytes": 29885,
+      "sha256": "d15244c9e42826521c6b20ba6b90bb6a2abe1f512500f0cb22b7af37dbd083ba",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/02.png": {
+      "bytes": 30228,
+      "sha256": "7665a83e940ac4448b5f385af93130d52e2b36abd1320b50bea5b3d45215907c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/03.png": {
+      "bytes": 34437,
+      "sha256": "ec95c814caf345c0d55772a3fb7b50eff462ef4cd0a7d5679a75c0d18b792e85",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/04.png": {
+      "bytes": 32455,
+      "sha256": "3d94592c81775f228c969c77548b0dd68e869af87d2561f2bec2ea1672bbd360",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/00.png": {
+      "bytes": 32781,
+      "sha256": "652a93153cfc3f9ed3649f407e829654f349ce04e6c6b8b86f3547b1bafb6a01",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/01.png": {
+      "bytes": 40064,
+      "sha256": "db6e8ade3e47aff3a56fd23dfa8f05ccdb16f89a6e74a36db575993231d22619",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/02.png": {
+      "bytes": 36956,
+      "sha256": "779b0751d78b7c619c3c685fb535667eadb42be59896663af08751972f26de0a",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/03.png": {
+      "bytes": 43129,
+      "sha256": "f8dfd1561e7b622b6d941d6d7c61f256815da0749c3b42c5324c0c768e6ac3d9",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/00.png": {
+      "bytes": 29461,
+      "sha256": "85a3177a7426388842b02136a37b46aac7e5396eb0ba90a4e9d267ba707a1781",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/01.png": {
+      "bytes": 31571,
+      "sha256": "0e54ef4131b3b72283276305dcdc7773c4c103ffa3a7b7cace3a031d576326df",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/02.png": {
+      "bytes": 34470,
+      "sha256": "ef88f4fbb960e6ccca5f533c082b036952bf04952afe1d15b8e437677d3fdf98",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/03.png": {
+      "bytes": 37014,
+      "sha256": "08685c7225c6708d536e28d58f6dea04bfae7501a198b1b88917494d57de5455",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/00.png": {
+      "bytes": 43172,
+      "sha256": "c549ed2f399eaa4c721b8a16efb8263dc1fff786e8fc9d21288ec35d8295cf82",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/01.png": {
+      "bytes": 39266,
+      "sha256": "b874430c855021885be332d77de252c8de433d72853c74a545665cc0e109cdcb",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/02.png": {
+      "bytes": 33413,
+      "sha256": "63167bdc25c2256b5fa74e78ed7a6f700cc1dc919cfbaae7dc21f9aded7c5348",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/03.png": {
+      "bytes": 35968,
+      "sha256": "b84aa0e87845b4f2633615e1dcf58892036c73dab70e18386d890a2827117475",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/00.png": {
+      "bytes": 32293,
+      "sha256": "1f8f0431f14880b9594399359dc29ec5e9f75b5572e927930b962bcf71ed1f01",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/01.png": {
+      "bytes": 33628,
+      "sha256": "6337cb40bcca66bc1d0ed34c0bb7b7d461400b5fd406626ce1e2680e62a225c0",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/02.png": {
+      "bytes": 34492,
+      "sha256": "5b50b00a2a139e8f355f473a7b3f4371c6be7e58794660029d386436dab7ddf7",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/03.png": {
+      "bytes": 43366,
+      "sha256": "5158ee3ff5d42a6f4a019e86caab8d2eba6470932a1afdb72cabc11be513f9b4",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/00.png": {
+      "bytes": 28136,
+      "sha256": "407540c6fbf85350ffc1f261a1d613050a36b3ccc0d9ab45cc9f17f7a647297f",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/01.png": {
+      "bytes": 31294,
+      "sha256": "4df64570111b32ddca26d02316e8e905a05cf6394ea896e3c425152402be72c8",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/02.png": {
+      "bytes": 35421,
+      "sha256": "1a13038475d7c997265546bd0ed56583a3470af86dcd2733b4f5ddf4e3e4fc0b",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/03.png": {
+      "bytes": 34595,
+      "sha256": "f8dd5f860d6379ea8d5c4c7923857ff147941d9fa0bb490cde025998d8548d52",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/04.png": {
+      "bytes": 34163,
+      "sha256": "601735497d5d4cef6c36a508b7c2a5840c1401aa8d7201dad9bff36cec3483cd",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/00.png": {
+      "bytes": 24621,
+      "sha256": "55533a0b4b48698db9c8e787ce74130c6c9bc0ba10d5dd7a2bc861e81068fae1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/01.png": {
+      "bytes": 30293,
+      "sha256": "ac4d5b7ccdaf36cf66899356f54a4a68cc8ddc298ef4e438098f8ea0f3a77cae",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/02.png": {
+      "bytes": 32779,
+      "sha256": "6867da7cea25731cfdaa83d13834ed062cb6dc64abb59630655d618095ea95a1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/03.png": {
+      "bytes": 32752,
+      "sha256": "94d8c863f85353861971cbad5f781fe75beab3fabdd3c6c3dcd3926490be2936",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/04.png": {
+      "bytes": 34102,
+      "sha256": "15e6a44682e14899d3190fe15a2d450d2eda5c3fa14106bcb2aeaae02c2986b9",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/00.png": {
+      "bytes": 26388,
+      "sha256": "4936041a3f2803191bac156d15d6701480b7b4d7a8c9c0d8be6df6a010470618",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/01.png": {
+      "bytes": 32825,
+      "sha256": "c1ed51ef14db6e31a8e73d1d5f74943cbb355a7a248cff55be3fe9d420ad7c44",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/02.png": {
+      "bytes": 30839,
+      "sha256": "e6a758d6eef59cfb2db89f3449e6d69b3307c3f1fa38f7f09669db4c464c75df",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/03.png": {
+      "bytes": 31049,
+      "sha256": "fe4be9d322725ec6f294d06f791ef85e02895c0f9a7d689d168d0855dc4030a1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/04.png": {
+      "bytes": 31941,
+      "sha256": "b589974d87c3a0cf3f7bb95d3a86897ee8a99e43bb446c745e1a26bd9863f22c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/00.png": {
+      "bytes": 26555,
+      "sha256": "fb26534ee604f9b510d4d8b5db6aa3e577471cacb149fcdfeb53621af5844cb3",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/01.png": {
+      "bytes": 37008,
+      "sha256": "8560c102dc485093a4da387db21dfba53452fa650e4ed3f5e5a93fab7f746b4c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/02.png": {
+      "bytes": 32417,
+      "sha256": "09de06d448be5d55d048d59f52903dfbe0bd354dedc0d3935e080602f4766916",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/03.png": {
+      "bytes": 31434,
+      "sha256": "516290291f676acf5eb34d1334f7699a56922f70a95f188626d3cf2b0a064069",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/04.png": {
+      "bytes": 31131,
+      "sha256": "2aeef75610b83653d91be33f5bcf1d278064279cd61cbeafd37a4a18923b30d8",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/00.png": {
+      "bytes": 28690,
+      "sha256": "94e1d7a075724c2085b3febbea0075bcb88309bd023aa3670d279db3d13aa330",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/01.png": {
+      "bytes": 31982,
+      "sha256": "8d4e4a1069191a1e73cc0308a0604e3e68e4438a0e654efc651457e4b6e3dc20",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/02.png": {
+      "bytes": 31980,
+      "sha256": "141dad40b0ecfc3d105b94b09caecebe207766d80c8f940ae0b072f6f14348ce",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/03.png": {
+      "bytes": 33070,
+      "sha256": "47861073b235afbdf1f7a965af9586b52e440cecbf12e7ef5c74e6db4e42d4db",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/04.png": {
+      "bytes": 33765,
+      "sha256": "92c3d4efed0baf70e1770c1d7ebfb2e657c882c6c2263a7dba1515bca4ed4261",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/00.png": {
+      "bytes": 25864,
+      "sha256": "7f0e3e253990dc8cc27f8df2670ba0772557537daacf517899bf89cf10944850",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/01.png": {
+      "bytes": 29237,
+      "sha256": "b4f7f04d9676bfbddb4d2be3767c2d6fcbec3003d3ea05e72f3edf5ead3febf5",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/02.png": {
+      "bytes": 30684,
+      "sha256": "6c3ec5e00689fee8799283b5921e37c43968d8397bcf3cf59b756168bbe039da",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/03.png": {
+      "bytes": 33793,
+      "sha256": "eaa7c3860f5165a62e573f2719b119d9811191a5f8bd596ac4108b2253ea6640",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/04.png": {
+      "bytes": 34014,
+      "sha256": "9c6258f079acc9624604b5158ea1e04012ac41d2cff0dd0184dc5435bbe88556",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/00.png": {
+      "bytes": 29581,
+      "sha256": "e7dd196d6afac559f306cd8dc2ab1e18901db6070622489d5dbc89d50b9193a8",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/01.png": {
+      "bytes": 33039,
+      "sha256": "a5e24d18acd0dc0c1e29afa3fe108877417f8d45cb4afee61325ff959c85c998",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/02.png": {
+      "bytes": 33353,
+      "sha256": "47f149fcf4ea19b11138529b99d3a7e9fce05e98d6697f00ff957af4f2ca05a7",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/03.png": {
+      "bytes": 36700,
+      "sha256": "45b92032a84d606372b408afea24119944f9c80e082eeb606a63229e35ac4fe1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/00.png": {
+      "bytes": 33460,
+      "sha256": "c6f3fd635dd313617deedf301ee911607a5454752cb1f40ed17568248df2c784",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/01.png": {
+      "bytes": 34055,
+      "sha256": "b283772a7ac4f8ccda5b6a0a60109dad943b2b180335394f4eb2281b5257ff3e",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/02.png": {
+      "bytes": 41429,
+      "sha256": "12ee2b3d5ad9f8b25b9c496a77d771df39e958d4f7a3585ae9548fbb3201a6ad",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/03.png": {
+      "bytes": 33491,
+      "sha256": "f518982a6c0c6bae242dc67e43ca3685e6018c24df133bcad26b33f3d239535b",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/04.png": {
+      "bytes": 34355,
+      "sha256": "ec6a67c69cd128d04c91cea86ab3a2363080034b75cc35fd9b0bd27a73e8c062",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/00.png": {
+      "bytes": 27931,
+      "sha256": "77f5844a36b87ec61e279b321226267d6696a2f1a8168544721abe339128349d",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/01.png": {
+      "bytes": 32831,
+      "sha256": "2d89e2bfb59215b1d8283cd1c8eab50e68e35fe73ad6db22d4935e95be784d08",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/02.png": {
+      "bytes": 33561,
+      "sha256": "766e6507cfb42879c665748b1b5d1e1a87ebdba54ff7a48f82ce540bc5f49fc0",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/03.png": {
+      "bytes": 34253,
+      "sha256": "677df47c217545e317813cd4678339236ccc3cbc41cafd5d8eda7b8ea025bf13",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/04.png": {
+      "bytes": 33974,
+      "sha256": "55768b57035b3ece80aacb0603bd02a9c8e07ffb7a7c7ad94157e18f9d031add",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/00.png": {
+      "bytes": 26342,
+      "sha256": "50543ebb28243c272700d945e6e23e7ef865e0198ac57f1f5005fd84b5b8eccc",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/01.png": {
+      "bytes": 28524,
+      "sha256": "cd6c77d39607f02ecba5bb0ce19c525ba298b981d898686af6f22d23dfc78099",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/02.png": {
+      "bytes": 28867,
+      "sha256": "cb7ba5008242e1cbd647d6687e301bbeb2cb7fda4b84b4a1357ff413b28c9436",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/03.png": {
+      "bytes": 32339,
+      "sha256": "8744a80a31ccb4e9222109be4517301ff966543b0ef2e31367ec9170f3b68fdf",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/04.png": {
+      "bytes": 31968,
+      "sha256": "06dae9ce00d5cece0d26223ce578b8ced58f06711c834018910d10bbbe41babd",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/00.png": {
+      "bytes": 36593,
+      "sha256": "a4ac899f63332bf45dd8b1c2018057a2be81e5d941c563dd5851bb3cbc47ec58",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/01.png": {
+      "bytes": 39314,
+      "sha256": "6eb3e7174f1be3be6df6e7f91564c1684ffaa5ccddaa78ba20209aef4aeac363",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/02.png": {
+      "bytes": 39930,
+      "sha256": "d560ce445c8320c21c65018fdbe2832f97a233efed5d97956c81f3e27cc3d5b4",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/03.png": {
+      "bytes": 39093,
+      "sha256": "8e0b6b7061ac619a78e32223afc8bc3cd6c01b435d935fab6f93e7c9af5b62d3",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/00.png": {
+      "bytes": 28810,
+      "sha256": "fc1fb5bfc85cf9d36e069c0558a7cda251aa18971daf062a2455ee741315d2d1",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/01.png": {
+      "bytes": 32078,
+      "sha256": "88bd6474b2c02badc9fc575cbce5cf18498133050ca0bfc84de8743881dfc21b",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/02.png": {
+      "bytes": 34834,
+      "sha256": "e137c9f9d2eafdac312e3cdb8205e14258a06cc97a31a40db851f66a0127e084",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/03.png": {
+      "bytes": 34744,
+      "sha256": "ed562a19e746bce453de1447d4de41f2015e8abb463972fa26e839462048c675",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/00.png": {
+      "bytes": 27931,
+      "sha256": "77f5844a36b87ec61e279b321226267d6696a2f1a8168544721abe339128349d",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/01.png": {
+      "bytes": 32831,
+      "sha256": "2d89e2bfb59215b1d8283cd1c8eab50e68e35fe73ad6db22d4935e95be784d08",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/02.png": {
+      "bytes": 33561,
+      "sha256": "766e6507cfb42879c665748b1b5d1e1a87ebdba54ff7a48f82ce540bc5f49fc0",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/03.png": {
+      "bytes": 34253,
+      "sha256": "677df47c217545e317813cd4678339236ccc3cbc41cafd5d8eda7b8ea025bf13",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/04.png": {
+      "bytes": 33974,
+      "sha256": "55768b57035b3ece80aacb0603bd02a9c8e07ffb7a7c7ad94157e18f9d031add",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/checkpoints/stellavla/vla-arena/config.yaml": {
+      "bytes": 2528,
+      "sha256": "39a5de98a39a7e9187e2adc5032f0ead0ea791b5ba44b79fe9e905bb442fa486",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    },
+    ".runtime/checkpoints/stellavla/vla-arena/dataset_statistics.json": {
+      "bytes": 2615,
+      "sha256": "b24a8a38fffb8883edd7be0e5a8320a5e9034acb29491e465d742dc50b7c13e0",
+      "fresh_sha256_verified": true,
+      "inventory_comparison": false
+    }
+  }
+}

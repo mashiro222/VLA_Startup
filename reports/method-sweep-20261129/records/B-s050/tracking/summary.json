@@ -1,0 +1,9 @@
+{
+  "checkpoint_selection": "2500/5000 candidates; L0/L1 IDs40-49; safe_SR then SR, lower CC, lower correction",
+  "final_test": "150 episodes:5tasks*3levels*10initialstates; H200",
+  "pipeline_status": "queued",
+  "slurm_jobs": {
+    "evaluate": "16349013",
+    "train": "16349012"
+  }
+}

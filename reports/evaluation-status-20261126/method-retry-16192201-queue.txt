@@ -1,0 +1,10 @@
+job 16192201 (rss-method-retry, gliu386/gts-jli741-paid): PENDING in gpu-a100,gpu-h100,gpu-h200,gpu-l40s,gpu-a100,gpu-h100,gpu-h200,gpu-l40s, qos inferno — reason: None
+  asks: 6 CPUs, mem 64G, time 4:00:00, 1 GPU(s)
+  priority 250002 = age 0 + fairshare 3 + jobsize 0 + partition 0 + qos 250000
+  7 pending jobs ahead in gpu-a100 (7 inferno, 0 embers)
+  gpu-a100 now: 0 free GPU(s) of 32 usable (0 stranded, 0 offline), 153 pending
+  charges gts-jli741-paid (your default is gts-jli741): ~$2.01 at the full -t; other accounts: gts-jli741
+  scheduler estimate: by 2026-11-26T16:54:38 (~31m; worst case)
+suggestions:
+  - see 'Common Slurm Errors on Phoenix' in the gatech_pace_cluster skill
+  - PACE's own explainer: pace-why-inqueue 16192201 (experimental)

@@ -1,0 +1,9 @@
+{
+  "src/cbf_dsrl_v2/env.py": "9b6bbec00eeb69bdef992ec5f4e1ba5a1a7bbfe8929b7cdf2cd1c738ba50d86b",
+  "src/cbf_dsrl_v2/learner.py": "5535ca0b68f73f5b545f6d86d61c1cfc6b91d7f95f8d99f08f7cd47811d1090a",
+  "src/cbf_dsrl_v2/__init__.py": "e8082bebf54454cebc0696cc865a7a52b403c0f2e674b9715c0be4f20a87c7d9",
+  "src/cbf_dsrl_v2/metrics.py": "3655500bc811b594b0cff6aba821fef409ff7e64b3cd3574e88103c7ba82d469",
+  "src/cbf_dsrl_v2/runner.py": "331f56e6793eaf4192acea857ee19c38be1054c5797306adf5bee2b5df1f7275",
+  "src/cbf_dsrl_v2/config.py": "ea554ae43484e17bbcab83a5a8a5e6e3d68d4fd25e2e2264c95cd755e09d00fc",
+  "tests/test_dsrl_v2.py": "ecd2d6eb5c9f48c7585fadf8fd59596849071190960490817a947e256c3e446f"
+}

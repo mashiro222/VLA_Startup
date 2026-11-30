@@ -1,0 +1,6 @@
+{
+  "applied_cbf": false,
+  "expected_test_episodes": 150,
+  "pipeline_status": "queued",
+  "slurm_evaluate_job": "16352340"
+}

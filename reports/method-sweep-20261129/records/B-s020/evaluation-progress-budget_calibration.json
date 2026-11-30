@@ -1,0 +1,6 @@
+{
+  "phase": "budget_calibration",
+  "completed_episodes": 50,
+  "expected_episodes": 50,
+  "partial": false
+}

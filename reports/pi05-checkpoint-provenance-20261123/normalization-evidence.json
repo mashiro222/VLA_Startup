@@ -1,0 +1,64 @@
+{
+  "schema": "pi05-normalization-applicability-audit-v1",
+  "scope": "stdlib JSON/source/recorded-runtime evidence; no new inference",
+  "norm_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json",
+  "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+  "statistics": {
+    "state": {
+      "width": 8,
+      "spans": [
+        0.4498843034505844,
+        0.5860003057122231,
+        1.2378864501737057,
+        1.8625367615461355,
+        4.438780948162078,
+        1.1903222810029985,
+        0.036074935576342976,
+        0.035982513230317266
+      ],
+      "minimum_span": 0.035982513230317266,
+      "zero_span_dimensions": [],
+      "pr29_degenerate_dimensions": [],
+      "pr30_degenerate_dimensions": [],
+      "has_min_max": false,
+      "minimum_std": 0.010194995440542698
+    },
+    "actions": {
+      "width": 7,
+      "spans": [
+        2.3504338846206667,
+        2.448675960803032,
+        2.880912330627441,
+        1.8146948075294493,
+        4.439610866308212,
+        1.2375774820923806,
+        1.9996
+      ],
+      "minimum_span": 1.2375774820923806,
+      "zero_span_dimensions": [],
+      "pr29_degenerate_dimensions": [],
+      "pr30_degenerate_dimensions": [],
+      "has_min_max": false,
+      "minimum_std": 0.2342386543750763
+    }
+  },
+  "negative_controls": {
+    "injected_zero_span": "DETECTED_AS_EXPECTED",
+    "missing_quantile": "REJECTED_AS_EXPECTED",
+    "nonfinite": "REJECTED_AS_EXPECTED"
+  },
+  "scalar_branch_checks": 90,
+  "max_abs_difference_actual_stats_old_vs_pr29_pr30": 0.0,
+  "padded_action_tail": "Source-preserved unnormalized dimensions7..31; no stats applied",
+  "source_sha256": {
+    ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/transforms.py": "ea00ae1384ddac70577416bd1d5837d4f017b25c41b912ce0b94428c95547eb3",
+    ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/policies/policy_config.py": "b677ad06902165e861cc089155aaca287289fce8c5b94180ac2b41965aa1dba0",
+    ".runtime/repos/vla_arena/vla_arena/models/openpi/src/openpi/training/config.py": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+    "scripts/rss_baseline_audit.py": "01a85d2afef10e8a687e7d7c0199df948e7f38fe020192aec8bc9686b336d405",
+    "src/cbf_dsrl/server.py": "a5d7abdacfcb8b980b20a321294bb40d5f84cb9d348a7a39393cca8052a9b6be",
+    "runs/rss-baseline-paired-20261123-002/policy-audit.json": "0ec6d09daeefd33dbcdc484f815378d4f88e124a7e11243eea5d14921cb27f0d",
+    ".runtime/checkpoints/pi05_vla_arena/_CHECKPOINT_METADATA": "c432ce59c88366ca26d3546c68f07898e1c42a22d1b83d8b5aaaff1c7db52ca1"
+  },
+  "probe_sha256": "171a498ad39b66116ccc95d28c09333991d353e21d406373ece15311195f516c",
+  "verdict": "DEGENERATE_QUANTILE_FIX_NOT_TRIGGERED_FOR_THIS_CHECKPOINT"
+}

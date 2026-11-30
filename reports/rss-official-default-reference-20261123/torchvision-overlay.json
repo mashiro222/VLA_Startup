@@ -1,0 +1,1005 @@
+{
+  "time": 1795477921.55498,
+  "compatibility_source": "https://pytorch.org/get-started/previous-versions/",
+  "index_url": "https://download.pytorch.org/whl/cpu/torchvision/",
+  "wheel_url": "https://download-r2.pytorch.org/whl/cpu/torchvision-0.20.1%2Bcpu-cp311-cp311-linux_x86_64.whl#sha256=a4153bcc9f6219596c65761aa00588704e91e3db91d911c251e614f6140ed047",
+  "resolved_url": "https://download-r2.pytorch.org/whl/cpu/torchvision-0.20.1%2Bcpu-cp311-cp311-linux_x86_64.whl",
+  "wheel_path": "/storage/scratch1/1/gliu386/VLA_Startup/reports/rss-official-default-reference-20261123/torchvision-0.20.1+cpu-cp311-cp311-linux_x86_64.whl",
+  "wheel_bytes": 1848068,
+  "wheel_sha256": "a4153bcc9f6219596c65761aa00588704e91e3db91d911c251e614f6140ed047",
+  "official_index_sha256": "a4153bcc9f6219596c65761aa00588704e91e3db91d911c251e614f6140ed047",
+  "index_html_sha256": "01ef54700d415146505bf9440dc00195e20e09f0b933e5f845189572b5083627",
+  "overlay": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/reference_torchvision0201_cpu_20261123",
+  "version": "0.20.1+cpu",
+  "requires_dist": [
+    "numpy",
+    "torch (==2.5.1)",
+    "pillow (!=8.3.*,>=5.3.0)",
+    "gdown (>=4.7.3) ; extra == 'gdown'",
+    "scipy ; extra == 'scipy'"
+  ],
+  "files": [
+    {
+      "path": "torchvision/_C.so",
+      "bytes": 1309520,
+      "sha256": "3149d3cb7dd255a62a1ebfc1af0ed63898a1f1f7ee369b7c7523eb40079161fe"
+    },
+    {
+      "path": "torchvision/__init__.py",
+      "bytes": 3534,
+      "sha256": "ee2c9f4110cf1203db48c42601607329ac1f19709fa91c152f8d95eb53437a73"
+    },
+    {
+      "path": "torchvision/_internally_replaced_utils.py",
+      "bytes": 1389,
+      "sha256": "ebbcd25073a7e89c1d9cc5107211e0a4d2c2b56410f5d245a55fce527f106ffc"
+    },
+    {
+      "path": "torchvision/_meta_registrations.py",
+      "bytes": 7208,
+      "sha256": "9641065bad5f294ac64a1d22385b19d591ec908b52d4427d3a8d947ccf8ebd0f"
+    },
+    {
+      "path": "torchvision/_utils.py",
+      "bytes": 934,
+      "sha256": "e9358ad0919a65542ba1f802029e68c7ad7f350136808c21628b8a40c893689f"
+    },
+    {
+      "path": "torchvision/datasets/__init__.py",
+      "bytes": 3587,
+      "sha256": "0074a85fc2e4588b7b4469490e693ae290ef996aba18287e0fb5f0136977f360"
+    },
+    {
+      "path": "torchvision/datasets/_optical_flow.py",
+      "bytes": 19697,
+      "sha256": "a119bfeab941a49ca2f5dd8879389e6c7b2c0c45d00ca10a1b0dd9a8d54332b8"
+    },
+    {
+      "path": "torchvision/datasets/_stereo_matching.py",
+      "bytes": 49112,
+      "sha256": "7f5b00926c8a2a616dcafaf0e28b04964311eefba90fc804a7c636ad0e1bb450"
+    },
+    {
+      "path": "torchvision/datasets/caltech.py",
+      "bytes": 8933,
+      "sha256": "e96f1aaed6d7021a7b96893c2c3871dbc439f8c92ea64c949a67354535c00a74"
+    },
+    {
+      "path": "torchvision/datasets/celeba.py",
+      "bytes": 8470,
+      "sha256": "05f31fa204390e4cdd6d931717ba82ecf312004638a3e8de1104d829d1accde4"
+    },
+    {
+      "path": "torchvision/datasets/cifar.py",
+      "bytes": 5850,
+      "sha256": "9b030104352ed74144d52b21b5041a43ae634addd7787e38ae491a51437f51c1"
+    },
+    {
+      "path": "torchvision/datasets/cityscapes.py",
+      "bytes": 10321,
+      "sha256": "87ab97f5df3ce86f3aff39b53a4fcdcfcefac00ee80b9d2a0d67d04e7f04aca0"
+    },
+    {
+      "path": "torchvision/datasets/clevr.py",
+      "bytes": 3460,
+      "sha256": "630d9d4e57a9f84453cc8b0a1cf18bf5c6e517cf261a545ca06a0119a7355d9d"
+    },
+    {
+      "path": "torchvision/datasets/coco.py",
+      "bytes": 4180,
+      "sha256": "6667e9eb266059c0f15cb0ec85c4e7c4368a0bac6f62c6ac3dc061fe3f44f66e"
+    },
+    {
+      "path": "torchvision/datasets/country211.py",
+      "bytes": 2436,
+      "sha256": "4ff588b28c7a55ee82c661709f1e9b5f72a42f2d71cc109b00505c1aa1d5602f"
+    },
+    {
+      "path": "torchvision/datasets/dtd.py",
+      "bytes": 4019,
+      "sha256": "73a1ad9cd778c63e01084e7618c6979e7f809d99bbca7f5885af08c1be71842a"
+    },
+    {
+      "path": "torchvision/datasets/eurosat.py",
+      "bytes": 2307,
+      "sha256": "9ca043958698ba9c2e82145e0c3ed9fc41ff5954eaa92c864418e72239af5149"
+    },
+    {
+      "path": "torchvision/datasets/fakedata.py",
+      "bytes": 2447,
+      "sha256": "80a98de95c90cd68e37843e92cfc5bf62e035b05be32d19525f65ff2ec07832a"
+    },
+    {
+      "path": "torchvision/datasets/fer2013.py",
+      "bytes": 5118,
+      "sha256": "7ff663dd07f7db1f1ec39759bbc034deea61dc8e0052f9a665a6da2e14d23275"
+    },
+    {
+      "path": "torchvision/datasets/fgvc_aircraft.py",
+      "bytes": 4626,
+      "sha256": "6393fb4ac60b7970eec72ed51d54f1f53603287968c6dc65c53e0904381bbd78"
+    },
+    {
+      "path": "torchvision/datasets/flickr.py",
+      "bytes": 5431,
+      "sha256": "adc6f246561df9dfef456f6a98e3df5f56ca06016ee0d6c5faa96576ab7699c5"
+    },
+    {
+      "path": "torchvision/datasets/flowers102.py",
+      "bytes": 4641,
+      "sha256": "49d3d742d1c0799e48a1dd31c8ad97abb9f410d03a608a045057d1aa206ed50d"
+    },
+    {
+      "path": "torchvision/datasets/folder.py",
+      "bytes": 12919,
+      "sha256": "6e1ec9bf404ea61064298c43f81a205167b113d448ac647414b339311db86863"
+    },
+    {
+      "path": "torchvision/datasets/food101.py",
+      "bytes": 3752,
+      "sha256": "d6f6db6da848f8ba7dc724b2e5bb274b9d13795f77a2f7ac488a2d6346acb70d"
+    },
+    {
+      "path": "torchvision/datasets/gtsrb.py",
+      "bytes": 3785,
+      "sha256": "d27e8640818fb8a53bc80d2d4a9880035524b684a1136bf3780d84aa14192be4"
+    },
+    {
+      "path": "torchvision/datasets/hmdb51.py",
+      "bytes": 5971,
+      "sha256": "942d7a40d1ef6ca912f107e055d841bd2c0dd9e2d115405434bd36d6792f81d7"
+    },
+    {
+      "path": "torchvision/datasets/imagenet.py",
+      "bytes": 8691,
+      "sha256": "92596684bb143e09bcf2bc30d23f8e6846be8aecc6832bb8f6aea0a61a572e30"
+    },
+    {
+      "path": "torchvision/datasets/imagenette.py",
+      "bytes": 4456,
+      "sha256": "cf3831d9c5919030abcd7f77a9b86fe1f39d9e0bbc597a534fa33464283f02c1"
+    },
+    {
+      "path": "torchvision/datasets/inaturalist.py",
+      "bytes": 10161,
+      "sha256": "f05e37c889d1c38438c808d66a5c2180321892fcc7b5606243f32d0742729f88"
+    },
+    {
+      "path": "torchvision/datasets/kinetics.py",
+      "bytes": 10416,
+      "sha256": "2652c4ace528ece41ffe5a7ebd44b6c8db5f3f9bf13208e5fa89cf2e3dad7dfc"
+    },
+    {
+      "path": "torchvision/datasets/kitti.py",
+      "bytes": 5637,
+      "sha256": "f2609271635c7b439d1b76fabd6089191dfbd02c9d6cad88cbc5bde837ec9742"
+    },
+    {
+      "path": "torchvision/datasets/lfw.py",
+      "bytes": 10560,
+      "sha256": "edcc222f43e09e74b6776093b1ef0b2f698ea28fdeade9aaa2cc989871138b02"
+    },
+    {
+      "path": "torchvision/datasets/lsun.py",
+      "bytes": 5728,
+      "sha256": "480c33393bb4710afb4dfa3e893d21213f7cea50b03972ac21061c7123c34c18"
+    },
+    {
+      "path": "torchvision/datasets/mnist.py",
+      "bytes": 21718,
+      "sha256": "ca65c60897e9d15dd82ec306c35e4e7ebcbefcdc266ef6979e9d77789ebb1900"
+    },
+    {
+      "path": "torchvision/datasets/moving_mnist.py",
+      "bytes": 3644,
+      "sha256": "eb2093655808956cb67fd6cd96b023a545abc9e2e885a5ae3746d184c740111c"
+    },
+    {
+      "path": "torchvision/datasets/omniglot.py",
+      "bytes": 4151,
+      "sha256": "6f63131b54d5c6addd93601205d1cbbb9bb12c19d3e25a6049eafc93dbae42ae"
+    },
+    {
+      "path": "torchvision/datasets/oxford_iiit_pet.py",
+      "bytes": 5519,
+      "sha256": "b7899ed3a0308c38d24c813b7fcd1516e1b121218714fcfa0784a7dee3ab081c"
+    },
+    {
+      "path": "torchvision/datasets/pcam.py",
+      "bytes": 5285,
+      "sha256": "51bed45ab02e7c8ccb5cdf29e82ba7b7ba2c9c708d4cbfacc43984306ca9ab64"
+    },
+    {
+      "path": "torchvision/datasets/phototour.py",
+      "bytes": 8037,
+      "sha256": "e128dd83ed5d1e4e4c7b92aef86ef9cd27a4d2fb340aa9294148061742b323ce"
+    },
+    {
+      "path": "torchvision/datasets/places365.py",
+      "bytes": 7259,
+      "sha256": "add92d81f640416b57c29b4c79736c373de6a9fb6668dec3a8ca961f479389c6"
+    },
+    {
+      "path": "torchvision/datasets/rendered_sst2.py",
+      "bytes": 3597,
+      "sha256": "d8d4622f7235843ace74d965b9b750fa043e52769aa9bda62c05c6e3f24be706"
+    },
+    {
+      "path": "torchvision/datasets/samplers/__init__.py",
+      "bytes": 161,
+      "sha256": "5b566d42918b1ba6a81f2968d6df0f12c1c85685b0b28e5b48593d27329f1fc8"
+    },
+    {
+      "path": "torchvision/datasets/samplers/clip_sampler.py",
+      "bytes": 6244,
+      "sha256": "d7e9376f14e81a9065a82e3e8b2543820b688c0ef4d4d7e55b49c144b2b6eed4"
+    },
+    {
+      "path": "torchvision/datasets/sbd.py",
+      "bytes": 5414,
+      "sha256": "069a303043b7fc8c498328ebb4437b5d22c02a5ace3558421abda4257b53233b"
+    },
+    {
+      "path": "torchvision/datasets/sbu.py",
+      "bytes": 4143,
+      "sha256": "2c530fa047ae7fbc34001a5ebe7200ba8c674cbfa7d45d72cc156d076cfb9b4f"
+    },
+    {
+      "path": "torchvision/datasets/semeion.py",
+      "bytes": 3148,
+      "sha256": "e862bd2d6459830385400eb25717b957b22c6cceb8f87e2c9987cf06ab981a16"
+    },
+    {
+      "path": "torchvision/datasets/stanford_cars.py",
+      "bytes": 4517,
+      "sha256": "5a098fbcc47e64ea70f88579dd477670dbe79c2d6b1d40e5faca02252cc43f56"
+    },
+    {
+      "path": "torchvision/datasets/stl10.py",
+      "bytes": 7293,
+      "sha256": "d2b511d1ccc981b8a57c9e7b2fcaafc2c49da2312106cc6d5cb37377110924f7"
+    },
+    {
+      "path": "torchvision/datasets/sun397.py",
+      "bytes": 2783,
+      "sha256": "abfa9f6bfaddc7819492547da081c28100b425429731ced4b9d4eaeb251e24f4"
+    },
+    {
+      "path": "torchvision/datasets/svhn.py",
+      "bytes": 4828,
+      "sha256": "564f153bbe095146991ef7a3be45890519e693ece9987c2392c3026680435837"
+    },
+    {
+      "path": "torchvision/datasets/ucf101.py",
+      "bytes": 5533,
+      "sha256": "b3bac797baa89d8ecf9e611969cfceda0989508545cf237155bbcc63b218fc8a"
+    },
+    {
+      "path": "torchvision/datasets/usps.py",
+      "bytes": 3500,
+      "sha256": "ec83fec4d6542503626ee6d2a1d2609e9509942bcd7bea6b77c047b2b6f3491d"
+    },
+    {
+      "path": "torchvision/datasets/utils.py",
+      "bytes": 16355,
+      "sha256": "3893ff74aa00335831e8e5128cb427c1100de03445331fa20072c3c4145eb2ba"
+    },
+    {
+      "path": "torchvision/datasets/video_utils.py",
+      "bytes": 17213,
+      "sha256": "d781afcc2462eed6df782ab7d4c37d5cfffaf9b7dec114abbf06af3b854115d9"
+    },
+    {
+      "path": "torchvision/datasets/vision.py",
+      "bytes": 4249,
+      "sha256": "c7c02e4ea101c300681e6924583e88922f28e4b33169cdb286bcc81410e0a1d1"
+    },
+    {
+      "path": "torchvision/datasets/voc.py",
+      "bytes": 8835,
+      "sha256": "2e17506af9fbfa7ab5df37fd1c87e3358c4f0dae5269350381ac837bcb8b7d97"
+    },
+    {
+      "path": "torchvision/datasets/widerface.py",
+      "bytes": 8323,
+      "sha256": "7fbd31b2f0f3f8f18b500d9e5053fac12a9b680ff0b34104ad43c5be39c9ef01"
+    },
+    {
+      "path": "torchvision/extension.py",
+      "bytes": 3141,
+      "sha256": "6160435117c21574a646f5e2da2120d8bd2169f376f919f26e922687d24052d4"
+    },
+    {
+      "path": "torchvision/image.so",
+      "bytes": 475393,
+      "sha256": "b7bb1d67eda7a93d29ce92de5e42c4cf5b567793eec55a2aa61b0098556cc09d"
+    },
+    {
+      "path": "torchvision/io/__init__.py",
+      "bytes": 1625,
+      "sha256": "18cc2366e8a0f8b58fb9f6a60a5c25e44a45ab47c4c5aecc5da6e468c12e687b"
+    },
+    {
+      "path": "torchvision/io/_load_gpu_decoder.py",
+      "bytes": 178,
+      "sha256": "09cf1e3fadb4a8f0c5734ab6a9df9562d8f1b6c8053e33a083b674e115d1ce25"
+    },
+    {
+      "path": "torchvision/io/_video_opt.py",
+      "bytes": 20456,
+      "sha256": "a16d95becd777daf67a296f83adde7fd53623940a7e593cb4271fc5dff3ef358"
+    },
+    {
+      "path": "torchvision/io/image.py",
+      "bytes": 17714,
+      "sha256": "2a8a31752d8ebf6fe69db20e9d86d2254dd28cf32f634724e8d2886778569de4"
+    },
+    {
+      "path": "torchvision/io/video.py",
+      "bytes": 16779,
+      "sha256": "00630aaf1cc66f6292b65a1694495889d554beedeb467619c9017ad8c1572a09"
+    },
+    {
+      "path": "torchvision/io/video_reader.py",
+      "bytes": 11689,
+      "sha256": "788d3dc75bee52c6ed2faae7c9e8aff3de32f0403d6df7496a4575cd663306d4"
+    },
+    {
+      "path": "torchvision/models/__init__.py",
+      "bytes": 865,
+      "sha256": "03c1903c4d5b977a141e9b83f4d0f9dc3579e7b20f638e39f4534b5bab155c62"
+    },
+    {
+      "path": "torchvision/models/_api.py",
+      "bytes": 10054,
+      "sha256": "b882099f15f5cd830da5dbc9d21692ab5e7f5e547542d78564161501db4485e8"
+    },
+    {
+      "path": "torchvision/models/_meta.py",
+      "bytes": 28875,
+      "sha256": "7eaa5e401b1ff441186e602943c4342cac8cf7f505c238ab7882399b00dbc096"
+    },
+    {
+      "path": "torchvision/models/_utils.py",
+      "bytes": 10893,
+      "sha256": "4bcb830fb99a35e7f2f9f116ea6a73f1d154ebc69c2b51f137492dd6aa64903a"
+    },
+    {
+      "path": "torchvision/models/alexnet.py",
+      "bytes": 4488,
+      "sha256": "76f0592d51fad133931c234d9168344c52edb89e46861ff15cdef7af7572ab9f"
+    },
+    {
+      "path": "torchvision/models/convnext.py",
+      "bytes": 15326,
+      "sha256": "b4fef7b47faeb3a87629275570fca9117f48ce4e65b2bf362ac193d799a3e0d1"
+    },
+    {
+      "path": "torchvision/models/densenet.py",
+      "bytes": 16825,
+      "sha256": "39912c1c9c3bea4392446e132a12f2ee53c6b06122c72ea59479290bcb2748ea"
+    },
+    {
+      "path": "torchvision/models/detection/__init__.py",
+      "bytes": 168,
+      "sha256": "270626fdf4c63bf15e460e1e4ce40bc103d9f650bd8e1799f90128260a8a4e38"
+    },
+    {
+      "path": "torchvision/models/detection/_utils.py",
+      "bytes": 22127,
+      "sha256": "db2dc5438179c9784533b5485a6bbfef41692a0663c5d4ffb9c7f36308b76544"
+    },
+    {
+      "path": "torchvision/models/detection/anchor_utils.py",
+      "bytes": 11859,
+      "sha256": "f08c75569de2da48091abe9eb227b7af0d3fc808edad44af2d754a3daa19790a"
+    },
+    {
+      "path": "torchvision/models/detection/backbone_utils.py",
+      "bytes": 10548,
+      "sha256": "e05cb3a1c47a612edc1b92094cc4700b8e2dba96d740303f46effcaaa6a3bb62"
+    },
+    {
+      "path": "torchvision/models/detection/faster_rcnn.py",
+      "bytes": 36979,
+      "sha256": "f039de80b2999ebf10fb3af3193effa5e21cfe4fd1d6ad628c31f99f53f78101"
+    },
+    {
+      "path": "torchvision/models/detection/fcos.py",
+      "bytes": 34235,
+      "sha256": "f2bf0c6b2bd431e4ca7c3a336b81f2ebb0a18118252f3046e984b9a8d7bce2c3"
+    },
+    {
+      "path": "torchvision/models/detection/generalized_rcnn.py",
+      "bytes": 4743,
+      "sha256": "e3e0e9f15c7e4a30c3499ed3b19d75ae692f107df7e9a2ee48e944457890edfb"
+    },
+    {
+      "path": "torchvision/models/detection/image_list.py",
+      "bytes": 783,
+      "sha256": "494277c4c9fed7173a8af61950d21d581877447f710fc12d09da6c5e73c8fe23"
+    },
+    {
+      "path": "torchvision/models/detection/keypoint_rcnn.py",
+      "bytes": 21947,
+      "sha256": "e07c7046ba7c9497ddca2f0adde06ae2fb2d6d1acbf1b65cd87861fa95478ec2"
+    },
+    {
+      "path": "torchvision/models/detection/mask_rcnn.py",
+      "bytes": 26713,
+      "sha256": "5f51904b7d78a8ecb8b820a9ecc3df1fa5b5d88c9d4705beb430a60a70751468"
+    },
+    {
+      "path": "torchvision/models/detection/retinanet.py",
+      "bytes": 37300,
+      "sha256": "d7b43445daaaba00121150c625fafc9420fad738c4a83e57c70419026654676e"
+    },
+    {
+      "path": "torchvision/models/detection/roi_heads.py",
+      "bytes": 33822,
+      "sha256": "521f7de74c5950499e8f00f6a514612afa8d5746d8fc6d8e9bcc860b611d0c38"
+    },
+    {
+      "path": "torchvision/models/detection/rpn.py",
+      "bytes": 15838,
+      "sha256": "ee36ea3e92de9671826f9167fa6b945de645f444369e1139af668d02e47d5743"
+    },
+    {
+      "path": "torchvision/models/detection/ssd.py",
+      "bytes": 28979,
+      "sha256": "b5bb2055b443dfa5ab8e4644078c62d5fbce5d3eb6af2d29f06fd277e8f90ab6"
+    },
+    {
+      "path": "torchvision/models/detection/ssdlite.py",
+      "bytes": 13219,
+      "sha256": "f27c8451838d5187b7d7d26981ebca11f8ebfc5c42803354f203b27ee6772f77"
+    },
+    {
+      "path": "torchvision/models/detection/transform.py",
+      "bytes": 12189,
+      "sha256": "31ad020ef2c23259373314b76ac5dc0f1ad2a2c44b69c68ba62f93df82d79b50"
+    },
+    {
+      "path": "torchvision/models/efficientnet.py",
+      "bytes": 43090,
+      "sha256": "e2ac9ea17918185c94b010edf13ca00d8c9c30cb75ce11b007f9783e6a0fbf88"
+    },
+    {
+      "path": "torchvision/models/feature_extraction.py",
+      "bytes": 26339,
+      "sha256": "443e016bfe853ca455059b35228dde6c0d4ffa2652ed3edf9716393163cf96fe"
+    },
+    {
+      "path": "torchvision/models/googlenet.py",
+      "bytes": 12806,
+      "sha256": "9e2ed5952256dbfcc6d00771c79e9fb8de6de3223abd138102e02ed3af95e1fd"
+    },
+    {
+      "path": "torchvision/models/inception.py",
+      "bytes": 18851,
+      "sha256": "89facb12bcce546faf97040e3172d7e723207291f1090435ecbed669c9f94214"
+    },
+    {
+      "path": "torchvision/models/maxvit.py",
+      "bytes": 32053,
+      "sha256": "ffc2fc806e686f60c26496e29f2f353f57c100c98e70e29b4e781c90fcbcc531"
+    },
+    {
+      "path": "torchvision/models/mnasnet.py",
+      "bytes": 17574,
+      "sha256": "87d8d8d53ba96828598fd9219d7c9afe5e0ed5ec545a158e3829a124208898a7"
+    },
+    {
+      "path": "torchvision/models/mobilenet.py",
+      "bytes": 211,
+      "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb"
+    },
+    {
+      "path": "torchvision/models/mobilenetv2.py",
+      "bytes": 9710,
+      "sha256": "bfd711040a7bfc2ff9d091648c667496ebee878e680988189f7ee9706d942fca"
+    },
+    {
+      "path": "torchvision/models/mobilenetv3.py",
+      "bytes": 16279,
+      "sha256": "f97937da6fd6767f9aa7cc022f84e5ef08e244e2300f085ab089d84ccc303ab1"
+    },
+    {
+      "path": "torchvision/models/optical_flow/__init__.py",
+      "bytes": 20,
+      "sha256": "d334653164090a316aa1469f5175603bcf7ecfb7a6eed002a3d13c8474aaf514"
+    },
+    {
+      "path": "torchvision/models/optical_flow/_utils.py",
+      "bytes": 2077,
+      "sha256": "bfeb5027362662e92b0f5b10004fb98f98f1caf0a89b017551d1a4cf9b554cbc"
+    },
+    {
+      "path": "torchvision/models/optical_flow/raft.py",
+      "bytes": 39995,
+      "sha256": "16948b3d78acba0bb9473a7f0f95c2af4dfbb2705aa4c2747433ebc3d73708d9"
+    },
+    {
+      "path": "torchvision/models/quantization/__init__.py",
+      "bytes": 125,
+      "sha256": "82a14cef32385141ca2810c902e9a8cce9fbc4f2f426dbf2352f048f3e905e9d"
+    },
+    {
+      "path": "torchvision/models/quantization/googlenet.py",
+      "bytes": 8080,
+      "sha256": "0bef259bd4e78e412ec2eeb368fa74af999bd10318bd33063adcf6fbeb35205a"
+    },
+    {
+      "path": "torchvision/models/quantization/inception.py",
+      "bytes": 10815,
+      "sha256": "860f0ad50364ed3f90a37cce078edeba94b74e1bbf463548ea61b61f3004c7c3"
+    },
+    {
+      "path": "torchvision/models/quantization/mobilenet.py",
+      "bytes": 211,
+      "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb"
+    },
+    {
+      "path": "torchvision/models/quantization/mobilenetv2.py",
+      "bytes": 5883,
+      "sha256": "820a4d2d4e3f264c8c9fc20f4e08f5a74c71fd6beca5c8a2d967772128f9b411"
+    },
+    {
+      "path": "torchvision/models/quantization/mobilenetv3.py",
+      "bytes": 9230,
+      "sha256": "3d55a648feb63e7f2142477af3697ab9814b429d67c5996d30e13e16184ef4e5"
+    },
+    {
+      "path": "torchvision/models/quantization/resnet.py",
+      "bytes": 17939,
+      "sha256": "f476fa2b23efdf7263d40e897225ef197d3aab4464c303f5d2ef06c457e6a2b3"
+    },
+    {
+      "path": "torchvision/models/quantization/shufflenetv2.py",
+      "bytes": 16884,
+      "sha256": "792db2df86531b4ddd34982d549daa497416676d8f1c858161e0bc71bbc8d722"
+    },
+    {
+      "path": "torchvision/models/quantization/utils.py",
+      "bytes": 2058,
+      "sha256": "9fc996b0af7f124fccd80a8628f2e82e570a698187d8fac5da5e7f5bce2804c9"
+    },
+    {
+      "path": "torchvision/models/regnet.py",
+      "bytes": 63553,
+      "sha256": "fbbb399f4ab35d93d1f478333a4f5a8f5b2ff5d599dc0c673fb0a66517547992"
+    },
+    {
+      "path": "torchvision/models/resnet.py",
+      "bytes": 38932,
+      "sha256": "7499a5059ad7b1a1f8f7543c04b4a13795140fad837c38530b48ff5d9610bf6e"
+    },
+    {
+      "path": "torchvision/models/segmentation/__init__.py",
+      "bytes": 66,
+      "sha256": "4c693a51d55700cb7006961a96bbdd5d99e64b0ab34c3393d6580aadfce11eb4"
+    },
+    {
+      "path": "torchvision/models/segmentation/_utils.py",
+      "bytes": 1197,
+      "sha256": "41fcaa0ad1ff3099c890a5b99bef7c1990f6323b4f60bb4f4c38bbf697081a1b"
+    },
+    {
+      "path": "torchvision/models/segmentation/deeplabv3.py",
+      "bytes": 15015,
+      "sha256": "c15817cf6d6cba049c93629b1bb583fb080cc02016d3077c8c11a182e7b7d34b"
+    },
+    {
+      "path": "torchvision/models/segmentation/fcn.py",
+      "bytes": 8973,
+      "sha256": "23516a6996553dcdc56e0ffb1362f9aa9ba69eea7105873b298b16d37106fc2b"
+    },
+    {
+      "path": "torchvision/models/segmentation/lraspp.py",
+      "bytes": 7643,
+      "sha256": "76de4327fa9b0d9944334488b8df3b254e372477d595bf0e7a9a7be8a0efe6dc"
+    },
+    {
+      "path": "torchvision/models/shufflenetv2.py",
+      "bytes": 15444,
+      "sha256": "f381623df9212694b0e90f4999aba0e4c5b9aa65823b756100f17ad4488c9fb4"
+    },
+    {
+      "path": "torchvision/models/squeezenet.py",
+      "bytes": 8763,
+      "sha256": "6a98c53c42399ebff8f776c042c476e39128af368c6175504aa75cbdec807f2d"
+    },
+    {
+      "path": "torchvision/models/swin_transformer.py",
+      "bytes": 39337,
+      "sha256": "570be722659c8db95ab218f438e372703267224cfecd10e99b7eb9bff6b4fb3a"
+    },
+    {
+      "path": "torchvision/models/vgg.py",
+      "bytes": 19225,
+      "sha256": "8d88c8a18da3b4a01cf9a511090b2f6e0071ba9d468787d5652b7637314b9596"
+    },
+    {
+      "path": "torchvision/models/video/__init__.py",
+      "bytes": 93,
+      "sha256": "3b81c1f91697802b67be930302e30168878a22260490dc6b6bf7e60072d42093"
+    },
+    {
+      "path": "torchvision/models/video/mvit.py",
+      "bytes": 32998,
+      "sha256": "d00677d4ae5071405665450f4c8d450823361666bde5b3ecd68f36cf3a70da2d"
+    },
+    {
+      "path": "torchvision/models/video/resnet.py",
+      "bytes": 16771,
+      "sha256": "4549db517166a16368fd76c428b99548cf0b503732bfa8c6649f061a9662ffa5"
+    },
+    {
+      "path": "torchvision/models/video/s3d.py",
+      "bytes": 7815,
+      "sha256": "8f1f6030fd7c0736fb50edef8de8d504796b0ab24f7561437d39fb5de53990c8"
+    },
+    {
+      "path": "torchvision/models/video/swin_transformer.py",
+      "bytes": 27688,
+      "sha256": "dc63323c63de31cc09d69f531a245ba4894ff86ed0bff8d635b666a88c0c3720"
+    },
+    {
+      "path": "torchvision/models/vision_transformer.py",
+      "bytes": 32136,
+      "sha256": "3b899d063605b29f874d903d6d77eec7fc09cc83d1bf5b92e373e3b8d879db37"
+    },
+    {
+      "path": "torchvision/ops/__init__.py",
+      "bytes": 1928,
+      "sha256": "795bf5e90481c2029aa233941cc3c2cb8a2ef5978587e1e8095e03a6aad91b85"
+    },
+    {
+      "path": "torchvision/ops/_box_convert.py",
+      "bytes": 2409,
+      "sha256": "fdb451a44af0934deb70fbac70ed6d088f6fde5f3ca0d9430439768f33e56caa"
+    },
+    {
+      "path": "torchvision/ops/_register_onnx_ops.py",
+      "bytes": 4181,
+      "sha256": "1726f5902da6d8ea9975f5bf33cea9b7df92eba7b5a8d5215cdbb511045ad37e"
+    },
+    {
+      "path": "torchvision/ops/_utils.py",
+      "bytes": 3630,
+      "sha256": "a551cfa6c9b1e9771f1a351593e5c012777c409064af0fdc4fa7cefc8c08084e"
+    },
+    {
+      "path": "torchvision/ops/boxes.py",
+      "bytes": 16363,
+      "sha256": "9f568192191060ec1876391032fe52f7f1b5361a5a0619b1de2c2e240ab79c2f"
+    },
+    {
+      "path": "torchvision/ops/ciou_loss.py",
+      "bytes": 2756,
+      "sha256": "dc70a5acc30a389ddb9dd2148a7369ddca7a0a29b8f999a67ee2e7d7e34f0d4a"
+    },
+    {
+      "path": "torchvision/ops/deform_conv.py",
+      "bytes": 6990,
+      "sha256": "7c9c64551fe9fce40cccc8dae1f96f99382a0cfbeb38e730cc31bc6d5ed0ee91"
+    },
+    {
+      "path": "torchvision/ops/diou_loss.py",
+      "bytes": 3362,
+      "sha256": "b6cb0d261208e164fec2689d152f2014db5e408009cfe35dd50ed3af3d418c86"
+    },
+    {
+      "path": "torchvision/ops/drop_block.py",
+      "bytes": 5855,
+      "sha256": "038106225eedc6b53f426908d4dd16f617ddf2dabccb1eb3ab7da861769d74b4"
+    },
+    {
+      "path": "torchvision/ops/feature_pyramid_network.py",
+      "bytes": 8702,
+      "sha256": "99f91aca0c51cfed1301d4ccab67c200bf84d16c654674df75bfacfc9e6a3c4e"
+    },
+    {
+      "path": "torchvision/ops/focal_loss.py",
+      "bytes": 2261,
+      "sha256": "f6416a1b2034fa1a1d470f40bbbe24f85b92d783a1b00bdb1710c6be9c74f128"
+    },
+    {
+      "path": "torchvision/ops/giou_loss.py",
+      "bytes": 2696,
+      "sha256": "39749a3190d9d2acbb8e0690f5ec41fc33105f37004c10058888f34a5395f9b4"
+    },
+    {
+      "path": "torchvision/ops/misc.py",
+      "bytes": 13572,
+      "sha256": "c859caec64fd38231f0eb9f836d41729d8796eba22d71a1c2fde12a32aa15aec"
+    },
+    {
+      "path": "torchvision/ops/poolers.py",
+      "bytes": 11920,
+      "sha256": "cf36211fba683301a56310ef02f09a2fd7a683d5fbb0ce316452c4cb4cefbf9b"
+    },
+    {
+      "path": "torchvision/ops/ps_roi_align.py",
+      "bytes": 3625,
+      "sha256": "e2201b7945537acb00731bc986e01137f6851944d90bd4782ab282fe6047dcc4"
+    },
+    {
+      "path": "torchvision/ops/ps_roi_pool.py",
+      "bytes": 2870,
+      "sha256": "8cebfeda901974b16fbede2be0dc2245fc54e5600ecbfbe2ea0c598ccbe5bacc"
+    },
+    {
+      "path": "torchvision/ops/roi_align.py",
+      "bytes": 11292,
+      "sha256": "220f632ee97dd3004cde4699b9812eb6c2445df682a370f4b3f3f160cafd8d07"
+    },
+    {
+      "path": "torchvision/ops/roi_pool.py",
+      "bytes": 2943,
+      "sha256": "ef4a2ee9773ba89c4a7b7482e784085b72fdf4fa12d202e5c06a1c6980db0f6c"
+    },
+    {
+      "path": "torchvision/ops/stochastic_depth.py",
+      "bytes": 2236,
+      "sha256": "21267d9e827264bc694c6fb06b65663ecebaaa3855b0fed9c561efba65923f75"
+    },
+    {
+      "path": "torchvision/transforms/__init__.py",
+      "bytes": 53,
+      "sha256": "10c7ede36075240894d75275af120de199e2b3a1093dba7e6ec1a30331fedb83"
+    },
+    {
+      "path": "torchvision/transforms/_functional_pil.py",
+      "bytes": 12070,
+      "sha256": "4d764add8d21b851e15d418f8a7e844f94e836809b81d346cbae5ff0c3d2a4cd"
+    },
+    {
+      "path": "torchvision/transforms/_functional_tensor.py",
+      "bytes": 33939,
+      "sha256": "ddc12cf0861f44d4327dfe48ae2bfef9c65358e21fbf0d9e696887535fbde001"
+    },
+    {
+      "path": "torchvision/transforms/_functional_video.py",
+      "bytes": 3857,
+      "sha256": "61c579e7b62095b26cabd4911891c5a116edc5ac222d2275a0ce6b57be4ecaa4"
+    },
+    {
+      "path": "torchvision/transforms/_presets.py",
+      "bytes": 8510,
+      "sha256": "4408c3e8382953842737157431f677b87833b8045ff9c7710f7568fca28861e6"
+    },
+    {
+      "path": "torchvision/transforms/_transforms_video.py",
+      "bytes": 4950,
+      "sha256": "06ecf92c25953c6884a271c4f9c5c85df6e406135cd2ac55adac6435dc4aa7ca"
+    },
+    {
+      "path": "torchvision/transforms/autoaugment.py",
+      "bytes": 28243,
+      "sha256": "25c6dd1036d1d3e3aa4c4e1cc24855481e39c2815943f16ae719a316eff76e38"
+    },
+    {
+      "path": "torchvision/transforms/functional.py",
+      "bytes": 67855,
+      "sha256": "afd0e88c4afed28a8238bb92307d01e245ad2375046d8ff88d2ed10560d92aa3"
+    },
+    {
+      "path": "torchvision/transforms/transforms.py",
+      "bytes": 85547,
+      "sha256": "791214af42358bb04caab5e6e31b012506181a9bc8903aff54cb1cb50388d0ce"
+    },
+    {
+      "path": "torchvision/transforms/v2/__init__.py",
+      "bytes": 1545,
+      "sha256": "514260cd982e34f97b077dd9b7781ec4eee0480a52b961d3a7313b7cd5d0a40d"
+    },
+    {
+      "path": "torchvision/transforms/v2/_augment.py",
+      "bytes": 16159,
+      "sha256": "36d6f1587ac3d6d6c127d2d519c62c12fd6d947aa943260d136dda1f4359f3af"
+    },
+    {
+      "path": "torchvision/transforms/v2/_auto_augment.py",
+      "bytes": 32025,
+      "sha256": "b105a4105d4dd7b5d4e05ea7046bdaee452e8ae18d10e0801876069fca1ad00f"
+    },
+    {
+      "path": "torchvision/transforms/v2/_color.py",
+      "bytes": 16990,
+      "sha256": "60773bbe1bf85d1d027d29845281900dec5b10d8d5ff08481e2f5cf8980fae9a"
+    },
+    {
+      "path": "torchvision/transforms/v2/_container.py",
+      "bytes": 6055,
+      "sha256": "48587e154f1c7a2afddf88714bf5646d542ad12c7319250b3da629a2e24984fb"
+    },
+    {
+      "path": "torchvision/transforms/v2/_deprecated.py",
+      "bytes": 1947,
+      "sha256": "d245d05a8eb1d43d8683df29274c1a8620c7b8904636fb1a759c1d16d38ce581"
+    },
+    {
+      "path": "torchvision/transforms/v2/_geometry.py",
+      "bytes": 67606,
+      "sha256": "531e6084c084570a5860a078b016a625421f45bcfc12eb637c8fdcb246cd9e19"
+    },
+    {
+      "path": "torchvision/transforms/v2/_meta.py",
+      "bytes": 1405,
+      "sha256": "3dcae1d1d28c8307e91d3761a3cb9771861f2ad6c7cb7e95572cf8a36ba695dd"
+    },
+    {
+      "path": "torchvision/transforms/v2/_misc.py",
+      "bytes": 19114,
+      "sha256": "63e42392329818c25842f44fd5e941ff9812c2cbc947e236bc21217812c2c2ea"
+    },
+    {
+      "path": "torchvision/transforms/v2/_temporal.py",
+      "bytes": 906,
+      "sha256": "0721ea62acb528ed5177e0a0f9eca71d0127178cbb39a30621e3b8e2497c409c"
+    },
+    {
+      "path": "torchvision/transforms/v2/_transform.py",
+      "bytes": 8476,
+      "sha256": "d34f0f04cb3041621cedd126856aa6efbdbf3b87220d8debc9c1aed3c9e170c1"
+    },
+    {
+      "path": "torchvision/transforms/v2/_type_conversion.py",
+      "bytes": 2860,
+      "sha256": "7f7275c18781ff34da17c9b1223a2e7432828a58e65aa2c6b33492f4337912c4"
+    },
+    {
+      "path": "torchvision/transforms/v2/_utils.py",
+      "bytes": 8652,
+      "sha256": "02318a5a89979435f62358c277844e909afc9d1b6bde87e6dcc757447dd84d3a"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/__init__.py",
+      "bytes": 3546,
+      "sha256": "e120e3ce08fd7b8a0ce0850acbd6090305c59c1a0ba7281df2c48cffbb0cbcad"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_augment.py",
+      "bytes": 3473,
+      "sha256": "31133c137fe029f4d30b4a85b7770a2385314f142db8623d31e636981b2b8f4e"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_color.py",
+      "bytes": 30244,
+      "sha256": "9d40128356d31e6b1fd804ffd50ec22cd5e139bad13db075c367c3bb3f64e5ef"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_deprecated.py",
+      "bytes": 801,
+      "sha256": "c9c6192c3c03c9deb5d9a3db4ca215de0aa10912cc745d3731010b72de0b786b"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_geometry.py",
+      "bytes": 87520,
+      "sha256": "e502f821d415ef63e4257eb573803933858babad22853401ea0d4f13db4caa63"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_meta.py",
+      "bytes": 10547,
+      "sha256": "0314c417a99dc9b016d650bf0dc8df2a5c6f4ae895ba99ea6c926ba92e71e257"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_misc.py",
+      "bytes": 17517,
+      "sha256": "397bb8193085f62ff5973ed3eb680a704b3de1f6813bbc32626a543829e45046"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_temporal.py",
+      "bytes": 1136,
+      "sha256": "db80900975ced764e75bb69489441dae4e43452a533ce3638c2e23686877947e"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_type_conversion.py",
+      "bytes": 869,
+      "sha256": "efcc25d1d34fc17d3c8ce096e8a719486cbc44042acb132d76b4d44154255133"
+    },
+    {
+      "path": "torchvision/transforms/v2/functional/_utils.py",
+      "bytes": 5479,
+      "sha256": "b6c9b0205dfb67d4273fdc77c78840b3584badcbcbefc18b92e3ba46ad445139"
+    },
+    {
+      "path": "torchvision/tv_tensors/__init__.py",
+      "bytes": 1509,
+      "sha256": "0ba37ca796ae9697a1b0e041987d5c3c8635c6239201265505f9e55e01af47fb"
+    },
+    {
+      "path": "torchvision/tv_tensors/_bounding_boxes.py",
+      "bytes": 4493,
+      "sha256": "ffe6c3c0dd609c7a5f9c75c42b43ba6d0adc10ebfae7a54e9621ce82836cb69c"
+    },
+    {
+      "path": "torchvision/tv_tensors/_dataset_wrapper.py",
+      "bytes": 24505,
+      "sha256": "7cd9e4dc24978a904d16c9a7b0fa5ad740d137423f2f2e1789bd98e599e0f51a"
+    },
+    {
+      "path": "torchvision/tv_tensors/_image.py",
+      "bytes": 1934,
+      "sha256": "6f0c789fca8e6eb927137c4420324eb34bd62730a0e172128ed5d1ee4b094e0b"
+    },
+    {
+      "path": "torchvision/tv_tensors/_mask.py",
+      "bytes": 1478,
+      "sha256": "b3ce4375814ae9ccab2f4fcc9e1002da34c9c59ccbecc27c0d3c7df3924f5614"
+    },
+    {
+      "path": "torchvision/tv_tensors/_torch_function_helpers.py",
+      "bytes": 2276,
+      "sha256": "f35a8366a83351e4a07d279686caf0d5493096dbdff7b59bc262961e6ed7f17d"
+    },
+    {
+      "path": "torchvision/tv_tensors/_tv_tensor.py",
+      "bytes": 6248,
+      "sha256": "74640986f3954e36f52d54f9a8f64b271a31df4b83326383076e88cfa4e355b7"
+    },
+    {
+      "path": "torchvision/tv_tensors/_video.py",
+      "bytes": 1416,
+      "sha256": "e1d439461ff48213ed68b5523b15565c9bf5b968bc64a5e57db46c059deba31c"
+    },
+    {
+      "path": "torchvision/utils.py",
+      "bytes": 26734,
+      "sha256": "706056ac089cc6bc756040ac4c69bb9bf24bd466865e9fd498003dae6210dedf"
+    },
+    {
+      "path": "torchvision/version.py",
+      "bytes": 201,
+      "sha256": "fde09be7901ae8bac96bb9e34f2757570bef25aa8dcbf366cdb802b172483225"
+    },
+    {
+      "path": "torchvision-0.20.1+cpu.dist-info/LICENSE",
+      "bytes": 1517,
+      "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+    },
+    {
+      "path": "torchvision-0.20.1+cpu.dist-info/METADATA",
+      "bytes": 6072,
+      "sha256": "51f52cfc152a01103caf9cd4f430e9216e904192a294908beb7bc0b832eb869c"
+    },
+    {
+      "path": "torchvision-0.20.1+cpu.dist-info/RECORD",
+      "bytes": 18032,
+      "sha256": "368c004199067521b493933131afaea33f961a35453e6384678f2f7fee5c3022"
+    },
+    {
+      "path": "torchvision-0.20.1+cpu.dist-info/WHEEL",
+      "bytes": 104,
+      "sha256": "05bc041e7a65422dbb9365b3970155aa59d0706b53db53d85df798d57aa793c3"
+    },
+    {
+      "path": "torchvision-0.20.1+cpu.dist-info/top_level.txt",
+      "bytes": 12,
+      "sha256": "b9c259a1a96e056f411984f84ee084eb3a1963f26e48fdf4c1b0e1f88469c545"
+    },
+    {
+      "path": "torchvision.libs/libjpeg.ceea7512.so.62",
+      "bytes": 285328,
+      "sha256": "43436dd54ee4bf238f387dfba3d1321fdeb004415c807d4d3490c368bd5e5dec"
+    },
+    {
+      "path": "torchvision.libs/libpng16.7f72a3c5.so.16",
+      "bytes": 1079081,
+      "sha256": "a0b8f3c80b385da99dea0cf7c8daa954000d23b0164f112abe7b2faff0a0f63d"
+    },
+    {
+      "path": "torchvision.libs/libwebp.4a54d2c8.so.4",
+      "bytes": 320536,
+      "sha256": "3c26a626be26af68395846b81ff0cff460ed0744c89ec3ee50c62689a6137611"
+    },
+    {
+      "path": "torchvision.libs/libz.5f199d92.so.1",
+      "bytes": 124744,
+      "sha256": "0b0e682a9dc7fd4895a6783288f851b793dc89633f28714027974fa4d66f3914"
+    }
+  ],
+  "existing_environment_changes": false,
+  "dependency_resolution": false
+}

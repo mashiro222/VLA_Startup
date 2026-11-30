@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "job": "16348787",
+  "time": 1795991216.2886822,
+  "runs": [
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A"
+  ]
+}

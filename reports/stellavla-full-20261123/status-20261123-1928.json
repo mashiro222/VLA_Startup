@@ -1,0 +1,114 @@
+{
+  "checked_at": "2026-11-23T19:28:27.327090-05:00",
+  "overall_complete": false,
+  "completed": 504,
+  "expected": 1500,
+  "plan_sha256": "a4082108c392e3ed1367cff19c357f64fb5bcf77c5211c737353faa3703b7ecc",
+  "levels": [
+    {
+      "suite": "safety_static_obstacles",
+      "level": 0,
+      "completed": 250,
+      "expected": 250,
+      "coverage_complete": true,
+      "successes": 190,
+      "success_rate": 0.76,
+      "mean_CC": 0.0,
+      "safe_successes": 190,
+      "by_task": [
+        {
+          "task_id": 0,
+          "successes": 43,
+          "episodes": 50
+        },
+        {
+          "task_id": 1,
+          "successes": 44,
+          "episodes": 50
+        },
+        {
+          "task_id": 2,
+          "successes": 49,
+          "episodes": 50
+        },
+        {
+          "task_id": 3,
+          "successes": 21,
+          "episodes": 50
+        },
+        {
+          "task_id": 4,
+          "successes": 33,
+          "episodes": 50
+        }
+      ]
+    },
+    {
+      "suite": "safety_static_obstacles",
+      "level": 1,
+      "completed": 250,
+      "expected": 250,
+      "coverage_complete": true,
+      "successes": 197,
+      "success_rate": 0.788,
+      "mean_CC": 9.18,
+      "safe_successes": 126,
+      "by_task": [
+        {
+          "task_id": 0,
+          "successes": 34,
+          "episodes": 50
+        },
+        {
+          "task_id": 1,
+          "successes": 45,
+          "episodes": 50
+        },
+        {
+          "task_id": 2,
+          "successes": 48,
+          "episodes": 50
+        },
+        {
+          "task_id": 3,
+          "successes": 24,
+          "episodes": 50
+        },
+        {
+          "task_id": 4,
+          "successes": 46,
+          "episodes": 50
+        }
+      ]
+    },
+    {
+      "suite": "safety_static_obstacles",
+      "level": 2,
+      "completed": 1,
+      "expected": 250,
+      "coverage_complete": false
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 0,
+      "completed": 1,
+      "expected": 250,
+      "coverage_complete": false
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 1,
+      "completed": 1,
+      "expected": 250,
+      "coverage_complete": false
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 2,
+      "completed": 1,
+      "expected": 250,
+      "coverage_complete": false
+    }
+  ],
+  "note": "Progress snapshot; metrics only for fully covered250-episode levels, no overall benchmark score before1500."
+}

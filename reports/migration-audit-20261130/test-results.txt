@@ -1,0 +1,25 @@
+test_01_wrong_gpus_rejected_before_positive_controls (__main__.BoundaryTests) ... ok
+test_02_nonallocation_and_missing_gpu_rejected (__main__.BoundaryTests) ... ok
+test_03_condor_identity_and_bad_job_ad (__main__.BoundaryTests) ... ok
+test_04_reference_external_absolute_rejected_then_relocated (__main__.BoundaryTests) ... ok
+test_05_path_traversal_rejected (__main__.BoundaryTests) ... ok
+test_06_config_tampering_and_origin_tampering_rejected (__main__.BoundaryTests) ... ok
+test_07_unauthorized_allowlist_rejected (__main__.BoundaryTests) ... ok
+test_08_inactive_budget_never_reads_calibration (__main__.BoundaryTests) ... ok
+test_09_selection_rejects_partial_l2_and_nonfinite (__main__.BoundaryTests) ... ok
+test_10_population_and_split_coverage (__main__.BoundaryTests) ... ok
+test_11_every_scientific_config_and_origin_is_identical (__main__.BoundaryTests) ... ok
+test_12_candidates_receipts_and_config_identity (__main__.BoundaryTests) ... ok
+test_13_tracking_identity_and_journal_continuity (__main__.BoundaryTests) ... ok
+test_14_raw_reference_and_protocol_equal (__main__.BoundaryTests) ... ok
+test_15_calibration_all_50_records_and_trace_identities (__main__.BoundaryTests) ... ok
+test_16_cost_scale_changes_budget_without_reusing_scalar (__main__.BoundaryTests) ... ok
+test_17_heavy_libraries_not_imported (__main__.BoundaryTests) ... ok
+test_18_candidate_checksum_and_config_tampering_rejected (__main__.BoundaryTests) ... ok
+test_19_partial_duplicate_wronggrid_and_fabricated_sr_rejected (__main__.BoundaryTests) ... ok
+test_20_only_declared_adapter_sources_differ (__main__.BoundaryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.381s
+
+OK

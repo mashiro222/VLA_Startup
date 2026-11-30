@@ -1,0 +1,755 @@
+{
+  "exported_at": "2026-11-30T13:35:40-05:00",
+  "files": [
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/config.json",
+      "bytes": 5540,
+      "sha256": "0f9d204ff1143944dab6f24f8fb404114519c5298c06c74227a09fafc7f3a4af"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/evaluation-progress-budget_calibration.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/evaluation-progress-budget_calibration.json",
+      "bytes": 111,
+      "sha256": "a34c29feddc72b72a97275fcde7beb1722b25ea9c0369b84001b8831e884edba"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/finished-calibrate.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/finished-calibrate.json",
+      "bytes": 51,
+      "sha256": "03c26370d2304af7193a2f7c6e98e09cf946e398ed23df62c7532758d0fa0896"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/finished-train.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/finished-train.json",
+      "bytes": 51,
+      "sha256": "8064f31b2d47d1c428e19a553d25df942fb69cc10aa9c57d5fff98b092fed587"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/infrastructure-error-train.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/infrastructure-error-train.json",
+      "bytes": 552,
+      "sha256": "bebeb9c25322ed1acf1c97e96d8ea745a989ece0c48218c4dc3d84f54537be16"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/manifest.json",
+      "bytes": 8290,
+      "sha256": "8e4700fcdae38bae7a1801ee67ec99efe8b4344708be2a9f588564d55f9f19eb"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/policy-audit.json",
+      "bytes": 3868,
+      "sha256": "873364e4daaac7f8d7847f364d59591595f8d909b979d1166b643bae195ab1a5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/policy-probe-calibrate.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/policy-probe-calibrate.json",
+      "bytes": 4348,
+      "sha256": "830e36e01a1da3014b17f49242234516da2259cd2cf1859343d18c6abe779430"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/preflight-calibrate.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/preflight-calibrate.json",
+      "bytes": 114,
+      "sha256": "f67a3554b052b0d6ba55da1b011bbbc761f8fbde8cb42b1577ed9fb1d9c84d1a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/preflight-train.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/preflight-train.json",
+      "bytes": 124,
+      "sha256": "96763e487b11f16f2a99990e52cfd74f70403e4bd17dce20bc1227c685c0a438"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/runtime-calibrate.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/runtime-calibrate.json",
+      "bytes": 219,
+      "sha256": "baaefcdf905f7213fa5a0bc08711ad5e3cf8d55a749c490dbe74c4f482d8166a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/started-calibrate.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/started-calibrate.json",
+      "bytes": 126,
+      "sha256": "48d49b217e4d385fc3b9bc49aa0e88b06592235b406cc41cd490b1fce1705983"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/started-train.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/started-train.json",
+      "bytes": 126,
+      "sha256": "9e1bf35776378f97ea76b81981e4923e065e24085b1a1ebbc22417f9507d15a1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/tracking/config.json",
+      "bytes": 5540,
+      "sha256": "ce040a1dca2e30301ba70c395ac9e4f239e287b737826e3485a4ed1d17e6f2f8"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "6accade2bb4564b55c744c9b45aa9d02d82dc7d8eec7e3320dc8875523515f80"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/tracking/summary.json",
+      "bytes": 5131,
+      "sha256": "2ea862ed4214973e12c299f8a4eaf0b2ec632c3b3dfdbd72661f42adc51e7288"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/tracking/wandb-status.json",
+      "bytes": 419,
+      "sha256": "784bf01b19f55feec90f4ca197207faa9f575e14cb949d2802b54fb556575da5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/budget_calibration/summary.json",
+      "archive": "reports/method-sweep-20261129/records/B-s020/budget_calibration/summary.json",
+      "bytes": 4465,
+      "sha256": "75929fc078b5ca7fd6e1a9d245c09ddda1fcff969bc8a0f78e1e05a2246da9ae"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/config.json",
+      "bytes": 5539,
+      "sha256": "eba6a3e8e58b8cda7db341861a36ac7c5a730084adff74ca77fe0ba2b26d7195"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/manifest.json",
+      "bytes": 8290,
+      "sha256": "14aca399d411bf9f8df031447ee15699f4e113037cdc85108356120de43b73b1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/tracking/config.json",
+      "bytes": 5539,
+      "sha256": "5a64121ee52f89240f42737a5bd607b29d260eaf338355fd497c89dc2fad0368"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "0a03cacdc4963e9fb8c6e1d85401c590331676cb0b15d6d0339bc9663e17faa1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/tracking/summary.json",
+      "bytes": 289,
+      "sha256": "f08c65c6649578edd342391bb0c71ac125b498f6c0ae8c4e3844d029a0668748"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/B-s030/tracking/wandb-status.json",
+      "bytes": 525,
+      "sha256": "8a0762c2abead2b96ffde7cabb2b5b6bec3b748bd498c0b76727af56ce66f46b"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/config.json",
+      "bytes": 5539,
+      "sha256": "0f0e53b8de7c6d85f4a157fbddea9f0fea2401659dbcc62cd31c79f62d24e9a7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/manifest.json",
+      "bytes": 8290,
+      "sha256": "3a8526c4616dac86a2424fae29ef403953fd49f55898c2d542f0354aa5523a31"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/tracking/config.json",
+      "bytes": 5539,
+      "sha256": "f5a27364d02742465340b989d745ba0f646bfcb6866b9b5cf6f97eea26576bd2"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "3fead7fe1b7fff30fb019a06763b2c9b8bc375e3b9e437737f373d53ea3bc871"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/tracking/summary.json",
+      "bytes": 289,
+      "sha256": "f5a7e7eed5bd358b36815a7df4f538e9f7023ce149b6b1402f2921937c4862c0"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/B-s050/tracking/wandb-status.json",
+      "bytes": 525,
+      "sha256": "940993922dad8a52b936a9219808c1d8839258a86998581d39294d5ea5a2c311"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/config.json",
+      "bytes": 5539,
+      "sha256": "66678e0a0b99e6f814904dcfbdcd0012c3e50cc6a143db87e71ffa91d2682174"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/manifest.json",
+      "bytes": 8290,
+      "sha256": "3c8847f433a3fb12bac323dd48d3680561159a9ea99b8f3ab848b87153f78f99"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/tracking/config.json",
+      "bytes": 5539,
+      "sha256": "11d833567854a6d977334286c179662a92dfb0464da7d8643cd4e82ef7a3cff3"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "bebd717dee57f3a92c0bf2cbf15ecd5ca9c511aaa76d6f20094f49dc9a5ae722"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/tracking/summary.json",
+      "bytes": 289,
+      "sha256": "1cbbb9c594835007863c3836f0052bf64d1be1db0cc6087109f0604eb5456688"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/C-l010/tracking/wandb-status.json",
+      "bytes": 525,
+      "sha256": "ae62f7e46116d11f4575afb3fedee8d975bda96b392250b1dfd62d56b2cb6b3f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/budget.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/budget.json",
+      "bytes": 91,
+      "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/config.json",
+      "bytes": 5539,
+      "sha256": "bbe2683c8e4e17c421999f655edae3ccb20c6f1e550ec86c4598eb8f3d0131f6"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/effective-learner-config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/effective-learner-config.json",
+      "bytes": 438,
+      "sha256": "93d0ec18d86868c73cffe20eb39edded79caf32f93b86f1715130f5b7995f3a9"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/finished-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/finished-train.json",
+      "bytes": 50,
+      "sha256": "8f51ef68a91f0558e0aea2996ce8a5f3f9ddced365e968ed1a5b94e8e93f6680"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/manifest.json",
+      "bytes": 8290,
+      "sha256": "386344b3150f872fb300e0f8941e8ee4e4fbaa417c1ffb3c44d38fa3a3146f57"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/policy-audit.json",
+      "bytes": 3863,
+      "sha256": "f7f76861ff3a3f58ec261e9d16742857e6eca49732be9d061eb509b90bc37b9f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/policy-probe-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/policy-probe-train.json",
+      "bytes": 4343,
+      "sha256": "bd1f0e569906c5a184210f44bb8226112c7d227a282c67052892ee2200924945"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/preflight-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/preflight-train.json",
+      "bytes": 124,
+      "sha256": "9912978033b100ccbd0d445635bb3b25ee400e88b3f89ab6bb9d27ae521e5f24"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/reload-check.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/reload-check.json",
+      "bytes": 252,
+      "sha256": "1a160980f5332decccfb42303cd9670be90ef0b203bf469909928b561567194f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/runtime-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/runtime-train.json",
+      "bytes": 229,
+      "sha256": "34c7095da1928dc77c4b181265452b7a8a53bd9550252bce2a6fbd5812a05a4e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/started-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/started-train.json",
+      "bytes": 125,
+      "sha256": "1fbd4617a8a9454be8018f59e6da7204a52238632fcc4fe2398f947056fa59fc"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/training-complete.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/training-complete.json",
+      "bytes": 115,
+      "sha256": "991b7006f870e35f8c99725bb35bb3068da8b33923ed10112cb4b1e2ee18b1b9"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/training-progress.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/training-progress.json",
+      "bytes": 597,
+      "sha256": "97d41d581e6c43234927feb8f2f822d82641079f99201aa1bba05a888e16a6cd"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/checkpoints/decisions-02500.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/checkpoints/decisions-02500.json",
+      "bytes": 219,
+      "sha256": "791d5f908573a52d4412c5adf374dd537ad1c337980d7dd035877593976a69d7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/checkpoints/decisions-05000.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/checkpoints/decisions-05000.json",
+      "bytes": 219,
+      "sha256": "3ddf9d70297459f106f59bc050a8122afddc1d65b7b6bd3eeacb5d58c9b4435e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/config.json",
+      "bytes": 5539,
+      "sha256": "55940628474193a2584bf63fd28674757383e4e5b57f42fdf66610e562994b6b"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "8ae60fc5dfc131ff9fb03a3aaeaaac47693b225ef0d500302d14dcaacc89982d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/summary.json",
+      "bytes": 357,
+      "sha256": "671a63a215834f38360071a8ac95118bba6d90001d3df78faeefee08e8ba74fd"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/wandb-status.json",
+      "bytes": 419,
+      "sha256": "f9f8fcc785eff03f0d1e2cf4369025d4cc9cf70fb9a82516fee0423f987778d8"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/budget.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/budget.json",
+      "bytes": 91,
+      "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/config.json",
+      "bytes": 5541,
+      "sha256": "09e2d003e251b363b0014e448044d28e87523e886fe3d440a647182d57566e37"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/effective-learner-config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/effective-learner-config.json",
+      "bytes": 439,
+      "sha256": "97e9092b24517f1a29fa02f6bcff517e48f908fd1d0855ff2a8883af72a7776c"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/finished-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/finished-train.json",
+      "bytes": 51,
+      "sha256": "e11cd33a4e9864c6193d3edc52a132cddfa33ad21d26a1197307683573a5b5c3"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/manifest.json",
+      "bytes": 8290,
+      "sha256": "e1b71486c096c5df3ea92981b77b15854d7de8f8786f2871ba684bbf649110f8"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/policy-audit.json",
+      "bytes": 3863,
+      "sha256": "b7f726b1a4eb0efd5bb6c021ac81a88fc62c061b2292724512ef7ee611b2928f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/policy-probe-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/policy-probe-train.json",
+      "bytes": 4343,
+      "sha256": "161c12671b9af59f980eebccb8504ae3c463c5a18bde1a21ef69a118630c251d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/preflight-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/preflight-train.json",
+      "bytes": 124,
+      "sha256": "4c763191254d2b1a9eb3aba9a38103246b77fe4d9ff0b41ac4771c8f735c277a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/reload-check.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/reload-check.json",
+      "bytes": 253,
+      "sha256": "5cb14f7975fbe410f16bdacff893e4f75acaafe1db9c22a3c5f418c6ea8556e2"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/runtime-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/runtime-train.json",
+      "bytes": 229,
+      "sha256": "9b1ae7e6ae8be8f5329a04e5f91cb89d6a22680f42f1c479ec8f8c4364ea54a4"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/started-train.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/started-train.json",
+      "bytes": 125,
+      "sha256": "78ee86aa60bf552c59a5cd3bfed4da03a8f8ac769df28dab3134def48c56306e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/training-complete.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/training-complete.json",
+      "bytes": 115,
+      "sha256": "22632150c5c11257d3749756efc3a609f8332daea63539a5e558c8b137f06411"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/training-progress.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/training-progress.json",
+      "bytes": 600,
+      "sha256": "ce72d268785e6c4a8806d5495dae82e97adb44a6240c397f3599d791cf70a30d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/checkpoints/decisions-02500.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/checkpoints/decisions-02500.json",
+      "bytes": 219,
+      "sha256": "98edb18b76eeae0b85cd23ac1d32af0f96fa64ee090d5848457a33694ea491d4"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/checkpoints/decisions-05000.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/checkpoints/decisions-05000.json",
+      "bytes": 219,
+      "sha256": "75bca8edf77ee5a463b172786e017f5f27abf70c7f10840136e1f19c51aecb7f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/config.json",
+      "bytes": 5541,
+      "sha256": "063aeecad1b1a6c7f560192bdb0571d4e2196dd10c8c1965ca895a59befa8409"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/metadata.json",
+      "bytes": 298,
+      "sha256": "d1fef2eb7de7290e4082dc13809be12167885b10f13db5eb77cef08ce98a3b91"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/summary.json",
+      "bytes": 357,
+      "sha256": "589120a1e4dec3eecb0f3459691ec2198d14b152d30493e864289ec89721a514"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/wandb-status.json",
+      "bytes": 419,
+      "sha256": "37069609c664c419fca17fa999dd768170be5a87d47def892836fd161ba19416"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/comparison.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/comparison.json",
+      "bytes": 11024,
+      "sha256": "49edad062bced76f3fe1511700c71b03a13deba277ded41c32e682e922ff4703"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/config.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/config.json",
+      "bytes": 5538,
+      "sha256": "ad2c0b7890bd6a82a3e99d419762ed1c1099bcf7e90634372ab59ce4af175f41"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/evaluation-progress-test.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/evaluation-progress-test.json",
+      "bytes": 99,
+      "sha256": "90ff24a582d7649a4c8125ba0ce9f15629ac1c7d986deaa3273db4f16e3a7c4a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/finished-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/finished-evaluate.json",
+      "bytes": 50,
+      "sha256": "b83fce905fb35ce750f016e28ed5e940bc541aa84ec980eef3f0bbe284db9c6a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/manifest.json",
+      "bytes": 8290,
+      "sha256": "1ae9cfabc32cbd275c65984754ded2e70bbac7ece9b88fc8820c8b04706b77cf"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/policy-audit.json",
+      "bytes": 3868,
+      "sha256": "92044ab39edb43fa14aa638e59f84e4299f1b57a9abc65a9ca68189c75629f31"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/policy-probe-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/policy-probe-evaluate.json",
+      "bytes": 4347,
+      "sha256": "9036fc76949d76dfe868f1444b95dc39d73ce0578867abc880857ef680b9ad69"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/preflight-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/preflight-evaluate.json",
+      "bytes": 114,
+      "sha256": "8d780ed12f08abae65166659658db2cf4cbd0904bf391e084873eea7e46d8d75"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/runtime-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/runtime-evaluate.json",
+      "bytes": 219,
+      "sha256": "c5c9c340e1c6ed3ccd8366127082e987793c64e29986c197899f35c6050606f1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/started-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/started-evaluate.json",
+      "bytes": 126,
+      "sha256": "d94f3e2fe7eab3a13d2466287bbb090cf0b19d482ec2637cdc9c9b86cf3f5c4f"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/config.json",
+      "bytes": 5538,
+      "sha256": "c69a89f85cac21b855d73b5669511bcd0e217312cbf99bae5b6c49d7b0a1712e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/metadata.json",
+      "bytes": 300,
+      "sha256": "d858053fcdc13550e9f584d1e62b07244299ae0f681526f54f2e37c31441d2e7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/summary.json",
+      "bytes": 11290,
+      "sha256": "34a0818794cbbfd43b5cdd969b85923ab9c77be4145524ba8548c3c8ab13c353"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/test.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/test.json",
+      "bytes": 374515,
+      "sha256": "8c2ab05c2ace9fbbb3577070b592b79da65699bbe212d74ed126fb120edaf400"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/test.csv",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/test.csv",
+      "bytes": 149718,
+      "sha256": "68083016088012558c6eddc0d258b046997736ec0f958208e5813f1ceb73fceb"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/baseline/tracking/wandb-status.json",
+      "bytes": 524,
+      "sha256": "b6690f9e5d31eef55e0fe614b4947048143baa35e85251af86871ca0961566f9"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/budget.json",
+      "archive": "reports/method-sweep-20261129/records/A/budget.json",
+      "bytes": 91,
+      "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/A/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/config.json",
+      "archive": "reports/method-sweep-20261129/records/A/config.json",
+      "bytes": 5532,
+      "sha256": "eaa46a35a64ea1887ec46dcf5a380309b921c841e54af1a4cedb2b8240b55784"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/effective-learner-config.json",
+      "archive": "reports/method-sweep-20261129/records/A/effective-learner-config.json",
+      "bytes": 436,
+      "sha256": "145d324d701392d057e401dbd3505d09758da92a1ec4c579b6126e739def959e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/finished-train.json",
+      "archive": "reports/method-sweep-20261129/records/A/finished-train.json",
+      "bytes": 50,
+      "sha256": "b7dc9d804fb2fdf75468d4a5462c2e4f75d6ca12bed7563dad0ae01de67dcdf9"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/A/manifest.json",
+      "bytes": 8290,
+      "sha256": "9ff35a9b65e6696765de3351963a9fd776d6ca64bb04ef85326e7953a113f85c"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/A/policy-audit.json",
+      "bytes": 3863,
+      "sha256": "03b0e4cbcfb9a0d7b09f6b15c213b6675117dd47c7a2f8ea4c3b97ed67bc56c7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/policy-probe-train.json",
+      "archive": "reports/method-sweep-20261129/records/A/policy-probe-train.json",
+      "bytes": 4344,
+      "sha256": "358922473f3f0ada4c9ffd3b09579b8b2c4e69d8dc7a01dbe8cdbc9b36227fcc"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/preflight-train.json",
+      "archive": "reports/method-sweep-20261129/records/A/preflight-train.json",
+      "bytes": 124,
+      "sha256": "57e6bc0e63017cb62ec1cc381eea8f322e0948a437d4f523a0cde2d3c03539ee"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/reload-check.json",
+      "archive": "reports/method-sweep-20261129/records/A/reload-check.json",
+      "bytes": 247,
+      "sha256": "88186729adab109e3bb8b51cdc038032da7ce1b970270475c1bb3a7a94d2c8e7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/runtime-train.json",
+      "archive": "reports/method-sweep-20261129/records/A/runtime-train.json",
+      "bytes": 229,
+      "sha256": "aa769fb857ac82b9a2429b38969315ce81d46b46a58d630749cb4a86a3e82c4b"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/started-train.json",
+      "archive": "reports/method-sweep-20261129/records/A/started-train.json",
+      "bytes": 126,
+      "sha256": "225a3502f5c9b8921182aadf24317f8dc6ac9b66572a70dcb6d9ee6efdb9c0a4"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/training-complete.json",
+      "archive": "reports/method-sweep-20261129/records/A/training-complete.json",
+      "bytes": 115,
+      "sha256": "889e79b5a41354448fc28849c0c0aad34272dba2a3b6cdd3eed57924e4fc4ae5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/training-progress.json",
+      "archive": "reports/method-sweep-20261129/records/A/training-progress.json",
+      "bytes": 597,
+      "sha256": "4ff3a27fa0e1d86e1b8db234e2be38afb1dce09f5efc11af635d2529e286be27"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/checkpoints/decisions-02500.json",
+      "archive": "reports/method-sweep-20261129/records/A/checkpoints/decisions-02500.json",
+      "bytes": 219,
+      "sha256": "c62867d9234aa51ae84728a9becb555d41d717f02983dc0a4f1284514c2490e1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/checkpoints/decisions-05000.json",
+      "archive": "reports/method-sweep-20261129/records/A/checkpoints/decisions-05000.json",
+      "bytes": 219,
+      "sha256": "3a6a389e6a624b88de2ba53340344f5f9fb1578df79f7469f55c80cff6682d09"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/config.json",
+      "bytes": 5532,
+      "sha256": "88f5d641537b902216ad8b2fe7d45c11dfa11bea0b73543dbdff79059a958dfc"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/metadata.json",
+      "bytes": 286,
+      "sha256": "99a57af8e1102700aa3893da95ade124b5539741cd388a4525ac756da2f85dd5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/summary.json",
+      "bytes": 355,
+      "sha256": "b69e97b6ebe806bcec0ba242cd4857e5ec63bd8de1efa344a33874562fd09167"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/wandb-status.json",
+      "bytes": 419,
+      "sha256": "bc7cf211c9d399af17e576e3d3e5ea0e4ec507b16ecf644b34e706b9dd3cc5ec"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/catalog.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/catalog.json",
+      "bytes": 10701,
+      "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/config.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/config.json",
+      "bytes": 5978,
+      "sha256": "7ca0bd593f47dfb9432fe05ee7625a9c76e406855e8356b95a970c3aad52ee73"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/manifest.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/manifest.json",
+      "bytes": 8750,
+      "sha256": "5736b0ad484fec4afa518a54e6710047f2529410b4ca516e1d1391251c14f252"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/paired-episodes.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/paired-episodes.json",
+      "bytes": 15562,
+      "sha256": "242eba024ca48a1664f1ab262ccba1d5e6eaa598b731f0347f8c0f9c0c033f00"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/config.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/config.json",
+      "bytes": 5978,
+      "sha256": "563aafd92edeccb990728534ce8c88f713e93142a913ebe3f62c555b6f604a5d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/metadata.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/metadata.json",
+      "bytes": 296,
+      "sha256": "a651bc9679e8fb9e8402e06aca6223d334704679bb659e06f510b3dac02e8fa7"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/summary.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/summary.json",
+      "bytes": 127,
+      "sha256": "11aabbc838e6a5afadd61d1f94eb222a10a0aba3faffd1dec971f55028a16319"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/wandb-status.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/wandb-status.json",
+      "bytes": 525,
+      "sha256": "ab0354840c74b9997a191d0e8efb8fa40325a0239a276838d6e54de032ead26d"
+    }
+  ]
+}

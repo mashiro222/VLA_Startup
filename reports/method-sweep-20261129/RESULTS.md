@@ -1,0 +1,35 @@
+# RSS 九组实验结果入口
+
+本地记录导出时间：2026-11-30T13:35:40-05:00。
+
+这是已落盘记录的汇总，不是实时队列页面。尚未完成的结果留空；调度状态以带时间戳的 [迁移记录](migration-status-latest.json) 为准。
+
+| 实验 | 已记录训练决策 | 正式评估次数 | SR | Safe SR | 本轮评估/续跑位置 |
+|---|---:|---:|---:|---:|---|
+| [B-s020](records/B-s020/) | — | — | — | — | ISyE / A100 or RTX A6000 |
+| [B-s030](records/B-s030/) | — | — | — | — | ISyE / A100 or RTX A6000 |
+| [B-s050](records/B-s050/) | — | — | — | — | ISyE / A100 or RTX A6000 |
+| [C-l010](records/C-l010/) | — | — | — | — | ISyE / A100 or RTX A6000 |
+| [C-l100](records/C-l100/) | 5012 | — | — | — | UCR / RTX 6000 Ada |
+| [C-l1000](records/C-l1000/) | 5001 | — | — | — | UCR / RTX 6000 Ada |
+| [baseline](records/baseline/) | — | 150 | 68.00% | 65.33% | PACE / H200 |
+| [A](records/A/) | 5006 | — | — | — | UCR / RTX 6000 Ada |
+| [raw150](records/raw150/) | — | — | — | — | UCR / RTX 6000 Ada |
+
+## 查看结果
+
+- [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。
+- baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。
+- [实验日志](../../experiments/logbook/INDEX.md)记录此前 π0.5、StellaVLA、pilot 和本轮 sweep；历史协议不同的结果不混成同一排名。
+- [方法及协议](README.md)、[原始提交登记](registered-settings.md)、[硬件迁移及作业记录](migration-status-latest.json)。
+
+## 保存方式
+
+服务器 runs 目录保留完整 JSON/JSONL、CSV、轨迹、checkpoint 和恢复文件；records 保存适合 Git 的配置、运行版本、checkpoint 回执和已完成评估明细。
+GitHub 保存小文件与路径/校验信息，不上传模型权重、视频、环境缓存或凭据。W&B 继续镜像训练曲线和评估表。
+UCR/ISyE 新结果先写到对应服务器；取回并核验后再刷新本入口和推送 GitHub。三处并非实时自动同步，GitHub 以可见提交为准。
+
+[导出清单及 SHA256](archive-manifest.json)可检查存档是否与来源一致。刷新命令：`python scripts/export_rss_results.py`。
+
+硬件修订：2026-11-30 起用户允许跨 GPU 运行。共享标定及完成的 baseline 使用 H200；后续按上表部署，并在结果中记录实际 GPU。旧登记中的统一 H200 是原始计划。
+无 CBF 对照的实际 intervention 为零，不能据此认为它比有过滤器的方法更安全。

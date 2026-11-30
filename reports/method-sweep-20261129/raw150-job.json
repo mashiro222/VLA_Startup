@@ -1,0 +1,20 @@
+{
+  "variant": "raw150",
+  "phase": "evaluate",
+  "submitted": 1795997213.6577313,
+  "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=01:30:00 --job-name=rss-pi05-raw150 --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/slurm/evaluate-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-raw150.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150",
+  "qos": "inferno",
+  "nice": 0,
+  "partition": "gpu-h200",
+  "account": "gts-jli741-paid",
+  "duration": "01:30:00",
+  "expected_episodes": 150,
+  "applied_cbf": false,
+  "submission_returncode": 0,
+  "stdout": "16352340\n",
+  "stderr": "",
+  "job_id": "16352340",
+  "observed_state": "PENDING",
+  "observed_reason": "Priority",
+  "observed_priority": 250002
+}

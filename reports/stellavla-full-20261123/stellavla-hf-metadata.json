@@ -1,0 +1,84 @@
+{
+  "_id": "6a75e1042b13d69af33b8595",
+  "id": "StellarEdge/StellaVLA",
+  "private": false,
+  "pipeline_tag": "robotics",
+  "library_name": "transformers",
+  "tags": [
+    "transformers",
+    "stellavla",
+    "robotics",
+    "vision-language-action",
+    "in-context-learning",
+    "libero",
+    "vla-arena",
+    "arxiv:2608.11671",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 14,
+  "likes": 0,
+  "modelId": "StellarEdge/StellaVLA",
+  "author": "StellarEdge",
+  "sha": "46d0cf698cacacc02edcf5301a7f30547e9b8cdb",
+  "lastModified": "2026-09-05T03:02:51.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "library_name": "transformers",
+    "pipeline_tag": "robotics",
+    "tags": [
+      "stellavla",
+      "robotics",
+      "vision-language-action",
+      "in-context-learning",
+      "libero",
+      "vla-arena"
+    ]
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModel"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "config.yaml"
+    },
+    {
+      "rfilename": "libero/checkpoints/steps_30000_pytorch_model.pt"
+    },
+    {
+      "rfilename": "libero/config.yaml"
+    },
+    {
+      "rfilename": "libero/dataset_statistics.json"
+    },
+    {
+      "rfilename": "libero/demo/demo_pack.tar"
+    },
+    {
+      "rfilename": "vla-arena/checkpoints/steps_30000_pytorch_model.pt"
+    },
+    {
+      "rfilename": "vla-arena/config.yaml"
+    },
+    {
+      "rfilename": "vla-arena/dataset_statistics.json"
+    },
+    {
+      "rfilename": "vla-arena/demo/demo_pack.tar"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-08-07T13:43:32.000Z",
+  "usedStorage": 19611644822
+}

@@ -1,0 +1,216 @@
+[
+  {
+    "variant": "B-s020",
+    "phase": "calibrate",
+    "job_id": "16349004",
+    "dependency": null,
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "01:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=01:00:00 --job-name=rss-B-s020-calibrate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/calibrate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/calibrate-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020 calibrate",
+    "submitted": 1795991374.5942109
+  },
+  {
+    "variant": "B-s020",
+    "phase": "train",
+    "job_id": "16349007",
+    "dependency": "16349004",
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-B-s020-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/train-%j.err --dependency=afterok:16349004 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020 train",
+    "submitted": 1795991375.566174,
+    "scheduler_constraint": "A100|H100|H200|L40S",
+    "excluded_nodes": [
+      "atl1-1-03-010-1-0"
+    ]
+  },
+  {
+    "variant": "B-s020",
+    "phase": "evaluate",
+    "job_id": "16349008",
+    "dependency": "16349007",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-B-s020-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/slurm/evaluate-%j.err --dependency=afterok:16349007 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020 evaluate",
+    "submitted": 1795991375.7252553
+  },
+  {
+    "variant": "B-s030",
+    "phase": "train",
+    "job_id": "16349009",
+    "dependency": "16349004",
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-B-s030-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/slurm/train-%j.err --dependency=afterok:16349004 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030 train",
+    "submitted": 1795991375.895602,
+    "scheduler_constraint": "A100|H100|H200|L40S",
+    "excluded_nodes": [
+      "atl1-1-03-010-1-0"
+    ]
+  },
+  {
+    "variant": "B-s030",
+    "phase": "evaluate",
+    "job_id": "16349010",
+    "dependency": "16349009",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-B-s030-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030/slurm/evaluate-%j.err --dependency=afterok:16349009 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030 evaluate",
+    "submitted": 1795991376.0164557
+  },
+  {
+    "variant": "B-s050",
+    "phase": "train",
+    "job_id": "16349012",
+    "dependency": "16349004",
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-B-s050-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/slurm/train-%j.err --dependency=afterok:16349004 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050 train",
+    "submitted": 1795991378.403243,
+    "scheduler_constraint": "A100|H100|H200|L40S",
+    "excluded_nodes": [
+      "atl1-1-03-010-1-0"
+    ]
+  },
+  {
+    "variant": "B-s050",
+    "phase": "evaluate",
+    "job_id": "16349013",
+    "dependency": "16349012",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-B-s050-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050/slurm/evaluate-%j.err --dependency=afterok:16349012 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050 evaluate",
+    "submitted": 1795991378.5651114
+  },
+  {
+    "variant": "C-l010",
+    "phase": "train",
+    "job_id": "16352308",
+    "dependency": null,
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --job-name=rss-C-l010-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/slurm/train-%j.err --hold --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010 train",
+    "submitted": 1795997077.3698785,
+    "retry_of": "16349283",
+    "scheduler_constraint": "A100|H100|H200|L40S",
+    "excluded_nodes": [
+      "atl1-1-03-010-1-0"
+    ]
+  },
+  {
+    "variant": "C-l010",
+    "phase": "evaluate",
+    "job_id": "16352309",
+    "dependency": "16352308",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --job-name=rss-C-l010-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010/slurm/evaluate-%j.err --partition=gpu-h200 --time=03:00:00 --dependency=afterok:16352308 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010 evaluate",
+    "submitted": 1795997077.9958987,
+    "retry_of": "16349284"
+  },
+  {
+    "variant": "C-l100",
+    "phase": "train",
+    "job_id": "16349016",
+    "dependency": null,
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-C-l100-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/slurm/train-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100 train",
+    "submitted": 1795991378.9830105
+  },
+  {
+    "variant": "C-l100",
+    "phase": "evaluate",
+    "job_id": "16349017",
+    "dependency": "16349016",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-C-l100-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/slurm/evaluate-%j.err --dependency=afterok:16349016 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100 evaluate",
+    "submitted": 1795991379.1535819
+  },
+  {
+    "variant": "C-l1000",
+    "phase": "train",
+    "job_id": "16349018",
+    "dependency": null,
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-C-l1000-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/slurm/train-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000 train",
+    "submitted": 1795991379.3084452
+  },
+  {
+    "variant": "C-l1000",
+    "phase": "evaluate",
+    "job_id": "16349019",
+    "dependency": "16349018",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-C-l1000-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/slurm/evaluate-%j.err --dependency=afterok:16349018 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000 evaluate",
+    "submitted": 1795991379.537011
+  },
+  {
+    "variant": "baseline",
+    "phase": "evaluate",
+    "job_id": "16349020",
+    "dependency": null,
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "01:30:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=01:30:00 --job-name=rss-baseline-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/slurm/evaluate-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline evaluate",
+    "submitted": 1795991379.6572418
+  },
+  {
+    "variant": "A",
+    "phase": "train",
+    "job_id": "16349021",
+    "dependency": null,
+    "partition": "gpu-a100,gpu-h200,gpu-h100,gpu-l40s",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "04:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-a100,gpu-h200,gpu-h100,gpu-l40s --time=04:00:00 --job-name=rss-A-train --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/slurm/train-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/slurm/train-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A train",
+    "submitted": 1795991379.7934256,
+    "scheduler_constraint": "A100|H100|H200|L40S",
+    "excluded_nodes": [
+      "atl1-1-03-010-1-0"
+    ]
+  },
+  {
+    "variant": "A",
+    "phase": "evaluate",
+    "job_id": "16349022",
+    "dependency": "16349021",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "duration": "03:00:00",
+    "command": "sbatch --parsable --account=gts-jli741-paid --qos=inferno --nice=0 --partition=gpu-h200 --time=03:00:00 --job-name=rss-A-evaluate --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/slurm/evaluate-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/slurm/evaluate-%j.err --dependency=afterok:16349021 --kill-on-invalid-dep=yes /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-dsrl-v2.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A evaluate",
+    "submitted": 1795991379.923695
+  }
+]

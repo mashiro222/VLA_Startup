@@ -1,0 +1,26 @@
+{
+  "state.npy": {
+    "sha256": "7ed22315c74b6ff96cdfe95f40b0aff16d807c79c5ed6cb3fbff753714c81ca5",
+    "matches_packed_manifest": true
+  },
+  "actions.npy": {
+    "sha256": "0bd725dcc8cbb9b15406defd88c98ff9d3986e316eb80fea5be2d2fdc21820ff",
+    "matches_packed_manifest": true
+  },
+  "task.npy": {
+    "sha256": "76d28d942fc1dac2d20c6d6267261d4e7d83a505d09475b2dd0d188b6d506671",
+    "matches_packed_manifest": true
+  },
+  "offsets.npy": {
+    "sha256": "f482cabb4b39fba4b6eea333118b5784bef9038eec7f87a3fcd0409ba9dffbdb",
+    "matches_packed_manifest": true
+  },
+  "ends.npy": {
+    "sha256": "5eac180769737dceae052f934c0d203c166d3be862327be357d2123377d54daa",
+    "matches_packed_manifest": true
+  },
+  "source_episode0": {
+    "sha256": "6932a89a49e16746b479c776742ef1e2bfb5da92be47d59ae53366c7b076a80b",
+    "expected_sha256": "6932a89a49e16746b479c776742ef1e2bfb5da92be47d59ae53366c7b076a80b"
+  }
+}

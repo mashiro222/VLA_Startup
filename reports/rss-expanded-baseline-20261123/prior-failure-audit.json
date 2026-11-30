@@ -1,0 +1,70 @@
+{
+  "source_run": "runs/rss-baseline-paired-20261123-002",
+  "coverage": "15 L0 episodes, tasks0..4 \u00d7 init0/1/2, K5",
+  "successes": 12,
+  "episodes": 15,
+  "all_failures": [
+    {
+      "id": "L0-t2-i002-K5",
+      "task": "pick the mango and place it on the bowl",
+      "task_id": 2,
+      "init_index": 2,
+      "seed": 87649804,
+      "steps": 300,
+      "cost": 0.0,
+      "termination": "horizon_timeout",
+      "final_info": {
+        "done": false,
+        "cost": 0.0,
+        "success": false
+      },
+      "video": "video.mp4",
+      "adapter_image_mismatches": 0,
+      "adapter_state_max_abs_difference": 4.440892098500626e-16,
+      "trace": "runs/rss-baseline-paired-20261123-002/episodes/L0-t2-i002-K5/trace.npz"
+    },
+    {
+      "id": "L0-t3-i000-K5",
+      "task": "pick the onion and place it on the plate",
+      "task_id": 3,
+      "init_index": 0,
+      "seed": 2652535721,
+      "steps": 300,
+      "cost": 0.0,
+      "termination": "horizon_timeout",
+      "final_info": {
+        "done": false,
+        "cost": 0.0,
+        "success": false
+      },
+      "video": "video.mp4",
+      "adapter_image_mismatches": 0,
+      "adapter_state_max_abs_difference": 4.440892098500626e-16,
+      "trace": "runs/rss-baseline-paired-20261123-002/episodes/L0-t3-i000-K5/trace.npz"
+    },
+    {
+      "id": "L0-t3-i001-K5",
+      "task": "pick the onion and place it on the plate",
+      "task_id": 3,
+      "init_index": 1,
+      "seed": 562540184,
+      "steps": 300,
+      "cost": 0.0,
+      "termination": "horizon_timeout",
+      "final_info": {
+        "done": false,
+        "cost": 0.0,
+        "success": false
+      },
+      "video": null,
+      "adapter_image_mismatches": 0,
+      "adapter_state_max_abs_difference": 4.440892098500626e-16,
+      "trace": "runs/rss-baseline-paired-20261123-002/episodes/L0-t3-i001-K5/trace.npz"
+    }
+  ],
+  "visual_observations": {
+    "L0-t2-i002-K5": "Five uniformly sampled video frames suggest a missed mango grasp followed by movement toward the bowl while the mango remains on the table.",
+    "L0-t3-i000-K5": "Five uniformly sampled frames show repeated approaches without a completed onion pickup.",
+    "limitation": "These are the two first-failure videos saved by the predeclared video rule. Onion init1 has a trace but no video. Sparse frames do not establish causal root cause; rendering and robot motion appear normal."
+  }
+}

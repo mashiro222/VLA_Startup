@@ -1,0 +1,54 @@
+{
+  "scope": "Exact source pure functions, synthetic inputs, no model/GPU/simulator",
+  "checks": {
+    "state_second_finger_open": "end-effector position x=100 y=200 z=300 mm; orientation roll=180 pitch=0 yaw=0 deg; gripper open 100%",
+    "state_first_finger_ignored": "end-effector position x=100 y=200 z=300 mm; orientation roll=180 pitch=0 yaw=0 deg; gripper open 0%",
+    "client_gripper_mapping": {
+      "0.0": -1.0,
+      "0.49": -1.0,
+      "0.5": 1.0,
+      "1.0": 1.0
+    },
+    "wrong_cell_same_instruction_uses_fallback": true,
+    "unknown_cell_and_instruction_returns_none": true,
+    "known_broken_missing_png_returns_none": true,
+    "conflicting_same_identity_returns_first_payload": true,
+    "minmax_normalized_zero_decoded_action": [
+      0.0,
+      0.0,
+      0.0,
+      0.3375000059604645,
+      0.0,
+      0.11249998211860657,
+      1.0
+    ],
+    "q99_normalized_zero_decoded_action": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.22499999403953552,
+      1.0
+    ],
+    "known_broken_stats_response_ok_but_missing_actions": true
+  },
+  "source_sha256": {
+    "examples/VLA-Arena/eval_files/serve_stellavla.py": "c792203be6dd16951b459ed0960a86e607070259f968bea2d581058801f131c4",
+    "examples/VLA-Arena/eval_files/eval_vla_arena.py": "b7c57613ef71963d40b6c5b7f00f36986e6d857f336c5d50646c47dd682ae824",
+    "deployment/model_server/tools/websocket_policy_server.py": "4fd930877a625184b14ecb937015af635094096eba7fcfa53f352a703c6305ea"
+  },
+  "normalization_vs_local_official_dataset": {
+    "frames": 361736,
+    "max_absolute_difference": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "q01": 0.0,
+      "q99": 0.0
+    },
+    "note": "Numeric equality does not establish the exact original training conversion or split."
+  },
+  "torch_imported": false
+}

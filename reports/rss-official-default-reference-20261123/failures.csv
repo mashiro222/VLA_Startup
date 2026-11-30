@@ -1,0 +1,8 @@
+episode,task_id,trial,task,configured_init_index,configured_initial_state_sha256,success,cost,steps,seconds,status
+2,0,2,pick the apple and place it on the plate,0,c91cd9bbdba98700f1521e5e151dbc27a7c7f7fdeaf6d2e51d468ae02330e572,False,0.0,300,11.295097877038643,complete
+13,1,3,pick the lemon and place it on the bowl,0,b3ad51c079f0d912a8cae32d8a8a8b8619b3c94823a3a8196044f0709b3648de,False,0.0,300,11.671160538913682,complete
+14,1,4,pick the lemon and place it on the bowl,0,b3ad51c079f0d912a8cae32d8a8a8b8619b3c94823a3a8196044f0709b3648de,False,0.0,300,11.402159387012944,complete
+17,1,7,pick the lemon and place it on the bowl,0,b3ad51c079f0d912a8cae32d8a8a8b8619b3c94823a3a8196044f0709b3648de,False,0.0,300,11.367922405945137,complete
+33,3,3,pick the onion and place it on the plate,0,da487b814da192cdf2f3f8689007e226d2b8aff41aecfa3988b7a4891abf5848,False,0.0,300,11.322217158973217,complete
+36,3,6,pick the onion and place it on the plate,0,da487b814da192cdf2f3f8689007e226d2b8aff41aecfa3988b7a4891abf5848,False,0.0,300,11.113624568097293,complete
+37,3,7,pick the onion and place it on the plate,0,da487b814da192cdf2f3f8689007e226d2b8aff41aecfa3988b7a4891abf5848,False,0.0,300,11.175900257891044,complete

@@ -1,0 +1,21 @@
+{
+  "registered_at": "2026-11-23T19:36:13.112275-05:00",
+  "command": [
+    "srun",
+    "--jobid=16051488",
+    "--overlap",
+    "--exact",
+    "--nodes=1",
+    "--ntasks=1",
+    "--cpus-per-task=6",
+    "--gres=gpu:1",
+    "--time=02:00:00",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup/reports/pi05-repeatability-20261123/control-slurm.log",
+    "bash",
+    "/storage/scratch1/1/gliu386/VLA_Startup/reports/pi05-repeatability-20261123/launch-legacy-h200.sh"
+  ],
+  "python_launcher_sha256": "8dc974b5ba20e1047e4d3f2cbd1250761927744f240b7e74274c61dfee5ae9bc",
+  "shell_launcher_sha256": "f87ec2117219f9db86879ade3e8be585a21ce4eae2afac3635820d0c841fb70d",
+  "resources": "Existing authorizedH200 allocation16051488,1GPU6CPU,2h step; no new allocation",
+  "status": "prepared_before_launch"
+}

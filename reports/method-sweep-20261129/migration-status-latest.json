@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-11-30T13:04:25.660968-05:00",
+  "isye": {
+    "bootstrap_failed": 103152,
+    "bootstrap_current": 103153,
+    "workflow_dag": 103154,
+    "gpu_allowlist": [
+      "NVIDIA A100.*",
+      "NVIDIA RTX A6000"
+    ],
+    "variants": [
+      "B-s020",
+      "B-s030",
+      "B-s050",
+      "C-l010"
+    ],
+    "root": "/home/gliu386/2026/rss-cbf-dsrl",
+    "state": "CPU package installation ready receipt verified 13:04 EST; DAG running; real GPU preflight not yet verified"
+  },
+  "ucr": {
+    "bootstrap_failed": 12522,
+    "bootstrap_current": 12523,
+    "pinned_base_download": 12524,
+    "variants": [
+      "C-l100",
+      "C-l1000",
+      "A",
+      "raw150"
+    ],
+    "root": "/data1/guoruil/rss-cbf-dsrl-20261130",
+    "state": "CPU package installation, base download and transfer gate running; 48 asset files pending at latest gate poll; GPU preflight/evaluations pending dependencies",
+    "transfer_gate": 12525,
+    "prepare_assets": 12526,
+    "gpu_preflight": 12527,
+    "evaluation_jobs": {
+      "C-l100": 12528,
+      "C-l1000": 12529,
+      "A": 12530,
+      "raw150": 12531
+    }
+  },
+  "science_changed": false,
+  "pace_duplicate_jobs": "Ten pending duplicate jobs held as migration backups; all hold commands succeeded; see pace-migration-backup-holds.json"
+}

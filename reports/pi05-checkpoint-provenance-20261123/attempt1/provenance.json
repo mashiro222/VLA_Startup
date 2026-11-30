@@ -1,0 +1,265 @@
+{
+  "schema": "pi05-official-provenance-v1",
+  "passed": false,
+  "status": "running",
+  "repo_id": "VLA-Arena/pi05-vla-arena-finetuned",
+  "revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+  "original_snapshot_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena",
+  "fresh_snapshot_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena-official-redownload-20261123",
+  "isolated_cache_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/cache/pi05-provenance-20261123",
+  "started_utc": "2026-11-23T22:47:04.952152+00:00",
+  "job_id": "16051488",
+  "host": "atl1-1-03-020-18-0.pace.gatech.edu",
+  "force_download": true,
+  "download_workers": 1,
+  "cpu_budget": 1,
+  "inference_patterns": [
+    "assets/**",
+    "params/**",
+    "_CHECKPOINT_METADATA"
+  ],
+  "files": [],
+  "original_vs_fresh_equal": false,
+  "model_forward_performed": false,
+  "errors": [],
+  "original_checkpoint_modified": false,
+  "limitations": [
+    "Verifies released file identity, not training-data or model-quality correctness",
+    "train_state optimizer files are excluded; inference uses params, assets and checkpoint metadata"
+  ],
+  "official_metadata_receipt": {
+    "url": "https://huggingface.co/api/models/VLA-Arena/pi05-vla-arena-finetuned/revision/31bbab4bcdeee70c99797ef50c083d24f1def528?blobs=true",
+    "fetched_utc": "2026-11-23T22:47:06.629659+00:00",
+    "status": 200,
+    "final_url": "https://huggingface.co/api/models/VLA-Arena/pi05-vla-arena-finetuned/revision/31bbab4bcdeee70c99797ef50c083d24f1def528?blobs=true",
+    "headers": {
+      "Date": "Mon, 23 Nov 2026 22:47:06 GMT",
+      "ETag": "W/\"21cb-5pLEUpKKtaz6RIjF9ZgKr+IcbY0\"",
+      "X-Repo-Commit": null,
+      "Content-Type": "application/json; charset=utf-8",
+      "X-Request-Id": "Root=1-6b04c26a-6297dec930d738ab73f9cf4e"
+    },
+    "payload_sha256": "93006614521f297bdc6b0b487f40c25752873f92dae9cdd36b4239b7193d7612"
+  },
+  "official_files": [
+    {
+      "path": "_CHECKPOINT_METADATA",
+      "bytes": 454,
+      "digest_kind": "git_blob_sha1",
+      "digest": "c0e39ceff44f06c1b6078f4e526892a7344d3fa2",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/_CHECKPOINT_METADATA"
+    },
+    {
+      "path": "assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json",
+      "bytes": 1948,
+      "digest_kind": "git_blob_sha1",
+      "digest": "d5a3e3613d9ceded65955b7e59a7762721bda36f",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json"
+    },
+    {
+      "path": "params/_METADATA",
+      "bytes": 23497,
+      "digest_kind": "git_blob_sha1",
+      "digest": "38153ee2995836aae38081a4f1df72f0d55bb8a3",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/_METADATA"
+    },
+    {
+      "path": "params/_sharding",
+      "bytes": 18152,
+      "digest_kind": "git_blob_sha1",
+      "digest": "dee7b906f3d22f39dcb6cbfd9ace2b27c46842ea",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/_sharding"
+    },
+    {
+      "path": "params/array_metadatas/process_0",
+      "bytes": 9070,
+      "digest_kind": "git_blob_sha1",
+      "digest": "cd7d761cfc471c71b47aa46f0b76895f2c0795d1",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/array_metadatas/process_0"
+    },
+    {
+      "path": "params/d/ac3b887f69d93ce3c57fcf63e3a37832",
+      "bytes": 43186,
+      "digest_kind": "git_blob_sha1",
+      "digest": "27ddf1ff53882517c580f6d5a08f0db8ae7c1f87",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/d/ac3b887f69d93ce3c57fcf63e3a37832"
+    },
+    {
+      "path": "params/manifest.ocdbt",
+      "bytes": 120,
+      "digest_kind": "git_blob_sha1",
+      "digest": "9abd75969958b462df4ccd8a2eca7d58504213c7",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/manifest.ocdbt"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/2a9e81dc6c5961907c7f5aedd7671314",
+      "bytes": 1679856000,
+      "digest_kind": "sha256",
+      "digest": "0bea68a84d85e32083b67f877bb1bb449184f157d47a32e359a5794ddafd5742",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/2a9e81dc6c5961907c7f5aedd7671314"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/3a74b1b886f0b634e9e41e06a274cbb9",
+      "bytes": 2484952709,
+      "digest_kind": "sha256",
+      "digest": "b999c070736d24d0782492e91885d41f5a3b09c66b6e9617800fa99f4bb8491b",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/3a74b1b886f0b634e9e41e06a274cbb9"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/4dbf013ffa0c6dd24f8b1b7c6b2fc7b2",
+      "bytes": 1835021486,
+      "digest_kind": "sha256",
+      "digest": "fb19bb47896748a343ac88bade91c29ffa93639f8722066f27f2cb85cd8aea18",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/4dbf013ffa0c6dd24f8b1b7c6b2fc7b2"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/6c8735054d8bef939029784508a2e8cd",
+      "bytes": 2272443185,
+      "digest_kind": "sha256",
+      "digest": "86a82609c0b784b66f84de4ce5dfe7c982d0333a440d0085eebd6f5ad10b42c1",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/6c8735054d8bef939029784508a2e8cd"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/b3a517ba2330826f2b80ec574aeeca45",
+      "bytes": 297367674,
+      "digest_kind": "sha256",
+      "digest": "bb9c0289a6b39c8f18e8a64a3762ce47f76c1b4fab43d7d274e501b2806b4544",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/b3a517ba2330826f2b80ec574aeeca45"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/cd77ccaedf1b562d1dc098409035fb03",
+      "bytes": 1068,
+      "digest_kind": "git_blob_sha1",
+      "digest": "bfc584dca00c508712aba3c34575342c9c527cc1",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/cd77ccaedf1b562d1dc098409035fb03"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/d7a270aa79abbd57bc4b315de46729a4",
+      "bytes": 2239768994,
+      "digest_kind": "sha256",
+      "digest": "15fc886b31651f89545d06cece42e766b608de5a1baf17ac768bc6d6a6bf42ad",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/d7a270aa79abbd57bc4b315de46729a4"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/e5fce47cda9934429d14b0bf959c4079",
+      "bytes": 1630485593,
+      "digest_kind": "sha256",
+      "digest": "4af1d7ac895316c64ac7304500e09e8c1d0f6fc12c47766d3c1374e42b573371",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/e5fce47cda9934429d14b0bf959c4079"
+    },
+    {
+      "path": "params/ocdbt.process_0/d/e7bab3ad3aafd0283c4b7bd9a137e949",
+      "bytes": 1083,
+      "digest_kind": "git_blob_sha1",
+      "digest": "145ab1a22d5883a8cda827bcda001174282898bd",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/d/e7bab3ad3aafd0283c4b7bd9a137e949"
+    },
+    {
+      "path": "params/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 426,
+      "digest_kind": "git_blob_sha1",
+      "digest": "2b41f3259b2af10c328f64d38fed45236438ca30",
+      "resolve_url": "https://huggingface.co/VLA-Arena/pi05-vla-arena-finetuned/resolve/31bbab4bcdeee70c99797ef50c083d24f1def528/params/ocdbt.process_0/manifest.ocdbt"
+    }
+  ],
+  "excluded_remote_files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 3745
+    },
+    {
+      "path": "train_state/_METADATA",
+      "bytes": 82877
+    },
+    {
+      "path": "train_state/_sharding",
+      "bytes": 56717
+    },
+    {
+      "path": "train_state/array_metadatas/process_0",
+      "bytes": 28530
+    },
+    {
+      "path": "train_state/d/b100dfa890b0d64df47c0640eb479ffd",
+      "bytes": 118636
+    },
+    {
+      "path": "train_state/manifest.ocdbt",
+      "bytes": 120
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/2602b43ae56c987657f9e83796eb2fe0",
+      "bytes": 1654081838
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/2ddc35b921951bdcb2cf1d8a0e250ae5",
+      "bytes": 2289191707
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/44d9b0086063594d822f58aa3e10a12b",
+      "bytes": 2155588774
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/61868cba5fd7b36bd48537d9aa85cbe3",
+      "bytes": 2153550479
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/77cc43cd2b52ccad9a6b13e4ddb63883",
+      "bytes": 171
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/8b4ca1f193e7bf89c8ce36512faddea3",
+      "bytes": 2163569194
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/b7464b5bf03e382e3be7247858d9219b",
+      "bytes": 2151612827
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/bd0083f62573a0c5e8e2b209b5c71582",
+      "bytes": 2678810988
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/c2d0a87dd9cbe6850b1efd7d0a8b1d5f",
+      "bytes": 6657005
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/cc41c7cbd3c9a0b17f1549e49eff6db9",
+      "bytes": 2704631661
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/d23bef42562f44b9818d6918df6c8d56",
+      "bytes": 2343145383
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/db4fe35a6a01ee763cd6e3d975af5de9",
+      "bytes": 1263
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/e0104d6a5fdbbf7a94fa272efadf2b4c",
+      "bytes": 2195198048
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/f1682d39143f29b904750cc7e4a7011d",
+      "bytes": 2652655445
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/f6e56af2dea20ca4e1e0fcbf95d50219",
+      "bytes": 2179515086
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/fbc1e04dbb546628746a4b2597a9f648",
+      "bytes": 2697193794
+    },
+    {
+      "path": "train_state/ocdbt.process_0/d/ffdda948cefa1f5fe29d79a9680cc176",
+      "bytes": 2373304538
+    },
+    {
+      "path": "train_state/ocdbt.process_0/manifest.ocdbt",
+      "bytes": 381
+    }
+  ],
+  "expected_bytes": 12439994645,
+  "official_metadata_verified": true
+}

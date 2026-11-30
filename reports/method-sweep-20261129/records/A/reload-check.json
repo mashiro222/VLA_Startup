@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "train_decisions": 5006,
+  "checkpoint": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/checkpoints/latest.pt",
+  "checkpoint_sha256": "7199dd3860558ee10fb518d199221adb1eb8aa7d056017160131492ddbdd90a0"
+}

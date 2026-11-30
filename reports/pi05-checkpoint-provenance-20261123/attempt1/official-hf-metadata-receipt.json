@@ -1,0 +1,14 @@
+{
+  "url": "https://huggingface.co/api/models/VLA-Arena/pi05-vla-arena-finetuned/revision/31bbab4bcdeee70c99797ef50c083d24f1def528?blobs=true",
+  "fetched_utc": "2026-11-23T22:47:06.629659+00:00",
+  "status": 200,
+  "final_url": "https://huggingface.co/api/models/VLA-Arena/pi05-vla-arena-finetuned/revision/31bbab4bcdeee70c99797ef50c083d24f1def528?blobs=true",
+  "headers": {
+    "Date": "Mon, 23 Nov 2026 22:47:06 GMT",
+    "ETag": "W/\"21cb-5pLEUpKKtaz6RIjF9ZgKr+IcbY0\"",
+    "X-Repo-Commit": null,
+    "Content-Type": "application/json; charset=utf-8",
+    "X-Request-Id": "Root=1-6b04c26a-6297dec930d738ab73f9cf4e"
+  },
+  "payload_sha256": "93006614521f297bdc6b0b487f40c25752873f92dae9cdd36b4239b7193d7612"
+}

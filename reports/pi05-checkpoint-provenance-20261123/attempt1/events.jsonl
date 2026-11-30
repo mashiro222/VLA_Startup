@@ -1,0 +1,9 @@
+{"time_utc": "2026-11-23T22:47:06.645817+00:00", "event": "official_inventory_verified", "files": 17, "bytes": 12439994645, "excluded_files": 24, "revision": "31bbab4bcdeee70c99797ef50c083d24f1def528"}
+{"time_utc": "2026-11-23T22:47:06.666310+00:00", "event": "original_hashed", "path": "_CHECKPOINT_METADATA", "bytes": 454, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:06.715330+00:00", "event": "original_hashed", "path": "assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json", "bytes": 1948, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:06.734932+00:00", "event": "original_hashed", "path": "params/_METADATA", "bytes": 23497, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:06.811426+00:00", "event": "original_hashed", "path": "params/_sharding", "bytes": 18152, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:06.968733+00:00", "event": "original_hashed", "path": "params/array_metadatas/process_0", "bytes": 9070, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:07.044336+00:00", "event": "original_hashed", "path": "params/d/ac3b887f69d93ce3c57fcf63e3a37832", "bytes": 43186, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:07.063892+00:00", "event": "original_hashed", "path": "params/manifest.ocdbt", "bytes": 120, "matches_official": true}
+{"time_utc": "2026-11-23T22:47:10.452933+00:00", "event": "original_hashed", "path": "params/ocdbt.process_0/d/2a9e81dc6c5961907c7f5aedd7671314", "bytes": 1679856000, "matches_official": true}

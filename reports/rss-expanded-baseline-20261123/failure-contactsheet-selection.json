@@ -1,0 +1,52 @@
+{
+  "rule": "All predeclared first-failure-per-task saved videos available at extraction; six uniformly spaced frames, no outcome-based reselection",
+  "episodes": [
+    {
+      "id": "L0-t4-i007-K5",
+      "task_id": 4,
+      "init_index": 7,
+      "steps": 300,
+      "video": "video.mp4"
+    },
+    {
+      "id": "L0-t3-i002-K5",
+      "task_id": 3,
+      "init_index": 2,
+      "steps": 300,
+      "video": "video.mp4"
+    },
+    {
+      "id": "L0-t0-i007-K5",
+      "task_id": 0,
+      "init_index": 7,
+      "steps": 300,
+      "video": "video.mp4"
+    },
+    {
+      "id": "L0-t2-i000-K5",
+      "task_id": 2,
+      "init_index": 0,
+      "steps": 300,
+      "video": "video.mp4"
+    },
+    {
+      "id": "L0-t1-i000-K5",
+      "task_id": 1,
+      "init_index": 0,
+      "steps": 300,
+      "video": "video.mp4"
+    }
+  ],
+  "visual_review": {
+    "method": "Human-readable six-frame contact sheets from all five predeclared first-failure videos; no additional inference or episode selection.",
+    "scope": "Sparse frames support behavioral observations only, not causal diagnosis.",
+    "observations": {
+      "L0-t0-i007-K5": "Robot approaches apple repeatedly then plate; apple remains outside plate in final sampled frame.",
+      "L0-t1-i000-K5": "Robot moves from lemon area toward bowl; lemon remains on table in sampled frames.",
+      "L0-t2-i000-K5": "Robot moves from mango area to bowl; mango remains on table in sampled frames.",
+      "L0-t3-i002-K5": "Repeated approaches near onion; onion stays outside plate in final sampled frame.",
+      "L0-t4-i007-K5": "Tomato shifts left of plate as robot approaches; no successful placement in sampled frames."
+    },
+    "shared_observation": "Normal rendering and arm motion; visible failures include missed pickup/unsuccessful placement. These images do not distinguish policy limitations from physics/controller differences."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "rss-static-routine150-evaluation-v1",
+  "registered_at": "2026-11-23T19:34:47.787992-05:00",
+  "status": "registered_for_future_runs_not_launched",
+  "scope": "Default for subsequent parameter/checkpoint comparisons; existing immutable runs are unchanged.",
+  "suite": "safety_static_obstacles",
+  "task_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "levels": [
+    0,
+    1,
+    2
+  ],
+  "init_state_ids": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "episodes_per_task_level_per_arm": 10,
+  "episodes_per_arm": 150,
+  "arms": [
+    "base_raw",
+    "base_cbf",
+    "learned_cbf"
+  ],
+  "episodes_total_for_three_arms": 450,
+  "episode_plan": "reports/rss-pilot-20261123/routine150-evaluation-episodes.csv",
+  "episode_plan_sha256": "cef3f9d73fd2c20bada6038cd73e2a97f6a4bf12b6c20d2dbc753c47ae6e672f",
+  "source_full_plan": "reports/rss-pilot-20261123/full-evaluation-episodes.csv",
+  "source_full_plan_sha256": "d31e4012e633661ed459f66acb294bb0d89d5238b4129759490996e2299f84a1",
+  "state_audit": "reports/rss-pilot-20261123/full-evaluation-state-audit.json",
+  "state_audit_sha256": "dd64bf8d735df8f79674e893eaa436f58fa8749b4f6e5e2efaee2038693a7cb5",
+  "selection": "Use the pre-existing reserved initial-state IDs40-49, not selected by observed outcomes. Ten distinct states per task/level, not ten repeats of state0.",
+  "pairing": "Exact identities/seeds/physics/horizon/K5/rendering/termination/cost matched across arms. Reset simulator and policy RNG independently per episode from the frozen seed; continuation within the episode.",
+  "protocol": {
+    "horizon": 300,
+    "settle_steps": 10,
+    "replan_steps": 5,
+    "hz": 20,
+    "render_size": 256,
+    "pi05_policy_size": 224,
+    "pi05_predicted_horizon": 10,
+    "fresh_env_per_episode": true
+  },
+  "training_exclusion": "Noise-policy training remains restricted to L1 IDs0-39; log actual training visits.",
+  "interpretation": "Repeated use for hyperparameter/checkpoint selection makes this a validation set, not an untouched final test. Original pi05 pretraining overlap unknown. Report150 explicitly; never label it full750 coverage.",
+  "final_evaluation": "Recommend larger coverage/independent repeats only for final selected main comparisons; no new750 run is launched by this plan.",
+  "existing_runs": "Keep existing full Stella sweep unchanged so its exact matching subset can be reused after validation.",
+  "cache_reuse": "Reuse only per-episode records with matching checkpoint/source/runtime/protocol/identity/seed; mismatches require a new run.",
+  "completion_gate": "Exactly150 valid unique identities per arm; infrastructure failures remain unscored and block complete aggregate.",
+  "paired_pi05_hardware": "Use the same GPU model and software/runtime versions across raw,baseCBF,learnedCBF arms; disclose model-specific Stella hardware separately."
+}

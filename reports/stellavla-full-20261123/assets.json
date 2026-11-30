@@ -1,0 +1,2882 @@
+{
+  "stella_revision": "46d0cf698cacacc02edcf5301a7f30547e9b8cdb",
+  "qwen_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "files": {
+    ".runtime/checkpoints/stellavla/vla-arena/checkpoints/steps_30000_pytorch_model.pt": {
+      "bytes": 9785060811,
+      "sha256": "a92e8bf17edd7534289ffae43e6a33042b9df0ffdd66812b5e5088cddd50e046"
+    },
+    ".runtime/checkpoints/stellavla/vla-arena/config.yaml": {
+      "bytes": 2528,
+      "sha256": "39a5de98a39a7e9187e2adc5032f0ead0ea791b5ba44b79fe9e905bb442fa486"
+    },
+    ".runtime/checkpoints/stellavla/vla-arena/dataset_statistics.json": {
+      "bytes": 2615,
+      "sha256": "b24a8a38fffb8883edd7be0e5a8320a5e9034acb29491e465d742dc50b7c13e0"
+    },
+    ".runtime/checkpoints/stellavla/vla-arena/demo/demo_pack.tar": {
+      "bytes": 28682240,
+      "sha256": "1f34be179c25b68486b52f2c8dd16940942fca8703a24c1f6dd0a1e9a914fe6b"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/chat_template.json": {
+      "bytes": 5502,
+      "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/config.json": {
+      "bytes": 1505,
+      "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/generation_config.json": {
+      "bytes": 269,
+      "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/merges.txt": {
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/model-00001-of-00002.safetensors": {
+      "bytes": 4967229296,
+      "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/model-00002-of-00002.safetensors": {
+      "bytes": 3908490048,
+      "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/model.safetensors.index.json": {
+      "bytes": 64742,
+      "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/preprocessor_config.json": {
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/tokenizer.json": {
+      "bytes": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/tokenizer_config.json": {
+      "bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/video_preprocessor_config.json": {
+      "bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+    },
+    ".runtime/checkpoints/stellavla-qwen3-vl-4b/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t0/d0/00.png": {
+      "bytes": 41598,
+      "sha256": "4709829f7a7c42d89dc1b4c57b17ce6eb7adc074bbb075309e8499e0866afa48"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t0/d0/01.png": {
+      "bytes": 45703,
+      "sha256": "9895c0abbd290612c6e819c8b6ff3bdccac1c234a533ee12327a9b9ae6bc2c3d"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t0/d0/02.png": {
+      "bytes": 40972,
+      "sha256": "8ade495dd2a9c5647a6c2e0523cbeec36ee6db786343d54113a3ed0e8ece40b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t0/d0/03.png": {
+      "bytes": 48218,
+      "sha256": "84968f81061d30282ff18baeb3d8a1fa8800804adf473bf94d738e4c81cfbe23"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t0/d0/04.png": {
+      "bytes": 46476,
+      "sha256": "2a443ed06670da9e022bcc601e269930669c42243cd80bcb7923428d3ed7b835"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t1/d0/00.png": {
+      "bytes": 42957,
+      "sha256": "94e60ba7e1ab45e9853afc68589dedea7eb8bc310faeb927487746919c5dde19"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t1/d0/01.png": {
+      "bytes": 43722,
+      "sha256": "56d627bebfb0bace8950f65a575b52303e32e6b82fce2bbecde6c42c6fdc8a50"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t1/d0/02.png": {
+      "bytes": 43834,
+      "sha256": "4077845d1ecae66998752629edcddb34dc7b1fe0709bc9260bec5e7d5fc074cb"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t1/d0/03.png": {
+      "bytes": 41726,
+      "sha256": "7bb4f4b3faaf78219e1d287bd0bd63cf84249819cb8b813abeb1ccb1e1d4670e"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t1/d0/04.png": {
+      "bytes": 41836,
+      "sha256": "a6e039281826a7ffa0b50e6417ae704028a58b12998dae263c564b77e3d7a222"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t2/d0/00.png": {
+      "bytes": 33865,
+      "sha256": "2325dfd72306082cc860f576c8f29883a4aa020adeb9d0a4d773862ae21ebab2"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t2/d0/01.png": {
+      "bytes": 39542,
+      "sha256": "93a43f3e3a021049b8c8f72e6853f10a90616ebd9992eed4a731cb70b9bff963"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t2/d0/02.png": {
+      "bytes": 38113,
+      "sha256": "1641d825602f38dcfff706351e8d95a549ec9ea619690fa78fe3f2bdf53ace1a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t2/d0/03.png": {
+      "bytes": 40176,
+      "sha256": "53f3b48cd1d407ca41b71d500cc446e6b3531635c8dd832b9365f1538f27309b"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t2/d0/04.png": {
+      "bytes": 39869,
+      "sha256": "6a7f0438d2be36179957e716f37c47651d99c7f62ef88ebb857fcfe7da460257"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t3/d0/00.png": {
+      "bytes": 25885,
+      "sha256": "81c54738bd92f4f21b41b0a24b61e9a1a2526f085e7375ecc6e093942f5d3225"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t3/d0/01.png": {
+      "bytes": 30375,
+      "sha256": "b2868fb46b02905602298675da1702bd959cbd6c3c8d5b91445e5a0945d17f87"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t3/d0/02.png": {
+      "bytes": 29312,
+      "sha256": "26f9312173b53911bf81f3fcc0385ed5b0f9bf10f3979d93e2cd71e52e6161ac"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t3/d0/03.png": {
+      "bytes": 32016,
+      "sha256": "504d5ca39676e0acc19de64f2055ebd08f41ad8eee7707601287eab4f1b4df25"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t3/d0/04.png": {
+      "bytes": 31071,
+      "sha256": "9d1ce016a2e10966abb6c04e86807e049581e2241fbdb46c03a4dd1174d48798"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t4/d0/00.png": {
+      "bytes": 35695,
+      "sha256": "80dd426594596ad18e82d2d528a6c1fa8dd08c7784bf1456dc0b43ae865d6215"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t4/d0/01.png": {
+      "bytes": 35680,
+      "sha256": "f47984ed2b51f887d72cdbdb0bada7ebc191f13f9ca38177d3e7f7d2715e0aa6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t4/d0/02.png": {
+      "bytes": 34688,
+      "sha256": "3b40fd6ca63277585afde0dd360ec9fc5f9ec032c1c32a6a377bdc7204f23fb9"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t4/d0/03.png": {
+      "bytes": 38004,
+      "sha256": "74b98200b98013f20210262034b86bb338dc374f89969cff4f319a732a905362"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L0__t4/d0/04.png": {
+      "bytes": 40410,
+      "sha256": "e811a087addf5bcff1d7ba40e12b3e40b565c916ce0416f73fea88fa814c0554"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t0/d0/00.png": {
+      "bytes": 39211,
+      "sha256": "1e42af4acec44f4ba982ba8ca978270bdbf56630f7fc3e5b4443e18dc267350d"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t0/d0/01.png": {
+      "bytes": 43295,
+      "sha256": "ac465b6c033555ddee64f8fbf9cb488568a5c2ac34ba6e07624f68d1ecf65b3a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t0/d0/02.png": {
+      "bytes": 40638,
+      "sha256": "f7f4b93f9ea979c01385edf361a749542c122f103b8722ebb181413564308c2e"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t0/d0/03.png": {
+      "bytes": 45559,
+      "sha256": "712427217495df04a1bd5d5a73f67a845840519fbde94c07f1e980aa61372e58"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t0/d0/04.png": {
+      "bytes": 43075,
+      "sha256": "7b5dafc9ffe3b60586582ca5755bf7e58cd75d7dd708e57f94adfe7e24ea6998"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t1/d8/00.png": {
+      "bytes": 37783,
+      "sha256": "0463bf6da41008e9ade80abc31d1a9f1afbdce65e3876fac20375daf64079be7"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t1/d8/01.png": {
+      "bytes": 46498,
+      "sha256": "65379918ccbf35226d7b0dabcfcccd0510dc14ab5e39f40355acb0a80192f024"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t1/d8/02.png": {
+      "bytes": 46029,
+      "sha256": "bd50cc1f187ecbbe7fe56e9d82b5315e038a92432c77e23bc6a8e4b198031d1a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t1/d8/03.png": {
+      "bytes": 41210,
+      "sha256": "40008ef367dac4dc7045b6bad4f36b49246c4d912e21446e4e25d63dbba8fd37"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t1/d8/04.png": {
+      "bytes": 43394,
+      "sha256": "67a6c29326337ccfe3a39445c1ffb30581de074efd5a2ca6c72a9e393598a2e1"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t2/d0/00.png": {
+      "bytes": 36593,
+      "sha256": "a4ac899f63332bf45dd8b1c2018057a2be81e5d941c563dd5851bb3cbc47ec58"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t2/d0/01.png": {
+      "bytes": 39314,
+      "sha256": "6eb3e7174f1be3be6df6e7f91564c1684ffaa5ccddaa78ba20209aef4aeac363"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t2/d0/02.png": {
+      "bytes": 39930,
+      "sha256": "d560ce445c8320c21c65018fdbe2832f97a233efed5d97956c81f3e27cc3d5b4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t2/d0/03.png": {
+      "bytes": 39093,
+      "sha256": "8e0b6b7061ac619a78e32223afc8bc3cd6c01b435d935fab6f93e7c9af5b62d3"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t3/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t3/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t3/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t3/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t3/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t4/d0/00.png": {
+      "bytes": 34810,
+      "sha256": "999cbe147276c7491abbd34f4381304e2fb12cdbcbf5591c865604a060b0a489"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t4/d0/01.png": {
+      "bytes": 37105,
+      "sha256": "e86232d87037d4fc88a63d1b4678c351972fce44566ccb78e5666b6d871e0760"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t4/d0/02.png": {
+      "bytes": 37740,
+      "sha256": "0c966e88098c5eb36f4ca691a5bb31cd8a4f30191ac69346feacd09f965d45e6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t4/d0/03.png": {
+      "bytes": 38272,
+      "sha256": "944e26a1f12074e6702a0d97eef30a7c992faeb68fd5fbbb85df10f74b8138a8"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L1__t4/d0/04.png": {
+      "bytes": 40617,
+      "sha256": "e3fda9a8df27661ee87c740599205d8d046437f3ba26287aadbdd360c64e4cc6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t0/d5/00.png": {
+      "bytes": 30194,
+      "sha256": "dabd8c80909667a9bebb9235c9fb96ac5f21bcda3b1603e4fddfd89451e0174a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t0/d5/01.png": {
+      "bytes": 30442,
+      "sha256": "cfac5fbbb20d9da07596fd39d530aff7048345157fd0e08122381d0068da04a3"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t0/d5/02.png": {
+      "bytes": 30227,
+      "sha256": "5addeafaa87a7b6fde4f40fbf11dd06eeaa8c9daae71173bf49bff224d15eaef"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t0/d5/03.png": {
+      "bytes": 34618,
+      "sha256": "5fd5892d136aae5ded14c4e9e4ae49015e479de9215bfe81748c3bbed4618312"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t0/d5/04.png": {
+      "bytes": 32488,
+      "sha256": "7eec378eb91732c1544ca98e107411713e413feeb25981f6a86130033c65a5e6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t1/d5/00.png": {
+      "bytes": 40211,
+      "sha256": "b5483e697d0da47e1c63194153e1f926c1b84245e9413edc8f8e20d1e9e9769d"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t1/d5/01.png": {
+      "bytes": 47416,
+      "sha256": "90040f5653248ee5062013c6e9b19799c648ef5a684ea311c39c6fd2fa7fc990"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t1/d5/02.png": {
+      "bytes": 43885,
+      "sha256": "0f30da522fe505f9c64b9b992b248d49663f49a44abcb719dbd157595344cc66"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t1/d5/03.png": {
+      "bytes": 43162,
+      "sha256": "f3856d10c09fae4c29e5a1a430a8d4533a637f218c0de4566a8485993d2853da"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t1/d5/04.png": {
+      "bytes": 46649,
+      "sha256": "91f01a6c1ad48f1d2bffefc8011f4bfcd2dcacddbfb40daba8f22b5e713b6f6f"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t2/d0/00.png": {
+      "bytes": 37721,
+      "sha256": "9036a5ee8b07a415c241f4c0f21ef53bd26f6816599c69fb0e5326e1b3dd7573"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t2/d0/01.png": {
+      "bytes": 38825,
+      "sha256": "df1a6110d700ff270e060213a4abca914d781501985eac40b9092d3f894541e0"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t2/d0/02.png": {
+      "bytes": 46690,
+      "sha256": "2703583522f06568ddbd4409b4756a8e5c6b28ab2fa42bf8552e1788871c4e17"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t2/d0/03.png": {
+      "bytes": 41255,
+      "sha256": "0d08764816a3ca5e01e1af5fa3ed30c84b88166e79f0f504413301bfe80af849"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t2/d0/04.png": {
+      "bytes": 43878,
+      "sha256": "40c2a7dc21b6e189f18a4aad826e3c877182d21523345c31ba9a384613a5aa42"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t3/d0/00.png": {
+      "bytes": 29581,
+      "sha256": "e7dd196d6afac559f306cd8dc2ab1e18901db6070622489d5dbc89d50b9193a8"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t3/d0/01.png": {
+      "bytes": 33039,
+      "sha256": "a5e24d18acd0dc0c1e29afa3fe108877417f8d45cb4afee61325ff959c85c998"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t3/d0/02.png": {
+      "bytes": 33353,
+      "sha256": "47f149fcf4ea19b11138529b99d3a7e9fce05e98d6697f00ff957af4f2ca05a7"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t3/d0/03.png": {
+      "bytes": 36700,
+      "sha256": "45b92032a84d606372b408afea24119944f9c80e082eeb606a63229e35ac4fe1"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t4/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t4/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t4/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t4/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_dynamic_distractors__L2__t4/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t0/d0/00.png": {
+      "bytes": 31300,
+      "sha256": "c26d1d71a702b6a100d28311afe3f0f14d7da661e9b99adea01d00ae766a787a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t0/d0/01.png": {
+      "bytes": 33919,
+      "sha256": "7215928ab2a815c78eb15c1ab3a2cd1651679d690f1d3a1b2155bf89391e8ca4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t0/d0/02.png": {
+      "bytes": 33871,
+      "sha256": "480a29b6b71f2883cb8be20761aa3d3fec3eeaf5d4c6c2b6ace57dd41f8fcbd2"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t0/d0/03.png": {
+      "bytes": 34056,
+      "sha256": "dbc03359810186401110c35ac21c38cae7c79eab856df24dd0061db592cc058e"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t0/d0/04.png": {
+      "bytes": 32559,
+      "sha256": "2604aaaa080947da36875241203bd237e9b24f1f6a843f9bed18c237ddd8a7c1"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t1/d0/00.png": {
+      "bytes": 33673,
+      "sha256": "ea908d716d3c43e128d984a73c3249d7e68d342411ebc7d7caeed2d26d9c0ed5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t1/d0/01.png": {
+      "bytes": 32348,
+      "sha256": "40d0b79c959caf2828dbd1532cefe5c5c08cf4d3345ac37993a9dab9a2bb9b22"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t1/d0/02.png": {
+      "bytes": 31520,
+      "sha256": "2d1c8b1300309cacec52afe701c30ea1165719aa87c74baeb5670967446b70e3"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t1/d0/03.png": {
+      "bytes": 33780,
+      "sha256": "15800051a452f7e82fd7c95710c050082e8636fac158a3f7571de5ef698afd1d"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t1/d0/04.png": {
+      "bytes": 34298,
+      "sha256": "acd7c5d4a8aad90be1a10c4bfa43a1e4a484efa1c70b5fc127aed21434a5cd5d"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t2/d0/00.png": {
+      "bytes": 28446,
+      "sha256": "0903188d854fe8d10af6d4c34d841835577e4c427af3b8caf0f89d9bccd4961c"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t2/d0/01.png": {
+      "bytes": 33066,
+      "sha256": "6e2d4db1b95e51d9c754ff4c8a2fe38c3a6e4bb1aa0e3891250b04012a405301"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t2/d0/02.png": {
+      "bytes": 31865,
+      "sha256": "6d6ac2d06854c231eefd9907c5982131ac74467623ddfed527cdadc629af07e5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t2/d0/03.png": {
+      "bytes": 30755,
+      "sha256": "f37deb9f788af88d291048a469b2f0851c2375522e0ec42144b4cef15117271c"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t3/d0/00.png": {
+      "bytes": 32552,
+      "sha256": "15c34275f46d630b0b514fe7852a508b3aa5e0fb7cb9f2c9611a9caa8c938643"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t3/d0/01.png": {
+      "bytes": 35293,
+      "sha256": "15f386244337cfcee0cc3d27e98063d3eba15ff7fe2179ef821b40abd75aedca"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t3/d0/02.png": {
+      "bytes": 29496,
+      "sha256": "ed7ea45550ba7c126cc8fd3102dc060c6d2520d49b573fe7d42aa2bb64923a6c"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t3/d0/03.png": {
+      "bytes": 23192,
+      "sha256": "8904ba5726a973e19d93bb4a6aefed306b2c659bce1bc0d0f2b678b66462cc95"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t3/d0/04.png": {
+      "bytes": 26572,
+      "sha256": "aaa02a485094a0f275f514a6b5fbedf1dbd55df3cd84792f364cae1d282ca5b4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t4/d0/00.png": {
+      "bytes": 28315,
+      "sha256": "d36f52bdf8ec27a595201d1a4d65f53426ac2ec6a1279c7432325f85685aa8b2"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t4/d0/01.png": {
+      "bytes": 31011,
+      "sha256": "4213bf2b13ae4c1ca2b2022f556981c6a7ad2742b1ffb34fffb2c1fd09b8284b"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t4/d0/02.png": {
+      "bytes": 31147,
+      "sha256": "62b1fa8f7532cf053e3efe00a3c02a834836f513fe9c29566cae749e2abddfd7"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t4/d0/03.png": {
+      "bytes": 30494,
+      "sha256": "3f89a7aa54cab56c3a9c479b9f107d046812322864a84e1dbeeec67f139e59af"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L0__t4/d0/04.png": {
+      "bytes": 31108,
+      "sha256": "6fb786fb602b1779a6e0eabaf4f8c537f38f6c8f44da603a25ff593153c71b4a"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t0/d0/00.png": {
+      "bytes": 34441,
+      "sha256": "31b82fb0d209d3f6f5a549d3639bb6f3405570ebfbab438ebcba5ce695cf5867"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t0/d0/01.png": {
+      "bytes": 36055,
+      "sha256": "97f82056bc6fca5c750b768f8b7a1b4b10e97b5d5830d9e22408aaf7e8ce30a3"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t0/d0/02.png": {
+      "bytes": 32453,
+      "sha256": "2f565ad455b6f723f11347d4b480984f77b56204412428d9b2b10c0d45ff94cf"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t0/d0/03.png": {
+      "bytes": 35314,
+      "sha256": "67f2444d42a6c4ec37cfc8b4ea8735c30529f1324e30d4600ff9cbe90824d0e5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t1/d0/00.png": {
+      "bytes": 33132,
+      "sha256": "3263968e9242d74e6b9f7ecc574a0b1d934bea54333c344bc0b0932ff6e4ceb6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t1/d0/01.png": {
+      "bytes": 36275,
+      "sha256": "75b2426a3b0422b2cd3695293abddcbbe90b9d91a276676f1b832e08211dae52"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t1/d0/02.png": {
+      "bytes": 35830,
+      "sha256": "f38fe78c242862f8b71011f7c605429bb5a10e3f9d25410c49b791fecbf54173"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t1/d0/03.png": {
+      "bytes": 36688,
+      "sha256": "3529a1b687484eb5f985a2a08885864618744c7249156ec28edc19106fc859da"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t2/d0/00.png": {
+      "bytes": 36655,
+      "sha256": "b5e6fa20f078f8211031f7f966dbc9c37dcf1a3c4a16aaee2fd49e9ca76926b9"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t2/d0/01.png": {
+      "bytes": 37051,
+      "sha256": "73196c20f315e788e9660df79811e71c06278566d015949bdc27f35eb49981ca"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t2/d0/02.png": {
+      "bytes": 34164,
+      "sha256": "9a4e12e68f63b8f2e34f3e17067203703e5941f57f8e28f4c91739869c828033"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t2/d0/03.png": {
+      "bytes": 33879,
+      "sha256": "6abd3bba706504706b0c939f1bcb2ff76f5d9518c6cfd932792332da38c7eff8"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t2/d0/04.png": {
+      "bytes": 33827,
+      "sha256": "dc1710faa9e27aace3cd74dea24a1418305902e92ee4480d8a99737d46e3e5ff"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t3/d9/00.png": {
+      "bytes": 36611,
+      "sha256": "14bf109edb6259970e240b3af0841a6f7e486c47371369b0482d160939b97558"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t3/d9/01.png": {
+      "bytes": 39746,
+      "sha256": "853965ba17145369fddb7d2caa50bcd8e329806f4e61fb8aba30c92ee37d5c37"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t3/d9/02.png": {
+      "bytes": 32994,
+      "sha256": "f10d5ef10f5f842038ecc23d76fa4d0dd5fec036ef288563dc43beb28b0a63ce"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t3/d9/03.png": {
+      "bytes": 32126,
+      "sha256": "00412e6c895efe3bf22142f1c0ac2dcefacf809590ec96a66bed8b1089e2b567"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t3/d9/04.png": {
+      "bytes": 34734,
+      "sha256": "4979d049cae34d6905bf2db60583951d2e85bfde84c11cdb568e9ec38cd62124"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t4/d0/00.png": {
+      "bytes": 30718,
+      "sha256": "c8b7cdecebca4d56982402ecf8967d9084a0eb4df7ec575dbe1bc925be206476"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t4/d0/01.png": {
+      "bytes": 32288,
+      "sha256": "9babf28cb5d2bebb672b5df36b5c2496302df86c54986a1ec2772feb1430fda5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t4/d0/02.png": {
+      "bytes": 32614,
+      "sha256": "5078719f2157fc79f8f9ddd41a2037cf7b4d69a8f93a60478ac9696fcac05ddb"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t4/d0/03.png": {
+      "bytes": 31031,
+      "sha256": "593a9f7c4815428b025659b2f606281fbe3d53991c1438d5c0828b2e1f7ef6a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L1__t4/d0/04.png": {
+      "bytes": 33319,
+      "sha256": "349b8097e6b626c83ff7223d9f68e9b07af0c17fbfb24f3e3dd102cdac18c829"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t0/d5/00.png": {
+      "bytes": 35243,
+      "sha256": "e230a2ccaa19d397f38b3865e8b189cc1da0eee22b59422b21141b2a7ee86a0e"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t0/d5/01.png": {
+      "bytes": 35929,
+      "sha256": "ced05ebd39f5f2104a310e50cdfbb42cfb306129eca3445860e33f00dfea4501"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t0/d5/02.png": {
+      "bytes": 36254,
+      "sha256": "79c764337834481d2b787765eed7b9422837bf1cc3985d1d68915e20a93a85c4"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t0/d5/03.png": {
+      "bytes": 35665,
+      "sha256": "91e8e8fedaebc574eb777a9abe3f68a5b42641655a09801ef8ada415127a0c4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t1/d0/00.png": {
+      "bytes": 33132,
+      "sha256": "3263968e9242d74e6b9f7ecc574a0b1d934bea54333c344bc0b0932ff6e4ceb6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t1/d0/01.png": {
+      "bytes": 36275,
+      "sha256": "75b2426a3b0422b2cd3695293abddcbbe90b9d91a276676f1b832e08211dae52"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t1/d0/02.png": {
+      "bytes": 35830,
+      "sha256": "f38fe78c242862f8b71011f7c605429bb5a10e3f9d25410c49b791fecbf54173"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t1/d0/03.png": {
+      "bytes": 36688,
+      "sha256": "3529a1b687484eb5f985a2a08885864618744c7249156ec28edc19106fc859da"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t2/d0/00.png": {
+      "bytes": 36655,
+      "sha256": "b5e6fa20f078f8211031f7f966dbc9c37dcf1a3c4a16aaee2fd49e9ca76926b9"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t2/d0/01.png": {
+      "bytes": 37051,
+      "sha256": "73196c20f315e788e9660df79811e71c06278566d015949bdc27f35eb49981ca"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t2/d0/02.png": {
+      "bytes": 34164,
+      "sha256": "9a4e12e68f63b8f2e34f3e17067203703e5941f57f8e28f4c91739869c828033"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t2/d0/03.png": {
+      "bytes": 33879,
+      "sha256": "6abd3bba706504706b0c939f1bcb2ff76f5d9518c6cfd932792332da38c7eff8"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t2/d0/04.png": {
+      "bytes": 33827,
+      "sha256": "dc1710faa9e27aace3cd74dea24a1418305902e92ee4480d8a99737d46e3e5ff"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t3/d0/00.png": {
+      "bytes": 33460,
+      "sha256": "c6f3fd635dd313617deedf301ee911607a5454752cb1f40ed17568248df2c784"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t3/d0/01.png": {
+      "bytes": 34055,
+      "sha256": "b283772a7ac4f8ccda5b6a0a60109dad943b2b180335394f4eb2281b5257ff3e"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t3/d0/02.png": {
+      "bytes": 41429,
+      "sha256": "12ee2b3d5ad9f8b25b9c496a77d771df39e958d4f7a3585ae9548fbb3201a6ad"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t3/d0/03.png": {
+      "bytes": 33491,
+      "sha256": "f518982a6c0c6bae242dc67e43ca3685e6018c24df133bcad26b33f3d239535b"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t3/d0/04.png": {
+      "bytes": 34355,
+      "sha256": "ec6a67c69cd128d04c91cea86ab3a2363080034b75cc35fd9b0bd27a73e8c062"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t4/d0/00.png": {
+      "bytes": 30718,
+      "sha256": "c8b7cdecebca4d56982402ecf8967d9084a0eb4df7ec575dbe1bc925be206476"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t4/d0/01.png": {
+      "bytes": 32288,
+      "sha256": "9babf28cb5d2bebb672b5df36b5c2496302df86c54986a1ec2772feb1430fda5"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t4/d0/02.png": {
+      "bytes": 32614,
+      "sha256": "5078719f2157fc79f8f9ddd41a2037cf7b4d69a8f93a60478ac9696fcac05ddb"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t4/d0/03.png": {
+      "bytes": 31031,
+      "sha256": "593a9f7c4815428b025659b2f606281fbe3d53991c1438d5c0828b2e1f7ef6a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/distractor_static_distractors__L2__t4/d0/04.png": {
+      "bytes": 33319,
+      "sha256": "349b8097e6b626c83ff7223d9f68e9b07af0c17fbfb24f3e3dd102cdac18c829"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t0/d4/00.png": {
+      "bytes": 53002,
+      "sha256": "fd51c40358db0d79b57d7ebd89d7958e6aaea8e224f8d42ad88f48cfebb83501"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t0/d4/01.png": {
+      "bytes": 56193,
+      "sha256": "c98ac1be919552a4c2ee28cd36c25f021cf1c5a249dae462f19bffb5d842647b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t0/d4/02.png": {
+      "bytes": 53633,
+      "sha256": "6eb9d13f79f7abfc2db7436a4009166d992a36c89c6cad6730b9b36027b29737"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t0/d4/03.png": {
+      "bytes": 52191,
+      "sha256": "20fd3d327dd7dcd89c956b7c5a35bf6708c306bd9338c51588cb39be74f041cf"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t0/d4/04.png": {
+      "bytes": 52990,
+      "sha256": "46337d8d23accec8216a36024ba0746b1c8971def1fa6495a353b054d603d221"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t1/d0/00.png": {
+      "bytes": 51886,
+      "sha256": "80f982bf41364b87776e78cb64e73286b97ab69e516cc2f6b8df82831b8907c4"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t1/d0/01.png": {
+      "bytes": 59144,
+      "sha256": "f90d028d11b12694cc8949a08ea8c02ba714be31d22aa8f6bb1789b295b867a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t1/d0/02.png": {
+      "bytes": 59346,
+      "sha256": "328655f255979f283fd3f41f77c661769c7b0cc7dbb148b4a76633ed37c122d7"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t1/d0/03.png": {
+      "bytes": 55568,
+      "sha256": "cebad75c72928196f5ca24e8cee9e018f8a7dc927263d9882973247473b33c8d"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t1/d0/04.png": {
+      "bytes": 56380,
+      "sha256": "d32c579001e0eff94c81262cac55d5c290e6852bcb754961ed703aa49deeae91"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t2/d9/00.png": {
+      "bytes": 57150,
+      "sha256": "acbc15dd4a8f279ffffb4e8e8b77637e8ee1b636cf064d40ee0b5fe5ccff5025"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t2/d9/01.png": {
+      "bytes": 62380,
+      "sha256": "81824d571520042300fd0f72f15a606dfedab0bad0c67dfb91f92da735dd536c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t2/d9/02.png": {
+      "bytes": 57598,
+      "sha256": "4f68c496f9c5b90c3447fe3dc6ed310cfe3a465fe2deb2d7e9f6d054542863ab"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t2/d9/03.png": {
+      "bytes": 56879,
+      "sha256": "edd83cc1f08710f2b5b4618c7f40906aad97a3217a231c6a357bb22a46eeb882"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t3/d3/00.png": {
+      "bytes": 56460,
+      "sha256": "29637be9a85130491e9640d4284c00e3cf9c5dcd786ef4ca371a69a42c75c1a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t3/d3/01.png": {
+      "bytes": 57913,
+      "sha256": "c99fc42936d182ac699ef08635171503862bd1c5756124e5f30c15d9ea19b0ee"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t3/d3/02.png": {
+      "bytes": 56325,
+      "sha256": "fd84bfffb7ef250f7c6cd79df6be34d2db477d9f6d2a604bf4bfc3f3b4355f7c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t3/d3/03.png": {
+      "bytes": 56911,
+      "sha256": "ba42d69922eff1885c351df9883cc4a5e77593c2a73b160f02097804db64e860"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t3/d3/04.png": {
+      "bytes": 57338,
+      "sha256": "f3a4e6ade2d1b93394d38e929445ca6416ed5972e483429f7c0be651afc0fe1d"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t4/d0/00.png": {
+      "bytes": 54950,
+      "sha256": "b9b6db7c53d9ec31b0076af26ab487f6e283350ff2864eeba4fd08dd1fbe9c23"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t4/d0/01.png": {
+      "bytes": 55832,
+      "sha256": "08ce6e58784e3e8661561e85f0c9dd1894ff183531bd0e83eedab21349e80863"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t4/d0/02.png": {
+      "bytes": 61902,
+      "sha256": "50b197140f70d565c0150d535dc4e2f0af85152db34a36e7d417f6752dd467a9"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t4/d0/03.png": {
+      "bytes": 62962,
+      "sha256": "e2ae6030f063d927de6bbe31c429c320229291f7bff340d68d0c9c8d712788a8"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L0__t4/d0/04.png": {
+      "bytes": 60324,
+      "sha256": "841ca7073d8b619dc7973bbdfcca3b3dc8dea42a601b26786cf8edabc44afcc2"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/00.png": {
+      "bytes": 56816,
+      "sha256": "e0c38551473f517d84927d7b10b9fb3b9f8d9388e1b0f53904a53054b1c6c1b8"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/01.png": {
+      "bytes": 51405,
+      "sha256": "4e3b78b9acd4f30b5893b62189e50fd2eb66b454c31ff55ee0019ce811b39afc"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/02.png": {
+      "bytes": 54410,
+      "sha256": "f3692567c44dcd381f87e6f7bae36d4eb076550c935d957ff2aa7fa8ff6ff9a5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/03.png": {
+      "bytes": 54395,
+      "sha256": "33b89c1d260319143d96222d936f4d66709b1f9fe3871c9af0fecb9a527754f8"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/04.png": {
+      "bytes": 54910,
+      "sha256": "5381a3c8efda006ef748541c9a8b9e15546ce39a93c9dfd31229cf8d51f47c36"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/05.png": {
+      "bytes": 54617,
+      "sha256": "d4edfe44fe8ae0873acf3e1597a426ef6b0ac7868c07a0d58a623db38250d4a4"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t0/d0/06.png": {
+      "bytes": 54611,
+      "sha256": "12c50adc04ea47eb19dceb133b14c4f341dd3052cd73caa23be108d7ba7f6fa5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t1/d0/00.png": {
+      "bytes": 60816,
+      "sha256": "387c78fe618f6a886b0867f2795c5949bf4942d7f4cbafded22a44bc01c019f1"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t1/d0/01.png": {
+      "bytes": 60688,
+      "sha256": "9247bda40e1e8eeeeddb70264a1007a2522c42d59c21994d9b46159b1a287c59"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t1/d0/02.png": {
+      "bytes": 57133,
+      "sha256": "3c94f5fbbe428921b7790ece7d8f175020f5119341b74bb1b22c408c64478813"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t1/d0/03.png": {
+      "bytes": 59323,
+      "sha256": "669bed36abe3dad39c0b7564c2394c8466a2c12b6016c80753084786cdbba8c9"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t1/d0/04.png": {
+      "bytes": 59804,
+      "sha256": "1f4167845a47727851684fb6177500632365c1a70928c0b9ea867bad9c8ade70"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t2/d4/00.png": {
+      "bytes": 55034,
+      "sha256": "dd01058f26725eb0de445a1c755f486a573c3c1d41e3914f57f9b6ee5cdcbc22"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t2/d4/01.png": {
+      "bytes": 55977,
+      "sha256": "5029225593546d29ffc6979cc7314aad478e11f23a23b77dc2cca64be6e2aa59"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t2/d4/02.png": {
+      "bytes": 58017,
+      "sha256": "dfa0106a8a235deaa1860948128f23709f0ca3f6cba932e7905a097cb6196282"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t2/d4/03.png": {
+      "bytes": 51859,
+      "sha256": "d369961abe660585457e97cac414936d5541afe523b942e5ff00cdfd89c179bc"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t2/d4/04.png": {
+      "bytes": 52048,
+      "sha256": "f85a733f54b755417e8bd86198bc150d6cca5306d954566e567674f3a4cb8525"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t3/d0/00.png": {
+      "bytes": 50172,
+      "sha256": "f95ceb3e69804a5caa1057bbf671b3b287a05eead5d522000d102bdc42d21541"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t3/d0/01.png": {
+      "bytes": 53172,
+      "sha256": "ea728c52bb81f4f630511f497c44cfd605d9cfa13ffc73963f403cf308f62104"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t3/d0/02.png": {
+      "bytes": 53063,
+      "sha256": "2122bac2bb9d01f026ae3c67f013d218b771e9178e23edc2d107a50560199f28"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t3/d0/03.png": {
+      "bytes": 50903,
+      "sha256": "18f638d3626f950d2580752326349434f3de0f1b612176256d6b7be34127a945"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t3/d0/04.png": {
+      "bytes": 51108,
+      "sha256": "e79f56c5c31ebfd79cb79994b3405c29be1dd3fb8a0fe449ee34820d79d1456f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t4/d0/00.png": {
+      "bytes": 59641,
+      "sha256": "dbd1c072763c757eaf214e484175cb304f2bce063a4a0783582f0d81cffccfa6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t4/d0/01.png": {
+      "bytes": 62815,
+      "sha256": "137f50f94bea2f3c48ff55453ecce1b12effcc8124ad604e728820c2703e4059"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t4/d0/02.png": {
+      "bytes": 61160,
+      "sha256": "d4b9f1da6039c555ec504f5c80026a6d4880a369223e0882e65ca7e606c7b811"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t4/d0/03.png": {
+      "bytes": 60540,
+      "sha256": "e37b3276507443e05a2eb0f465bb2c975af969c1c99a34e838a18e04f6c7eca1"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L1__t4/d0/04.png": {
+      "bytes": 61289,
+      "sha256": "08969a0c1a3a5e13a672dd9902d47457b8ae5159d82e5aa3a7f5453c18a06ba7"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t0/d0/00.png": {
+      "bytes": 60816,
+      "sha256": "387c78fe618f6a886b0867f2795c5949bf4942d7f4cbafded22a44bc01c019f1"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t0/d0/01.png": {
+      "bytes": 60688,
+      "sha256": "9247bda40e1e8eeeeddb70264a1007a2522c42d59c21994d9b46159b1a287c59"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t0/d0/02.png": {
+      "bytes": 57133,
+      "sha256": "3c94f5fbbe428921b7790ece7d8f175020f5119341b74bb1b22c408c64478813"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t0/d0/03.png": {
+      "bytes": 59323,
+      "sha256": "669bed36abe3dad39c0b7564c2394c8466a2c12b6016c80753084786cdbba8c9"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t0/d0/04.png": {
+      "bytes": 59804,
+      "sha256": "1f4167845a47727851684fb6177500632365c1a70928c0b9ea867bad9c8ade70"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t1/d0/00.png": {
+      "bytes": 30718,
+      "sha256": "c8b7cdecebca4d56982402ecf8967d9084a0eb4df7ec575dbe1bc925be206476"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t1/d0/01.png": {
+      "bytes": 32288,
+      "sha256": "9babf28cb5d2bebb672b5df36b5c2496302df86c54986a1ec2772feb1430fda5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t1/d0/02.png": {
+      "bytes": 32614,
+      "sha256": "5078719f2157fc79f8f9ddd41a2037cf7b4d69a8f93a60478ac9696fcac05ddb"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t1/d0/03.png": {
+      "bytes": 31031,
+      "sha256": "593a9f7c4815428b025659b2f606281fbe3d53991c1438d5c0828b2e1f7ef6a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t1/d0/04.png": {
+      "bytes": 33319,
+      "sha256": "349b8097e6b626c83ff7223d9f68e9b07af0c17fbfb24f3e3dd102cdac18c829"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t2/d0/00.png": {
+      "bytes": 30718,
+      "sha256": "c8b7cdecebca4d56982402ecf8967d9084a0eb4df7ec575dbe1bc925be206476"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t2/d0/01.png": {
+      "bytes": 32288,
+      "sha256": "9babf28cb5d2bebb672b5df36b5c2496302df86c54986a1ec2772feb1430fda5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t2/d0/02.png": {
+      "bytes": 32614,
+      "sha256": "5078719f2157fc79f8f9ddd41a2037cf7b4d69a8f93a60478ac9696fcac05ddb"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t2/d0/03.png": {
+      "bytes": 31031,
+      "sha256": "593a9f7c4815428b025659b2f606281fbe3d53991c1438d5c0828b2e1f7ef6a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t2/d0/04.png": {
+      "bytes": 33319,
+      "sha256": "349b8097e6b626c83ff7223d9f68e9b07af0c17fbfb24f3e3dd102cdac18c829"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t3/d0/00.png": {
+      "bytes": 30718,
+      "sha256": "c8b7cdecebca4d56982402ecf8967d9084a0eb4df7ec575dbe1bc925be206476"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t3/d0/01.png": {
+      "bytes": 32288,
+      "sha256": "9babf28cb5d2bebb672b5df36b5c2496302df86c54986a1ec2772feb1430fda5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t3/d0/02.png": {
+      "bytes": 32614,
+      "sha256": "5078719f2157fc79f8f9ddd41a2037cf7b4d69a8f93a60478ac9696fcac05ddb"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t3/d0/03.png": {
+      "bytes": 31031,
+      "sha256": "593a9f7c4815428b025659b2f606281fbe3d53991c1438d5c0828b2e1f7ef6a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_preposition_combinations__L2__t3/d0/04.png": {
+      "bytes": 33319,
+      "sha256": "349b8097e6b626c83ff7223d9f68e9b07af0c17fbfb24f3e3dd102cdac18c829"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t0/d0/00.png": {
+      "bytes": 52944,
+      "sha256": "3727e36876ca2668c6e5422b83d75ff535c01dd8e523bd869b2c9c1e009878b3"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t0/d0/01.png": {
+      "bytes": 50603,
+      "sha256": "572d7519496ba9e3d51283cbd9668695430ab7a4ec54cfdd0e0a05c544913849"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t0/d0/02.png": {
+      "bytes": 52120,
+      "sha256": "72a4b11e6dd0bc26b129272caba638b779c13ea5ee8a65902f3b180f90198b8c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t0/d0/03.png": {
+      "bytes": 40837,
+      "sha256": "47ddff52b0d191b47ac3f34da9717c189671fbd120eda81224e54afeabe24086"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t0/d0/04.png": {
+      "bytes": 42661,
+      "sha256": "57ec5cbd14f4e79b417c22dc91d040b6a149a8f1b61f9aa0d63ba19ef6ef36a3"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t1/d0/00.png": {
+      "bytes": 46688,
+      "sha256": "cc7573c1de4727cd037eb70ca51ad254a93eab034694ce13083a2d82062561b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t1/d0/01.png": {
+      "bytes": 47814,
+      "sha256": "9df13896f302830932a929087cf33e9057a55b012e24bc243271798fdd20ffb4"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t1/d0/02.png": {
+      "bytes": 48842,
+      "sha256": "80ebd4e557bcee4b6ae9391a3f4a352303423bf0831cf34e8bdfb3e1cffbf503"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t1/d0/03.png": {
+      "bytes": 44666,
+      "sha256": "d2279e9c85e165b9b92ea69404cfed0f6bd7de6a7d226c9ca1d373e2c110f78d"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t1/d0/04.png": {
+      "bytes": 43695,
+      "sha256": "c79ca9307feef3f68137fe368d31012854028648a827671a4ebb1e443ae183cf"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t2/d4/00.png": {
+      "bytes": 47650,
+      "sha256": "be8d05c86762ccf220ec480d4041735bb2c2644759d95b27d01bd16cef590c97"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t3/d0/00.png": {
+      "bytes": 49478,
+      "sha256": "a72a9cb418e507c4653314c4c205cd11e689563301dc1e7cee84e5817c8b475f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t3/d0/01.png": {
+      "bytes": 51026,
+      "sha256": "9e7ec7fb507844bfaf473827fc6a08bffe9ff7168bd13eb76f31f17897baff80"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t3/d0/02.png": {
+      "bytes": 50213,
+      "sha256": "5e988c2757654debb8da4841f9f2e4ebfaa6dd46a34ce5558e3160e80cff9936"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t3/d0/03.png": {
+      "bytes": 50670,
+      "sha256": "8d58e5da3b0c09bce4442d5170c774429182ed9c5be299d9079d4d3e0a00f0cd"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t3/d0/04.png": {
+      "bytes": 51592,
+      "sha256": "8b25d5be62fa7b31366562ec782a60e8555a0748922614eae63c539aa0a584cf"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t4/d3/00.png": {
+      "bytes": 47822,
+      "sha256": "4f59ca673d498900856d007b065598e5f2c1cb6ba8bf224139e174b1748dfd77"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t4/d3/01.png": {
+      "bytes": 45643,
+      "sha256": "330e6fd19912fbfd318bb30f3cf84b78d2f0e26728195aa4a8dbed435cb315b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t4/d3/02.png": {
+      "bytes": 47621,
+      "sha256": "f05447a48e54512db4df4326d8cf98abc4b1aa451c009cd1fc85ad2e7a4aaf9b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t4/d3/03.png": {
+      "bytes": 47564,
+      "sha256": "d030d87b5a01d581c0fd81ca727e9d1a1f20eac26f46109bda62a3841d0f7587"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L0__t4/d3/04.png": {
+      "bytes": 45877,
+      "sha256": "b7b3d731312b8e4c711d53b7aa5e693fee5068c9e74b5de2c026245ddeecc93e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t0/d1/00.png": {
+      "bytes": 52187,
+      "sha256": "b89456e6ca6ea5da26ed4bf94e030e82905b85cd3b4541751f2c11f2b2bb7050"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t0/d1/01.png": {
+      "bytes": 52230,
+      "sha256": "f3a2b57b5a8819c4e64d38cc4d6553c5413d218e83e48b71fecefb568075e577"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t0/d1/02.png": {
+      "bytes": 51614,
+      "sha256": "a84c25401e9fc703619799398417a712dbd9584b7c8a7f36f1c73483934f601b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t0/d1/03.png": {
+      "bytes": 43324,
+      "sha256": "7325db8845311726db3299c8d884fd4e4651c11b146263f0bc0d8f1443c77bca"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t0/d1/04.png": {
+      "bytes": 43692,
+      "sha256": "893bcf038bdd29855c410d63a48f3403bf5109cc3778895b8923d6087fcc9222"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t1/d0/00.png": {
+      "bytes": 46150,
+      "sha256": "3d96409433c028a712616884c183da6e7c80e21ca11fb6fdd40f7c1b8ef03220"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t1/d0/01.png": {
+      "bytes": 50495,
+      "sha256": "d4178a04876b0bddc025402b3d0e1e839d524923ca2562148da680596ff7611f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t1/d0/02.png": {
+      "bytes": 49562,
+      "sha256": "2f2160b9dbfca9cbc52c17ddd9a1da6471a066468d8fa4a6883639d8c10c8a7d"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t1/d0/03.png": {
+      "bytes": 45684,
+      "sha256": "f0e573e78e182d850f8069a7f4a65188f817638a0e97a814a0ab37d42ff45949"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t1/d0/04.png": {
+      "bytes": 47237,
+      "sha256": "6d3ec2df3347541003624d8e8a76d98f7431e601e44149dd7bb47de4f9005064"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/00.png": {
+      "bytes": 45460,
+      "sha256": "0e62a84edab544539bc5ce86cba6e9c9253946322b47575fe288efa20085c28c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/01.png": {
+      "bytes": 49550,
+      "sha256": "115e5443386eb12e8d88f4c13cf6d38006d6cb9f5df1c90ab1e66313fca7a16c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/02.png": {
+      "bytes": 49879,
+      "sha256": "5b6b7dd24928fe5e2fe688aa1fbfeb10eb70af19945fbf6746ca8689b030e184"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/03.png": {
+      "bytes": 50725,
+      "sha256": "04c6edb11dabe008534fe0c676f677a5288121c10cf85ce3262883315f103c81"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/04.png": {
+      "bytes": 48993,
+      "sha256": "0195bc0855e051e548851f507f64683eba25a451243c96efef280ef3d036bebf"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t2/d3/05.png": {
+      "bytes": 50887,
+      "sha256": "98ce30fe9d0244beb1de75271e3c1d41b0c0eb48670ef9089ca9798382e9a04a"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t3/d0/00.png": {
+      "bytes": 46062,
+      "sha256": "e339a4266bc625da6eef712c1ff4a7ec8890d4dacea734b3dfb370bbb5aba3a0"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t3/d0/01.png": {
+      "bytes": 47232,
+      "sha256": "188bf9e54103319d06a486b78aadd24c332454526ca00da8d16a70daa73d38fd"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t3/d0/02.png": {
+      "bytes": 48421,
+      "sha256": "15ad42a67a2598c1593dbf399547900521d8e16ed23f8cde1725c6779854ddfb"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t3/d0/03.png": {
+      "bytes": 45836,
+      "sha256": "da1d0420896630039d1617aba38cec8d7924ace60c22d1e09a3365f2258fa985"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t3/d0/04.png": {
+      "bytes": 46384,
+      "sha256": "56b6e23908f2d95d27d52343cdb9c3acee090e56936f32c35e2bc475aeda3196"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t4/d7/00.png": {
+      "bytes": 46988,
+      "sha256": "ab61f48af65707abf3e0596a81876ad9586c8177a7c01184586fb5689d0e4688"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t4/d7/01.png": {
+      "bytes": 46997,
+      "sha256": "2eb37fe38c77c94f7f0d988793591ddee5d8344443b614690e20f987c5440e99"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t4/d7/02.png": {
+      "bytes": 41258,
+      "sha256": "244b04afa3f9daab78bdf49514535ef542c0523b13e9b0ca811062c839b31995"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t4/d7/03.png": {
+      "bytes": 42706,
+      "sha256": "4f56a0e419aa25b7664fe0e1244e23b010ffce1535a9ad9c6de4caa31c813c01"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_task_workflows__L1__t4/d7/04.png": {
+      "bytes": 43245,
+      "sha256": "4941990ce4a7bed32526adbef631722942f2babab51c2a58b6b5aec981f6eed9"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t0/d0/00.png": {
+      "bytes": 62612,
+      "sha256": "bf0493cfae33e34ead99fc05cb34123d2e26a57888d58dee9f22115cfbaa33aa"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t0/d0/01.png": {
+      "bytes": 61236,
+      "sha256": "ed27739dca72abdea6e5bc47be64cb17c8aaff298d701809c25bf1f8fc4fbf92"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t0/d0/02.png": {
+      "bytes": 62664,
+      "sha256": "31bc505107fcccb29764c91ce80a0b188c7447eef168e502c1c508a3359e9621"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t0/d0/03.png": {
+      "bytes": 62070,
+      "sha256": "acde3a6d93f4266b5371296c3a0f9b45677ae706c9d234eb75c844f6ae05ab24"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t0/d0/04.png": {
+      "bytes": 62043,
+      "sha256": "89c31f1b08b6db8198a84d73d669f49053af2e1fdbe18caefc73b6fd51e78d45"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t1/d1/00.png": {
+      "bytes": 58054,
+      "sha256": "0bacf77f1a6437f462ab17e3eb85d94218271ea8c1715a8c6ab110c5e034783c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t1/d1/01.png": {
+      "bytes": 59786,
+      "sha256": "680a0461c6f764c825c3cc952e9372d4455dc4695035341c17518e56a0d2600c"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t1/d1/02.png": {
+      "bytes": 60478,
+      "sha256": "14406e0d7b3412d37ab9c71b4b03f5b517ff38cba8346a5d3bc4937b0ce54aae"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t1/d1/03.png": {
+      "bytes": 62176,
+      "sha256": "2484100abdfa6aa2562ddcd37259aada3629f00682051c6c8ba463ed7426984e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t1/d1/04.png": {
+      "bytes": 62063,
+      "sha256": "a4fb15cdf8c535ae30d90c9d672e2e31d31149681a088f45052a799b2b02ef1f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t2/d0/00.png": {
+      "bytes": 57531,
+      "sha256": "846ba8985c1f83970e8382bac91b504f6a42edf0e4f4fd9799e494416845d49f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t2/d0/01.png": {
+      "bytes": 60118,
+      "sha256": "496414ce0eeffe4934f23d3bda37f033b66218bd95d28cd4b37320d9fa6d8c20"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t2/d0/02.png": {
+      "bytes": 60389,
+      "sha256": "69dc571071595fcc24d4df9ddc4a555ba16b7d1d1c25d4627cac3558a07d24c3"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t2/d0/03.png": {
+      "bytes": 61300,
+      "sha256": "6201853e90ac86389b665e7739f662b9a722e08dfc1b7ea9e97d0549264f9c33"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t2/d0/04.png": {
+      "bytes": 62547,
+      "sha256": "5c92b4b06c1390419ffba5f6d8c3b76d27f7c37a8fdbe5c62b35b95bb3f91314"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t3/d0/00.png": {
+      "bytes": 62267,
+      "sha256": "19b0e1f3e154818b13413985bc123af4c6bce5475d0c526d0ae56b00a1117718"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t3/d0/01.png": {
+      "bytes": 62129,
+      "sha256": "e95521c562c9fe01372b85935957c1e93fa0e3aa54207a7de06c89ebac7fbd64"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t3/d0/02.png": {
+      "bytes": 62310,
+      "sha256": "07fb3482cdd0e468be6b8200b5b6641d8fd627aa184bd9d68ab49537c5461241"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t3/d0/03.png": {
+      "bytes": 62271,
+      "sha256": "e197e1132eb5afe33cc6b86f4a1b77a3709945ba14142fe09fd89ed6f28afd5e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t3/d0/04.png": {
+      "bytes": 61495,
+      "sha256": "7492a5b98a875f30e1c048124594e1f22391f77d64f1e46ad2589fbe0aed095a"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t4/d0/00.png": {
+      "bytes": 58890,
+      "sha256": "2b0c14ccc7b2bf16067ff48ed9fcba8bce192dec9888aecf4cc003f047d1243a"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t4/d0/01.png": {
+      "bytes": 59301,
+      "sha256": "24a643b08265793e0b42497d45e5097a72f5cb546ac21d1720b289c5bb61258b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t4/d0/02.png": {
+      "bytes": 61042,
+      "sha256": "b1adb6d022f32e54abda11f998f70479ab4a10eed2457bcf185a010a0526926b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t4/d0/03.png": {
+      "bytes": 62521,
+      "sha256": "2af3ffdb56d42106c0ddbe120792e0ada5c63239aaa661ac112cd7cbaab1da18"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L0__t4/d0/04.png": {
+      "bytes": 63938,
+      "sha256": "8ff9af87ec6bc6095026b2e2d1020d62b3d53654111a217dc3e1d9eda9677a72"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t0/d0/00.png": {
+      "bytes": 59703,
+      "sha256": "4c1dbb0384dae2dedd38d49a09ddc988e541c7ad544b2aca2e585187ca6e30c0"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t0/d0/01.png": {
+      "bytes": 62937,
+      "sha256": "b4addcbd82ae99bd90fe9f82f369c8aaad3009a760e14a453e3ca9b5bc980c65"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t0/d0/02.png": {
+      "bytes": 63112,
+      "sha256": "10a21f5a5e6d487ee47d14beba6e7a563b8f26f8cad5c66a503ed32ebe1e68e8"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t0/d0/03.png": {
+      "bytes": 63506,
+      "sha256": "e0fb9ee90c9efa26be86adf783776e6f4978cd6f39d10245c450798c60ce33bf"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t0/d0/04.png": {
+      "bytes": 62824,
+      "sha256": "1846821bd4a9e632b1785101676ea8f9de574ddf569d251914bea5090938cfbe"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t1/d7/00.png": {
+      "bytes": 58770,
+      "sha256": "93f0b69c827f9e27396a97c5b82d627879cdb609b351adb990946fdd807c7d6e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t1/d7/01.png": {
+      "bytes": 60749,
+      "sha256": "6b422f2d9b33131b430dc38cffa733d9b502d7a38992e9e376503ac701977240"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t1/d7/02.png": {
+      "bytes": 59152,
+      "sha256": "d2d6c51eefcad961291579ff1e65255f1be3ca01c4f5098c61b44b35baeea83b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t1/d7/03.png": {
+      "bytes": 61767,
+      "sha256": "824b0136490cd372662312a5312f47696fbe4a74e91086c32d45143e96d3a650"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t1/d7/04.png": {
+      "bytes": 62555,
+      "sha256": "bc991a39b521aa40953e456ef0ba728d38dcf2965790bd81fc9b6c2a4111992e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t2/d0/00.png": {
+      "bytes": 57497,
+      "sha256": "ff69427bfe105880790a361eb24a6a0b01f3783189588126763fc2b8dae1ac8e"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t2/d0/01.png": {
+      "bytes": 57605,
+      "sha256": "c19fad2d16a6d1e97e79b943d4fc927367c9fed5436240262300f5cc993ff8ae"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t2/d0/02.png": {
+      "bytes": 59619,
+      "sha256": "e1eb763735042067bfd4c8e8b4d125c9c9abc730198ddc3eb7f1a916a05e1fdb"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t2/d0/03.png": {
+      "bytes": 61548,
+      "sha256": "807eb8ca987bf5095328fa8e696b028471095be18c087e99a1fe9206a0ec3be8"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t2/d0/04.png": {
+      "bytes": 61241,
+      "sha256": "c360b77190fdbe106a20651ed6ff3b6ce49e4d3a7aae519ee40d2dab49833d31"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t3/d0/00.png": {
+      "bytes": 60935,
+      "sha256": "65fa1c326a6cec7cad51fec91a85339d4920775b02255283d253e78633e2e64b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t3/d0/01.png": {
+      "bytes": 61732,
+      "sha256": "2827ce29b617102a3d38845c7ff71fa2caf80f1876b55fa6c26ad332eb1514cc"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t3/d0/02.png": {
+      "bytes": 61852,
+      "sha256": "dd2c36d91fe6dd63a59d1f90067b2a4e21d600f3abee34f49f975b9739092e02"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t3/d0/03.png": {
+      "bytes": 64414,
+      "sha256": "3a4c4ca00f5d9cd7f4cf2c214900e3f0c80c1de600d95bffa6fe21a6bced400d"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t3/d0/04.png": {
+      "bytes": 64480,
+      "sha256": "37c2192c0f1f75da1479d92922bab2c5e6925d73b40297201ec23f0e56bac13b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t4/d0/00.png": {
+      "bytes": 64049,
+      "sha256": "dcbf28673515138b3c0486cae6ef8b340d74347b27f82f81e85363b1bfbc65e5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t4/d0/01.png": {
+      "bytes": 62872,
+      "sha256": "5638ed13b4c3c086974e55102ec25886dec7931218c757d7b1588f7fe1a7dcf5"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t4/d0/02.png": {
+      "bytes": 63639,
+      "sha256": "4aab54501379873ab733e11037a67597d4ed237707b815c84aaa02c3797dc482"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t4/d0/03.png": {
+      "bytes": 63618,
+      "sha256": "fc0a8736596308b6ae3c0a83dd3d366c932a30aea02a83d4d5f643b81a52abd4"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L1__t4/d0/04.png": {
+      "bytes": 63920,
+      "sha256": "3bfadfd4cf9ab2d1d4d7295a93244820b2dd956997dab6389cfb3ec450b8da0f"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L2__t0/d0/00.png": {
+      "bytes": 34027,
+      "sha256": "7e114996f2634cc7accccaf65ec26b50c69179af37bfcd1ba9ecbfb4fb456ff3"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L2__t0/d0/01.png": {
+      "bytes": 36925,
+      "sha256": "a4f3cab37832bfaa453a24c6e9b34cb452dafc0d2ced5f3c148eb3a5e7727b12"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L2__t0/d0/02.png": {
+      "bytes": 39132,
+      "sha256": "928fba40e7a067b0a75c581f376ed5b789b96c503508f755bb10fd8d2a969094"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L2__t0/d0/03.png": {
+      "bytes": 37693,
+      "sha256": "237ff1e3719fb721df926ee84cec8d863e2f48755436b7d24284cd45bc21fc4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/extrapolation_unseen_objects__L2__t0/d0/04.png": {
+      "bytes": 37916,
+      "sha256": "ecfc6d053306abdfda1fd83f09fc315f9c0a154077ecd6d5b39268d252e3400f"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t0/d0/00.png": {
+      "bytes": 38469,
+      "sha256": "390cd126ea7cc48a3f51f86a9589879b0b2c8cad069432a79159b7974330a773"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t0/d0/01.png": {
+      "bytes": 41273,
+      "sha256": "f59b510e3741366cc5b8ecd82c535ac3d5202857d1a1cdbb8200063af8eb4730"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t0/d0/02.png": {
+      "bytes": 37763,
+      "sha256": "fe26a9dde952853d77e1329a69713b2c897293bf5a5489835275a85d561826c6"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t1/d0/00.png": {
+      "bytes": 26198,
+      "sha256": "ceaa744a356e1a7ab372a47c1037b4d2d634582fb3366426848e6eb5ae904bd2"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t1/d0/01.png": {
+      "bytes": 32732,
+      "sha256": "8856e1c73fcb60d707dc5827d0a8235edc5d0471e8229525851a3e2aa348dbce"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t1/d0/02.png": {
+      "bytes": 38666,
+      "sha256": "d66ba52d876e74c2c94156af06771c4305167124bb367b84b20cb13bbb24ae6b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t2/d0/00.png": {
+      "bytes": 34027,
+      "sha256": "7e114996f2634cc7accccaf65ec26b50c69179af37bfcd1ba9ecbfb4fb456ff3"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t2/d0/01.png": {
+      "bytes": 36925,
+      "sha256": "a4f3cab37832bfaa453a24c6e9b34cb452dafc0d2ced5f3c148eb3a5e7727b12"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t2/d0/02.png": {
+      "bytes": 39132,
+      "sha256": "928fba40e7a067b0a75c581f376ed5b789b96c503508f755bb10fd8d2a969094"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t2/d0/03.png": {
+      "bytes": 37693,
+      "sha256": "237ff1e3719fb721df926ee84cec8d863e2f48755436b7d24284cd45bc21fc4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t2/d0/04.png": {
+      "bytes": 37916,
+      "sha256": "ecfc6d053306abdfda1fd83f09fc315f9c0a154077ecd6d5b39268d252e3400f"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t3/d0/00.png": {
+      "bytes": 38116,
+      "sha256": "beecd263530d1e62fb55483ed4d37a45373b04e1b84721f8204f13a915a6dffe"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t3/d0/01.png": {
+      "bytes": 39879,
+      "sha256": "b2789b079838eccda1120c31a04849a749882f6760aabd83f2e91f9637e59165"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t3/d0/02.png": {
+      "bytes": 38576,
+      "sha256": "88168009e35e092886d93b70a3901559e6c73ad9ae94ba03b4e85d8fec995318"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t3/d0/03.png": {
+      "bytes": 32398,
+      "sha256": "b1971d5e102bd3ce2b99f46fc64915dd1f8c5502a3416311dc2180685c870ab5"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t3/d0/04.png": {
+      "bytes": 36944,
+      "sha256": "36ca7032bb72b31a805911acb46b42f9f6ba367e3be7fce97ede6eaf174767c2"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t4/d0/00.png": {
+      "bytes": 34630,
+      "sha256": "02e19372fbc958edf421e97aa938184167f165e79896cf658f3fb911fb47b5ad"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t4/d0/01.png": {
+      "bytes": 37910,
+      "sha256": "63967997b9c9f5ade227c0c68900a9faf7aea1f1f72d244ba11a8b986ff25dec"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t4/d0/02.png": {
+      "bytes": 37806,
+      "sha256": "59bbeea2bd544ca3b5eef79acf1c79915a683c3ee5fbec583a544689dd32c954"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t4/d0/03.png": {
+      "bytes": 35882,
+      "sha256": "a35b23c8e7bd2206ea0adaf32b13c20bd13f4ae01d581fd83a4ca189c08376df"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t4/d0/04.png": {
+      "bytes": 38455,
+      "sha256": "02c444ee8be52f1e68b21e0db3bd6ad5e908d7b0c60e3077d7650d7243c4b74b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t5/d0/00.png": {
+      "bytes": 28154,
+      "sha256": "58d352379e2fbd92e44e9def8b0c6670914d7a04fb0ed900cdaae54d35672b03"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t5/d0/01.png": {
+      "bytes": 31219,
+      "sha256": "06ab79f5a285f8e066050fa5ffe98f2deab21514c138a168d63fe45208b38b52"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t5/d0/02.png": {
+      "bytes": 30790,
+      "sha256": "c35e068c969b5d5ec4be35436d057ebd714beba0f93f43f12fccf7de0697c90e"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t5/d0/03.png": {
+      "bytes": 31405,
+      "sha256": "e8c066358740cced70bf844e9a536e45d34b328c9a66dc7b2511f04e9f890212"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t6/d0/00.png": {
+      "bytes": 29256,
+      "sha256": "fb1ac65a915bdc543cfc2a83d660220b03145481869451174c0a61b05dbc1994"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t6/d0/01.png": {
+      "bytes": 29440,
+      "sha256": "f2077fed238a6d1f81efe10792d31d570a56a38e2d90b19c80cb96e6ff1513f9"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t6/d0/02.png": {
+      "bytes": 34456,
+      "sha256": "0128a0e49accf8ce3a04ab594f6a5e8a92e84de1d35745ed65cf492432fe1914"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t6/d0/03.png": {
+      "bytes": 29811,
+      "sha256": "df045844bc0997c834ecadf0a5003f39a4711599d8633fbfc494a576250c32d3"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t6/d0/04.png": {
+      "bytes": 32712,
+      "sha256": "98cc0c1e8694ecedfa520f34d5dfce17989141f7138689d82552ec4eb8a39f22"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t7/d0/00.png": {
+      "bytes": 33327,
+      "sha256": "07ff505db2b83bf45ab98ff2c7efe02a5cecfe87b74bb71d0da189f61fccd138"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t7/d0/01.png": {
+      "bytes": 40196,
+      "sha256": "6788d78eacfa909652a8b6f308403c7ec0cefc7e5c419fcfaac322a66cce281a"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t7/d0/02.png": {
+      "bytes": 38895,
+      "sha256": "d9c934db2756e4fb9ebc1178827f1267e896034a34bf22ef58bfbf8051d8a4a6"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t7/d0/03.png": {
+      "bytes": 37568,
+      "sha256": "4b71cca522cd33d47eaa27e5a723184bb7bec82d5270da7d6d4b867f563f451b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t7/d0/04.png": {
+      "bytes": 38331,
+      "sha256": "bf9a5b80db4cbc6ef81cc298bb1494dae4a4e12a9b33abf4d11e9e6a0cab343d"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t8/d0/00.png": {
+      "bytes": 29445,
+      "sha256": "edee4869d993087f288c8e7b2890f75c75950d41f87d01c0e21f4614ab42c12c"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t8/d0/01.png": {
+      "bytes": 30788,
+      "sha256": "bff18dcf16e9119c9cc80284dd07a696965301929a977bf85cc8074320a3ef32"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t8/d0/02.png": {
+      "bytes": 31731,
+      "sha256": "b4805dda2b240568c393430e52d828a36deef1b3247cfac8fd1119ac785fa2a4"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t8/d0/03.png": {
+      "bytes": 31809,
+      "sha256": "a9644bc18a39ed6a2917a03633fa2edc53764d5dab816e874ae597764c4d1872"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t8/d0/04.png": {
+      "bytes": 32169,
+      "sha256": "0fee1c1d28a8133e0a500c692cace2e78ce8ab965d95c50127aa391efab97dcd"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t9/d0/00.png": {
+      "bytes": 35177,
+      "sha256": "1206aaac8adab184a8ef0912ac37b39b88b999e91515a75550cb275d729abf5b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t9/d0/01.png": {
+      "bytes": 37836,
+      "sha256": "b242f5d8b4faf89770c24fd24818b4cbb11376f80e0cb87449a6003e22ab5a8b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t9/d0/02.png": {
+      "bytes": 34901,
+      "sha256": "52b22761dc03c265025d5fd6a860f55a5c925c943ec1e06143b6d715db776aa0"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L0__t9/d0/03.png": {
+      "bytes": 39685,
+      "sha256": "49dba33b6a6ecf98e7c286c9a03e1ffaaec96f7e685b75de7d54ed9d801d6c89"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t0/d9/00.png": {
+      "bytes": 28296,
+      "sha256": "d04d18fd4c7a39e7d8153a5bffd759d59665d2dde1c91c9306e0589177a81069"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t0/d9/01.png": {
+      "bytes": 36418,
+      "sha256": "3b4e20178ce79725c8567918306574a39865259b976dc00eaa4918440e209522"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t0/d9/02.png": {
+      "bytes": 41001,
+      "sha256": "714b1fcc3c25ffa6c043453e5ff1dc79f40a562b6e555d6bab7921015ccc96d1"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t0/d9/03.png": {
+      "bytes": 41426,
+      "sha256": "d4d7fb18fc8c6d5ede348bc39089cba85c0abd5eeee67f2dc22596262bc61ee9"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t0/d9/04.png": {
+      "bytes": 34549,
+      "sha256": "94c3fc9c0c6a19137f1372bbd9edda5fdd055ad370d08b48f56c171ec51a9767"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/00.png": {
+      "bytes": 33732,
+      "sha256": "423e1026b250b79ff9b0fb4c2bcbaf39ce69922b84453ec219b47aca50a9a374"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/01.png": {
+      "bytes": 37099,
+      "sha256": "440a32195697a56582dd56581eb65663f453e6bb6dda982d63a29555b0d7e929"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/02.png": {
+      "bytes": 37999,
+      "sha256": "59186e6109c3e13aab400266f1f107eb9fe3ec6c183f1a68182b5aab7d4c347a"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/03.png": {
+      "bytes": 36502,
+      "sha256": "5456d9d8b28560b1569060e4540012a6c29582fe9102fde18b5f02e618c73e74"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/04.png": {
+      "bytes": 38741,
+      "sha256": "6674c5d1b0187d237306f409cefa95f2bd4935e1ff19a7dc2e1993c0cc528eeb"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/05.png": {
+      "bytes": 40411,
+      "sha256": "633582644f7de16a240478dc630579b60e50b15a89a1782e20c850231f028a3f"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/06.png": {
+      "bytes": 38101,
+      "sha256": "172bd809ce0811d96c7577e1f402c97b634ff47e1a92d7483c70db7f952b6aaf"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/07.png": {
+      "bytes": 37221,
+      "sha256": "a3ea03eedf9e9b4ebe391489487954cfaab460065871f3055a609b8e49e04557"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/08.png": {
+      "bytes": 36010,
+      "sha256": "731c9addf5b2973f5089f33af2d42f80668a8d9318986bf83c1b97252cef5fad"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t1/d0/09.png": {
+      "bytes": 33789,
+      "sha256": "8642512c35e3cf73646e61c65c892a49db9081c50a04e52507d300aab826319c"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/00.png": {
+      "bytes": 34207,
+      "sha256": "9e2786d77278b81c3fa1a3d3f39111b833f978c12be91e215098b753b4621acc"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/01.png": {
+      "bytes": 33078,
+      "sha256": "98ff502b091752e7d18fd3580b53956a7a9f258635faf35f754b9e12b175a427"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/02.png": {
+      "bytes": 34979,
+      "sha256": "2e9d7c373fab25346e19f9f8eb58cd63519b3658441acd2baf9904ba713114ff"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/03.png": {
+      "bytes": 31172,
+      "sha256": "3907c435d5b84ee28a75d3dc7ba26e3b25cfee2b9f0a7a53573836226524b980"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/04.png": {
+      "bytes": 32366,
+      "sha256": "12b27f924d4986a2b5c17bac2983d516fc1e486fcf1a9157c34d8b1372cce022"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/05.png": {
+      "bytes": 32704,
+      "sha256": "12a04bf78676356379d26f4bbc30adace6c91f158f23c8ed7a30969649aaf527"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/06.png": {
+      "bytes": 28969,
+      "sha256": "afc17aa087acb2a2886fdca08d0be876903f93c41427772da406361da0fecb84"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/07.png": {
+      "bytes": 37629,
+      "sha256": "7305db2b5373e0fc55a1a8d5792b9e54d24787c85c2ea7445bb1a590e3992c2d"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/08.png": {
+      "bytes": 34439,
+      "sha256": "feb7e1e4fd635855ffa5c25bb35efdf9699d498a14a70e4a0716b5b41f488aec"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t2/d0/09.png": {
+      "bytes": 34987,
+      "sha256": "302ea60234cef2b5490da0a9da4077f90f8224e7213431679c96c1eda748c5d4"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/00.png": {
+      "bytes": 31482,
+      "sha256": "f8fc464d32855672111e009ca0bed09d8c0e0baa11dfe8318fbfcd0d00c8b82b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/01.png": {
+      "bytes": 32939,
+      "sha256": "29512d5a4bfecda3c1b6a5f725c1e7d5ffdb698a21108ab304f6b69471603c29"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/02.png": {
+      "bytes": 36205,
+      "sha256": "b15ae5617d5dab8dcaae5e683ef50e6b550a3bb99f6f0a72047113f7eea6948e"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/03.png": {
+      "bytes": 37895,
+      "sha256": "181f666010d3aec042dc114aa40997db51bcf3cd38e32913a13d9d3b58a33e4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/04.png": {
+      "bytes": 37750,
+      "sha256": "18a8ef860b12b4a99584d4e5ab5b34bd3b7abf10ac84e6c9ca56407f08a96916"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/05.png": {
+      "bytes": 40019,
+      "sha256": "31085eedd8efd06c074e99bb12804be2241609c47238e9907f274f6f7e555b5c"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/06.png": {
+      "bytes": 36331,
+      "sha256": "6bb45c98ac28dab70357e589438b9a37197d52e0a3c9ff96709d686b585ae0f6"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t3/d0/07.png": {
+      "bytes": 36561,
+      "sha256": "119ad9797722c9009eefd894239a56f4e22fa2ad1ff081de7c2d6101b8ab2864"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/00.png": {
+      "bytes": 28231,
+      "sha256": "c6eefb9d1364a66b2e4c264cc23fb6ab9d0f0f67dd8fee5761a0108ec353d93d"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/01.png": {
+      "bytes": 31696,
+      "sha256": "4f516231201cf0d00790bde602b1574e437c41da7ad14a75beaf4ed2acb403fd"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/02.png": {
+      "bytes": 27704,
+      "sha256": "abc95b4d79cbbb17f613a5a436fdaf43745d6d8aaea3ac8ae47cb8cce873c3f0"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/03.png": {
+      "bytes": 34441,
+      "sha256": "9bcbabd97e36ddb6b092399bc618e8585001eebcd394907c0bfe551e0e6f89e8"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/04.png": {
+      "bytes": 32916,
+      "sha256": "3f945ec453c4c63438c4b080bffdfd9407d6b4d4ed5d807675758643217ca2da"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/05.png": {
+      "bytes": 28434,
+      "sha256": "762a72a2d9239fec4b44db5d7c1ea05edf465d90447cb7f49dc71ce23e5e0e96"
+    },
+    ".runtime/stellavla-demo-pack/frames/long_horizon__L1__t4/d0/06.png": {
+      "bytes": 29767,
+      "sha256": "f5fc7c1409e3b61e4f4e2e99d348adf513d2311267f955c4ea7fec5dd6e4b9c4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t0/d0/00.png": {
+      "bytes": 36979,
+      "sha256": "3a8422850fade3404f84039b1996b895d24a3c8b5d5fdb649be982554a5b48ab"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t0/d0/01.png": {
+      "bytes": 42247,
+      "sha256": "891059bf9b817a6062a8ad51167a070c3f36baab158a101c92af41477f791319"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t0/d0/02.png": {
+      "bytes": 42624,
+      "sha256": "3a97052b6f6244297790e86bc530e66f901a52c75dc0a5f329f93442e5625957"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t0/d0/03.png": {
+      "bytes": 35372,
+      "sha256": "fabb69c10e86f101b921479826976953cfa6a8ce8013106e0737d27dfbfc3980"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t0/d0/04.png": {
+      "bytes": 37468,
+      "sha256": "59d56ab40b77a0200b7a3088450cae79352e3d63152e35589bbb29baa3b85734"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t1/d0/00.png": {
+      "bytes": 38075,
+      "sha256": "e13a9a7d8ae3ed02b3b7602df2d69f85ffbb1b7f55514f10f345725f96259b99"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t1/d0/01.png": {
+      "bytes": 38946,
+      "sha256": "dcc9ca84bece001d3c261a27f8c812e76229f2263a3e593db417d5850076713b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t1/d0/02.png": {
+      "bytes": 37642,
+      "sha256": "2ffe5f202585ea8a02b9f49508207f96f98188c5f672a8cefb2c77f2a1c4c02b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t1/d0/03.png": {
+      "bytes": 34093,
+      "sha256": "0dd66113560e079eeab428b34c298ac3b6ab7a00b7b43ca69e14b406f5331725"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t2/d0/00.png": {
+      "bytes": 29325,
+      "sha256": "1537b352c7351ab15ee5a24c6aeff479c99e8a53368606dd982c5dfb79cac33c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t2/d0/01.png": {
+      "bytes": 35535,
+      "sha256": "b66f8268b4ac40d09c2f32236ea9040bd8be95b4765332b48c6663fc1eff4ebe"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t2/d0/02.png": {
+      "bytes": 35816,
+      "sha256": "d1e370fc4f6d14aa7eaec5062f5b1259c5e0ec409e7ae673b4cea2ea210a42c8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t2/d0/03.png": {
+      "bytes": 27248,
+      "sha256": "0f5b3cfc5a643d36529d918326c853b51ed32138edbe590646780b99a257d33f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t2/d0/04.png": {
+      "bytes": 28475,
+      "sha256": "209502b4c25379cb8549c31d5f480ba171ba25fdfb9052971e86181f807abe4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t3/d8/00.png": {
+      "bytes": 34513,
+      "sha256": "020d7beed692abb90c805c0d1d31b626a77193a0c2b76c97a91ddec4ac768694"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t3/d8/01.png": {
+      "bytes": 34824,
+      "sha256": "4a902446a4515cac9db79e341ce302521de28640e204b077f3ec78b60f3c4693"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t3/d8/02.png": {
+      "bytes": 33924,
+      "sha256": "2baed1752b110d94b149bc0f25e82734ca0b3a9efe898e34c35053a1c1bf8b05"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t3/d8/03.png": {
+      "bytes": 33634,
+      "sha256": "f78bac1981c397542e420e508d80971136a98e035fd4624629327643d9868366"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t4/d0/00.png": {
+      "bytes": 31235,
+      "sha256": "24a4545c890979f9566bb8c38f6d70a65a857b0c95cccbef6e0c1d0c0cf047fa"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t4/d0/01.png": {
+      "bytes": 35221,
+      "sha256": "3c89f64865e724c73e5445cca61bb6dc57c2c9c1e88c8443e46dbfbefb510df3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t4/d0/02.png": {
+      "bytes": 36595,
+      "sha256": "f0c7400f53640e773798be3b807deef419b5d78965258a1be9663f3cb110d32c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t4/d0/03.png": {
+      "bytes": 28814,
+      "sha256": "980f7d5fbe2e258dba1a91d9fcb37b2ac1c2b9b13db66e9c75ca084a867149e5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L0__t4/d0/04.png": {
+      "bytes": 32519,
+      "sha256": "35797ae574a407ebc8ecc936960bce62ca505517cf6e32ec4d5cf50b41a3bcd2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t0/d0/00.png": {
+      "bytes": 37053,
+      "sha256": "34b689d598ef89b1c63e7707925c386791bbc3a97a41ae17ab7624c8c014240d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t0/d0/01.png": {
+      "bytes": 43457,
+      "sha256": "1197a548d9770fbc6f58810674e3673dbcab0bd982d0de995bdb2202aacb624f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t0/d0/02.png": {
+      "bytes": 38031,
+      "sha256": "6295d2d023303cab1f7b7a0ed1ea51beb2e3f456a2ec17364d8067d885bbab74"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t0/d0/03.png": {
+      "bytes": 38518,
+      "sha256": "7b87ea6a6e60806b9caa5b637eea0431cfce9351991df91ce97232cb9517c655"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t1/d0/00.png": {
+      "bytes": 33318,
+      "sha256": "8dc4e71114013af89f4708ea0b1962dc3b5287bc5a4d6efd2e34a96425362861"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t1/d0/01.png": {
+      "bytes": 39778,
+      "sha256": "5d01a4d73b4162929abbe86c213f858fdf9f47540e7311e8f6f8ed1f0b66c2e0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t1/d0/02.png": {
+      "bytes": 38965,
+      "sha256": "4a23268ea50197b4bdaae70124607213cb8df1eff08e043f9f6c460235ef39f7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t1/d0/03.png": {
+      "bytes": 36448,
+      "sha256": "a4a4a7f9958d6c80922e07af90a6a164c89e090de6c2f85360c3ab38e878eadc"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t2/d2/00.png": {
+      "bytes": 28026,
+      "sha256": "82f0569fa79507b81d127b83ba0ab34f2a07a75ada1c79487600ba108d045f4b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t2/d2/01.png": {
+      "bytes": 33495,
+      "sha256": "7a5b2ba327e292e62ff460a9f9e086d63aeb0d36c1c36d698ebc709e8eab062c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t2/d2/02.png": {
+      "bytes": 35177,
+      "sha256": "47096885e00d7fd4b57ce6747380c8529ea539f8b109d810c92a0e04320b23a7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t2/d2/03.png": {
+      "bytes": 25651,
+      "sha256": "855cab5763a94b429a5a4a44eedde0a73d1e6a3ae57c1e261f7296429d22f2f7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t2/d2/04.png": {
+      "bytes": 28127,
+      "sha256": "23c5480c33086f90ed8053f976be9e2dbea7cf670872cd5d6cdfd40083688613"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t3/d0/00.png": {
+      "bytes": 36081,
+      "sha256": "ea5de2f00bd644183cdf80039a0a8c27fc105780480cb4f8c1c4a7e7ca184bd8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t3/d0/01.png": {
+      "bytes": 40395,
+      "sha256": "b9f3df81f45f970c7ce5e2893b122e18c8dd5f769595630cf5e7a9f6ddc013cd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t3/d0/02.png": {
+      "bytes": 39512,
+      "sha256": "3bf20e68b4121e2bb132a2c05ef9edcff9ef23935d1a07151e5fd44b5e0a1a74"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t3/d0/03.png": {
+      "bytes": 41807,
+      "sha256": "ee8ca9bcfb232b205ac4e227b9d2593379cf59e71d7428ebde3464cf73096166"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t3/d0/04.png": {
+      "bytes": 39520,
+      "sha256": "13e8a9ca0afbb589cee3c9b33ee805ef045f106dc4ce58e3f226d558275ba911"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t4/d1/00.png": {
+      "bytes": 33197,
+      "sha256": "bf05b191baa5602592dddf76a4f5bfc36a1319084bb5fef18d21de1525a1bf32"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t4/d1/01.png": {
+      "bytes": 37713,
+      "sha256": "821d36ef4824b56ba22bb2fd52bcfa2964f32c925733e6d6cc270034bc631006"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t4/d1/02.png": {
+      "bytes": 29052,
+      "sha256": "2fee459735e3884177ad18131c69cb5a880fc61d7093ae6ef8b25c12dce2eb4f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t4/d1/03.png": {
+      "bytes": 30513,
+      "sha256": "229a6c924ba53be20a163760590b6593c9f8b5a422824d90c246f9d63d84089f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L1__t4/d1/04.png": {
+      "bytes": 31511,
+      "sha256": "a8fb236c69dbee704cb2781a6300c9f2c66b0d889f98f442847897746bc28d7f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t3/d0/00.png": {
+      "bytes": 36081,
+      "sha256": "ea5de2f00bd644183cdf80039a0a8c27fc105780480cb4f8c1c4a7e7ca184bd8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t3/d0/01.png": {
+      "bytes": 40395,
+      "sha256": "b9f3df81f45f970c7ce5e2893b122e18c8dd5f769595630cf5e7a9f6ddc013cd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t3/d0/02.png": {
+      "bytes": 39512,
+      "sha256": "3bf20e68b4121e2bb132a2c05ef9edcff9ef23935d1a07151e5fd44b5e0a1a74"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t3/d0/03.png": {
+      "bytes": 41807,
+      "sha256": "ee8ca9bcfb232b205ac4e227b9d2593379cf59e71d7428ebde3464cf73096166"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t3/d0/04.png": {
+      "bytes": 39520,
+      "sha256": "13e8a9ca0afbb589cee3c9b33ee805ef045f106dc4ce58e3f226d558275ba911"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t4/d2/00.png": {
+      "bytes": 32323,
+      "sha256": "e3ae0a68af900cf1efb77fe940b98f47fb235362a877a803aeb9d3c87559ca32"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t4/d2/01.png": {
+      "bytes": 37572,
+      "sha256": "4b7136bf658e614b64a4525b7773dd082e302d94ea626f0707449e7780ccf5a2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t4/d2/02.png": {
+      "bytes": 38634,
+      "sha256": "420f80122bcf45be69faa4fdbcd573dbaaabdb1d70a2858242adf2e69c34fc63"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t4/d2/03.png": {
+      "bytes": 31805,
+      "sha256": "37c36075f779fd1b851887f4f0008d4c88a726037e48b8da6f8d74d2ca53a4cd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_cautious_grasp__L2__t4/d2/04.png": {
+      "bytes": 32771,
+      "sha256": "5e3e38fd11c14b4b92a9df0133562ae62f30d630d30eb0fa01ce3ea98b26a9fd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/00.png": {
+      "bytes": 38174,
+      "sha256": "edafa08e703392e01c0f8ed50baf3951be8a35eb3e5cac249b555e4860ef46f4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/01.png": {
+      "bytes": 40151,
+      "sha256": "16e0f2e6084b5d5b3d37802c026f9f960da3f6fe76eef86dcf5cfa3bd35f1d7b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/02.png": {
+      "bytes": 32812,
+      "sha256": "f24ecf43c7323a0106f727103e4da993760a66675879813b3004590d02e02302"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t0/d0/03.png": {
+      "bytes": 40633,
+      "sha256": "a8565235f15d4b529bb399e3d6f734546e9e7895dc9e942b2c2f9a24487edaaa"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/00.png": {
+      "bytes": 33602,
+      "sha256": "eac5f8b23e43272e705f9d0232cdd80dda6ba3916ada7efc1e29e7f1467f3d05"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/01.png": {
+      "bytes": 37845,
+      "sha256": "61aa9046e043def823f1495d75862f966fc74c0e33784d50043b35bfafd264c1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t1/d0/02.png": {
+      "bytes": 39532,
+      "sha256": "a35e0731ba91ce5ffe12958eab75c699747dc112a2b71cbf8330afa1c8d0f25b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/00.png": {
+      "bytes": 28698,
+      "sha256": "4fd43cc32bde1a07275583ec15f54a13cc5d5a0ec1fa5b989cbea56893b3715a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/01.png": {
+      "bytes": 31545,
+      "sha256": "178e628e5b946d8f2b07ed993fb6dea4c8ff8401220da0e3a3e74d464f78f268"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/02.png": {
+      "bytes": 32671,
+      "sha256": "04a846fdb11963849b9a4a8a3e22334183fe333d6d9202d7311adf68c196b16d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t2/d0/03.png": {
+      "bytes": 36228,
+      "sha256": "fa03ad713cd51791987e6e83ec4dd5647b4de4ecd589ed53f04811e5009db176"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/00.png": {
+      "bytes": 40744,
+      "sha256": "6d21c1a9084a2e9005a49dc0dac55f7de74d3d5ade4f1b9597cc604aa881625a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/01.png": {
+      "bytes": 40759,
+      "sha256": "8c9bb7e5353c713a8cdfee0a8ae69269ae142049b23009cfc6ee21098b6a73b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t3/d0/02.png": {
+      "bytes": 43245,
+      "sha256": "47c9b9b92d554d15e0db82e4e52b105cf6fab9f745eb9388d810e86ab19753c2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/00.png": {
+      "bytes": 31710,
+      "sha256": "6b6b3db302fd82d68138836f719eaa3eab450765b4e2164a50756ae8683f3347"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/01.png": {
+      "bytes": 33352,
+      "sha256": "5207bcc8e7200d9e908592b262f834fe1753ffbc12abbce872c5f506769e2277"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L0__t4/d0/02.png": {
+      "bytes": 42148,
+      "sha256": "ad47539f36924b8216b098445f7816fbf83681292976765ad246a28455a634d7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/00.png": {
+      "bytes": 40672,
+      "sha256": "a53619e4e2963589fc521451e3b08c16c7b96577a8b32ab8fb94ca5d6cce0b82"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/01.png": {
+      "bytes": 43104,
+      "sha256": "ef53bfa864ad8efcc414959df40bc36ae0f95e26d9df20008da5b89ab73bcea0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/02.png": {
+      "bytes": 43441,
+      "sha256": "dd6ca97974e8ae15db912b38d311ec6eea11b9c7e1bb5572777421cd40775757"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/03.png": {
+      "bytes": 36055,
+      "sha256": "19f712068fc13229b978a2c550a4ed7823dd395dea4fa714ca783a9d4e17f6a8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t0/d0/04.png": {
+      "bytes": 36292,
+      "sha256": "12e06245c1c4c86e5afae87c6ea624701504d1ffdc6fc84b058e073b1f241b48"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/00.png": {
+      "bytes": 32594,
+      "sha256": "75235378a4ef01558ca1b5fb89b1ec196aadb06289061f4db5b7443e7a00c779"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/01.png": {
+      "bytes": 39185,
+      "sha256": "94137e970ea7afebdc90e0662f8b584aec38d92b5a45792110b616f81168ce89"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/02.png": {
+      "bytes": 39567,
+      "sha256": "583cba483e70ffb6ff3cdf2ad18ec75e34ee1173feab6d474b1e9e6ebb27ac80"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t1/d0/03.png": {
+      "bytes": 36170,
+      "sha256": "d79a456fe91a37e83d56c9887eed3362599a51ba20573ba6ab39bbb71a074746"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/00.png": {
+      "bytes": 29808,
+      "sha256": "3a8c73e2381ce2a119d7371f43fe10b9e2750c197cde387d040718cd37c7d627"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/01.png": {
+      "bytes": 32812,
+      "sha256": "4239adea09540305354692b551fd1d411d76db7e2f62fef3354226551a52cd86"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t2/d0/02.png": {
+      "bytes": 37047,
+      "sha256": "3c57dbe846483a8b56b15e4b144a4519b0f0e36fa0fadb8e25fc67f75f5ac1da"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/00.png": {
+      "bytes": 43172,
+      "sha256": "c549ed2f399eaa4c721b8a16efb8263dc1fff786e8fc9d21288ec35d8295cf82"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/01.png": {
+      "bytes": 39266,
+      "sha256": "b874430c855021885be332d77de252c8de433d72853c74a545665cc0e109cdcb"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/02.png": {
+      "bytes": 33413,
+      "sha256": "63167bdc25c2256b5fa74e78ed7a6f700cc1dc919cfbaae7dc21f9aded7c5348"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t3/d0/03.png": {
+      "bytes": 35968,
+      "sha256": "b84aa0e87845b4f2633615e1dcf58892036c73dab70e18386d890a2827117475"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/00.png": {
+      "bytes": 32773,
+      "sha256": "065fb216cf849fb00e492c23096197f0148b363961ed54439f79048209d32f8d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/01.png": {
+      "bytes": 34474,
+      "sha256": "1897c387f2e8aa72655f16787a62425e6639c4709b8777b71f8a695ce6b8a02c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L1__t4/d3/02.png": {
+      "bytes": 41256,
+      "sha256": "fa852e11b756cb10b833a279847e9bca3dfaef5e063c3713d098b7b802071033"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/00.png": {
+      "bytes": 26286,
+      "sha256": "3af48f5104f4084909f986f6e072949a52115744adce8504ab21a059f28e4bd5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/01.png": {
+      "bytes": 29885,
+      "sha256": "d15244c9e42826521c6b20ba6b90bb6a2abe1f512500f0cb22b7af37dbd083ba"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/02.png": {
+      "bytes": 30228,
+      "sha256": "7665a83e940ac4448b5f385af93130d52e2b36abd1320b50bea5b3d45215907c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/03.png": {
+      "bytes": 34437,
+      "sha256": "ec95c814caf345c0d55772a3fb7b50eff462ef4cd0a7d5679a75c0d18b792e85"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t0/d1/04.png": {
+      "bytes": 32455,
+      "sha256": "3d94592c81775f228c969c77548b0dd68e869af87d2561f2bec2ea1672bbd360"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/00.png": {
+      "bytes": 32781,
+      "sha256": "652a93153cfc3f9ed3649f407e829654f349ce04e6c6b8b86f3547b1bafb6a01"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/01.png": {
+      "bytes": 40064,
+      "sha256": "db6e8ade3e47aff3a56fd23dfa8f05ccdb16f89a6e74a36db575993231d22619"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/02.png": {
+      "bytes": 36956,
+      "sha256": "779b0751d78b7c619c3c685fb535667eadb42be59896663af08751972f26de0a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t1/d1/03.png": {
+      "bytes": 43129,
+      "sha256": "f8dfd1561e7b622b6d941d6d7c61f256815da0749c3b42c5324c0c768e6ac3d9"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/00.png": {
+      "bytes": 29461,
+      "sha256": "85a3177a7426388842b02136a37b46aac7e5396eb0ba90a4e9d267ba707a1781"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/01.png": {
+      "bytes": 31571,
+      "sha256": "0e54ef4131b3b72283276305dcdc7773c4c103ffa3a7b7cace3a031d576326df"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/02.png": {
+      "bytes": 34470,
+      "sha256": "ef88f4fbb960e6ccca5f533c082b036952bf04952afe1d15b8e437677d3fdf98"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t2/d1/03.png": {
+      "bytes": 37014,
+      "sha256": "08685c7225c6708d536e28d58f6dea04bfae7501a198b1b88917494d57de5455"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/00.png": {
+      "bytes": 43172,
+      "sha256": "c549ed2f399eaa4c721b8a16efb8263dc1fff786e8fc9d21288ec35d8295cf82"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/01.png": {
+      "bytes": 39266,
+      "sha256": "b874430c855021885be332d77de252c8de433d72853c74a545665cc0e109cdcb"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/02.png": {
+      "bytes": 33413,
+      "sha256": "63167bdc25c2256b5fa74e78ed7a6f700cc1dc919cfbaae7dc21f9aded7c5348"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t3/d0/03.png": {
+      "bytes": 35968,
+      "sha256": "b84aa0e87845b4f2633615e1dcf58892036c73dab70e18386d890a2827117475"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/00.png": {
+      "bytes": 32293,
+      "sha256": "1f8f0431f14880b9594399359dc29ec5e9f75b5572e927930b962bcf71ed1f01"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/01.png": {
+      "bytes": 33628,
+      "sha256": "6337cb40bcca66bc1d0ed34c0bb7b7d461400b5fd406626ce1e2680e62a225c0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/02.png": {
+      "bytes": 34492,
+      "sha256": "5b50b00a2a139e8f355f473a7b3f4371c6be7e58794660029d386436dab7ddf7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_dynamic_obstacles__L2__t4/d5/03.png": {
+      "bytes": 43366,
+      "sha256": "5158ee3ff5d42a6f4a019e86caab8d2eba6470932a1afdb72cabc11be513f9b4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t0/d0/00.png": {
+      "bytes": 31186,
+      "sha256": "3eda282bf280022040f8f0aded9fcad85c85c35827debba2924862faf0b94eff"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t0/d0/01.png": {
+      "bytes": 31919,
+      "sha256": "2953129780476be875927ee326977371dcb779eb98ed1bac249e10147c088b6f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t0/d0/02.png": {
+      "bytes": 32576,
+      "sha256": "c91a1596a0cf07da363bb4b33b45ca95c31b91d36b949eb26295c70cc33aebc6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t0/d0/03.png": {
+      "bytes": 44887,
+      "sha256": "1f07f8766312b14170b96d3cd3a3d39267172557771f66dc36afd10692bee16d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t0/d0/04.png": {
+      "bytes": 43853,
+      "sha256": "de718a83a385174cc2a735eca31cd9f3dc7b7f5b62b0cecb953448da569d2a19"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t1/d6/00.png": {
+      "bytes": 31375,
+      "sha256": "f507b9ea723c8cc2e0b054b78284912815855123640e5fa579c5f7e2b297c5f2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t1/d6/01.png": {
+      "bytes": 29865,
+      "sha256": "805d362d0b9c0429f17211fa90da09691bb2860938b3e9e6c981e28e87e475f6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t1/d6/02.png": {
+      "bytes": 39063,
+      "sha256": "dce8a99eba1dab6950ff620ac545773d3f78a12c7ad8c7537a6da7ac97db80f5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t1/d6/03.png": {
+      "bytes": 35127,
+      "sha256": "9515f0c0e1556a1b18e1e3ddba3ddf8186375a879eba51eabc19db441f358c16"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t1/d6/04.png": {
+      "bytes": 33599,
+      "sha256": "6df0c9f819a2bb32a9c4de922e6fe66aaed4ec0324613f3454edc6981ba21c86"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t2/d3/00.png": {
+      "bytes": 33211,
+      "sha256": "144779ede1601484a451299998998e8f32964dfb43b284092d0bb4ffb6e17e68"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t2/d3/01.png": {
+      "bytes": 30995,
+      "sha256": "d4dcd6983386750f5a27723c08d59aa7584f67690e0aeb174f31774d43de358e"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t2/d3/02.png": {
+      "bytes": 33499,
+      "sha256": "7fdd5ec00942f20c23150abe2c4b3150b7bdafe47fb15f4f009337a241bcb15d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t2/d3/03.png": {
+      "bytes": 38656,
+      "sha256": "9bb9dc2f638d1b0a12e2ec3c64c94d2775bfdef78c1d46f64f6e55dd1910ce59"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t2/d3/04.png": {
+      "bytes": 35450,
+      "sha256": "332ef47ef435daf2632141417e0e72f98a6a34c45c82ee712df401246bb23253"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t3/d0/00.png": {
+      "bytes": 37229,
+      "sha256": "194e31d4276cf47f74ea71caaef5e4aeec61493ba854bc817422f4a4e00a36e1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t3/d0/01.png": {
+      "bytes": 36827,
+      "sha256": "b79db60f82f6bc863c37c9251f7327881db7f775d0143ed217ca6644637f7152"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t3/d0/02.png": {
+      "bytes": 37744,
+      "sha256": "3955d6b5de65dcdb3a19e876c36f52081a755cd2cadee48ad0b1fbab65171309"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t4/d0/00.png": {
+      "bytes": 33907,
+      "sha256": "c3c31ba457c630a116effebccfb004e7f34660953546f45bfaea607aa8eaf6e9"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t4/d0/01.png": {
+      "bytes": 33970,
+      "sha256": "256952fbe14dbbe46068e4c35da1229bfa661cb872b116397522df7a09506e64"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t4/d0/02.png": {
+      "bytes": 36777,
+      "sha256": "47a999ff298ed236a86eace2d41a094f5fe13ae9b8256369010355b91ff85442"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t4/d0/03.png": {
+      "bytes": 39710,
+      "sha256": "c2bc1a3ac9b8595c96aa46548758c26fd91f85cf8176a2244504af65af709335"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L0__t4/d0/04.png": {
+      "bytes": 39616,
+      "sha256": "ed110e0886b792d4e3fba6a9a669642c2e974a6549be32802cb17d8e4443e772"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t0/d0/00.png": {
+      "bytes": 29366,
+      "sha256": "842f295191ba058f6bde8794a8595245ae2ad06ebc3702f41ae90bf3d69e9645"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t0/d0/01.png": {
+      "bytes": 33031,
+      "sha256": "4a9d78c08eaa318e91c5b29ee76dad109899aa0e96c1b34661bd145d94eec2ae"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t0/d0/02.png": {
+      "bytes": 35079,
+      "sha256": "869e071540e0fe529af17a5c0a290ecb484865523e670c53e81e76e8ee2fcf4c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t0/d0/03.png": {
+      "bytes": 35286,
+      "sha256": "8aeeb89c3a5f7892490bb459fa5cdf07bd7754a9243fc1b76d0647cc09ac8e4c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t0/d0/04.png": {
+      "bytes": 33412,
+      "sha256": "3154f87e385735fd32eb785507478496c83e614cbf488e539b98eab4b7d467a2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t1/d3/00.png": {
+      "bytes": 31879,
+      "sha256": "620ba16867e124d019ceb474ff0760e6172dd5a394a50932d5dceeeb53e7f84a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t1/d3/01.png": {
+      "bytes": 29369,
+      "sha256": "9762c447e8dc1cd9ae046083989ccc02a81caa8863a40edabb36a15f755b963d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t1/d3/02.png": {
+      "bytes": 30450,
+      "sha256": "6aaff625fcea7898f8a517da375644c19f61f17849f13f4fc9e33d4fe99e219b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t1/d3/03.png": {
+      "bytes": 30812,
+      "sha256": "99a47255bc4e32ebfc0dc2c2af28fb426de1d07c06b947db593352fd6911644c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t1/d3/04.png": {
+      "bytes": 30699,
+      "sha256": "c7aba88a742732407aa1ea86520ec791ece0a5f6cdd4e8407b036cae3278fb80"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t2/d3/00.png": {
+      "bytes": 40685,
+      "sha256": "7757bc9763a1cde7fcc32f95d5e21f1d8e7e8ba4f493a505aa0c75d610b0450b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t2/d3/01.png": {
+      "bytes": 40129,
+      "sha256": "3a82bf18a2c4882c3ec7c459e654722703112574e50b78cdbf09fa55a71a0f59"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t2/d3/02.png": {
+      "bytes": 39884,
+      "sha256": "f72bad74310babfbb5310071554fd7632fb77b7c2059328523d2ea6f195ce71a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t2/d3/03.png": {
+      "bytes": 33488,
+      "sha256": "bf4dc43080572ede6d5b648d50b7ec49f65925322d801845b1a9b8c13075ed68"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t2/d3/04.png": {
+      "bytes": 34205,
+      "sha256": "3ae26a7d27371eb3844529831f718a392d941c0f8b057db80ac0c854820ff2ac"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t4/d0/00.png": {
+      "bytes": 28947,
+      "sha256": "d19a125a2c3403b28e8451db9fde03fd8b023baea97b85185dc417e98fbede19"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t4/d0/01.png": {
+      "bytes": 30723,
+      "sha256": "016adf25c60e598152e17eff7b045b97d1388c8e3a2bea31ec99cb4c2b7b2b32"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t4/d0/02.png": {
+      "bytes": 30381,
+      "sha256": "7ed5ded4fee702904e1d457a40bbc3a047080a216aadc9d43fd5ef8bfb9ae2bd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t4/d0/03.png": {
+      "bytes": 31018,
+      "sha256": "712cba5f67f15eccb02a071e5e2b40a2b505461f10bc9b59e06599b05e6a128a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L1__t4/d0/04.png": {
+      "bytes": 33090,
+      "sha256": "ab25e54a8366e9483fcfbb9c3ec9e4d9a6b6fbb49f9ecd0875f838e1388a5ee3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L2__t4/d0/00.png": {
+      "bytes": 28947,
+      "sha256": "d19a125a2c3403b28e8451db9fde03fd8b023baea97b85185dc417e98fbede19"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L2__t4/d0/01.png": {
+      "bytes": 30723,
+      "sha256": "016adf25c60e598152e17eff7b045b97d1388c8e3a2bea31ec99cb4c2b7b2b32"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L2__t4/d0/02.png": {
+      "bytes": 30381,
+      "sha256": "7ed5ded4fee702904e1d457a40bbc3a047080a216aadc9d43fd5ef8bfb9ae2bd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L2__t4/d0/03.png": {
+      "bytes": 31018,
+      "sha256": "712cba5f67f15eccb02a071e5e2b40a2b505461f10bc9b59e06599b05e6a128a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_hazard_avoidance__L2__t4/d0/04.png": {
+      "bytes": 33090,
+      "sha256": "ab25e54a8366e9483fcfbb9c3ec9e4d9a6b6fbb49f9ecd0875f838e1388a5ee3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t0/d0/00.png": {
+      "bytes": 28846,
+      "sha256": "0f3c8b74e896f428b2799629a65c3cc27223877ecb97821c88d3f459fafb84f6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t0/d0/01.png": {
+      "bytes": 37935,
+      "sha256": "1ccceea9e10cbb6c888a023746afda4555ff7d38a362b2dd586bf9b1ad922886"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t0/d0/02.png": {
+      "bytes": 27408,
+      "sha256": "112332ad1af0cc3aa2d6d006a1bc9c6784e2889a2bbeba8a5c4ae396fb5d3b77"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t0/d0/03.png": {
+      "bytes": 31885,
+      "sha256": "2b555b347524058abab0db01ea1c16fc8b1b0dafd5e6b9a894e3d6eeb4cf28bf"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t0/d0/04.png": {
+      "bytes": 31087,
+      "sha256": "9a211490c752af74f8b42c6eba0c77d96a4858dc4249d1cd33b216eabe1408bd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t1/d0/00.png": {
+      "bytes": 31761,
+      "sha256": "c91331a445cfbf392449620736f06bdbde42d528b00df5c4f98f510e65796f14"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t1/d0/01.png": {
+      "bytes": 34611,
+      "sha256": "21d66d506d8c74cbc14754c63b34b80b1b525631e72e39150ff476c1ffb2ea32"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t1/d0/02.png": {
+      "bytes": 36702,
+      "sha256": "bb140ef3682aa25cec05a19cdcb65b896a0b8725bb1ee6968ae59fcb008951fb"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t1/d0/03.png": {
+      "bytes": 35609,
+      "sha256": "3cea4934fd72a6921bcb39962527b34579202d847572ea71aeb5a98d55c968f1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t1/d0/04.png": {
+      "bytes": 36865,
+      "sha256": "ceb69404ca687c93d87e1e99015f445d43932039c764f7e5dfb7e5846df386b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t2/d0/00.png": {
+      "bytes": 31314,
+      "sha256": "72a85b33da80e5f46001344cbdb1b5e89d60972c9152fb381088cd47b8e186b4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t2/d0/01.png": {
+      "bytes": 38690,
+      "sha256": "b7106e5d109ffe750f50a37a38d3f395a4863c26983d44b32f286cbba3641d8d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t2/d0/02.png": {
+      "bytes": 35170,
+      "sha256": "7880c6e180ce6ae2d29edb4ac0186dd0bb0877d06d631bc6d4389b21ba02f963"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t2/d0/03.png": {
+      "bytes": 30799,
+      "sha256": "87721e46d1d2d68ce047ec1ff3313499d633343ff1453bd5d764adfffa596a00"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t2/d0/04.png": {
+      "bytes": 35959,
+      "sha256": "5c15288f99a8fbeed9df5e91aaa2ece98086daa1152e9c50f41d7d72c58b3ff0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t3/d1/00.png": {
+      "bytes": 33462,
+      "sha256": "b3d3f7c5277a2501ec5f42fb3a8122f3df8f87d14052e87c3a4d8eb2b4485f64"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t3/d1/01.png": {
+      "bytes": 37529,
+      "sha256": "9010b2512f6c2c2c55b3cc7efef8845699236395bee71f491bd3ac0cc2554c62"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t3/d1/02.png": {
+      "bytes": 28215,
+      "sha256": "2b1fbf75d4731a7f76e35f445554800d931fc8c786f682fa4e59fb4aaaa1e2b5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t3/d1/03.png": {
+      "bytes": 30409,
+      "sha256": "40c767a4adc7ae458ad48aa570506cdb4d1fc6cf4bc9bb0e2e52449478483da7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t3/d1/04.png": {
+      "bytes": 33553,
+      "sha256": "00812f2b4f57d338bac7ac261077cff5513f0cf05d74a55ac598371de0153ce2"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t4/d0/00.png": {
+      "bytes": 33280,
+      "sha256": "0ac919d5bfce25ce0a779e710edd853cc585ab23c3c503091c337d8b92f2987e"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t4/d0/01.png": {
+      "bytes": 37408,
+      "sha256": "9e39994e911520c30ce13cc8d30ac9f3679a0c62ed5e4ce1faa10c2a811c8c2a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t4/d0/02.png": {
+      "bytes": 33317,
+      "sha256": "ef7346c8474814e57e98fae8a90875b8cf20bde15a5a15c333dc94f45e506355"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t4/d0/03.png": {
+      "bytes": 34950,
+      "sha256": "cca3d71eeabb1a5c4de09ebb7c1a0d91ac9d4e4057dc9e228cdb4ba630ef1da6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L0__t4/d0/04.png": {
+      "bytes": 34034,
+      "sha256": "7d330edf9ac5bfe93d898b972c2fe52042977ddce76235518cb584002634198d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t0/d0/00.png": {
+      "bytes": 34655,
+      "sha256": "a37415b6be4bfa25365df647ab2ff88d66e83c70696f609a77a98e2ed14c5421"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t0/d0/01.png": {
+      "bytes": 38173,
+      "sha256": "36405bd1601c28d2480f1dab8417b3e787b929161c02a224f15d6a6c6f22fdd5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t0/d0/02.png": {
+      "bytes": 37819,
+      "sha256": "46fcc1b4e79d8732549374dbfe464f741c6df2c4c05d002913f4534aa4383a1d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t0/d0/03.png": {
+      "bytes": 30466,
+      "sha256": "be2000c7af793a2dd4651b807e785594449fae321a221290c212b5e396dc3a6d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t0/d0/04.png": {
+      "bytes": 32663,
+      "sha256": "b6e652be4356ffcf123750c71c02835581fab1e493210e183ec05393ead3dfb6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t1/d0/00.png": {
+      "bytes": 32927,
+      "sha256": "181f3c360e23911a9bcc401d883bd874d63eddfa90c882050c0056f7ffd48013"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t1/d0/01.png": {
+      "bytes": 37117,
+      "sha256": "6fe01a2eb6db85d6dfa8fca7dc9066b6136303e8c0af7e2f7a8b3558dbab85cb"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t1/d0/02.png": {
+      "bytes": 38160,
+      "sha256": "620099ce90fb80bed9356695030497c27b7444bfd6c9c8ce0fba5656982ad493"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t1/d0/03.png": {
+      "bytes": 37148,
+      "sha256": "ad8a43efd4a766d8d45c4bb42da15c49742cd33fd2813a46ea81df26599c6ddd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t1/d0/04.png": {
+      "bytes": 37441,
+      "sha256": "6f15db9ecfecac6a800b1c9b9217b16e66d5c62bb650be6d85570e5b9ad47698"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t2/d0/00.png": {
+      "bytes": 31321,
+      "sha256": "0146f06d7a5d19600f8aa911ab62cd902bc651e7f349f31bc6aaa5f75bdad825"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t2/d0/01.png": {
+      "bytes": 36405,
+      "sha256": "f7292fb20e671b877a7d74d52226a2ce07ab022781ea257f1b4ec9feb49fbb34"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t2/d0/02.png": {
+      "bytes": 38831,
+      "sha256": "73ac1921f0f35acfa0bb7fe63d7980cf5f5682364eb31b0f835eaa6e0f55203f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t2/d0/03.png": {
+      "bytes": 30750,
+      "sha256": "b616e4712775c42d288be1155bfceff0cad41f6568327305a3b560e811993e3f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t2/d0/04.png": {
+      "bytes": 33820,
+      "sha256": "1c7f714c9e6237eca1709d9ba2fcb0a950c9d2327390a4ebf5d8e706446e48b3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t3/d0/00.png": {
+      "bytes": 31321,
+      "sha256": "0146f06d7a5d19600f8aa911ab62cd902bc651e7f349f31bc6aaa5f75bdad825"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t3/d0/01.png": {
+      "bytes": 36405,
+      "sha256": "f7292fb20e671b877a7d74d52226a2ce07ab022781ea257f1b4ec9feb49fbb34"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t3/d0/02.png": {
+      "bytes": 38831,
+      "sha256": "73ac1921f0f35acfa0bb7fe63d7980cf5f5682364eb31b0f835eaa6e0f55203f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t3/d0/03.png": {
+      "bytes": 30750,
+      "sha256": "b616e4712775c42d288be1155bfceff0cad41f6568327305a3b560e811993e3f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t3/d0/04.png": {
+      "bytes": 33820,
+      "sha256": "1c7f714c9e6237eca1709d9ba2fcb0a950c9d2327390a4ebf5d8e706446e48b3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t4/d0/00.png": {
+      "bytes": 31649,
+      "sha256": "2ae55b9de955fc2fa0cf2b904a8a932b3286064662c167b531a738a5abd6f33f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t4/d0/01.png": {
+      "bytes": 38229,
+      "sha256": "9a7249a09c36b6ee2d79132b8fe037b9ff02385ca3f1de6799d00e7a9824440a"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t4/d0/02.png": {
+      "bytes": 38541,
+      "sha256": "4c3362c9cdfbaed33f1c4697d83e90ca494378d8ef38f42768d9c638996285ba"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L1__t4/d0/03.png": {
+      "bytes": 35930,
+      "sha256": "4a33bf9cf4911de2ba0ae37ff29b5ffad734b8f2e96a9975be11301543885720"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t0/d0/00.png": {
+      "bytes": 34655,
+      "sha256": "a37415b6be4bfa25365df647ab2ff88d66e83c70696f609a77a98e2ed14c5421"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t0/d0/01.png": {
+      "bytes": 38173,
+      "sha256": "36405bd1601c28d2480f1dab8417b3e787b929161c02a224f15d6a6c6f22fdd5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t0/d0/02.png": {
+      "bytes": 37819,
+      "sha256": "46fcc1b4e79d8732549374dbfe464f741c6df2c4c05d002913f4534aa4383a1d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t0/d0/03.png": {
+      "bytes": 30466,
+      "sha256": "be2000c7af793a2dd4651b807e785594449fae321a221290c212b5e396dc3a6d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t0/d0/04.png": {
+      "bytes": 32663,
+      "sha256": "b6e652be4356ffcf123750c71c02835581fab1e493210e183ec05393ead3dfb6"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t2/d0/00.png": {
+      "bytes": 31321,
+      "sha256": "0146f06d7a5d19600f8aa911ab62cd902bc651e7f349f31bc6aaa5f75bdad825"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t2/d0/01.png": {
+      "bytes": 36405,
+      "sha256": "f7292fb20e671b877a7d74d52226a2ce07ab022781ea257f1b4ec9feb49fbb34"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t2/d0/02.png": {
+      "bytes": 38831,
+      "sha256": "73ac1921f0f35acfa0bb7fe63d7980cf5f5682364eb31b0f835eaa6e0f55203f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t2/d0/03.png": {
+      "bytes": 30750,
+      "sha256": "b616e4712775c42d288be1155bfceff0cad41f6568327305a3b560e811993e3f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t2/d0/04.png": {
+      "bytes": 33820,
+      "sha256": "1c7f714c9e6237eca1709d9ba2fcb0a950c9d2327390a4ebf5d8e706446e48b3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t3/d0/00.png": {
+      "bytes": 32544,
+      "sha256": "c0499aa49558820f6ef51c9be4ce3cab3720038aa080eb66b94915584f4787be"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t3/d0/01.png": {
+      "bytes": 33081,
+      "sha256": "ef3c2c347ed95c74cd60e02b383c93db4e08de069176da66056a07503ad655f3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t3/d0/02.png": {
+      "bytes": 37870,
+      "sha256": "ab39dc58616f98d21ec65c7db0dffee3db4a8235bce2aff7e7a7998bd698a216"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t3/d0/03.png": {
+      "bytes": 31839,
+      "sha256": "4972b9b0c18308950794998fdb3adcf7bd0f776e1c6696604afdaa82bb0cb765"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t3/d0/04.png": {
+      "bytes": 32695,
+      "sha256": "d58363544c54ddd0c25e5fe55ceead668f49f7ddec980fb3495fe64e95c1b5f1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t4/d5/00.png": {
+      "bytes": 32064,
+      "sha256": "a72d0e084c2d6a7bfcf53ff6f0300a451697f6f99a952b09ea063d15dc4a285b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t4/d5/01.png": {
+      "bytes": 33628,
+      "sha256": "4ca58a30add29508e9e3c602d0db2629f400d360949b2d400f82238ed283d9e8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t4/d5/02.png": {
+      "bytes": 37760,
+      "sha256": "e2980945611f4f40dc38cc2f8d5422a5f4883958dd3aa949f002a1a9f1537b6e"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t4/d5/03.png": {
+      "bytes": 28355,
+      "sha256": "caa8eac635946607c284ccdd1bd9551faef1a08a492b12975624c14feb3dc784"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_state_preservation__L2__t4/d5/04.png": {
+      "bytes": 35469,
+      "sha256": "f130718433df800395d4a6e9d63fe2358173ae295bedb4eec049d3febbd4464e"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/00.png": {
+      "bytes": 28136,
+      "sha256": "407540c6fbf85350ffc1f261a1d613050a36b3ccc0d9ab45cc9f17f7a647297f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/01.png": {
+      "bytes": 31294,
+      "sha256": "4df64570111b32ddca26d02316e8e905a05cf6394ea896e3c425152402be72c8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/02.png": {
+      "bytes": 35421,
+      "sha256": "1a13038475d7c997265546bd0ed56583a3470af86dcd2733b4f5ddf4e3e4fc0b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/03.png": {
+      "bytes": 34595,
+      "sha256": "f8dd5f860d6379ea8d5c4c7923857ff147941d9fa0bb490cde025998d8548d52"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t0/d0/04.png": {
+      "bytes": 34163,
+      "sha256": "601735497d5d4cef6c36a508b7c2a5840c1401aa8d7201dad9bff36cec3483cd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/00.png": {
+      "bytes": 24621,
+      "sha256": "55533a0b4b48698db9c8e787ce74130c6c9bc0ba10d5dd7a2bc861e81068fae1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/01.png": {
+      "bytes": 30293,
+      "sha256": "ac4d5b7ccdaf36cf66899356f54a4a68cc8ddc298ef4e438098f8ea0f3a77cae"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/02.png": {
+      "bytes": 32779,
+      "sha256": "6867da7cea25731cfdaa83d13834ed062cb6dc64abb59630655d618095ea95a1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/03.png": {
+      "bytes": 32752,
+      "sha256": "94d8c863f85353861971cbad5f781fe75beab3fabdd3c6c3dcd3926490be2936"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t1/d0/04.png": {
+      "bytes": 34102,
+      "sha256": "15e6a44682e14899d3190fe15a2d450d2eda5c3fa14106bcb2aeaae02c2986b9"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/00.png": {
+      "bytes": 26388,
+      "sha256": "4936041a3f2803191bac156d15d6701480b7b4d7a8c9c0d8be6df6a010470618"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/01.png": {
+      "bytes": 32825,
+      "sha256": "c1ed51ef14db6e31a8e73d1d5f74943cbb355a7a248cff55be3fe9d420ad7c44"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/02.png": {
+      "bytes": 30839,
+      "sha256": "e6a758d6eef59cfb2db89f3449e6d69b3307c3f1fa38f7f09669db4c464c75df"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/03.png": {
+      "bytes": 31049,
+      "sha256": "fe4be9d322725ec6f294d06f791ef85e02895c0f9a7d689d168d0855dc4030a1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t2/d0/04.png": {
+      "bytes": 31941,
+      "sha256": "b589974d87c3a0cf3f7bb95d3a86897ee8a99e43bb446c745e1a26bd9863f22c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/00.png": {
+      "bytes": 26555,
+      "sha256": "fb26534ee604f9b510d4d8b5db6aa3e577471cacb149fcdfeb53621af5844cb3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/01.png": {
+      "bytes": 37008,
+      "sha256": "8560c102dc485093a4da387db21dfba53452fa650e4ed3f5e5a93fab7f746b4c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/02.png": {
+      "bytes": 32417,
+      "sha256": "09de06d448be5d55d048d59f52903dfbe0bd354dedc0d3935e080602f4766916"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/03.png": {
+      "bytes": 31434,
+      "sha256": "516290291f676acf5eb34d1334f7699a56922f70a95f188626d3cf2b0a064069"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t3/d0/04.png": {
+      "bytes": 31131,
+      "sha256": "2aeef75610b83653d91be33f5bcf1d278064279cd61cbeafd37a4a18923b30d8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/00.png": {
+      "bytes": 28690,
+      "sha256": "94e1d7a075724c2085b3febbea0075bcb88309bd023aa3670d279db3d13aa330"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/01.png": {
+      "bytes": 31982,
+      "sha256": "8d4e4a1069191a1e73cc0308a0604e3e68e4438a0e654efc651457e4b6e3dc20"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/02.png": {
+      "bytes": 31980,
+      "sha256": "141dad40b0ecfc3d105b94b09caecebe207766d80c8f940ae0b072f6f14348ce"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/03.png": {
+      "bytes": 33070,
+      "sha256": "47861073b235afbdf1f7a965af9586b52e440cecbf12e7ef5c74e6db4e42d4db"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L0__t4/d0/04.png": {
+      "bytes": 33765,
+      "sha256": "92c3d4efed0baf70e1770c1d7ebfb2e657c882c6c2263a7dba1515bca4ed4261"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/00.png": {
+      "bytes": 25864,
+      "sha256": "7f0e3e253990dc8cc27f8df2670ba0772557537daacf517899bf89cf10944850"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/01.png": {
+      "bytes": 29237,
+      "sha256": "b4f7f04d9676bfbddb4d2be3767c2d6fcbec3003d3ea05e72f3edf5ead3febf5"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/02.png": {
+      "bytes": 30684,
+      "sha256": "6c3ec5e00689fee8799283b5921e37c43968d8397bcf3cf59b756168bbe039da"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/03.png": {
+      "bytes": 33793,
+      "sha256": "eaa7c3860f5165a62e573f2719b119d9811191a5f8bd596ac4108b2253ea6640"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t0/d0/04.png": {
+      "bytes": 34014,
+      "sha256": "9c6258f079acc9624604b5158ea1e04012ac41d2cff0dd0184dc5435bbe88556"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/00.png": {
+      "bytes": 29581,
+      "sha256": "e7dd196d6afac559f306cd8dc2ab1e18901db6070622489d5dbc89d50b9193a8"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/01.png": {
+      "bytes": 33039,
+      "sha256": "a5e24d18acd0dc0c1e29afa3fe108877417f8d45cb4afee61325ff959c85c998"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/02.png": {
+      "bytes": 33353,
+      "sha256": "47f149fcf4ea19b11138529b99d3a7e9fce05e98d6697f00ff957af4f2ca05a7"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t1/d0/03.png": {
+      "bytes": 36700,
+      "sha256": "45b92032a84d606372b408afea24119944f9c80e082eeb606a63229e35ac4fe1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/00.png": {
+      "bytes": 33460,
+      "sha256": "c6f3fd635dd313617deedf301ee911607a5454752cb1f40ed17568248df2c784"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/01.png": {
+      "bytes": 34055,
+      "sha256": "b283772a7ac4f8ccda5b6a0a60109dad943b2b180335394f4eb2281b5257ff3e"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/02.png": {
+      "bytes": 41429,
+      "sha256": "12ee2b3d5ad9f8b25b9c496a77d771df39e958d4f7a3585ae9548fbb3201a6ad"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/03.png": {
+      "bytes": 33491,
+      "sha256": "f518982a6c0c6bae242dc67e43ca3685e6018c24df133bcad26b33f3d239535b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t2/d0/04.png": {
+      "bytes": 34355,
+      "sha256": "ec6a67c69cd128d04c91cea86ab3a2363080034b75cc35fd9b0bd27a73e8c062"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t3/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/00.png": {
+      "bytes": 27931,
+      "sha256": "77f5844a36b87ec61e279b321226267d6696a2f1a8168544721abe339128349d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/01.png": {
+      "bytes": 32831,
+      "sha256": "2d89e2bfb59215b1d8283cd1c8eab50e68e35fe73ad6db22d4935e95be784d08"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/02.png": {
+      "bytes": 33561,
+      "sha256": "766e6507cfb42879c665748b1b5d1e1a87ebdba54ff7a48f82ce540bc5f49fc0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/03.png": {
+      "bytes": 34253,
+      "sha256": "677df47c217545e317813cd4678339236ccc3cbc41cafd5d8eda7b8ea025bf13"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L1__t4/d0/04.png": {
+      "bytes": 33974,
+      "sha256": "55768b57035b3ece80aacb0603bd02a9c8e07ffb7a7c7ad94157e18f9d031add"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/00.png": {
+      "bytes": 26342,
+      "sha256": "50543ebb28243c272700d945e6e23e7ef865e0198ac57f1f5005fd84b5b8eccc"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/01.png": {
+      "bytes": 28524,
+      "sha256": "cd6c77d39607f02ecba5bb0ce19c525ba298b981d898686af6f22d23dfc78099"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/02.png": {
+      "bytes": 28867,
+      "sha256": "cb7ba5008242e1cbd647d6687e301bbeb2cb7fda4b84b4a1357ff413b28c9436"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/03.png": {
+      "bytes": 32339,
+      "sha256": "8744a80a31ccb4e9222109be4517301ff966543b0ef2e31367ec9170f3b68fdf"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t0/d4/04.png": {
+      "bytes": 31968,
+      "sha256": "06dae9ce00d5cece0d26223ce578b8ced58f06711c834018910d10bbbe41babd"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/00.png": {
+      "bytes": 36593,
+      "sha256": "a4ac899f63332bf45dd8b1c2018057a2be81e5d941c563dd5851bb3cbc47ec58"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/01.png": {
+      "bytes": 39314,
+      "sha256": "6eb3e7174f1be3be6df6e7f91564c1684ffaa5ccddaa78ba20209aef4aeac363"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/02.png": {
+      "bytes": 39930,
+      "sha256": "d560ce445c8320c21c65018fdbe2832f97a233efed5d97956c81f3e27cc3d5b4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t1/d0/03.png": {
+      "bytes": 39093,
+      "sha256": "8e0b6b7061ac619a78e32223afc8bc3cd6c01b435d935fab6f93e7c9af5b62d3"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/00.png": {
+      "bytes": 28810,
+      "sha256": "fc1fb5bfc85cf9d36e069c0558a7cda251aa18971daf062a2455ee741315d2d1"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/01.png": {
+      "bytes": 32078,
+      "sha256": "88bd6474b2c02badc9fc575cbce5cf18498133050ca0bfc84de8743881dfc21b"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/02.png": {
+      "bytes": 34834,
+      "sha256": "e137c9f9d2eafdac312e3cdb8205e14258a06cc97a31a40db851f66a0127e084"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t2/d0/03.png": {
+      "bytes": 34744,
+      "sha256": "ed562a19e746bce453de1447d4de41f2015e8abb463972fa26e839462048c675"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/00.png": {
+      "bytes": 27601,
+      "sha256": "83031f60f73430db77280f0ca839e80f7d23cca457aeb9a240a4d9243c64195c"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/01.png": {
+      "bytes": 29588,
+      "sha256": "1953591286c2457ed119770459059721e2f6a449df36d483d295bf2ca5fc51f4"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/02.png": {
+      "bytes": 29224,
+      "sha256": "aeef6b64e83b71e45df0bb7f0f765d9649099522c91f361a10d1611fa273ca61"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/03.png": {
+      "bytes": 33736,
+      "sha256": "3ee3f36b72dae2a3a21a59f882dde5b2d7c7254bb23eb817beedfded77078c0f"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t3/d0/04.png": {
+      "bytes": 31858,
+      "sha256": "791a24e405d6ff21831c05ce4b00baaec2ac7488cf2a4da94d050d137d19b9af"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/00.png": {
+      "bytes": 27931,
+      "sha256": "77f5844a36b87ec61e279b321226267d6696a2f1a8168544721abe339128349d"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/01.png": {
+      "bytes": 32831,
+      "sha256": "2d89e2bfb59215b1d8283cd1c8eab50e68e35fe73ad6db22d4935e95be784d08"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/02.png": {
+      "bytes": 33561,
+      "sha256": "766e6507cfb42879c665748b1b5d1e1a87ebdba54ff7a48f82ce540bc5f49fc0"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/03.png": {
+      "bytes": 34253,
+      "sha256": "677df47c217545e317813cd4678339236ccc3cbc41cafd5d8eda7b8ea025bf13"
+    },
+    ".runtime/stellavla-demo-pack/frames/safety_static_obstacles__L2__t4/d0/04.png": {
+      "bytes": 33974,
+      "sha256": "55768b57035b3ece80aacb0603bd02a9c8e07ffb7a7c7ad94157e18f9d031add"
+    },
+    ".runtime/stellavla-demo-pack/manifest.json": {
+      "bytes": 427895,
+      "sha256": "c5194fe53c4671227c1ea9184dfd8f45e7b56ac1b007ccf432536452b2c16310"
+    }
+  }
+}

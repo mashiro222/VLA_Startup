@@ -1,0 +1,22 @@
+{
+  "phase": "training",
+  "decisions": 5000,
+  "episodes": 121,
+  "decisions_per_second": 1.6298017246032765,
+  "eta_seconds": 0.0,
+  "elapsed_seconds": 3067.8578409389593,
+  "metrics": {
+    "reward_critic_loss": 20576.912109375,
+    "cost_critic_loss": 33426.16796875,
+    "actor_loss": 1914.69970703125,
+    "alpha_loss": 72.93419647216797,
+    "alpha": 0.11980240046977997,
+    "lagrange_multiplier": 0.0,
+    "entropy": -50.36970520019531,
+    "reward_q": -1908.666015625,
+    "cost_q": 3618.4921875,
+    "critic_updates": 80020,
+    "actor_updates": 4001
+  },
+  "gpu": "75, 11727, 81920"
+}

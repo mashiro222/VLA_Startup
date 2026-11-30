@@ -4,6 +4,8 @@
 
 **所有实验记录统一见 [docs/results-overview.md](docs/results-overview.md)**，按时间记录结果、错误、修复和调整原因。详细提交命令与技术归档位于 [docs/run/](docs/run/README.md)。
 
+**当前 RSS / CBF-DSRL 九组实验：[结果总表与 CSV](reports/method-sweep-20261129/RESULTS.md)**。此前 π0.5、StellaVLA 和 pilot 见 [实验日志目录](experiments/logbook/INDEX.md)。
+
 | 内容 | 入口 |
 |---|---|
 | 实验记录、结果与表图 | [实验记录](docs/results-overview.md) |
@@ -20,7 +22,7 @@
 
 PACE 工作目录：`/storage/scratch1/1/gliu386/VLA_Startup`。VS Code 建议仅打开该项目目录。
 
-Python 环境由 uv 管理；上游版本、依赖和资产校验信息随仓库保存。结果输出为本地表格和图，不使用 W&B。GitHub 保存代码、说明与小型报告；模型、训练数据、场景、环境和视频保留在本地，不上传。
+Python 环境由 uv 管理；上游版本、依赖和资产校验信息随仓库保存。完整结果写入实验服务器，本轮 CBF-DSRL 同时使用 W&B 记录训练曲线和评估表。GitHub 保存代码、说明、结果表和小型运行记录；模型、训练数据、场景、环境和视频保留在服务器，并在记录中提供路径和校验信息。GitHub 在整理和核验后提交更新，并非逐步实时同步。
 
 已有实验无需重复提交。重建或开展新实验时，从对应运行手册开始；修改被冻结的代码、参数或数据后使用新的 run ID。
 

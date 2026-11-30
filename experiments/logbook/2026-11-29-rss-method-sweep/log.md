@@ -1,0 +1,116 @@
+---
+id: 2026-11-29-rss-method-sweep
+title: CBF-DSRL clip-first sigma and lambda sweep
+status: running
+created: 2026-11-29
+updated: 2026-11-30
+hypothesis: Mode-B noise RL with intervention-only constraints can improve safe task success and reduce CBF correction relative to a frozen pi05 plus the same CBF; compare automatic, fixed and disabled lambda.
+key_metric: Test SR/safe SR, 150 episodes; actual GPU recorded
+key_value: Baseline 150 episodes: SR 68%, safe SR 65.33%; eight other variants pending final tests
+baseline: clip-first frozen pi05 plus CBF; SR 68%, safe SR 65.33%, 150 episodes, H200
+method: Frozen official pi05; train 32D latent noise policy; execute clip-first CBF in training and evaluation; no collision cost; three automatic-lambda sigmas, three fixed-lambda controls, frozen CBF baseline, lambda-zero policy.
+tags: [rss, cbf-dsrl, pi05, sigma, lambda, H200]
+code_commit: dirty@a051451; exact frozen source hashes archived per run
+artifacts:
+  checkpoint: runs/rss-method-20261129-*/checkpoints/
+  logs: runs/rss-method-20261129-*/tracking/
+  report: reports/method-sweep-20261129/RESULTS.md
+---
+
+# CBF-DSRL clip-first sigma and lambda sweep
+
+## Goal & Hypothesis
+Mode-B noise RL with intervention-only constraints can improve safe task success and reduce CBF correction relative to a frozen pi05 plus the same CBF; compare automatic, fixed and disabled lambda.
+<!-- 2-4 sentences, written BEFORE running. The question, why it matters, the expected outcome,
+     and the decision that hinges on the result. Link the prior experiment if this is a follow-up. -->
+
+## Method
+<!-- The APPROACH, recorded before running. Distinct from Settings (which is the exact knobs):
+     this is *what technique is under test*. Be explicit about which method/ablation arms are ON vs
+     OFF — this is what separates a plain baseline from "+our contribution", so a result is never
+     mis-attributed. State the prior/base method this builds on. -->
+
+| Aspect | Value |
+|--------|-------|
+| Learning method / objective | e.g. pi0.5 flow-matching BC + FAST-token CE |
+| Key techniques | e.g. relative-EEF action space; own quantile norm-stats |
+| Arms ON | e.g. — (baseline) |
+| Arms OFF / ablated | e.g. contact/bbox aux head, CFG quality-meta guidance |
+| Factorial position | e.g. control cell of the 2x2 (aux × CFG) |
+
+## Settings
+<!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
+     Immutable: if something changes mid-run, add a line to the Results log, don't rewrite here. -->
+
+| Item | Value |
+|------|-------|
+| Model / config | |
+| Data | name, size, version/commit |
+| Hardware | GPUs x N, partition, SLURM/job ids |
+| Hyperparams | lr, batch, steps, seed, schedule |
+| Init / from | e.g. init from checkpoint X |
+| Baseline | what we compare against |
+| Launch command | `exact command` |
+| Code commit | sha / branch |
+| Throughput (measured) | s/it, samples/s, and the ETA it implies — fill in within minutes of launch |
+| Utilisation (measured) | GPU %, dataloader workers, host load vs cores. **GPU ~0% = starved, not "fine"** |
+
+## Results log
+<!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
+     corrections are new lines. Log milestones, eval numbers WITH their breakdown, crashes+fixes,
+     decisions. This is the audit trail. -->
+
+- `YYYY-MM-DD HH:MM` started — <note: job id, node, initial loss>
+-
+- `2026-11-29 17:25` CPU verification job16348601 COMPLETED:48 tests passed in189.42s; totalwall3m46s. Includes clip-first intervention, lambda branches, sigma cost reconstruction, disjoint dev/test and checkpoint interruption recovery. Slow startup observed in cl_sync_io_wait (shared filesystem). Config preparation job16348787 submitted afterok:test. No GPU sweep jobs submitted yet.
+- `2026-11-29 17:30` SUBMITTED all8 logical variants /16GPU stages in requested B,C,baseline,A order. Shared calibration16349004. B0.2 train/eval16349007/16349008; B0.3 16349009/16349010; B0.5 16349012/16349013; Cλ0.1 16349014/16349015; Cλ1 16349016/16349017; Cλ10 16349018/16349019; baseline16349020; A16349021/16349022. All paid inferno,nice0; necessary afterok dependencies only. Config preparation16348787 COMPLETED. Exactcommands in reports/method-sweep-20261129/jobs.json. W&B project authenticated: https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl ; runtime destination passed to alljobs; separate CPU mirror verification submitted.
+- `2026-11-29 17:31` Scheduling update: Cλ0.1 training16349014 has started onH100, substantially earlier than --test-only estimates. PACE auto-expanded multi-partition requests to includeV100; applied explicit Features=A100|H100|H200|L40S to remaining6pendingtraining jobs. Update for16349014 was rejected because alreadyrunning; inspected actualH100 allocation is within allowedtypes, so kept itrunning. Priority/Nice remain250002/0 for allvariants. No source changes. W&B mirror verification CPUjob16349050.
+- `2026-11-29 17:36` W&B CPUmirror16349050 COMPLETED; all8 runs successfullymirroredonline. Cλ0.1 failedbeforemodel onbadH100node: retainedattempt16349014, retriedtrain/eval16349283/16349284 withnodeexcluded. Current BcalibrationH200 andCλ1/10 A100 have passedfullweightsSHA/CUDAguards andareloading. Accountbalance39.51/reserved39.48/available0.03; requestedadditionalcredit toavoidbillingholds; prioritiesunchanged.
+- `2026-11-29 17:45` Funding/status 2026-11-29 17:45 EST: fresh labquota reports paid balance $39.14, available $0.03; shared account reservations include other lab jobs. Jobs 16349004 (H200 calibration), 16349016 and 16349018 (A100 fixed-lambda training stages) remain RUNNING. Startup was slowed by Lustre mmap reads; read-only prefetch in each existing allocation read 3.80GB in ~19s. Subsequently all three policy logs completed official checkpoint restoration (H200 7.12s; A100 4.38s/4.37s); no rollout throughput measured yet. H200 GPU memory 8793MiB, instantaneous utilization 0%. No scientific settings or frozen source files changed. Official PACE paid-account page describes staff requests via pace-support@oit.gatech.edu and separate prepaid/postpaid models; no immediate/weekend activation SLA found. Actual account billing type not confirmed, so an increase request should distinguish credit purchase from spending-limit increase. User says PI must handle funding; no email sent, no priorities lowered, no other users jobs altered.
+- `2026-11-29 17:53` 17:53 EST protocol/account review: automatic lambda initial0.01 and lr0.01 confirmed in all three frozen B configs. Source/config audit passes8 runs/33 files and disjoint train/dev/test IDs;16 stagedjobs=1calibration+7train+8evaluate. Shared free account gts-jli741 balance5.56USD/available0.49USD; paid38.91USD/available0.03USD at latest quota refresh. User contacted PI. Calibration30/50; C fixedlambda1=950decisions,lambda10=900, warmup throughput3.38/3.25decisions/s,GPU76/65percent. Not yet a post-warmup ETA or policy result. Added reports/method-sweep-20261129/README.md, parallel-followups.md and protocol-audit-latest.json; followup controls are proposals, not new submitted jobs.
+- `2026-11-29 17:54` First post-warmup learning confirmed: C lambda1 and lambda10 each at1050decisions,51actorupdates/1020criticupdates (UTD20), finite losses and alpha~0.09949. Fixed lambda remains1/10 respectively. GPU snapshot58/55percent,~11.6/11.4GiB reported MiB units; displayed whole-run decision rates3.25/3.16persecond still warmup-dominated, not an update-only ETA. Shared calibration34/50 complete. No completed evaluation yet.
+- `2026-11-29 17:54` Unit correction to preceding startup snapshot: GPU memory readings were11599MiB and11441MiB, approximately11.33GiB and11.17GiB. The approximate11.6/11.4GiB labels above were incorrect; raw nvidia-smi values are unchanged.
+- `2026-11-29 19:04` Status19:04EST: commoncalibration16349004 completed50/50 in25m58s; C lambda1/10 training16349016/18 completed5012/5001 decisions, checkpoint reload checks passed, eval pending. Late critic magnitudes grew substantially (rewardQ about-2453/-2967; costQ1281/451), finite but concerning; completion does not establish successful learning. Preserve frozen experiments and inspect evaluations before changing method. C lambda0.1 retry16349283 failed CUDA initialization again on atl1-1-03-010-1-0; dependent eval16349284 cancelled. Although submit command requested exclusion, placement did not avoid that node. Next retry will submit held, set and verify Features/ExcNodeList via scontrol, then release at inferno/nice0. This repairs an existing arm, not a new ablation. Prior4h cost cap retained: A100~2.01USD, H200 upper~5.65USD. Other pending B jobs verified to carry required features/exclusion.
+- `2026-11-29 19:08` C lambda0.1 recovery now16352308 train ->16352309 H200eval. Submitted held, verified A100|H100|H200|L40S features and excludedfaultyH100node via scontrol, then released inferno/nice0; verification receipts stored in reports/method-sweep-20261129/retry-16352308-*.txt. Old16349283 error receipts archived in attempts/16349283. User authorized only additional rawpi05static150:16352340, separate log2026-11-29-pi05-raw150. Thus9logicalexperiments/17mainstages, retries extra. Other proposed followups deferred until first-batch results.
+- `2026-11-30 10:33` 2026-11-30 10:33 EST live check: paid balance $31.68 / available $0.59; free balance $4.95 / available $0.42. No running user jobs; ten pending. Four eligible H200 eval jobs explicitly AssocGrpBillingMinutes; three flexible train jobs Reason=None, StartTime=Unknown. A/C-lambda1/C-lambda10 training completed5006/5012/5001 decisions, reload passed, evals pending. B sigma0.2 train16349007 failed before worker start: server startup >1800s; no training data, root cause not yet established; dependent eval absent from queue, recovery outstanding. B sigma0.3/.5 and C lambda0.1 retry still pending. Baseline+clip-firstCBF16349020 completed150/150: independently recounted SR102/150=68%,safeSR98/150=65.33%; L0 39/50=78%,L1 40/50=80%,L2 23/50=46%; meanCC16.26,mean episode interventionfrequency8.403%,zeroQPfailures. All jobs retaininferno/nice0; no new submission/config changes this check. Details reports/method-sweep-20261129/status-20261130-1033.md.
+- `2026-11-30 12:14` User-authorized relocation: UCR evaluates C lambda1/C lambda10/A plus raw150; ISyE runs B sigma0.2/0.3/0.5 and C lambda0.1 train+dev+test, strictly A100 or RTX A6000. Completed clip-first CBF baseline retained. Existing source/configs/checkpoints unchanged; portable copy records original manifests and hardware amendment. File-by-file runtime transfer is metadata-limited (~85kB/s for tiny files); preparing a 2-CPU,4G,30min inferno packaging job on gts-jli741-paid to transfer a compressed bundle. No new scientific run submitted yet.
+- `2026-11-30 13:35` Record audit: latest local experiment records were not yet committed to GitHub (main a051451). Exported nine-variant records, 150 baseline episode rows, source SHA manifest and comparison CSV via scripts/export_rss_results.py; preparing Git synchronization. Full checkpoints/traces remain on experiment servers; W&B remains an online mirror. Future remote results must be retrieved and verified before Git publication.
+
+## Summary
+<!-- The scannable headline. Update as key numbers land. Bold the best. -->
+
+| Variant | Test SR / safe SR | Notes | Status |
+|---------|----------------|-------|--------|
+| B/C/A and raw control | pending | See current nine-variant result index | running |
+| baseline + CBF | 68% / 65.33% | 150 episodes, H200 | done |
+
+## Interpretation
+<!-- Filled as understanding forms. What the numbers mean, surprises, root causes, next steps.
+     Keep it honest — a null/negative result recorded clearly is worth more than a buried one. -->
+
+### Registered sweep settings before GPU launch
+
+- User authorized submission order: B σ0.2, B σ0.3, B σ0.5; C fixed λ0.1,1,10 at σ0.5; frozen π0.5+CBF; A λ0+CBF. All use inferno/nice0 and account gts-jli741-paid. No lowered priorities.
+- Common calibration: frozen π0.5 + clip-first CBF, H200, all five static L1 tasks, initial IDs10–14, repeats0/1, 50 trajectories. B budgets recomputed exactly from these traces using each σ; d=0.5×mean discounted episode cost. C/A budget inactive.
+- Online training: all five L1 tasks, IDs10–39, round-robin tasks, seed7, 5000 decisions (finish boundary episode), warmup1000, UTD20, batch256, replay20000. No new demonstration dataset. L2 excluded from training and selection.
+- Preserve candidates at first complete episode at/after2500 and5000 decisions. Preserve latest full resume bundle every10episodes and at milestones. Recover missing candidate receipts after interrupted saves.
+- Development: five tasks×L0/L1×IDs40–49×one repeat=100 episodes per candidate, H200. Select by safe_SR, then SR, then lowerCC, then lower mean correction; earlier candidate wins exact tie. Never select on test data.
+- Test: five tasks×L0/L1/L2×IDs0–9×one fixed episode seed=150 episodes, H200. Actor sampled during training/evaluation; per-episode seeds fixed. All trained branches get identical selection budget.
+- γ=γc=.999; reward=sum of control rewards; cost=mean over actually executed controls in each decision. Collision coefficient0. Intervention excludes controller saturation; raw clipping and QP failures separately logged.
+- Report both configured-σ cost and commonσ=.5 reporting cost. Primary safe_SR/SR, CC, intervention frequency/magnitude/events, duration, clipping, QP failure. No OOD claim from episode length.
+- GPU allocation: one GPU, six CPUs,64GiB. Shared H200 calibration1h; seven flexible A100/H200/H100/L40S training jobs4h; seven H200 dev+test jobs3h; frozen baselineH2001.5h.16Slurm jobs for8logical variants, dependencies only calibration→Btraining and training→evaluation.
+- RTX6000 excluded: PACE's Turing24GB is unverified for the current BF16 policy stack. All phases capture actual hardware and simulator/runtime versions.
+- Cost estimate2026-11-29: H200$1.41324/GPUh; A100$0.50148/GPUh from pace-cost. Maximum if all28traininghours useH200 and every phase consumes its cap: ~$72.78; if training usesA100: ~$47.25. Actual elapsed billed; user has authorized efficiency-first paid jobs.
+- Source/config/catalog/checkpoint hashes frozen before launch. Full official weightSHA verified on allocated compute nodes; old experiment sources unchanged.
+- W&B mirror isolated from model workers. LocalJSONL/JSON/CSV/NPZ is authoritative; project/account authentication pending. Missing W&B login does not block runs.
+- Exact commands, jobIDs and stage dependencies are written immediately after each submission in reports/method-sweep-20261129/jobs.json and submission-events.jsonl. Preparation/launch entrypoint: python scripts/rss_method_sweep.py prepare|submit; regenerate index with index.
+
+- 2026-11-29T22:23:10.485204+00:00: Protocol registered before any sweep GPU submission; CPU verification job16348601 running.
+
+
+### 2026-11-30 cross-cluster deployment prelaunch
+User routing: UCR C-l100/C-l1000/A/raw150 evaluations; ISyE B-s020/B-s030/B-s050/C-l010 training+selection+test, A100 or RTX A6000 only. Six trained candidate files and 50 original calibration episodes preserved. Scientific configs and catalog hashes unchanged. Runtime rebuilt from exact installed distribution versions with four original Transformers source patches. Twenty migration boundary tests passed; real allocated GPU smoke still pending. PACE CPU full-environment packaging job16387093 cancelled after17m due metadata I/O; no scientific run was executed there. Direct asset transfers and remote CPU package installation replace it. Remote model smoke gates all new science; IDs recorded on submission.
+
+2026-11-30: Published two compact result tables in existing baseline W&B run837727962fe1efff: results/summary_table(4rows), results/task_table(5rows); existing test/episodes_table contains150rows. Cloud GraphQL verification confirms original test metrics unchanged and run finished. CSVs and provenance under reports/method-sweep-20261129/result-tables/rss-method-20261129-baseline. SDK verification read was stale immediately after upload; direct cloud summary confirms success.
+
+2026-11-30 13:04 EST: UCR workflow accepted: transfer gate12525, asset preparation12526, allocated GPU preflight12527, then C-lambda1 eval12528/C-lambda10 eval12529/A eval12530/raw150 eval12531. Bootstrap12523 and pinned HF download12524 running; gate reports48 missing asset files, scientific jobs pending dependencies. ISyE bootstrap103153 has produced runtime-package-install-ready.json; DAG103154 running with A100/RTX A6000 restrictions. GPU smoke/model execution not yet verified on either remote site. Ten pending PACE duplicates held successfully as backups, not cancelled, to prevent duplicate execution and simultaneous W&B writers. Full receipts in reports/migration-ucr-20261130/submission-receipt.json and reports/method-sweep-20261129/pace-migration-backup-holds.json.

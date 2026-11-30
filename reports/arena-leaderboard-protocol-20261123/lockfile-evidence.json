@@ -1,0 +1,24 @@
+{
+  "2ddcb003ca17bb850079acdb34fe0281140bd1df": {
+    "lock_sha256": "9c982da7f85e49d56afe7a5ca174ab43842207d505438e53cf6ae1aef43e457d",
+    "packages": {
+      "mujoco": "3.5.0",
+      "robosuite": "1.5.1",
+      "numpy": "1.26.4",
+      "jax": "0.5.3",
+      "jaxlib": "0.5.3",
+      "torch": "2.7.1"
+    }
+  },
+  "babe582ebffc82b979b77964a7e56417d02f63a4": {
+    "lock_sha256": "9c982da7f85e49d56afe7a5ca174ab43842207d505438e53cf6ae1aef43e457d",
+    "packages": {
+      "mujoco": "3.5.0",
+      "robosuite": "1.5.1",
+      "numpy": "1.26.4",
+      "jax": "0.5.3",
+      "jaxlib": "0.5.3",
+      "torch": "2.7.1"
+    }
+  }
+}

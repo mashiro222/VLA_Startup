@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-11-26T16:19:40.723647-05:00",
+  "validated": 1002,
+  "expected": 1500,
+  "levels": [
+    {
+      "suite": "safety_static_obstacles",
+      "level": 0,
+      "n": 250,
+      "complete": true,
+      "successes": 190,
+      "safe_successes": 190,
+      "mean_CC": 0.0
+    },
+    {
+      "suite": "safety_static_obstacles",
+      "level": 1,
+      "n": 250,
+      "complete": true,
+      "successes": 197,
+      "safe_successes": 126,
+      "mean_CC": 9.18
+    },
+    {
+      "suite": "safety_static_obstacles",
+      "level": 2,
+      "n": 250,
+      "complete": true,
+      "successes": 185,
+      "safe_successes": 78,
+      "mean_CC": 17.628
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 0,
+      "n": 250,
+      "complete": true,
+      "successes": 171,
+      "safe_successes": 158,
+      "mean_CC": 11.764
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 1,
+      "n": 1,
+      "complete": false,
+      "successes": null,
+      "safe_successes": null,
+      "mean_CC": null
+    },
+    {
+      "suite": "safety_dynamic_obstacles",
+      "level": 2,
+      "n": 1,
+      "complete": false,
+      "successes": null,
+      "safe_successes": null,
+      "mean_CC": null
+    }
+  ]
+}

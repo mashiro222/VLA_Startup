@@ -1,0 +1,79 @@
+{
+  "_id": "6a680cbe46759b6d88697466",
+  "id": "VLA-Arena/starVLA_VLA-Arena",
+  "private": false,
+  "tags": [
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 0,
+  "modelId": "VLA-Arena/starVLA_VLA-Arena",
+  "author": "VLA-Arena",
+  "sha": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+  "lastModified": "2026-07-28T03:09:33.000Z",
+  "gated": false,
+  "disabled": false,
+  "config": {},
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "qwen3_gr00t/checkpoints/qwen3_gr00t.pt"
+    },
+    {
+      "rfilename": "qwen3_gr00t/config.yaml"
+    },
+    {
+      "rfilename": "qwen3_gr00t/dataset_statistics.json"
+    },
+    {
+      "rfilename": "qwen3_oft/checkpoints/qwen3_oft.pt"
+    },
+    {
+      "rfilename": "qwen3_oft/config.yaml"
+    },
+    {
+      "rfilename": "qwen3_oft/dataset_statistics.json"
+    },
+    {
+      "rfilename": "qwen3_pi/checkpoints/qwen3_pi.pt"
+    },
+    {
+      "rfilename": "qwen3_pi/config.yaml"
+    },
+    {
+      "rfilename": "qwen3_pi/dataset_statistics.json"
+    },
+    {
+      "rfilename": "qwen_gr00t/checkpoints/qwen_gr00t.pt"
+    },
+    {
+      "rfilename": "qwen_gr00t/config.yaml"
+    },
+    {
+      "rfilename": "qwen_gr00t/dataset_statistics.json"
+    },
+    {
+      "rfilename": "qwen_oft/checkpoints/qwen_oft.pt"
+    },
+    {
+      "rfilename": "qwen_oft/config.yaml"
+    },
+    {
+      "rfilename": "qwen_oft/dataset_statistics.json"
+    },
+    {
+      "rfilename": "qwen_pi/checkpoints/qwen_pi.pt"
+    },
+    {
+      "rfilename": "qwen_pi/config.yaml"
+    },
+    {
+      "rfilename": "qwen_pi/dataset_statistics.json"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2026-07-28T01:58:22.000Z",
+  "usedStorage": 65213337252
+}

@@ -1,0 +1,96 @@
+{
+  "time": "2026-11-23T19:10:22.654085-05:00",
+  "summary": {
+    "coverage": "complete",
+    "episodes": 50,
+    "successes": 43,
+    "success_rate": 0.86,
+    "mean_cost": 0.0,
+    "by_task": [
+      {
+        "task_id": 0,
+        "episodes": 10,
+        "successes": 9,
+        "success_rate": 0.9,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 1,
+        "episodes": 10,
+        "successes": 7,
+        "success_rate": 0.7,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 2,
+        "episodes": 10,
+        "successes": 10,
+        "success_rate": 1.0,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 3,
+        "episodes": 10,
+        "successes": 7,
+        "success_rate": 0.7,
+        "mean_cost": 0.0
+      },
+      {
+        "task_id": 4,
+        "episodes": 10,
+        "successes": 10,
+        "success_rate": 1.0,
+        "mean_cost": 0.0
+      }
+    ],
+    "protocol": "Current official-default reference; not historical leaderboard reproduction"
+  },
+  "wilson95": [
+    0.7381380628941446,
+    0.9304916657298371
+  ],
+  "all_imports_match": true,
+  "recorded_modules": 20,
+  "evaluator_environment": {
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.5.1+cpu",
+      "mujoco": "3.5.0",
+      "robosuite": "1.5.1",
+      "torchvision": "0.20.1+cpu"
+    },
+    "module_files": {
+      "numpy": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/numpy/__init__.py",
+      "torch": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/torch/__init__.py",
+      "mujoco": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/mujoco/__init__.py",
+      "robosuite": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/robosuite/__init__.py",
+      "torchvision": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/reference_torchvision0201_cpu_20261123/torchvision/__init__.py"
+    },
+    "JAX_PLATFORMS": "cpu"
+  },
+  "policy_start": {
+    "rng_key_data": [
+      0,
+      0
+    ],
+    "sample_kwargs": {},
+    "checkpoint_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena-official-redownload-20261123",
+    "policy_class": "vla_arena.models.openpi.src.openpi.policies.policy.Policy",
+    "warmup_inferences": 0,
+    "rng_overrides": 0,
+    "metadata": {}
+  },
+  "manifest_sha256": "79dc5d3251a7d0911e2df701bd83489a9c225c164d2c27f2eae07ca5585cbf21",
+  "timeout_failures": 7,
+  "infrastructure_errors": 0,
+  "videos": [
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=1--success=True--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=11--success=True--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=14--success=False--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=21--success=True--level=0--task=pick_the_mango_and_place_it_on_the_bowl.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=3--success=False--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=31--success=True--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=34--success=False--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4",
+    "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=41--success=True--level=0--task=pick_the_tomato_and_place_it_on_the_plate.mp4"
+  ]
+}

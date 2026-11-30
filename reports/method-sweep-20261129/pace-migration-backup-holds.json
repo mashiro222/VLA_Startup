@@ -1,0 +1,86 @@
+{
+  "at": "2026-11-30T13:00:21.732873-05:00",
+  "reason": "New user-authorized remote workflows accepted; prevent duplicate execution and concurrent W&B writers; jobs retained for fallback",
+  "jobs": [
+    {
+      "job": "16349012",
+      "previous_state": "PENDING",
+      "previous_reason": "(None)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349009",
+      "previous_state": "PENDING",
+      "previous_reason": "(None)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16352308",
+      "previous_state": "PENDING",
+      "previous_reason": "(None)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349019",
+      "previous_state": "PENDING",
+      "previous_reason": "(AssocGrpBillingMinutes)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349017",
+      "previous_state": "PENDING",
+      "previous_reason": "(AssocGrpBillingMinutes)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16352340",
+      "previous_state": "PENDING",
+      "previous_reason": "(AssocGrpBillingMinutes)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349022",
+      "previous_state": "PENDING",
+      "previous_reason": "(AssocGrpBillingMinutes)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16352309",
+      "previous_state": "PENDING",
+      "previous_reason": "(Dependency)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349013",
+      "previous_state": "PENDING",
+      "previous_reason": "(Dependency)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "job": "16349010",
+      "previous_state": "PENDING",
+      "previous_reason": "(Dependency)",
+      "action": "hold_as_migration_backup",
+      "returncode": 0,
+      "stderr": ""
+    }
+  ]
+}

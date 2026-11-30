@@ -1,0 +1,21 @@
+{
+  "coverage": 254,
+  "expected": 750,
+  "complete": false,
+  "record_identity_and_execution_checks": "passed for existing records",
+  "by_level": {
+    "0": {
+      "n": 3,
+      "successes": 3
+    },
+    "1": {
+      "n": 250,
+      "successes": 200
+    },
+    "2": {
+      "n": 1,
+      "successes": 1
+    }
+  },
+  "caveat": "Only L1 complete; no full-suite score. K5 usedH100; K8 usedH200."
+}

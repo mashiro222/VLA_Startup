@@ -1,0 +1,51 @@
+{
+  "time": 1795478074.2418225,
+  "target_config": "pi05_vla_arena",
+  "checkpoint": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena-official-redownload-20261123",
+  "sys_path": [
+    "/storage/scratch1/1/gliu386/VLA_Startup/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/scripts",
+    "/storage/scratch1/1/gliu386/VLA_Startup/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/scripts",
+    "/storage/scratch1/1/gliu386/VLA_Startup/reports/rss-official-default-reference-20261123",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena_audit_deps",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena/vla_arena/models/openpi/packages/openpi-client/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/cbf_deps",
+    "/storage/scratch1/1/gliu386/VLA_Startup/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/vla_arena",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/openpi/packages/openpi-client/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/repos/openpi/src",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/python/cpython-3.11.17-linux-x86_64-gnu/lib/python311.zip",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/python/cpython-3.11-linux-x86_64-gnu/lib/python3.11/lib-dynload",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/reference_torchvision0201_cpu_20261123",
+    "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages",
+    "/tmp/tmpuzpvktmo"
+  ],
+  "packages": {
+    "mujoco": "3.5.0",
+    "robosuite": "1.5.1",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "jax": "0.5.3",
+    "jaxlib": "0.5.3",
+    "flax": "0.10.2",
+    "transformers": "4.53.2",
+    "torchvision": "0.20.1+cpu",
+    "websockets": "14.2"
+  },
+  "module_files": {
+    "mujoco": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/mujoco/__init__.py",
+    "robosuite": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/robosuite/__init__.py",
+    "torch": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/torch/__init__.py",
+    "numpy": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/numpy/__init__.py",
+    "jax": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/jax/__init__.py",
+    "jaxlib": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/jaxlib/__init__.py",
+    "flax": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/flax/__init__.py",
+    "transformers": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/server/lib/python3.11/site-packages/transformers/__init__.py",
+    "torchvision": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/reference_torchvision0201_cpu_20261123/torchvision/__init__.py",
+    "websockets": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/arena/lib/python3.11/site-packages/websockets/__init__.py"
+  }
+}

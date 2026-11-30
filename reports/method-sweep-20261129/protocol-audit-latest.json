@@ -1,0 +1,150 @@
+{
+  "checked_at": "2026-11-29T17:53:07.184092-05:00",
+  "scope": "stdlib read-only artifact audit; no simulator or ML execution",
+  "logical_experiments": 8,
+  "slurm_stages": 16,
+  "stage_counts": {
+    "calibrate": 1,
+    "train": 7,
+    "evaluate": 8
+  },
+  "source_files_checked": 33,
+  "checks": [
+    {
+      "run": "rss-method-20261129-A",
+      "branch": "A",
+      "sigma": 0.5,
+      "lambda_initial": 0.0,
+      "lambda_mode": "off",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-B-s020",
+      "branch": "B",
+      "sigma": 0.2,
+      "lambda_initial": 0.01,
+      "lambda_mode": "auto",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-B-s030",
+      "branch": "B",
+      "sigma": 0.3,
+      "lambda_initial": 0.01,
+      "lambda_mode": "auto",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-B-s050",
+      "branch": "B",
+      "sigma": 0.5,
+      "lambda_initial": 0.01,
+      "lambda_mode": "auto",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-C-l010",
+      "branch": "C",
+      "sigma": 0.5,
+      "lambda_initial": 0.1,
+      "lambda_mode": "fixed",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-C-l100",
+      "branch": "C",
+      "sigma": 0.5,
+      "lambda_initial": 1.0,
+      "lambda_mode": "fixed",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-C-l1000",
+      "branch": "C",
+      "sigma": 0.5,
+      "lambda_initial": 10.0,
+      "lambda_mode": "fixed",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    },
+    {
+      "run": "rss-method-20261129-baseline",
+      "branch": "A",
+      "sigma": 0.5,
+      "lambda_initial": 0.0,
+      "lambda_mode": "off",
+      "config_and_source_hashes_match": true,
+      "splits_disjoint": true
+    }
+  ],
+  "runtime_snapshot": [
+    {
+      "run": "B-s020",
+      "evaluation-progress-budget_calibration.json": {
+        "phase": "budget_calibration",
+        "completed_episodes": 30,
+        "expected_episodes": 50,
+        "partial": true
+      },
+      "policy-probe-calibrate.json": {
+        "present": true,
+        "top_keys": [
+          "audit",
+          "__vla_rng",
+          "server_timing"
+        ]
+      },
+      "completed_training_episodes": 0
+    },
+    {
+      "run": "C-l100",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 950,
+        "episodes": 23,
+        "decisions_per_second": 3.37501189226765,
+        "eta_seconds": 1199.995771653068,
+        "elapsed_seconds": 281.48048964701593,
+        "metrics": {},
+        "gpu": "76, 9933, 81920"
+      },
+      "policy-probe-train.json": {
+        "present": true,
+        "top_keys": [
+          "audit",
+          "__vla_rng",
+          "server_timing"
+        ]
+      },
+      "completed_training_episodes": 23
+    },
+    {
+      "run": "C-l1000",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 900,
+        "episodes": 22,
+        "decisions_per_second": 3.2540295870337648,
+        "eta_seconds": 1259.9762510879275,
+        "elapsed_seconds": 276.58015267783776,
+        "metrics": {},
+        "gpu": "65, 9955, 81920"
+      },
+      "policy-probe-train.json": {
+        "present": true,
+        "top_keys": [
+          "audit",
+          "__vla_rng",
+          "server_timing"
+        ]
+      },
+      "completed_training_episodes": 23
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "repo_id": "VLA-Arena/pi05-vla-arena-finetuned",
+  "revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+  "source_receipt": "/storage/scratch1/1/gliu386/VLA_Startup/reports/pi05-checkpoint-provenance-20261123/provenance.json",
+  "source_receipt_sha256": "cea19e73e0c26c7e56a6417acb3b493541f5d336d6648e3c0b131a94998f8a9e",
+  "scope": "Derived summary of independent allocated-node file reads saved in the source receipt; no additional weight reads performed here",
+  "official_metadata_sha256": "93006614521f297bdc6b0b487f40c25752873f92dae9cdd36b4239b7193d7612",
+  "files": 17,
+  "bytes": 12439994645,
+  "original_vs_official_equal": true,
+  "fresh_vs_official_equal": true,
+  "original_vs_fresh_equal": true,
+  "normalization_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+  "source_script_sha256": "77eb2ba5a8fe01c75815888405ecc0139ce392ca46874047755feacf23266ba7",
+  "fresh_snapshot_path": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena-official-redownload-20261123",
+  "generated_utc": "2026-11-23T23:06:19.752173+00:00"
+}

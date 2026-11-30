@@ -1,0 +1,15 @@
+{
+  "submitted_at": "2026-11-26T11:29:40.795472-05:00",
+  "stella_array": 16184037,
+  "stella_shards": [
+    4,
+    5
+  ],
+  "pi05_control": 16184039,
+  "stella_aggregate": 16184040,
+  "aggregate_dependency": "afterany:16184037",
+  "obsolete_summary_cancelled": 16056020,
+  "scientific_protocol_changed": false,
+  "account": "gts-jli741-paid",
+  "pi05_new_physical_GPU": "record at allocation; not same physical GPU as prior native reference"
+}

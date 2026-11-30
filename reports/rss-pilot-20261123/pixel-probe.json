@@ -1,0 +1,27 @@
+{
+  "training_frame_range": [
+    224,
+    340
+  ],
+  "training_source_episode": 2,
+  "sampled_frames": 30,
+  "chain": "stored RGB256 -> official JAX ResizeImages224 -> float[-1,1] -> inverted for display",
+  "training_padding_fraction": {
+    "front": 0.0,
+    "wrist": 0.0
+  },
+  "evaluation_padding_fraction": {
+    "front": 0.0,
+    "wrist": 0.0
+  },
+  "actual_model_ranges": {
+    "front": [
+      -0.9686274528503418,
+      0.8980392217636108
+    ],
+    "wrist": [
+      -1.0,
+      0.8039215803146362
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "status": "ok",
+  "checks": {
+    "same_noise_different_rng_identical": true,
+    "changed_noise_changes_actions": true,
+    "official_vs_rpc_explicit_noise_identical": true,
+    "official_vs_rpc_gaussian_identical": true,
+    "features_finite_expected_dim": true,
+    "features_deterministic": true,
+    "changed_prompt_changes_features": true
+  },
+  "norm_comparison": {
+    "state": {
+      "mean": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "std": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "q01": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "q99": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "actions": {
+      "mean": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "std": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "q01": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      },
+      "q99": {
+        "identical": true,
+        "max_abs_diff": 0.0
+      }
+    }
+  },
+  "metadata": {
+    "model": "pi05_vla_arena",
+    "run_config_sha256": "bbe2683c8e4e17c421999f655edae3ccb20c6f1e550ec86c4598eb8f3d0131f6",
+    "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+    "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+    "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2",
+    "feature_dim": 6152,
+    "action_horizon": 10,
+    "noise_dim": 32,
+    "real_action_dim": 7,
+    "noise_bound": 1.0,
+    "policy_config_source_sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+    "frozen_base": true,
+    "num_steps": 10,
+    "deterministic_model": true,
+    "jax_version": "0.5.3",
+    "devices": [
+      "cuda:0"
+    ],
+    "determinism_environment": {
+      "XLA_FLAGS": "--xla_gpu_deterministic_ops=true",
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "TF_DETERMINISTIC_OPS": null
+    }
+  },
+  "changed_noise_action_max_abs_delta": 0.017756703212073788,
+  "action_min_per_dim": [
+    -0.964480914857488,
+    -0.007463504851585867,
+    -1.0021279220883659,
+    -0.021201533741590062,
+    -3.334924037101672e-05,
+    0.00067324533080515,
+    -0.99218905859375
+  ],
+  "action_max_per_dim": [
+    0.012906345208466785,
+    0.004044559478360021,
+    -0.011912872995026635,
+    -0.012340714368887618,
+    0.003616310325323724,
+    0.0027882476195372208,
+    -0.9863308525390625
+  ],
+  "gaussian_action_mean_per_dim": [
+    -0.40426649792545144,
+    -0.009159750448635795,
+    -0.5998781031459167,
+    -0.01604352444883861,
+    -0.002604755627966959,
+    0.002024554166159598,
+    -0.9973124383217453
+  ],
+  "gaussian_action_outside_controller_unit_range_fraction": [
+    0.3,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.3
+  ],
+  "normalized_proprio": [
+    -0.4771837592124939,
+    0.009416032582521439,
+    0.825140655040741,
+    0.04984769970178604,
+    0.024789663031697273,
+    0.3673713207244873,
+    0.925321638584137,
+    -0.926918089389801
+  ],
+  "image_model_shapes": {
+    "base_0_rgb": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "left_wrist_0_rgb": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "right_wrist_0_rgb": [
+      1,
+      224,
+      224,
+      3
+    ]
+  },
+  "image_model_ranges": {
+    "base_0_rgb": [
+      -1.0,
+      0.9529410600662231
+    ],
+    "left_wrist_0_rgb": [
+      -1.0,
+      0.9686273336410522
+    ],
+    "right_wrist_0_rgb": [
+      -1.0,
+      -1.0
+    ]
+  },
+  "limitations": [
+    "One observation proves interface liveness, not benchmark competence.",
+    "Training image provenance, wrist extrinsics and normalization adequacy require matching training samples.",
+    "Checkpoint action statistics suggest a possible extra-delta convention mismatch; controlled rollout needed."
+  ]
+}

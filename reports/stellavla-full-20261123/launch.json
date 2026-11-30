@@ -1,0 +1,41 @@
+{
+  "status": "full_array_partially_running",
+  "jobs": {
+    "setup": 16055583,
+    "smoke": 16055915,
+    "full_array": 16055990,
+    "aggregate": 16056020
+  },
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/stellavla-common-20261123-002",
+  "plan_sha256": "a4082108c392e3ed1367cff19c357f64fb5bcf77c5211c737353faa3703b7ecc",
+  "full_launcher_sha256": "ce936eca035c34a176e07a3384a1f4b44171d3cc73e7ebfac04efae3c89066e2",
+  "gpu_constraint": "A100|H100|H200|L40S",
+  "primary_protocol": {
+    "horizon": 300,
+    "settle_steps": 10,
+    "hz": 20,
+    "render_size": 256,
+    "replan_steps": 5,
+    "policy_size": 256,
+    "predicted_horizon": 8,
+    "state": "raw xyz+axis-angle+2 gripper qpos; float32",
+    "image": "front+wrist RGB,180degree rotation,release preprocessing",
+    "seed": "shared cbf-static-paired-v1 per episode; fresh environment each episode",
+    "normalization": "franka min_max; released binary gripper mapping",
+    "context_demo": true,
+    "cbf": false,
+    "image_perturbations": false,
+    "success": "current Arena is_success_done(done,info)",
+    "cost": "current Arena per-step cost + get_timeout_final_cost at external horizon",
+    "safe_success": "success AND CC == 0; auxiliary, separate from task success",
+    "settling_cost": "excluded from primary CC; recorded separately",
+    "model_specific": "pi05 input224/H10; Stella input256/H8; same render256 and executedK5"
+  },
+  "gates": [
+    "weights/demo identity and validity",
+    "six Stella smoke episodes complete without infrastructure errors",
+    "all60pi05 protocol audit episodes paired and normalization check passes"
+  ],
+  "selection": "No success-rate threshold; no cherry-picking.",
+  "result_status": "Smoke6episodescomplete;fullshard0onH100loading,shards1-5pending(asof2026-11-23 17:28EST)."
+}

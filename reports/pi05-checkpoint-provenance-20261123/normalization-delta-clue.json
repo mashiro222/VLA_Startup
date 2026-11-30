@@ -1,0 +1,73 @@
+{
+  "schema": "pi05-delta-stats-clue-v1",
+  "checkpoint_stats_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+  "comparison_stats_sha256": "70055c0c7a98ee69c07922c9412ece0a53e2599e9565e5f539e4f758dd517f58",
+  "comparison_source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/pi05-checkpoint-provenance-20261123/starvla/qwen3_oft/dataset_statistics.json",
+  "dimensions": [
+    {
+      "dim": 0,
+      "name": "x",
+      "pi05_action_mean": 0.1601891815662384,
+      "pi05_state_mean": -0.0921388491988182,
+      "sum_action_state_means": 0.0680503323674202,
+      "starvla_raw_action_mean": 0.12289625406265259,
+      "residual_to_raw": -0.05484592169523239,
+      "zero_action_quantile_normalized": -0.09240298970317629
+    },
+    {
+      "dim": 1,
+      "name": "y",
+      "pi05_action_mean": 0.16862811148166656,
+      "pi05_state_mean": -0.045482415705919266,
+      "sum_action_state_means": 0.1231456957757473,
+      "starvla_raw_action_mean": 0.06312061846256256,
+      "residual_to_raw": 0.06002507731318474,
+      "zero_action_quantile_normalized": -0.04700463700584656
+    },
+    {
+      "dim": 2,
+      "name": "z",
+      "pi05_action_mean": -1.0310322046279907,
+      "pi05_state_mean": 1.001436471939087,
+      "sum_action_state_means": -0.02959573268890381,
+      "starvla_raw_action_mean": -0.06226087361574173,
+      "residual_to_raw": 0.03266514092683792,
+      "zero_action_quantile_normalized": 0.5451354401242525
+    },
+    {
+      "dim": 3,
+      "name": "roll",
+      "pi05_action_mean": -3.102756977081299,
+      "pi05_state_mean": 3.105508327484131,
+      "sum_action_state_means": 0.0027513504028320312,
+      "starvla_raw_action_mean": 0.003256795695051551,
+      "residual_to_raw": -0.0005054452922195196,
+      "zero_action_quantile_normalized": 3.3846946128197457
+    },
+    {
+      "dim": 4,
+      "name": "pitch",
+      "pi05_action_mean": 0.07558047026395798,
+      "pi05_state_mean": -0.07288175076246262,
+      "sum_action_state_means": 0.0026987195014953613,
+      "starvla_raw_action_mean": 0.002698900643736124,
+      "residual_to_raw": -1.8114224076271057e-07,
+      "zero_action_quantile_normalized": -0.024437185978992693
+    },
+    {
+      "dim": 5,
+      "name": "yaw",
+      "pi05_action_mean": 0.09860590100288391,
+      "pi05_state_mean": -0.10047433525323868,
+      "sum_action_state_means": -0.0018684342503547668,
+      "starvla_raw_action_mean": -0.0030670983251184225,
+      "residual_to_raw": 0.0011986640747636557,
+      "zero_action_quantile_normalized": -0.4583633948858157
+    }
+  ],
+  "limitations": [
+    "Raw StarVLA statistics and chunk-weighted OpenPI statistics do not have identical estimators or proven identical dataset revision.",
+    "Similarity to action-minus-state is a provenance clue; it does not establish the transform used during weight training.",
+    "Checkpoint quantile mapping is invertible and unclipped; shifted statistics can remain internally consistent when used in both training and inference."
+  ]
+}

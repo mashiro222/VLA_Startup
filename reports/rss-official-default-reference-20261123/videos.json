@@ -1,0 +1,10 @@
+[
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=1--success=True--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=11--success=True--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=14--success=False--level=0--task=pick_the_lemon_and_place_it_on_the_bowl.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=21--success=True--level=0--task=pick_the_mango_and_place_it_on_the_bowl.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=3--success=False--level=0--task=pick_the_apple_and_place_it_on_the_plate.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=31--success=True--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=34--success=False--level=0--task=pick_the_onion_and_place_it_on_the_plate.mp4",
+  "runs/rss-official-default-reference-20261123-001/rollouts/openpi/2026_11_23/2026_11_23-19_03_26--episode=41--success=True--level=0--task=pick_the_tomato_and_place_it_on_the_plate.mp4"
+]

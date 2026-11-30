@@ -1,0 +1,44 @@
+[
+  {
+    "path": "qwen3_gr00t/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1820,
+    "sha256": "8868fc7ce4d30a7bc0e917a5c5a075e9face43af4c22f2e1ff3437110a6f5300",
+    "pinned_remote_identical": true
+  },
+  {
+    "path": "qwen3_oft/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1326,
+    "sha256": "84dbaea82171188ed8ad18a9bc1115791d4d3e1a266690769ce517b4c7c62439",
+    "pinned_remote_identical": true
+  },
+  {
+    "path": "qwen3_pi/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1875,
+    "sha256": "f865d387d5e27c7215c16925be05b143e95086237ff9e6c80e9e08f7cdeab0d8",
+    "pinned_remote_identical": true
+  },
+  {
+    "path": "qwen_gr00t/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1820,
+    "sha256": "b0aa32521e0d78ae298ffa6031773044634773aa90440e3cddc233d81a41b097",
+    "pinned_remote_identical": true
+  },
+  {
+    "path": "qwen_oft/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1326,
+    "sha256": "7791036deaa5efcf0b883d259740378bf0dfd84528027ddf9496688be207db04",
+    "pinned_remote_identical": true
+  },
+  {
+    "path": "qwen_pi/config.yaml",
+    "revision": "12e388c752cd055e60e57e0b16f1bc56ec591299",
+    "bytes": 1875,
+    "sha256": "f338276f336b7ff5f7c43150d2379df9be0b31922b351fc0c4fce082317018fc",
+    "pinned_remote_identical": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "time": "2026-11-26T11:28:27.796761-05:00",
+  "account": "gts-jli741-paid",
+  "estimated_max_dollars": {
+    "stella_two_shards": 3.79,
+    "pi05_control": 2.12
+  },
+  "files": {
+    "run_legacy_h200_retry.py": "877b8b2e043140799cd583f11b9b798b09592f2639194a077ae8c9de10e7d7bd",
+    "stella-summary.sbatch": "4920032022bc79ab21d8f5e256ae8afe15f9acdd5fec3b795ac47c2392f275cd",
+    "stella-retry.sbatch": "75ccafbc0ca4c4cea4a9e788f7f05ee28e66501bf85393ececd736dbbf3ee0cf",
+    "finalize_stella.py": "e1c47a15994fe2dd3cd2acf981fe49ed10fb1098595ea5ae96009a0f6df18140",
+    "pi05-retry.sbatch": "c61828b0c052d2cc7a542d1e2db49538fbd659f9223aee767039e3e8d455a6e5"
+  },
+  "commands": [
+    [
+      "sbatch",
+      "--parsable",
+      "reports/evaluation-status-20261126/stella-retry.sbatch"
+    ],
+    [
+      "sbatch",
+      "--parsable",
+      "reports/evaluation-status-20261126/pi05-retry.sbatch"
+    ]
+  ],
+  "aggregate_dependency": "afterany:<new Stella array>; full1500 guard remains mandatory",
+  "obsolete_summary": "16056020; cancel only after replacement exists"
+}

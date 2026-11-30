@@ -1,0 +1,12 @@
+{
+  "budget": 1.0,
+  "budget_active": false,
+  "checkpoint_selection": "2500/5000 candidates; L0/L1 IDs40-49; safe_SR then SR, lower CC, lower correction",
+  "final_test": "150 episodes:5tasks*3levels*10initialstates; H200",
+  "pipeline_status": "queued",
+  "sigma_action": 0.5,
+  "slurm_jobs": {
+    "evaluate": "16349022",
+    "train": "16349021"
+  }
+}

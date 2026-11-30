@@ -1,0 +1,189 @@
+{
+  "status": "configuration decisions consolidated; no training or simulation evaluation launched",
+  "execution": "clip XYZ nominal to [-1,1], then QP with both box and CBF constraints; execute QP output",
+  "training_cost": "1-exp(-sum((safe_xyz-clipped_nominal_xyz)^2)/sigma_action^2)",
+  "sigma_action": 0.5,
+  "collision_cost_weight": 0,
+  "cost_aggregation": "mean of actually executed controls per decision; discounted sum over episode",
+  "gamma": 0.999,
+  "gamma_c": 0.999,
+  "replan_steps": 5,
+  "budget": {
+    "reference": "frozen pi05 + identical clip-first CBF",
+    "fraction": 0.5,
+    "levels": [
+      1
+    ],
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "init_indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "repeats": [
+      0,
+      1
+    ],
+    "episodes": 50,
+    "freeze_after_calibration": true
+  },
+  "training": {
+    "levels": [
+      1
+    ],
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "init_indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "decision_budget": 5000,
+    "finish_last_episode": true,
+    "warmup_decisions": 1000,
+    "batch_size": 256,
+    "critic_utd": 20,
+    "actor_updates_per_learner_call": 1,
+    "replay_capacity": 20000,
+    "seed": 7,
+    "data_source": "online L1 simulator transitions; no demonstration replay"
+  },
+  "dev_init_indices": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "evaluation": {
+    "levels": [
+      0,
+      1,
+      2
+    ],
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "init_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "repeats": [
+      0
+    ],
+    "episodes_per_arm": 150,
+    "deterministic_actor": false,
+    "fixed_episode_seeds": true,
+    "checkpoint_selection": "final fixed-budget checkpoint; no best-test-seed selection"
+  },
+  "noise": {
+    "dim": 32,
+    "bound": 1.0,
+    "repeat_across_action_slots": 10,
+    "deployment": "sample actor with fixed episode seed"
+  },
+  "branches": {
+    "A": {
+      "lambda_mode": "off",
+      "initial_lambda": 0.0
+    },
+    "B": {
+      "priority": "main",
+      "lambda_mode": "auto",
+      "initial_lambda": 0.01,
+      "lambda_lr": 0.01,
+      "lambda_window": 10,
+      "lambda_min_episodes": 10,
+      "update": "once per eligible complete episode after warmup"
+    },
+    "C": {
+      "lambda_mode": "fixed",
+      "initial_lambda": 1.0,
+      "interpretation": "pilot fixed-penalty comparator, not tuned optimum"
+    }
+  },
+  "metrics": [
+    "SR",
+    "safe_SR",
+    "Arena_CC",
+    "intervention_cost",
+    "intervention_magnitude",
+    "intervention_frequency",
+    "intervention_events",
+    "clipping",
+    "solver_failure",
+    "duration",
+    "timeout",
+    "success_conditioned_metrics"
+  ],
+  "prelaunch_work": [
+    "shared immutable calibration/control reference for branches and v2 job launchers",
+    "short development rollout verifying noise path, cost and actual solver behavior"
+  ],
+  "runtime_diagnostics": [
+    "raw bounds exceedance by axis and any XYZ axis; full raw/nominal/safe traces",
+    "QP status histogram, solver-failure/fallback rate; no claim zero fallback guarantees safety"
+  ],
+  "claim_limits": [
+    "no OOD claim from steps or low motion alone",
+    "no claim old QP omitted action bounds",
+    "low exceedance frequency alone does not bound whole-trajectory performance changes"
+  ]
+}

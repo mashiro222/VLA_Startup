@@ -1,0 +1,12 @@
+{
+  "authenticated": true,
+  "projects": [
+    {
+      "name": "cbf-dsrl",
+      "entityName": "gliu386-georgia-institute-of-technology"
+    }
+  ],
+  "entity": "gliu386-georgia-institute-of-technology",
+  "project": "cbf-dsrl",
+  "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl"
+}

@@ -1,0 +1,17 @@
+{
+  "training_episodes": 3018,
+  "training_length_p01_p50_p99": [
+    61.0,
+    119.0,
+    188.0
+  ],
+  "eval_episodes": 50,
+  "eval_length_p01_p50_p99": [
+    76.98,
+    114.5,
+    300.0
+  ],
+  "eval_successes": 41,
+  "train_tasks": 60,
+  "eval_tasks": 5
+}
