@@ -201,6 +201,30 @@ def calibrated_budget(run,cfg):
     """All B sigmas reuse identical H200 base+CBF trajectories; rescale costs exactly."""
     import numpy as np
     d=cfg['dsrl']
+    if d.get('debug_budget_reference'):
+        # A frozen base+CBF calibration is independent of learned MLP LayerNorm.
+        # Recompute from the registered original traces, rather than silently
+        # changing d in a purported LN-only comparison.
+        ref=d['debug_budget_reference'];path=Path(ref['path'])
+        if digest(path)!=ref['sha256']:raise ValueError('Debug calibration reference changed')
+        old=json.loads(path.read_text());source=Path(old['source'])
+        if digest(source/'config.json')!=old['source_config_sha256']:raise ValueError('Calibration config changed')
+        sc=json.loads((source/'config.json').read_text())
+        for key in ('filter','evaluation','checkpoint','upstream'):
+            if sc.get(key)!=cfg.get(key):raise ValueError('Debug calibration mismatch: '+key)
+        for key in ('tasks','calibration_init_indices','calibration_repeats','gamma_c','execution_contract'):
+            if sc['dsrl'][key]!=d[key]:raise ValueError('Debug calibration protocol mismatch: '+key)
+        if len(old['traces'])!=len(evaluation_grid(d,'budget_calibration')):raise ValueError('Incomplete calibration')
+        values=[]
+        for trace in old['traces']:
+            if digest(trace['path'])!=trace['sha256']:raise ValueError('Calibration trace changed')
+            with np.load(trace['path'],allow_pickle=False) as data:
+                values.append(discounted_cost(data['corrections_action'],d['sigma_action'],cfg['evaluation']['replan_steps'],d['gamma_c']))
+        budget=float(np.mean(values))*d['budget_fraction']
+        if old['sigma_action']!=d['sigma_action'] or not np.isclose(budget,old['budget'],rtol=1e-12):
+            raise ValueError('Debug budget not identical to registered original')
+        save(run/'budget.json',{**old,'debug_reused_reference':ref})
+        return budget
     if d['learner']['lambda_mode']!='auto':
         result={'budget':1.0,'active':False,'reason':'Budget is unused by off/fixed lambda'}
         save(run/'budget.json',result);return result['budget']
@@ -291,6 +315,11 @@ def evaluate_train(run,port,phase):
                 selected=select_checkpoint(candidates)
                 save(run/'selection.json',{'rule':d['selection'],'candidates':candidates,'selected':selected})
                 selected_path=Path(selected['path'])
+                if d.get('debug_development_only',False):
+                    save(run/'development-complete.json',{'complete':True,'selected':selected,'formal_test_run':False})
+                    tracker.update_summary({'selected_checkpoint':str(selected_path),'selected_milestone':selected['milestone'],
+                                            'debug_only':True,'formal_test_run':False})
+                    tracker.finish('completed');return
                 agent,_,_=SACAgent.load(selected_path,device=d['learner_device'])
                 learned=eval_group(run,'test',env,catalog,cfg,agent=agent,policy_path=selected_path,tracker=tracker)
                 save(run/'comparison.json',{'complete':True,'test':learned,'selected_checkpoint':selected,
@@ -322,6 +351,11 @@ def evaluate_train(run,port,phase):
                     train_n+=1;obs=next_obs
                     if train_n>=d['warmup_decisions']:metrics=agent.update(replay,batch_size=d['batch_size'],utd=d['utd'])
                     if train_n%50==0:
+                        if d.get('debug_diagnostics',False) and train_n>=d['warmup_decisions'] and train_n%250==0:
+                            from .diagnostics import diagnose_batch,sample_without_advancing
+                            diagnostic=diagnose_batch(agent,sample_without_advancing(replay,128,agent.device))
+                            tracker.log(diagnostic,step=train_n,phase='diagnostics')
+                            save(run/'diagnostics'/f'decisions-{train_n:05d}.json',diagnostic)
                         elapsed=time.monotonic()-begin;rate=(train_n-initial_n)/max(elapsed,1e-9)
                         progress={'phase':'training','decisions':train_n,'episodes':episode_n,
                             'decisions_per_second':rate,'eta_seconds':max(0,d['train_decisions']-train_n)/max(rate,1e-9),

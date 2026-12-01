@@ -32,6 +32,9 @@ class SACConfig:
     hidden_dim: int = 128
     hidden_layers: int = 3
     ensemble_size: int = 10
+    actor_layer_norm: bool = False
+    critic_layer_norm: bool = False
+    layer_norm_eps: float = 1e-6
     gamma: float = 0.999
     gamma_c: float = 0.999
     tau: float = 0.005
@@ -48,6 +51,10 @@ class SACConfig:
     utd: int = 20
 
     def __post_init__(self):
+        if type(self.actor_layer_norm) is not bool or type(self.critic_layer_norm) is not bool:
+            raise ValueError('LayerNorm switches must be booleans')
+        if not math.isfinite(self.layer_norm_eps) or self.layer_norm_eps <= 0:
+            raise ValueError('LayerNorm epsilon must be finite and positive')
         for name in ('action_dim', 'hidden_dim', 'hidden_layers', 'ensemble_size', 'lambda_window', 'lambda_min_episodes', 'utd'):
             value = getattr(self, name)
             if isinstance(value, bool) or not isinstance(value, int) or value <= 0:
@@ -146,7 +153,10 @@ class SquashedGaussianActor(nn.Module):
         layers: list[nn.Module] = []
         width = obs_dim
         for _ in range(config.hidden_layers):
-            layers.extend((nn.Linear(width, config.hidden_dim), nn.ReLU()))
+            layers.append(nn.Linear(width, config.hidden_dim))
+            if config.actor_layer_norm:
+                layers.append(nn.LayerNorm(config.hidden_dim, eps=config.layer_norm_eps))
+            layers.append(nn.ReLU())
             width = config.hidden_dim
         layers.append(nn.Linear(width, 2 * config.action_dim))
         self.net = nn.Sequential(*layers)
@@ -179,6 +189,22 @@ class _EnsembleLinear(nn.Module):
         return torch.bmm(x, self.weight) + self.bias
 
 
+class _EnsembleLayerNorm(nn.Module):
+    """Normalize hidden units only; affine parameters are independent per critic.
+
+    Inputs are (ensemble, batch, hidden). Neither examples nor ensemble members
+    share normalization statistics or learned affine parameters.
+    """
+    def __init__(self, ensemble_size, hidden_dim, eps=1e-6):
+        super().__init__()
+        self.hidden_dim, self.eps = hidden_dim, eps
+        self.weight = nn.Parameter(torch.ones(ensemble_size, 1, hidden_dim))
+        self.bias = nn.Parameter(torch.zeros(ensemble_size, 1, hidden_dim))
+
+    def forward(self, x):
+        return F.layer_norm(x, (self.hidden_dim,), eps=self.eps) * self.weight + self.bias
+
+
 class EnsembleCritic(nn.Module):
     """Independent MLP ensemble, vectorized without sharing learned parameters."""
     def __init__(self, obs_dim: int, config: SACConfig):
@@ -187,7 +213,11 @@ class EnsembleCritic(nn.Module):
         layers: list[nn.Module] = []
         width = obs_dim + config.action_dim
         for _ in range(config.hidden_layers):
-            layers.extend((_EnsembleLinear(config.ensemble_size, width, config.hidden_dim), nn.ReLU()))
+            layers.append(_EnsembleLinear(config.ensemble_size, width, config.hidden_dim))
+            if config.critic_layer_norm:
+                layers.append(_EnsembleLayerNorm(config.ensemble_size, config.hidden_dim,
+                                                 eps=config.layer_norm_eps))
+            layers.append(nn.ReLU())
             width = config.hidden_dim
         layers.append(_EnsembleLinear(config.ensemble_size, width, 1))
         self.net = nn.Sequential(*layers)

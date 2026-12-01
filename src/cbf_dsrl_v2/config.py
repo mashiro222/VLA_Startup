@@ -42,6 +42,9 @@ def configure_branch(dsrl, branch, fixed_lambda=1.0):
     from .learner import SACConfig
     learner = asdict(SACConfig(budget=1.0))
     del learner['budget']
+    # New runs follow the paper's hidden-layer normalization recommendation.
+    # SACConfig defaults remain False so legacy checkpoints load exactly.
+    learner.update(actor_layer_norm=True, critic_layer_norm=True)
     learner['target_entropy']=-16.0
     if branch == 'A':
         learner.update(lambda_mode='off', initial_lambda=0.0)
