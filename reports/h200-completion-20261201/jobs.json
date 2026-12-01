@@ -1,0 +1,55 @@
+[
+  {
+    "variant": "C-l100",
+    "job_id": "16427948",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--hold",
+      "--account=gts-jli741-paid",
+      "--partition=gpu-h200",
+      "--constraint=H200",
+      "--qos=inferno",
+      "--nice=0",
+      "--time=04:00:00",
+      "--job-name=h200-complete-C-l100",
+      "--export=ALL,PYTHONFAULTHANDLER=1,WANDB_ENTITY=gliu386-georgia-institute-of-technology,WANDB_PROJECT=cbf-dsrl",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-C-l100/slurm/pipeline-%j.out",
+      "--error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-C-l100/slurm/pipeline-%j.err",
+      "/storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-h200-repeat.sbatch",
+      "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-C-l100",
+      "train-eval"
+    ],
+    "submitted_at": "2026-12-01T16:45:56.285805+00:00",
+    "account": "gts-jli741-paid",
+    "gpu": "H200",
+    "duration": "04:00:00",
+    "released": true
+  },
+  {
+    "variant": "raw150",
+    "job_id": "16427949",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--hold",
+      "--account=gts-jli741-paid",
+      "--partition=gpu-h200",
+      "--constraint=H200",
+      "--qos=inferno",
+      "--nice=0",
+      "--time=01:30:00",
+      "--job-name=h200-complete-raw150",
+      "--export=ALL,PYTHONFAULTHANDLER=1,WANDB_ENTITY=gliu386-georgia-institute-of-technology,WANDB_PROJECT=cbf-dsrl",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-raw150/slurm/pipeline-%j.out",
+      "--error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-raw150/slurm/pipeline-%j.err",
+      "/storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-raw150.sbatch",
+      "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-raw150"
+    ],
+    "submitted_at": "2026-12-01T16:45:56.547547+00:00",
+    "account": "gts-jli741-paid",
+    "gpu": "H200",
+    "duration": "01:30:00",
+    "released": true
+  }
+]

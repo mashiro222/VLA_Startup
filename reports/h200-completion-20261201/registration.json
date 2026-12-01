@@ -1,0 +1,16 @@
+[
+  {
+    "variant": "C-l100",
+    "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-C-l100",
+    "launcher": "slurm/rss-h200-repeat.sbatch",
+    "wandb_id": "e515ebfa3746b208",
+    "config_sha256": "94330cfb05df8ccd9f5eb5af6b9c2fecad0012cd39cbb05fbc4768c2953398b7"
+  },
+  {
+    "variant": "raw150",
+    "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-raw150",
+    "launcher": "slurm/rss-raw150.sbatch",
+    "wandb_id": "716d879766a7723b",
+    "config_sha256": "a7ac7d5ce7c29881d105c01baa0173bb9c9c8ce2a3ba404136cd30763fb17203"
+  }
+]

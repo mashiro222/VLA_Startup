@@ -1,0 +1,51 @@
+---
+id: 2026-12-01-h200-completion
+title: Complete original-version H200 controls
+status: running
+created: 2026-12-01
+updated: 2026-12-01
+hypothesis: Matched H200 training and evaluation will complete hardware-consistent C-lambda1 and raw pi0.5 comparisons.
+key_metric: SR / safe SR, 150 matched test episodes
+key_value: pending
+baseline: existing H200 pi0.5+CBF
+method: Original frozen no-LayerNorm implementation; fresh fixed-lambda1 train/dev/test and raw pi0.5 150-episode evaluation; no lambda10 rerun.
+tags: [h200, control, reproducibility]
+code_commit: b95c306
+artifacts:
+  checkpoint: runs/rss-h200-completion-20261201-C-l100/checkpoints
+  logs: reports/h200-completion-20261201/jobs.json
+  report: reports/h200-completion-20261201/ALL-RESULTS.md
+---
+
+# Complete original-version H200 controls
+
+## Goal & Hypothesis
+Matched H200 training and evaluation will complete hardware-consistent C-lambda1 and raw pi0.5 comparisons.
+<!-- 2-4 sentences, written BEFORE running. The question, why it matters, the expected outcome,
+     and the decision that hinges on the result. Link the prior experiment if this is a follow-up. -->
+
+## Method
+
+Original no-LN fixed λ=1 noise SAC+CBF and original π0.5 without CBF.
+
+## Settings
+
+Cλ1:5000 decisions, warmup1000, seed7, five L1 tasks IDs10–39; dev checkpoint2500/5000; test five tasks × three levels × IDs0–9=150. Raw: same150 test grid.
+
+Exact configs, source hashes, launcher commands, paid account, walltimes and W&B IDs are retained in the report registration/receipts and run directory. No GPU utilization or throughput is measured yet while queued.
+
+## Results log
+<!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
+     corrections are new lines. Log milestones, eval numbers WITH their breakdown, crashes+fixes,
+     decisions. This is the audit trail. -->
+
+- `2026-12-01 11:52` Submitted fresh original-version C-lambda1 train/dev/test job16427948 (H200,4h,$5.65 upper bound) and raw150 evaluation16427949 (H200,1.5h,$2.12), both gts-jli741-paid/inferno/nice0. C-lambda0.1 retry16424947 already running; existing H200 baseline reused. Lambda10 excluded from rerun. Unified old A100-training/RTX6000Ada-eval and fresh H200 results exported to reports/h200-completion-20261201/ALL-RESULTS.md and all-results.csv. Sources/configs unchanged.
+- `2026-12-01 11:59` 11:59EST scheduler: C-lambda1 job16427948 started on H200; raw150 job16427949 pendingPriority. Existing C-lambda0.1 retry16424947 running. Formal results still pending.
+
+## Summary
+
+Pending new results. Existing measurements remain in the consolidated results table; no improvement is claimed from a queued job.
+
+## Interpretation
+
+Numerical stability and task performance must be assessed separately. Hardware-matched reruns use the frozen original implementation; LayerNorm runs are a separate version.
