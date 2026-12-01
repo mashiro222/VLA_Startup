@@ -1,6 +1,6 @@
 # RSS 九组实验结果入口
 
-本地记录导出时间：2026-11-30T13:35:40-05:00。
+本地记录导出时间：2026-11-30T22:13:23-05:00。
 
 这是已落盘记录的汇总，不是实时队列页面。尚未完成的结果留空；调度状态以带时间戳的 [迁移记录](migration-status-latest.json) 为准。
 
@@ -10,14 +10,15 @@
 | [B-s030](records/B-s030/) | — | — | — | — | ISyE / A100 or RTX A6000 |
 | [B-s050](records/B-s050/) | — | — | — | — | ISyE / A100 or RTX A6000 |
 | [C-l010](records/C-l010/) | — | — | — | — | ISyE / A100 or RTX A6000 |
-| [C-l100](records/C-l100/) | 5012 | — | — | — | UCR / RTX 6000 Ada |
-| [C-l1000](records/C-l1000/) | 5001 | — | — | — | UCR / RTX 6000 Ada |
-| [baseline](records/baseline/) | — | 150 | 68.00% | 65.33% | PACE / H200 |
-| [A](records/A/) | 5006 | — | — | — | UCR / RTX 6000 Ada |
-| [raw150](records/raw150/) | — | — | — | — | UCR / RTX 6000 Ada |
+| [C-l100](records/C-l100/) | 5012 | 150 | 34.00% | 32.00% | UCR / NVIDIA RTX 6000 Ada Generation |
+| [C-l1000](records/C-l1000/) | 5001 | 150 | 56.00% | 53.33% | UCR / NVIDIA RTX 6000 Ada Generation |
+| [baseline](records/baseline/) | — | 150 | 68.00% | 65.33% | PACE / NVIDIA H200 |
+| [A](records/A/) | 5006 | 150 | 60.00% | 54.67% | UCR / NVIDIA RTX 6000 Ada Generation |
+| [raw150](records/raw150/) | — | 150 | 66.00% | 50.00% | UCR / NVIDIA RTX 6000 Ada Generation |
 
 ## 查看结果
 
+- [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成，自动 λ 三项与固定 λ=0.1 仍等待 ISyE。
 - [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。
 - baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。
 - [实验日志](../../experiments/logbook/INDEX.md)记录此前 π0.5、StellaVLA、pilot 和本轮 sweep；历史协议不同的结果不混成同一排名。

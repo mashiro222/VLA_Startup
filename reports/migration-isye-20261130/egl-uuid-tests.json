@@ -1,0 +1,9 @@
+{
+  "passed": 5,
+  "regression": "duplicate DRM PCI address with exactly one CUDA UUID",
+  "sources": [
+    "https://registry.khronos.org/EGL/extensions/NV/EGL_NV_device_cuda.txt",
+    "https://docs.nvidia.com/cuda/cuda-driver-api/cuda_driver_api/group__CUDA__DEVICE.html"
+  ],
+  "actual_gpu_check": "pending"
+}

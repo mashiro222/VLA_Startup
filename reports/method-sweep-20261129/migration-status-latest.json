@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T16:45:38.234008-05:00",
+  "updated_at": "2026-11-30T22:16:07-05:00",
   "isye": {
     "bootstrap_failed": 103152,
     "bootstrap_current": 103153,
-    "workflow_dag": 103199,
+    "workflow_dag": 103299,
     "gpu_allowlist": [
       "NVIDIA A100.*",
       "NVIDIA RTX A6000"
@@ -15,12 +15,16 @@
       "C-l010"
     ],
     "root": "/home/gliu386/2026/rss-cbf-dsrl",
-    "state": "16:43 EST: GPU smoke103200 remains idle. Scheduler reports no currently available A100/RTX A6000 matching allocation. Available V10016GB devices are outside the user-approved allowlist; no requirements relaxed. Formal training not started.",
-    "gpu_preflight": 103200,
+    "state": "Smoke103300 running on isye-hpc0457, DAG103299. Full allocated CUDA UUID matched EGL index0 successfully despite two identical DRM PCI addresses; model/simulator validation continues. Four train/eval branches remain dependent on smoke success.",
+    "gpu_preflight": 103300,
     "previous_gpu_preflight_failures": [
       103161,
-      103192
-    ]
+      103192,
+      103200,
+      103298
+    ],
+    "egl_mapping_fix": "EGL_CUDA_DEVICE_NV -> cuDeviceGetUuid; unique allocated full UUID. Five CPU regression checks and real device mapping passed; full model/simulator smoke pending.",
+    "egl_uuid_actual_gpu_mapping_passed": true
   },
   "ucr": {
     "bootstrap_failed": 12522,
@@ -33,7 +37,7 @@
       "raw150"
     ],
     "root": "/data1/guoruil/rss-cbf-dsrl-20261130",
-    "state": "Transfer completed successfully; preparation12542 and actual model/simulator smoke12543 passed. Evaluation12544 for C-l100 is running; C-l1000/A/raw150 wait for Priority. At16:44 EST dev-02500 complete100/100, dev-05000 completed86/100. Final150 test not yet started at that snapshot.",
+    "state": "All four final150 evaluations finished. SSH restored through PACE port42261; user queue empty. Full small result/provenance files retrieved; row-level recount and exact grid/config/seed/asset checks passed against baseline and W&B.",
     "transfer_gate": 12541,
     "prepare_assets": 12542,
     "gpu_preflight": 12543,
@@ -51,23 +55,20 @@
     "transfer_gate_verified_running": false,
     "transfer_complete": true,
     "model_preflight_passed": true,
-    "C-l100_progress": {
-      "dev_02500": 100,
-      "dev_05000": 86,
-      "expected_development_total": 200,
-      "test": 0,
-      "expected_test": 150,
-      "observed_at": "2026-11-30T16:44:00-05:00",
-      "dev_02500_SR": 0.53,
-      "dev_02500_safe_SR": 0.53,
-      "comparison_warning": "Development split L0/L1 IDs40-49; not comparable to baseline final test L0/L1/L2 IDs0-9."
-    },
-    "wandb_url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/083df808af64f358"
+    "wandb_url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/083df808af64f358",
+    "completed_variants": [
+      "A",
+      "C-l100",
+      "C-l1000",
+      "raw150"
+    ],
+    "verification": "reports/migration-ucr-20261130/completed-results-verification.json",
+    "snapshot": "reports/migration-ucr-20261130/snapshots/20261130-2215"
   },
   "science_changed": false,
   "pace_duplicate_jobs": "Ten pending duplicate jobs held as migration backups; all hold commands succeeded; see pace-migration-backup-holds.json",
-  "completed_logical_experiments": 1,
-  "trained_only_logical_experiments": 3,
-  "new_remote_scientific_results": 1,
-  "new_remote_scientific_results_scope": "One completed100-episode development candidate; no new complete final test."
+  "completed_logical_experiments": 5,
+  "trained_only_logical_experiments": 0,
+  "new_remote_scientific_results": 4,
+  "new_remote_scientific_results_scope": "Four complete final150 tests; three pairs of100-episode development candidate evaluations also archived."
 }

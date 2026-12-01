@@ -86,18 +86,35 @@ def resolve_allocated_gpu(assigned, inventory):
     return matches[0]
 
 
+def canonical_pci_bus_id(value):
+    """Normalize NVML/CUDA/DRM formatting without discarding the PCI domain."""
+    match = re.fullmatch(r'([0-9a-fA-F]{1,8}):([0-9a-fA-F]{1,2}):([0-9a-fA-F]{1,2})\.([0-7])', value.strip())
+    if not match:
+        raise ValueError('Malformed PCI bus ID: ' + repr(value))
+    domain, bus, device, function = (int(part, 16) for part in match.groups())
+    return f'{domain:04x}:{bus:02x}:{device:02x}.{function:x}'
+
+
+def select_egl_device(details, expected_uuid):
+    """Require a unique CUDA UUID; virtualized DRM PCI paths can alias."""
+    matches = [d['egl_index'] for d in details
+               if d.get('cuda_uuid', '').lower() == expected_uuid.lower()]
+    if len(matches) != 1:
+        raise RuntimeError(f'Cannot uniquely map allocated GPU UUID to EGL: {details}')
+    return matches[0]
+
+
 def egl_device_index():
     """Resolve Condor's GPU UUID without changing CUDA_VISIBLE_DEVICES.
 
-    Prefer the EGL DRM render node's PCI identity. The NVIDIA CUDA-device
-    attribute is a fallback when a driver exposes no DRM device string.
+    Match the EGL_NV_device_cuda handle's full UUID to the allocated UUID.
+    PCI addresses are diagnostic only: virtualization can expose aliases.
     """
     require_allocation()
     assigned=os.environ['CUDA_VISIBLE_DEVICES']
     if ',' in assigned:raise RuntimeError('Expected a single assigned Condor GPU')
     inventory=subprocess.check_output(['nvidia-smi','--query-gpu=index,pci.bus_id,uuid','--format=csv,noheader,nounits'],text=True)
     physical,pci,uuid=resolve_allocated_gpu(assigned,inventory)
-    expected_pci=pci.lower().split(':',1)[-1]
     cuda=ctypes.CDLL('libcuda.so.1')
     if cuda.cuInit(0):raise RuntimeError('CUDA initialization failed during EGL mapping')
     egl=ctypes.CDLL('libEGL.so.1')
@@ -111,25 +128,27 @@ def egl_device_index():
     attribute=proc('eglQueryDeviceAttribEXT',ctypes.c_uint,ctypes.c_void_p,ctypes.c_int,ctypes.POINTER(ctypes.c_ssize_t))
     devices=(ctypes.c_void_p*32)();count=ctypes.c_int()
     if not query(32,devices,ctypes.byref(count)):raise RuntimeError('EGL device enumeration failed')
-    matches=[];details=[]
+    details=[]
     for i in range(count.value):
         render=string(devices[i],0x3377);device_pci=None
         if render:
             device=Path('/sys/class/drm')/Path(render.decode()).name/'device'
-            if device.exists():device_pci=device.resolve().name.lower().split(':',1)[-1]
+            if device.exists():device_pci=canonical_pci_bus_id(device.resolve().name)
         ordinal=ctypes.c_ssize_t(-1)
         has_ordinal=bool(attribute(devices[i],0x323A,ctypes.byref(ordinal)))
-        cuda_pci=None
+        cuda_pci=None;cuda_uuid=''
         if has_ordinal:
             bus=ctypes.create_string_buffer(64)
             if cuda.cuDeviceGetPCIBusId(bus,len(bus),ordinal.value)==0:
-                cuda_pci=bus.value.decode().lower().split(':',1)[-1]
-        match=(device_pci==expected_pci) if device_pci else (cuda_pci==expected_pci)
-        details.append({'egl_index':i,'pci_suffix':device_pci,'cuda_pci_suffix':cuda_pci,'cuda_device_attribute':ordinal.value if has_ordinal else None})
-        if match:matches.append(i)
+                cuda_pci=canonical_pci_bus_id(bus.value.decode())
+            raw_uuid=(ctypes.c_ubyte*16)()
+            if cuda.cuDeviceGetUuid(ctypes.byref(raw_uuid),ordinal.value)==0:
+                h=bytes(raw_uuid).hex()
+                cuda_uuid='GPU-'+h[:8]+'-'+h[8:12]+'-'+h[12:16]+'-'+h[16:20]+'-'+h[20:]
+        details.append({'egl_index':i,'pci_bus_id':device_pci,'cuda_pci_bus_id':cuda_pci,'cuda_device_attribute':ordinal.value if has_ordinal else None,'cuda_uuid':cuda_uuid})
         egl.eglGetError()
-    if len(matches)!=1:raise RuntimeError(f'Cannot uniquely map allocated GPU to EGL: {details}')
+    selected=select_egl_device(details,uuid)
     from cbf_static.common import save
     save(ROOT/'infra'/('egl-mapping-'+allocation_id().replace(':','-')+'.json'),
-         {'allocated_cuda_visible_devices':assigned,'gpu_uuid':uuid,'pci_bus_id':pci,'egl_index':matches[0],'devices':details})
-    return matches[0]
+         {'allocated_cuda_visible_devices':assigned,'gpu_uuid':uuid,'pci_bus_id':pci,'egl_index':selected,'devices':details,'mapping_method':'EGL_CUDA_DEVICE_NV + cuDeviceGetUuid'})
+    return selected

@@ -1,0 +1,7 @@
+{
+  "passed_checks": 8,
+  "reason": "Preserve PCI domain so distinct devices with identical bus/device/function cannot alias",
+  "created_at": "2026-11-30T22:02:35.119397-05:00",
+  "deployment_sha256": "56e806162173cc8f2038bff2e61f48bbf8546a5c0ad243ae73b1d784850eb16d",
+  "config_hashes_unchanged": 9
+}

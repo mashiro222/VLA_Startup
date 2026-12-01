@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "gpu_name": "NVIDIA RTX 6000 Ada Generation",
+  "job": "ucr-slurm:12544",
+  "full_checkpoint_sha256_verified": true
+}

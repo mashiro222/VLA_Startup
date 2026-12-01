@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-30T13:35:40-05:00",
+  "exported_at": "2026-11-30T22:13:23-05:00",
   "files": [
     {
       "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020/catalog.json",
@@ -242,244 +242,328 @@
       "sha256": "ae62f7e46116d11f4575afb3fedee8d975bda96b392250b1dfd62d56b2cb6b3f"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/budget.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/budget.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/budget.json",
       "bytes": 91,
       "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/catalog.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/catalog.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/catalog.json",
       "bytes": 10701,
       "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/comparison.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/comparison.json",
+      "bytes": 19428,
+      "sha256": "b9d9b729f0503c9cffab60a31feffd7fd7977134ed9b389b091394dd50199cb5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/config.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/config.json",
       "bytes": 5539,
       "sha256": "bbe2683c8e4e17c421999f655edae3ccb20c6f1e550ec86c4598eb8f3d0131f6"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/effective-learner-config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/effective-learner-config.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/effective-learner-config.json",
       "bytes": 438,
       "sha256": "93d0ec18d86868c73cffe20eb39edded79caf32f93b86f1715130f5b7995f3a9"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/finished-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/finished-train.json",
-      "bytes": 50,
-      "sha256": "8f51ef68a91f0558e0aea2996ce8a5f3f9ddced365e968ed1a5b94e8e93f6680"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/evaluation-progress-dev-02500.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/evaluation-progress-dev-02500.json",
+      "bytes": 104,
+      "sha256": "5c1f6eda0e5c6ba065a089c2785282a303b82e1b48b7dd8bc801ae406302221b"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/manifest.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/evaluation-progress-dev-05000.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/evaluation-progress-dev-05000.json",
+      "bytes": 104,
+      "sha256": "4c29c69561fb64b8dc530cd1bf5197b671e3492bdb099573b1b33552bef61e83"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/evaluation-progress-test.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/evaluation-progress-test.json",
+      "bytes": 99,
+      "sha256": "90ff24a582d7649a4c8125ba0ce9f15629ac1c7d986deaa3273db4f16e3a7c4a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/finished-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/finished-evaluate.json",
+      "bytes": 50,
+      "sha256": "2eff1acbdeeec7ff051bf5e16329d8aeadc61bda84fdde46a639ed92f8fbb25c"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/manifest.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/manifest.json",
+      "bytes": 12447,
+      "sha256": "b417dfb76cf78d18a6ce3b82cacfe2f04810f1f28f9630a65fe56c2172060425"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/origin-manifest.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/origin-manifest.json",
       "bytes": 8290,
       "sha256": "386344b3150f872fb300e0f8941e8ee4e4fbaa417c1ffb3c44d38fa3a3146f57"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/policy-audit.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/policy-audit.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/policy-audit.json",
-      "bytes": 3863,
-      "sha256": "f7f76861ff3a3f58ec261e9d16742857e6eca49732be9d061eb509b90bc37b9f"
+      "bytes": 3862,
+      "sha256": "919e2f96af224d1203d161102e566356c61e451695ee99e1d7107e85f5881cda"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/policy-probe-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/policy-probe-train.json",
-      "bytes": 4343,
-      "sha256": "bd1f0e569906c5a184210f44bb8226112c7d227a282c67052892ee2200924945"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/policy-probe-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/policy-probe-evaluate.json",
+      "bytes": 4342,
+      "sha256": "b826a7b6dede53e8eb2b9ff32c21fdde70ef426d66347c871f3e5d5cf41cd77d"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/preflight-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/preflight-train.json",
-      "bytes": 124,
-      "sha256": "9912978033b100ccbd0d445635bb3b25ee400e88b3f89ab6bb9d27ae521e5f24"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/preflight-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/preflight-evaluate.json",
+      "bytes": 140,
+      "sha256": "f27aa796b6aed8f947d4c5b1a0c8d72b739d239c77ba621049f16d9d0dd6fe96"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/reload-check.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/reload-check.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/reload-check.json",
       "bytes": 252,
       "sha256": "1a160980f5332decccfb42303cd9670be90ef0b203bf469909928b561567194f"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/runtime-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/runtime-train.json",
-      "bytes": 229,
-      "sha256": "34c7095da1928dc77c4b181265452b7a8a53bd9550252bce2a6fbd5812a05a4e"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/runtime-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/runtime-evaluate.json",
+      "bytes": 242,
+      "sha256": "bfe21f4688468f759035eba3b1591e5c670972893f1cddbea681756e764babe2"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/started-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/started-train.json",
-      "bytes": 125,
-      "sha256": "1fbd4617a8a9454be8018f59e6da7204a52238632fcc4fe2398f947056fa59fc"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/selection.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/selection.json",
+      "bytes": 25973,
+      "sha256": "63055fb7bf60eab592d9c6664b3e43f7d4d9aaf7964f79cfdc0245fc332ac16e"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/training-complete.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/started-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/started-evaluate.json",
+      "bytes": 106,
+      "sha256": "3f9c1e35a18a207438173dc2cbe024d091903ec2b6df992e45dbc67393bf005e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/training-complete.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/training-complete.json",
       "bytes": 115,
       "sha256": "991b7006f870e35f8c99725bb35bb3068da8b33923ed10112cb4b1e2ee18b1b9"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/training-progress.json",
-      "archive": "reports/method-sweep-20261129/records/C-l100/training-progress.json",
-      "bytes": 597,
-      "sha256": "97d41d581e6c43234927feb8f2f822d82641079f99201aa1bba05a888e16a6cd"
-    },
-    {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/checkpoints/decisions-02500.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/checkpoints/decisions-02500.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/checkpoints/decisions-02500.json",
       "bytes": 219,
       "sha256": "791d5f908573a52d4412c5adf374dd537ad1c337980d7dd035877593976a69d7"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/checkpoints/decisions-05000.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/checkpoints/decisions-05000.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/checkpoints/decisions-05000.json",
       "bytes": 219,
       "sha256": "3ddf9d70297459f106f59bc050a8122afddc1d65b7b6bd3eeacb5d58c9b4435e"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/config.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/tracking/config.json",
       "bytes": 5539,
       "sha256": "55940628474193a2584bf63fd28674757383e4e5b57f42fdf66610e562994b6b"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/metadata.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/metadata.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/tracking/metadata.json",
       "bytes": 296,
       "sha256": "8ae60fc5dfc131ff9fb03a3aaeaaac47693b225ef0d500302d14dcaacc89982d"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/summary.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/summary.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/tracking/summary.json",
-      "bytes": 357,
-      "sha256": "671a63a215834f38360071a8ac95118bba6d90001d3df78faeefee08e8ba74fd"
+      "bytes": 26855,
+      "sha256": "6bb6de8aedba9b8442e3b620d0cf9880c7d35ae53da44fdd3a246be64fb8bc64"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l100/tracking/wandb-status.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/test.json",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/test.json",
+      "bytes": 382694,
+      "sha256": "6a1e3528d662411b5ae55cd7007eed5c5a4a8fbd5fad11ad1bd59f60de5ffe31"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/test.csv",
+      "archive": "reports/method-sweep-20261129/records/C-l100/tracking/test.csv",
+      "bytes": 157885,
+      "sha256": "08b7eba907306cc18e4b07d56ec995fb55931ef4aad062fa274eac252e160a1d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l100/tracking/wandb-status.json",
       "archive": "reports/method-sweep-20261129/records/C-l100/tracking/wandb-status.json",
-      "bytes": 419,
-      "sha256": "f9f8fcc785eff03f0d1e2cf4369025d4cc9cf70fb9a82516fee0423f987778d8"
+      "bytes": 526,
+      "sha256": "a9e899ea6e18817e7a35a563bd1501139291d0d25182c8e0188605994993d602"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/budget.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/budget.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/budget.json",
       "bytes": 91,
       "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/catalog.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/catalog.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/catalog.json",
       "bytes": 10701,
       "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/comparison.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/comparison.json",
+      "bytes": 19408,
+      "sha256": "60f1ccae576daa03c260fba61895d3a9513ac32e47840693edc11d864b12964b"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/config.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/config.json",
       "bytes": 5541,
       "sha256": "09e2d003e251b363b0014e448044d28e87523e886fe3d440a647182d57566e37"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/effective-learner-config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/effective-learner-config.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/effective-learner-config.json",
       "bytes": 439,
       "sha256": "97e9092b24517f1a29fa02f6bcff517e48f908fd1d0855ff2a8883af72a7776c"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/finished-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/finished-train.json",
-      "bytes": 51,
-      "sha256": "e11cd33a4e9864c6193d3edc52a132cddfa33ad21d26a1197307683573a5b5c3"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/evaluation-progress-dev-02500.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/evaluation-progress-dev-02500.json",
+      "bytes": 104,
+      "sha256": "5c1f6eda0e5c6ba065a089c2785282a303b82e1b48b7dd8bc801ae406302221b"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/manifest.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/evaluation-progress-dev-05000.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/evaluation-progress-dev-05000.json",
+      "bytes": 104,
+      "sha256": "4c29c69561fb64b8dc530cd1bf5197b671e3492bdb099573b1b33552bef61e83"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/evaluation-progress-test.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/evaluation-progress-test.json",
+      "bytes": 99,
+      "sha256": "90ff24a582d7649a4c8125ba0ce9f15629ac1c7d986deaa3273db4f16e3a7c4a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/finished-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/finished-evaluate.json",
+      "bytes": 51,
+      "sha256": "060625b8b1c26ba3ae44883e1bafec26dd2a8bc42f83c876077ab63c3a6f2958"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/manifest.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/manifest.json",
+      "bytes": 12447,
+      "sha256": "efaf403918538d3feec79677bddf52e0b0db1a24f2562cde0496afe97c982b15"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/origin-manifest.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/origin-manifest.json",
       "bytes": 8290,
       "sha256": "e1b71486c096c5df3ea92981b77b15854d7de8f8786f2871ba684bbf649110f8"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/policy-audit.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/policy-audit.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/policy-audit.json",
-      "bytes": 3863,
-      "sha256": "b7f726b1a4eb0efd5bb6c021ac81a88fc62c061b2292724512ef7ee611b2928f"
+      "bytes": 3862,
+      "sha256": "3ce9e2bf4f5fee5dd96698e340b6352b9aa7a3335cb2e88cf524956040c507df"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/policy-probe-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/policy-probe-train.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/policy-probe-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/policy-probe-evaluate.json",
       "bytes": 4343,
-      "sha256": "161c12671b9af59f980eebccb8504ae3c463c5a18bde1a21ef69a118630c251d"
+      "sha256": "aa46e355391e0ede866c9b096573e03228bb9ba4a62cec3f0ff64ac002f2b385"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/preflight-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/preflight-train.json",
-      "bytes": 124,
-      "sha256": "4c763191254d2b1a9eb3aba9a38103246b77fe4d9ff0b41ac4771c8f735c277a"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/preflight-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/preflight-evaluate.json",
+      "bytes": 140,
+      "sha256": "1d5abecfb2a86ed2623893417bf5373e7d519a79606cf7525c1e86b4247c4175"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/reload-check.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/reload-check.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/reload-check.json",
       "bytes": 253,
       "sha256": "5cb14f7975fbe410f16bdacff893e4f75acaafe1db9c22a3c5f418c6ea8556e2"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/runtime-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/runtime-train.json",
-      "bytes": 229,
-      "sha256": "9b1ae7e6ae8be8f5329a04e5f91cb89d6a22680f42f1c479ec8f8c4364ea54a4"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/runtime-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/runtime-evaluate.json",
+      "bytes": 242,
+      "sha256": "699a89dbf7b56824c600552de8c53f3fb900a5616d078281d760efb2c341542e"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/started-train.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/started-train.json",
-      "bytes": 125,
-      "sha256": "78ee86aa60bf552c59a5cd3bfed4da03a8f8ac769df28dab3134def48c56306e"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/selection.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/selection.json",
+      "bytes": 26085,
+      "sha256": "f9df1867cd23525778cce4ff6b2bc24a7b1b8542f20c580e5135f4bb404a0f32"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/training-complete.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/started-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/started-evaluate.json",
+      "bytes": 106,
+      "sha256": "a403a6e55c004b6cd46809bdbd8d9260a9fb8ce2c2f58dbfc4e614a2d011ab76"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/training-complete.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/training-complete.json",
       "bytes": 115,
       "sha256": "22632150c5c11257d3749756efc3a609f8332daea63539a5e558c8b137f06411"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/training-progress.json",
-      "archive": "reports/method-sweep-20261129/records/C-l1000/training-progress.json",
-      "bytes": 600,
-      "sha256": "ce72d268785e6c4a8806d5495dae82e97adb44a6240c397f3599d791cf70a30d"
-    },
-    {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/checkpoints/decisions-02500.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/checkpoints/decisions-02500.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/checkpoints/decisions-02500.json",
       "bytes": 219,
       "sha256": "98edb18b76eeae0b85cd23ac1d32af0f96fa64ee090d5848457a33694ea491d4"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/checkpoints/decisions-05000.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/checkpoints/decisions-05000.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/checkpoints/decisions-05000.json",
       "bytes": 219,
       "sha256": "75bca8edf77ee5a463b172786e017f5f27abf70c7f10840136e1f19c51aecb7f"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/config.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/config.json",
       "bytes": 5541,
       "sha256": "063aeecad1b1a6c7f560192bdb0571d4e2196dd10c8c1965ca895a59befa8409"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/metadata.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/metadata.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/metadata.json",
       "bytes": 298,
       "sha256": "d1fef2eb7de7290e4082dc13809be12167885b10f13db5eb77cef08ce98a3b91"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/summary.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/summary.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/summary.json",
-      "bytes": 357,
-      "sha256": "589120a1e4dec3eecb0f3459691ec2198d14b152d30493e864289ec89721a514"
+      "bytes": 26898,
+      "sha256": "4e021f03c38a3d39c916574b3852536c4a5e2d8e174a778b7530540770a3de1c"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l1000/tracking/wandb-status.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/test.json",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/test.json",
+      "bytes": 379325,
+      "sha256": "50b7fb1d992743befb90c857de06266e2b8267a24a15a9ecb35a7483b5d9c02e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/test.csv",
+      "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/test.csv",
+      "bytes": 154560,
+      "sha256": "632b973d7767320c97fe581efeaa56cbd299d8389d72db8a39d43f64c3616d8d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/C-l1000/tracking/wandb-status.json",
       "archive": "reports/method-sweep-20261129/records/C-l1000/tracking/wandb-status.json",
-      "bytes": 419,
-      "sha256": "37069609c664c419fca17fa999dd768170be5a87d47def892836fd161ba19416"
+      "bytes": 526,
+      "sha256": "ab026687d87f37f22bcbf54fc47277dd86390aa4c1ab2384eb6e0fac8d781faf"
     },
     {
       "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-baseline/catalog.json",
@@ -584,172 +668,286 @@
       "sha256": "b6690f9e5d31eef55e0fe614b4947048143baa35e85251af86871ca0961566f9"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/budget.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/budget.json",
       "archive": "reports/method-sweep-20261129/records/A/budget.json",
       "bytes": 91,
       "sha256": "84772f06a8494e84f5bb5570ad0936c85dc694d9f5bfde17332ae284f166d3d5"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/catalog.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/catalog.json",
       "archive": "reports/method-sweep-20261129/records/A/catalog.json",
       "bytes": 10701,
       "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/comparison.json",
+      "archive": "reports/method-sweep-20261129/records/A/comparison.json",
+      "bytes": 19525,
+      "sha256": "1e3e7136ee8ca56a4622647ea917a0b686c13c0b60ae87ede05cb420c2b42578"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/config.json",
       "archive": "reports/method-sweep-20261129/records/A/config.json",
       "bytes": 5532,
       "sha256": "eaa46a35a64ea1887ec46dcf5a380309b921c841e54af1a4cedb2b8240b55784"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/effective-learner-config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/effective-learner-config.json",
       "archive": "reports/method-sweep-20261129/records/A/effective-learner-config.json",
       "bytes": 436,
       "sha256": "145d324d701392d057e401dbd3505d09758da92a1ec4c579b6126e739def959e"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/finished-train.json",
-      "archive": "reports/method-sweep-20261129/records/A/finished-train.json",
-      "bytes": 50,
-      "sha256": "b7dc9d804fb2fdf75468d4a5462c2e4f75d6ca12bed7563dad0ae01de67dcdf9"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/evaluation-progress-dev-02500.json",
+      "archive": "reports/method-sweep-20261129/records/A/evaluation-progress-dev-02500.json",
+      "bytes": 104,
+      "sha256": "5c1f6eda0e5c6ba065a089c2785282a303b82e1b48b7dd8bc801ae406302221b"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/manifest.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/evaluation-progress-dev-05000.json",
+      "archive": "reports/method-sweep-20261129/records/A/evaluation-progress-dev-05000.json",
+      "bytes": 104,
+      "sha256": "4c29c69561fb64b8dc530cd1bf5197b671e3492bdb099573b1b33552bef61e83"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/evaluation-progress-test.json",
+      "archive": "reports/method-sweep-20261129/records/A/evaluation-progress-test.json",
+      "bytes": 99,
+      "sha256": "90ff24a582d7649a4c8125ba0ce9f15629ac1c7d986deaa3273db4f16e3a7c4a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/finished-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/A/finished-evaluate.json",
+      "bytes": 50,
+      "sha256": "3e7afc8dcc8a57a91fa8d4e0a5d568198a2c3210dffc1abe93d7e8b6c8c5697a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/manifest.json",
       "archive": "reports/method-sweep-20261129/records/A/manifest.json",
+      "bytes": 12447,
+      "sha256": "f8072192ec9d309812fc0b925f48148f0f76dd48447be043290b456576fde8cd"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/origin-manifest.json",
+      "archive": "reports/method-sweep-20261129/records/A/origin-manifest.json",
       "bytes": 8290,
       "sha256": "9ff35a9b65e6696765de3351963a9fd776d6ca64bb04ef85326e7953a113f85c"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/policy-audit.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/policy-audit.json",
       "archive": "reports/method-sweep-20261129/records/A/policy-audit.json",
-      "bytes": 3863,
-      "sha256": "03b0e4cbcfb9a0d7b09f6b15c213b6675117dd47c7a2f8ea4c3b97ed67bc56c7"
+      "bytes": 3862,
+      "sha256": "9afdafc418c283343a2722175dab49bc53cb15b540b9bcfac831efd9d58711d1"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/policy-probe-train.json",
-      "archive": "reports/method-sweep-20261129/records/A/policy-probe-train.json",
-      "bytes": 4344,
-      "sha256": "358922473f3f0ada4c9ffd3b09579b8b2c4e69d8dc7a01dbe8cdbc9b36227fcc"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/policy-probe-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/A/policy-probe-evaluate.json",
+      "bytes": 4342,
+      "sha256": "997f2049250efd90523477d2f54eed4169260bdbf8db2830d9f0b8af04fdac55"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/preflight-train.json",
-      "archive": "reports/method-sweep-20261129/records/A/preflight-train.json",
-      "bytes": 124,
-      "sha256": "57e6bc0e63017cb62ec1cc381eea8f322e0948a437d4f523a0cde2d3c03539ee"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/preflight-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/A/preflight-evaluate.json",
+      "bytes": 140,
+      "sha256": "1b8c6751b092d956c886c1404ab78ec9d385ea1f7550e01e45af509fe4a71b25"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/reload-check.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/reload-check.json",
       "archive": "reports/method-sweep-20261129/records/A/reload-check.json",
       "bytes": 247,
       "sha256": "88186729adab109e3bb8b51cdc038032da7ce1b970270475c1bb3a7a94d2c8e7"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/runtime-train.json",
-      "archive": "reports/method-sweep-20261129/records/A/runtime-train.json",
-      "bytes": 229,
-      "sha256": "aa769fb857ac82b9a2429b38969315ce81d46b46a58d630749cb4a86a3e82c4b"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/runtime-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/A/runtime-evaluate.json",
+      "bytes": 242,
+      "sha256": "a3d339cdcd915d893373117957fa0f2829c424c596b80367a2388da034861ce3"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/started-train.json",
-      "archive": "reports/method-sweep-20261129/records/A/started-train.json",
-      "bytes": 126,
-      "sha256": "225a3502f5c9b8921182aadf24317f8dc6ac9b66572a70dcb6d9ee6efdb9c0a4"
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/selection.json",
+      "archive": "reports/method-sweep-20261129/records/A/selection.json",
+      "bytes": 26116,
+      "sha256": "7abdbebe9e236e7d36650a1f3f95ab249e1f90950b1a34397acbaf601ed1d279"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/training-complete.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/started-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/A/started-evaluate.json",
+      "bytes": 106,
+      "sha256": "2c7941132662b5cc3f318448169a95269d801b4538969b637a3c72c15af8d72e"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/training-complete.json",
       "archive": "reports/method-sweep-20261129/records/A/training-complete.json",
       "bytes": 115,
       "sha256": "889e79b5a41354448fc28849c0c0aad34272dba2a3b6cdd3eed57924e4fc4ae5"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/training-progress.json",
-      "archive": "reports/method-sweep-20261129/records/A/training-progress.json",
-      "bytes": 597,
-      "sha256": "4ff3a27fa0e1d86e1b8db234e2be38afb1dce09f5efc11af635d2529e286be27"
-    },
-    {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/checkpoints/decisions-02500.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/checkpoints/decisions-02500.json",
       "archive": "reports/method-sweep-20261129/records/A/checkpoints/decisions-02500.json",
       "bytes": 219,
       "sha256": "c62867d9234aa51ae84728a9becb555d41d717f02983dc0a4f1284514c2490e1"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/checkpoints/decisions-05000.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/checkpoints/decisions-05000.json",
       "archive": "reports/method-sweep-20261129/records/A/checkpoints/decisions-05000.json",
       "bytes": 219,
       "sha256": "3a6a389e6a624b88de2ba53340344f5f9fb1578df79f7469f55c80cff6682d09"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/config.json",
       "archive": "reports/method-sweep-20261129/records/A/tracking/config.json",
       "bytes": 5532,
       "sha256": "88f5d641537b902216ad8b2fe7d45c11dfa11bea0b73543dbdff79059a958dfc"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/metadata.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/metadata.json",
       "archive": "reports/method-sweep-20261129/records/A/tracking/metadata.json",
       "bytes": 286,
       "sha256": "99a57af8e1102700aa3893da95ade124b5539741cd388a4525ac756da2f85dd5"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/summary.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/summary.json",
       "archive": "reports/method-sweep-20261129/records/A/tracking/summary.json",
-      "bytes": 355,
-      "sha256": "b69e97b6ebe806bcec0ba242cd4857e5ec63bd8de1efa344a33874562fd09167"
+      "bytes": 26948,
+      "sha256": "033267561562b9833f174ed9f95ab798509d8d81f9d317212dff1a45a83c1bab"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A/tracking/wandb-status.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/test.json",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/test.json",
+      "bytes": 379995,
+      "sha256": "3d51f45ba9011f5fd0b99270fbdbfdd23f30e641880d5eb0193fcd85fca96ba0"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/test.csv",
+      "archive": "reports/method-sweep-20261129/records/A/tracking/test.csv",
+      "bytes": 155164,
+      "sha256": "09bb422bcb84f60835b3ed91ff54d0afbf7d451003216d89c39e396dc97f11ef"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/A/tracking/wandb-status.json",
       "archive": "reports/method-sweep-20261129/records/A/tracking/wandb-status.json",
-      "bytes": 419,
-      "sha256": "bc7cf211c9d399af17e576e3d3e5ea0e4ec507b16ecf644b34e706b9dd3cc5ec"
+      "bytes": 526,
+      "sha256": "8ab061ebed0204817dd9d0a1d983cb4e05bcfbc924bf37986aa604a4c5629d93"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/catalog.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/catalog.json",
       "archive": "reports/method-sweep-20261129/records/raw150/catalog.json",
       "bytes": 10701,
       "sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/comparison.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/comparison.json",
+      "bytes": 10151,
+      "sha256": "1c9bad4d50e7cb2661e97ea4c35c0a41d86fdab6d2315d790c33b47abcfc96c3"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/config.json",
       "archive": "reports/method-sweep-20261129/records/raw150/config.json",
       "bytes": 5978,
       "sha256": "7ca0bd593f47dfb9432fe05ee7625a9c76e406855e8356b95a970c3aad52ee73"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/manifest.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/evaluation-progress-test.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/evaluation-progress-test.json",
+      "bytes": 99,
+      "sha256": "90ff24a582d7649a4c8125ba0ce9f15629ac1c7d986deaa3273db4f16e3a7c4a"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/execution-audit.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/execution-audit.json",
+      "bytes": 103,
+      "sha256": "29a9e23bcf8ff6294374c8f12e11df68854e238db7f3cbfd7b649d21167657f1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/finished-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/finished-evaluate.json",
+      "bytes": 51,
+      "sha256": "eadf0ed3418db23e680c1d633e85b19ba430df33d1c359d1d73dc5a328e4ea62"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/manifest.json",
       "archive": "reports/method-sweep-20261129/records/raw150/manifest.json",
+      "bytes": 13214,
+      "sha256": "13a6c74547395bbdc977e782b7a1292f91dd6761b4d328d0f850d15bf0689921"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/origin-manifest.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/origin-manifest.json",
       "bytes": 8750,
       "sha256": "5736b0ad484fec4afa518a54e6710047f2529410b4ca516e1d1391251c14f252"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/paired-episodes.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/paired-episodes.json",
       "archive": "reports/method-sweep-20261129/records/raw150/paired-episodes.json",
       "bytes": 15562,
       "sha256": "242eba024ca48a1664f1ab262ccba1d5e6eaa598b731f0347f8c0f9c0c033f00"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/config.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/policy-audit.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/policy-audit.json",
+      "bytes": 3862,
+      "sha256": "7a4e3dc09c4892db94de9fb82cbc24b8b2b1ca362af4c80929f146e693927bf5"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/policy-probe-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/policy-probe-evaluate.json",
+      "bytes": 4343,
+      "sha256": "bd1e80b402b31717e7ee63b77e67c47fa703d1248859d026875834884181d067"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/preflight-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/preflight-evaluate.json",
+      "bytes": 140,
+      "sha256": "08e55a2ef1bed0372382db2c70b19272c2b420a9b61425c4556f1b509196b9c1"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/runtime-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/runtime-evaluate.json",
+      "bytes": 266,
+      "sha256": "8efa0928db83af9a49ac385f9854137032cb2a8f745e8634ca87cc390872d4b8"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/started-evaluate.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/started-evaluate.json",
+      "bytes": 106,
+      "sha256": "bb7290c017f6331d1c64628d3aa95d6312348c41b6187c1dabb9ed1c37fd659d"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/config.json",
       "archive": "reports/method-sweep-20261129/records/raw150/tracking/config.json",
       "bytes": 5978,
       "sha256": "563aafd92edeccb990728534ce8c88f713e93142a913ebe3f62c555b6f604a5d"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/metadata.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/metadata.json",
       "archive": "reports/method-sweep-20261129/records/raw150/tracking/metadata.json",
       "bytes": 296,
       "sha256": "a651bc9679e8fb9e8402e06aca6223d334704679bb659e06f510b3dac02e8fa7"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/summary.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/summary.json",
       "archive": "reports/method-sweep-20261129/records/raw150/tracking/summary.json",
-      "bytes": 127,
-      "sha256": "11aabbc838e6a5afadd61d1f94eb222a10a0aba3faffd1dec971f55028a16319"
+      "bytes": 10193,
+      "sha256": "b0f11fca30535bf942bb1a6e6204fc8978abf88c614680b4ac0d375ebe9a3c75"
     },
     {
-      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-raw150/tracking/wandb-status.json",
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/test.json",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/test.json",
+      "bytes": 364777,
+      "sha256": "dba84e071d55258ff6ffbaa097ac05643117670b44d935b2951a199935f69015"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/test.csv",
+      "archive": "reports/method-sweep-20261129/records/raw150/tracking/test.csv",
+      "bytes": 140974,
+      "sha256": "7a90508d18890579bcda5d329c1e9dae529f528cd3dcf67bdb324fd7257c2f07"
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261130-2215/raw150/tracking/wandb-status.json",
       "archive": "reports/method-sweep-20261129/records/raw150/tracking/wandb-status.json",
-      "bytes": 525,
-      "sha256": "ab0354840c74b9997a191d0e8efb8fa40325a0239a276838d6e54de032ead26d"
+      "bytes": 524,
+      "sha256": "f0a9bc325724e8b3d2ffd9f48cfcf671f25eea468a7d4044b827246e82c1f589"
     }
   ]
 }

@@ -19,10 +19,17 @@ def read(path):
 def main():
     now = datetime.now(ZoneInfo("America/New_York")).isoformat(timespec="seconds")
     migration = read(REPORT / "migration-status-latest.json")
+    imported = read(REPORT / "imported-sources.json")
     records = []
     rows = []
     for variant in VARIANTS:
         run = ROOT / "runs" / f"rss-method-20261129-{variant}"
+        if variant in imported:
+            source_info = imported[variant]
+            verification = read(ROOT / source_info["verification"])
+            if verification.get("variants", {}).get(variant, {}).get("passed") is not True:
+                raise ValueError(f"Remote results have not passed verification: {variant}")
+            run = ROOT / source_info["path"]
         destination = REPORT / "records" / variant
         files = sorted(run.glob("*.json")) + sorted((run / "checkpoints").glob("*.json"))
         for name in ("config.json", "metadata.json", "summary.json", "test.json", "test.csv", "wandb-status.json"):
@@ -53,11 +60,17 @@ def main():
         if not completed and migration:
             status += "; remote workflow submitted, see dated migration snapshot"
         wandb = read(run / "tracking/wandb-status.json").get("url", "")
+        selected = read(run / "selection.json")
+        gpu_names = sorted({row.get("gpu_name", "unknown") for row in tracked.get("rows", [])})
+        if completed and gpu_names:
+            site = ("PACE" if variant == "baseline" else "UCR") + " / " + ", ".join(gpu_names)
         rows.append({"variant": variant, "status": status, "execution_site": site,
                      "training_decisions": trained.get("decisions", progress.get("decisions", "")),
+                     "selected_milestone": selected.get("selected", {}).get("milestone", ""),
                      "test_episodes": result.get("episodes", "") if completed else "",
                      "SR_pct": 100 * result["SR"] if completed else "",
                      "Safe_SR_pct": 100 * result["safe_SR"] if completed else "",
+                     **{f"L{level}_SR_pct": 100 * result["by_level"][str(level)]["SR"] if completed else "" for level in range(3)},
                      "CC": result.get("CC", "") if completed else "",
                      "CBF_intervention_steps_pct": 100 * result["intervention_frequency"] if completed else "",
                      "common_cost_sigma050": result.get("common_discounted_intervention_cost", "") if completed else "",
@@ -75,6 +88,7 @@ def main():
         rate = lambda key: f"{row[key]:.2f}%" if row[key] != "" else "—"
         lines.append(f"| [{row['variant']}]({row['records']}) | {row['training_decisions'] or '—'} | {row['test_episodes'] or '—'} | {rate('SR_pct')} | {rate('Safe_SR_pct')} | {row['execution_site']} |")
     lines += ["", "## 查看结果", "",
+              "- [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成，自动 λ 三项与固定 λ=0.1 仍等待 ISyE。",
               "- [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。",
               "- baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。",
               "- [实验日志](../../experiments/logbook/INDEX.md)记录此前 π0.5、StellaVLA、pilot 和本轮 sweep；历史协议不同的结果不混成同一排名。",
