@@ -2,6 +2,8 @@
   "calibration": "Fresh 50 H200 episodes; shared traces, separately recomputed d per sigma",
   "checkpoint_verification": "full checkpoint SHA256 is enforced inside every allocated GPU phase",
   "code_commit": "ef7650ca614c1fa3f198a186ebe48856417218db",
+  "extension_code_commit": "d78d28633cabd598729305cf0a9938ae3b36d16c",
+  "extension_registered_at": "2026-12-01T05:12:10.098310+00:00",
   "group": "rss-h200-repeat-20261201",
   "registered_at": "2026-12-01T04:40:06.220231+00:00",
   "runs": [
@@ -56,6 +58,34 @@
       "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050",
       "variant": "B-s050",
       "wandb_id": "53c399353106e99a"
+    },
+    {
+      "budget_calibration_required": false,
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-C-l010"
+      },
+      "config_sha256": "a6425361a99ee3238b752913857c63530bb44df18904cc825859fa51043bc294",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-C-l010",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-C-l010",
+      "variant": "C-l010",
+      "wandb_id": "9a7a9b623c5479ec"
+    },
+    {
+      "budget_calibration_required": false,
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-A"
+      },
+      "config_sha256": "2a1042cc81b942738540af93fe38d3276de5c3cbfdf001ac6394aa744a1b203c",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-A",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A",
+      "variant": "A",
+      "wandb_id": "771aec88668d3008"
     }
   ],
   "scientific_settings_equal": true

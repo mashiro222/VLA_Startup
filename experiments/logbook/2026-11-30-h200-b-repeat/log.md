@@ -1,14 +1,14 @@
 ---
 id: 2026-11-30-h200-b-repeat
-title: B sigma sweep repeated entirely on PACE H200
+title: Five method variants repeated entirely on PACE H200
 status: running
 created: 2026-11-30
 updated: 2026-12-01
 hypothesis: Repeating the frozen B protocol on H200 throughout measures sensitivity to the execution platform.
 key_metric: final test safe_SR and SR
-key_value: Credits refreshed; H200 calibration running since00:01:52; three B jobs waiting for calibration
+key_value: Five all-H200 experiments queued on paid; new paid calibration16412009 running
 baseline: pi0.5 + CBF H200 SR 68.0%, safe_SR 65.3% (150 episodes)
-method: Mode B intervention-only cost, automatic lambda, sigma 0.2/0.3/0.5
+method: Mode B intervention-only cost; automatic lambda sigma 0.2/0.3/0.5 plus fixed lambda0.1 and off-lambda A controls
 tags: rss,cbf,dsrl,h200,repeat
 code_commit: ef7650c
 artifacts: reports/h200-repeat-20261201/README.md
@@ -46,6 +46,8 @@ Frozen pi0.5-Arena with a learned 32-dimensional initial-noise policy and infere
 - 2026-11-30 23:42 EST — Submitted calibration 16410398, then B sigma 0.2/0.3/0.5 as 16410399/16410400/16410401. The optional scontrol partition-repin returned an invalid-time-limit error; inspection showed PACE already registered only H200 (the same partition listed twice). Submission helper now verifies the unique partition set and avoids an unnecessary update. No training was affected. All four validated and released; inferno/nice0, H200 constraint, midnight earliest start, dependencies correct.
 - 2026-11-30 23:43 EST — Live state: calibration BeginTime, all three B jobs Dependency; no user holds. December credit refresh remains unconfirmed. UCR 12589–12592 still Priority; global UCR queue has 26 pending entries including 6 user-held entries. Existing runs preserved.
 - `2026-12-01 00:09` 2026-12-01 00:08 EST: December credit refresh verified with pace-quota; sufficient credit for submitted H200 repeat. Exact balances are not exported. Calibration16410398 running since00:01:52 on actual NVIDIA H200 atl1-1-03-020-18-0. Full checkpoint hashes passed; preflight approximately300s, server launch00:06:58, no completed episodes at check. W&B authenticated and creating new run. Three B jobs16410399-16410401 pending Dependency; no resubmission required.
+- `2026-12-01 00:12` 2026-12-01: BEFORE LAUNCH, user adds fixed lambda0.1 and A lambda0+CBF as fresh all-H200 repeats, bringing total to five training/evaluation variants plus shared B calibration. Preserve corresponding frozen configurations, sigma0.5 and seed7, 5000 decisions, development100 per checkpoint and final150. No old checkpoints copied. Fixed/off lambda does not use d, so these two train-eval jobs have no calibration dependency. Same H200/inferno/nice0/1GPU/6CPU/64GiB/4h and gts-jli741 account. Existing UCR runs remain intact.
+- `2026-12-01 00:18` 2026-12-01 00:17 EST: added C lambda0.1 job16411950 and A lambda0 job16411951; fresh configurations verified and checkpoints not copied. User specifies paid for all. Five pending training/eval jobs changed in place to gts-jli741-paid (scontrol needs explicit TimeLimit). Running free calibration16410398 could not change account; archived and cancelled after switching B dependencies to new paid calibration16412009. New calibration started00:16:59. Verified all six live jobs paid, H200, inferno, nice0. B jobs wait on16412009; A/C queue without dependencies. Allocation upper estimate21 GPU hours /29.68USD excluding superseded free attempt. Exact account balances withheld from GitHub.
 
 ## Summary
 
@@ -54,6 +56,8 @@ Frozen pi0.5-Arena with a learned 32-dimensional initial-noise policy and infere
 | B sigma 0.2, all H200 | 16410399, dependency on calibration | — | — |
 | B sigma 0.3, all H200 | 16410400, dependency on calibration | — | — |
 | B sigma 0.5, all H200 | 16410401, dependency on calibration | — | — |
+| C fixed lambda 0.1, all H200 | 16411950, no calibration dependency | — | — |
+| A lambda 0 plus CBF, all H200 | 16411951, no calibration dependency | — | — |
 
 ## Interpretation
 

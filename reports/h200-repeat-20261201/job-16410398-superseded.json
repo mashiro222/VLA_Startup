@@ -1,0 +1,17 @@
+{
+  "variant": "calibration",
+  "job_id": "16410398",
+  "dependency": null,
+  "mode": "calibrate",
+  "duration": "01:00:00",
+  "account": "gts-jli741",
+  "qos": "inferno",
+  "nice": 0,
+  "command": "sbatch --parsable --hold --account=gts-jli741 --partition=gpu-h200 --constraint=H200 --qos=inferno --nice=0 --begin=2026-12-01T00:00:00 --time=01:00:00 --job-name=h200-repeat-calibration --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/slurm/pipeline-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/slurm/pipeline-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-h200-repeat.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration calibrate",
+  "submitted_at": "2026-12-01T04:41:40.548501+00:00",
+  "released": true,
+  "released_at": "2026-12-01T04:42:27.246472+00:00",
+  "cancelled_at": "2026-12-01T05:16:51.563780+00:00",
+  "reason": "User requests paid account",
+  "final_scheduler_state": "CANCELLED"
+}

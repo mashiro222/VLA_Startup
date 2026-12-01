@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-12-01T05:16:04.989201+00:00",
+  "target_account": "gts-jli741-paid",
+  "actions": [
+    {
+      "time": "2026-12-01T05:16:07.037176+00:00",
+      "command": "sbatch --parsable --hold --account=gts-jli741-paid --partition=gpu-h200 --constraint=H200 --qos=inferno --nice=0 --time=01:00:00 --job-name=h200-repeat-calibration-paid --output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/slurm/pipeline-%j.out --error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/slurm/pipeline-%j.err /storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-h200-repeat.sbatch /storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration calibrate",
+      "returncode": 0,
+      "stdout": "16412009\n",
+      "stderr": ""
+    },
+    {
+      "time": "2026-12-01T05:16:07.342392+00:00",
+      "command": "scontrol update JobId=16410399 Dependency=afterok:16412009 TimeLimit=04:00:00",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "time": "2026-12-01T05:16:07.526732+00:00",
+      "command": "scontrol update JobId=16410400 Dependency=afterok:16412009 TimeLimit=04:00:00",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "time": "2026-12-01T05:16:07.708317+00:00",
+      "command": "scontrol update JobId=16410401 Dependency=afterok:16412009 TimeLimit=04:00:00",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "time": "2026-12-01T05:16:07.884146+00:00",
+      "command": "scancel 16410398",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "time": "2026-12-01T05:16:53.573434+00:00",
+      "command": "scontrol release 16412009",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "complete": true,
+  "old_calibration_job": "16410398",
+  "new_calibration_job": "16412009",
+  "completed_at": "2026-12-01T05:16:53.622706+00:00",
+  "old_attempt_archive": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/attempts/16410398"
+}

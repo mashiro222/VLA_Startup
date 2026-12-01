@@ -33,14 +33,14 @@ def main():
         calibration = variant == 'calibration'
         duration = '01:00:00' if calibration else '04:00:00'
         mode = 'calibrate' if calibration else 'train-eval'
-        command = ['sbatch', '--parsable', '--hold', '--account=gts-jli741',
+        command = ['sbatch', '--parsable', '--hold', '--account=gts-jli741-paid',
                    '--partition=gpu-h200', '--constraint=H200', '--qos=inferno', '--nice=0',
                    '--begin=2026-12-01T00:00:00', '--time='+duration,
                    '--job-name=h200-repeat-'+variant,
                    '--output='+str(directory/'slurm'/'pipeline-%j.out'),
                    '--error='+str(directory/'slurm'/'pipeline-%j.err')]
         dependency = None
-        if not calibration:
+        if variant.startswith('B-'):
             dependency = next(j['job_id'] for j in jobs if j['variant'] == 'calibration')
             command += ['--dependency=afterok:'+dependency, '--kill-on-invalid-dep=yes']
         command += [str(ROOT/'slurm/rss-h200-repeat.sbatch'), str(directory), mode]
@@ -55,7 +55,7 @@ def main():
         job_id = result.stdout.strip().split(';')[0]
         assert job_id.isdigit(), result.stdout
         job = dict(variant=variant, job_id=job_id, dependency=dependency,
-                   mode=mode, duration=duration, account='gts-jli741', qos='inferno', nice=0,
+                   mode=mode, duration=duration, account='gts-jli741-paid', qos='inferno', nice=0,
                    command=shlex.join(command), submitted_at=now(), released=False)
         jobs.append(job)
         save(path, jobs)
@@ -77,7 +77,7 @@ def main():
             fields = dict(token.split('=', 1) for token in receipt.split() if '=' in token)
         assert set(fields['Partition'].split(',')) == {'gpu-h200'}, receipt
         assert fields['Features'] == 'H200', receipt
-        assert fields['Account'] == 'gts-jli741' and fields['QOS'] == 'inferno'
+        assert fields['Account'] == job['account'] and fields['QOS'] == 'inferno'
         assert fields['Nice'] == '0', receipt
         assert fields['TimeLimit'] == job['duration'], receipt
         (REPORT/f'job-{job_id}-before-release.txt').write_text(receipt)
