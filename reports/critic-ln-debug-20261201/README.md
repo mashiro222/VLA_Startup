@@ -37,3 +37,5 @@ Validation status is appended below as results arrive. Queue estimates are trans
 2026-12-01 11:59 EST: CPU regression job16428497 started; H200 diagnostic still queued. Syntax checks passed; runtime tests pending. [CPU test receipt](unit-test-job.json).
 
 2026-12-01 12:04 EST: registered source hashes and all task paths verified. CPU tests are executing (suite incomplete); startup/import delay observed in Lustre `cl_sync_io_wait`. H200 diagnostic remains queued. No numerical stability or success improvement result yet.
+
+2026-12-01 12:05 EST: **23 regression tests passed in396.62s**, job16428497. [Validation record](validation.json). Covers independent LayerNorm, legacy checkpoint loading, exact resume, RNG-preserving diagnostics and existing learner/protocol regressions. H200 numerical and online performance results are still pending.

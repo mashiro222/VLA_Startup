@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-01T17:05:39.697930+00:00",
+  "job_id": "16428497",
+  "passed": 23,
+  "failed": 0,
+  "duration_seconds": 396.62,
+  "test_files": [
+    "tests/test_layernorm.py",
+    "tests/test_dsrl_v2.py"
+  ],
+  "log_sha256": "1cda1062e26a1d9d41fdacb194b4aee38ec5c9bf3c60d104da8c7e1266b8ff4f",
+  "note": "CPU regression success is not a stability or policy-performance result."
+}
