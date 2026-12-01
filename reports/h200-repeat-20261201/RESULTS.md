@@ -23,3 +23,5 @@ CC为Arena原有碰撞计数，safe SR还取决于碰撞发生在哪些成功回
 后续只读核查：[训练流程、d与critic诊断、无CBF的L0对照](TRAINING-DIAGNOSIS.md)。发现cost Q明显超过有限时域真实累计cost上界，需先核查学习稳定性；同时确认raw/CBF跨平台L0差异并非观测到的CBF干预。
 
 2026-12-01 更新：[包含历史 UCR/A100 和新 H200 批次的完整总表](../h200-completion-20261201/ALL-RESULTS.md)。LayerNorm 调试单独记录，不混入原实现的 GPU 对照。
+
+[LayerNorm 实现与 H200 critic 调试方案（独立版本）](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-layernorm-debug/reports/critic-ln-debug-20261201/README.md)：job16428230，8小时；尚未产生新的结论。
