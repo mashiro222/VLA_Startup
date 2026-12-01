@@ -1,0 +1,158 @@
+"""Stdlib-only, read-only aggregation of completed formal test episodes.
+
+Run from any directory. Uses committed snapshots rather than live run directories.
+No model/simulator imports and no new GPU work.
+"""
+import csv
+import hashlib
+import json
+import math
+from datetime import datetime
+from pathlib import Path
+from statistics import mean
+from zoneinfo import ZoneInfo
+
+OUT = Path(__file__).resolve().parent
+ROOT = OUT.parents[1]
+ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030']
+LABELS = {
+    'raw150': '原始 π0.5，无 CBF', 'baseline': 'π0.5 + CBF',
+    'A': 'A：λ=0 + CBF', 'B-s020': 'B：自动 λ，σ=0.2',
+    'B-s030': 'B：自动 λ，σ=0.3', 'B-s050': 'B：自动 λ，σ=0.5',
+    'C-l010': 'C：固定 λ=0.1', 'C-l100': 'C：固定 λ=1',
+    'C-l1000': 'C：固定 λ=10', 'LN-B-s030': 'B：σ=0.3 + LayerNorm',
+}
+
+
+def read(path):
+    return json.loads(path.read_text())
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def gpu(value):
+    return {'NVIDIA H200': 'H200', 'NVIDIA RTX 6000 Ada Generation': 'RTX 6000 Ada',
+            'NVIDIA A100 80GB PCIe': 'A100'}.get(value, value)
+
+
+def sources():
+    registry = ROOT / 'reports/h200-completion-20261201/all-results.csv'
+    for item in csv.DictReader(registry.open()):
+        variant, group = item['variant'], item['group']
+        if group == 'original':
+            path = ROOT / item['source']
+        elif group == 'H200 repeat' and variant != 'C-l010':
+            path = ROOT / 'reports/h200-repeat-20261201/records' / variant
+        elif variant in ('C-l010', 'C-l100'):
+            path = ROOT / 'reports/status-20261201-1700/snapshots' / ('H200-' + variant)
+        else:
+            path = ROOT / 'reports/h200-completion-20261201/records' / variant
+        yield variant, path, item
+    path = OUT / 'snapshots/LN-B-s030'
+    if (path / 'tracking/test.json').exists():
+        yield 'LN-B-s030', path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
+            'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388'}
+
+
+def main():
+    timestamp = datetime.now(ZoneInfo('America/New_York')).isoformat()
+    expected = {(l, t, i, 0) for l in range(3) for t in range(5) for i in range(10)}
+    baseline = read(ROOT / 'reports/method-sweep-20261129/records/baseline/tracking/test.json')['rows']
+    key = lambda x: (x['level'], x['task_id'], x['init_index'], x['repeat'])
+    pairing = {key(x): tuple(x[k] for k in ('seed', 'bddl_sha256', 'init_sha256')) for x in baseline}
+    result, level_rows, evidence = [], [], []
+    for variant, directory, item in sources():
+        path = directory / 'tracking/test.json'
+        rows = read(path)['rows']
+        assert len(rows) == 150 and {key(x) for x in rows} == expected, path
+        assert {x['common_sigma_action'] for x in rows} == {0.5}, path
+        assert {key(x): tuple(x[k] for k in ('seed', 'bddl_sha256', 'init_sha256')) for x in rows} == pairing, path
+        cfg_path = directory / 'config.json'
+        cfg = read(cfg_path)
+        assert cfg['dsrl']['gamma_c'] == 0.999 and cfg['evaluation']['replan_steps'] == 5, cfg_path
+        contract = 'raw_native_policy_no_applied_cbf_v1' if variant == 'raw150' else 'clip_xyz_before_cbf_v2'
+        assert cfg['dsrl']['execution_contract'] == contract, cfg_path
+        assert all(x['gpu_name'] == item['eval_gpu'] for x in rows), path
+        row = dict(batch='H200' if item['eval_gpu'] == 'NVIDIA H200' else 'UCR evaluation',
+                   variant=variant, experiment=LABELS[variant],
+                   version='actor+critic LayerNorm' if variant.startswith('LN-') else 'no LayerNorm',
+                   train_gpu=gpu(item['train_gpu']), eval_gpu=gpu(item['eval_gpu']),
+                   training_sigma=cfg['dsrl']['sigma_action'], reporting_sigma=0.5,
+                   episodes=150, overall_SR_pct=100 * mean(x['SR'] for x in rows),
+                   overall_safe_SR_pct=100 * mean(x['safe_SR'] for x in rows))
+        for level in range(3):
+            selected = [x for x in rows if x['level'] == level]
+            cost = mean(x['common_discounted_intervention_cost'] for x in selected)
+            assert len(selected) == 50 and all(math.isfinite(x['common_discounted_intervention_cost']) for x in selected)
+            assert all(0 <= x['common_discounted_intervention_cost'] <= 60 for x in selected)
+            assert level != 0 or cost == 0, path
+            row[f'L{level}_SR_pct'] = 100 * mean(x['SR'] for x in selected)
+            row[f'L{level}_common_cost'] = cost
+            level_rows.append(dict(batch=row['batch'], variant=variant, level=level, episodes=50,
+                successes=sum(x['SR'] for x in selected), SR_pct=row[f'L{level}_SR_pct'],
+                safe_SR_pct=100 * mean(x['safe_SR'] for x in selected),
+                common_discounted_intervention_cost=cost,
+                native_discounted_intervention_cost=mean(x['discounted_intervention_cost'] for x in selected),
+                intervention_frequency=mean(x['intervention_frequency'] for x in selected),
+                mean_control_intervention_cost_native=mean(x['mean_control_intervention_cost'] for x in selected),
+                mean_control_steps=mean(x['steps'] for x in selected)))
+        row.update(status='completed', job_ids=','.join(sorted({str(x['job_id']) for x in rows})),
+                   wandb_url=item['wandb_url'], source=str(path.relative_to(ROOT)))
+        result.append(row)
+        evidence.append(dict(batch=row['batch'], variant=variant, source=row['source'],
+            test_sha256=sha(path), config=str(cfg_path.relative_to(ROOT)), config_sha256=sha(cfg_path),
+            exact_150_grid=True, paired_assets_and_seeds=True, common_sigma_action=0.5,
+            gamma_c=0.999, replan_steps=5, L0_cost_all_zero=True))
+    result.sort(key=lambda r: (r['batch'] != 'H200', ORDER.index(r['variant'])))
+    for name, data in [('comparison.csv', result), ('per-level-metrics.csv', level_rows)]:
+        with (OUT / name).open('w', newline='') as f:
+            writer = csv.DictWriter(f, fieldnames=list(data[0]), lineterminator='\n')
+            writer.writeheader(); writer.writerows(data)
+    (OUT / 'provenance.json').write_text(json.dumps(dict(as_of=timestamp, checks=evidence), indent=2) + '\n')
+    lines = ['# 方法实验汇总：逐等级成功率与统一干预成本', '',
+        f'- 更新时间：{timestamp}', '- 项目：CBF-DSRL / VLA-Arena static obstacles',
+        '- 状态：已完成正式测试的实验见表；未完成实验单列。', '',
+        '**结论：已完成的原版 H200 方法实验尚未超过 π0.5 + CBF 的 68% 总成功率。B（σ=0.3）降低了干预成本，但任务成功率也有所下降。**', '',
+        '每行正式测试均为 5 tasks × 3 levels × 初始状态 0–9 × 1 次 = 150 回合，每个等级 50 回合；五任务等权。所有结果从逐回合记录重算，并核对相同状态、场景文件及评测 seed。', '',
+        '表中 cost 是 **每回合折扣累计干预成本，再对该等级 50 回合求平均**。统一按 reporting σ=0.5 重算，γc=0.999，每 K=5 个实际执行控制步的成本取均值后累计。不是单步均值、不是 Arena collision cost，也不是 critic 的预测 Q。', '',
+        r'单步成本 $c_t=1-\exp[-(\|a_{\mathrm{nom},xyz}-a_{\mathrm{safe},xyz}\|_2/0.5)^2]$，nominal action 先 clip。训练 σ 仍分别为 0.2/0.3/0.5；统一报告 σ 只是为了可比，不改训练或轨迹。', '',
+        '无 CBF 的行用 — 表示不适用（日志中的实际干预成本为 0）；不能把它解释成更安全。L0 所有行实际干预成本均为 0。', '']
+    for batch in ('H200', 'UCR evaluation'):
+        lines += [('## 全程 H200（有训练的行训练也为 H200）' if batch == 'H200' else '## 首轮 / UCR 评测（训练 GPU 另列）'), '',
+            '| 实验 / W&B | 训练 GPU | L0 SR | L0 cost | L1 SR | L1 cost | L2 SR | L2 cost | 总 SR | 评测 Job |',
+            '|---|---|---:|---:|---:|---:|---:|---:|---:|---|']
+        selected = [r for r in result if r['batch'] == batch]
+        best_sr = {l: max(r[f'L{l}_SR_pct'] for r in selected) for l in range(3)}
+        best_overall = max(r['overall_SR_pct'] for r in selected)
+        for r in selected:
+            cells = []
+            for l in range(3):
+                value = f"{r[f'L{l}_SR_pct']:.0f}%"
+                if r[f'L{l}_SR_pct'] == best_sr[l]: value = f'**{value}**'
+                cost = '—' if r['variant'] == 'raw150' else f"{r[f'L{l}_common_cost']:.3f}"
+                cells += [value, cost]
+            overall = f"{r['overall_SR_pct']:.2f}%"
+            if r['overall_SR_pct'] == best_overall: overall = f'**{overall}**'
+            lines.append('| ' + ' | '.join([f"[{r['experiment']}]({r['wandb_url']})", r['train_gpu'], *cells, overall, r['job_ids']]) + ' |')
+        lines += ['']
+    lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除 raw 外各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。', '',
+        '## 当前解读', '',
+        '1. H200 B(σ=0.3) 的 L1/L2 成本分别为 0.777/1.271；基准为 1.286/4.124，但相应成功率 66%/40% 低于 80%/46%。',
+        '2. λ=0 的 A 也明显降低了 L2 干预成本。因此，干预下降不能全部归因于 Lagrangian 约束，需与 A 比较。',
+        '3. 成本应和任务成功、安全成功、轨迹长度及干预频率共同解释；失败或停滞也可能减少干预，低成本本身不是改进证据。',
+        '4. 两批训练和评测都可能不同，不能把跨批差异归因于评测 GPU 一项。当前每个训练配置一个 seed，不是跨 seed 稳定性结论。', '',
+        '## 文件与复算', '',
+        '- [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)',
+        '- [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)',
+        '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
+        '- [正在运行与早期不同协议实验](historical-and-pending.md)',
+        '- [实验日志总索引](../../experiments/logbook/INDEX.md)',
+        '- 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。', '']
+    (OUT / 'README.md').write_text('\n'.join(lines))
+    print(json.dumps({'completed_evaluations': len(result), 'level_rows': len(level_rows), 'as_of': timestamp}))
+
+
+if __name__ == '__main__':
+    main()
