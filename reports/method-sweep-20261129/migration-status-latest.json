@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:22:41-05:00",
+  "updated_at": "2026-12-01T10:38:24-05:00",
   "isye": {
     "bootstrap_failed": 103152,
     "bootstrap_current": 103153,
@@ -47,7 +47,7 @@
       "C-l010"
     ],
     "root": "/data1/guoruil/rss-cbf-dsrl-20261130",
-    "state": "Four completed final150 runs archived and verified. Four remaining train+dev+test branches submitted independently to UCR; all currently PENDING Priority, no scheduler start estimate. Same validated runtime and50H200 calibration trajectories, four-hour allocation per job, nice0.",
+    "state": "Old12589\u201312592 absent with empty logs/no training outputs. Cause unconfirmed; eliminated root-directory ambiguity. Retried12680\u201312683 with explicit root and diagnostic logging, identical science. All four PENDING Priority at10:38EST; previous four final150 results unchanged.",
     "transfer_gate": 12541,
     "prepare_assets": 12542,
     "gpu_preflight": 12543,
@@ -75,10 +75,10 @@
     "verification": "reports/migration-ucr-20261130/completed-results-verification.json",
     "snapshot": "reports/migration-ucr-20261130/snapshots/20261130-2215",
     "remaining_train_eval_jobs": {
-      "B-s020": 12589,
-      "B-s030": 12590,
-      "B-s050": 12591,
-      "C-l010": 12592
+      "B-s020": 12680,
+      "B-s030": 12681,
+      "B-s050": 12682,
+      "C-l010": 12683
     },
     "remaining_job_resources": {
       "gpus": 1,
@@ -89,13 +89,27 @@
       "nice": 0,
       "dependencies": null
     },
-    "remaining_submission_receipt": "reports/migration-ucr-20261130/remaining-ucr-submission.json",
+    "remaining_submission_receipt": "reports/migration-ucr-20261130/retry-remaining-20261201.json",
     "queue_at_submission": {
       "allocated_gpus": 8,
       "total_gpus": 8,
       "preexisting_pending_jobs_including_held": 21
     },
-    "training_gpu": "NVIDIA RTX 6000 Ada Generation"
+    "training_gpu": "NVIDIA RTX 6000 Ada Generation",
+    "previous_remaining_train_eval_jobs": {
+      "B-s020": 12589,
+      "B-s030": 12590,
+      "B-s050": 12591,
+      "C-l010": 12592
+    },
+    "queue_at_check": {
+      "pending_total": 27,
+      "held": 8,
+      "priority": 15,
+      "resources": 1,
+      "dependency": 1,
+      "array_task_limit": 2
+    }
   },
   "science_changed": false,
   "pace_duplicate_jobs": "Ten pending duplicate jobs held as migration backups; all hold commands succeeded; see pace-migration-backup-holds.json",

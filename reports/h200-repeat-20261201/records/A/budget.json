@@ -1,0 +1,5 @@
+{
+  "budget": 1.0,
+  "active": false,
+  "reason": "Budget is unused by off/fixed lambda"
+}

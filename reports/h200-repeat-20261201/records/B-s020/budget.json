@@ -1,0 +1,263 @@
+{
+  "budget": 1.4035876546944368,
+  "active": true,
+  "fraction": 0.5,
+  "sigma_action": 0.2,
+  "mean_discounted_cost": 2.8071753093888736,
+  "episode_costs": [
+    2.7389156139749913,
+    1.616174456962913,
+    0.2255338145336382,
+    0.0,
+    0.6617773553243651,
+    1.0746212176779002,
+    0.9449486482909975,
+    0.03327860111350464,
+    0.14269445167811953,
+    1.8448744330307827,
+    0.33425329022690686,
+    0.0,
+    0.0,
+    0.9054933790602231,
+    0.0,
+    0.6028098671214177,
+    0.174817814085763,
+    0.07160071924322359,
+    0.26313358614738025,
+    0.0018506720876753481,
+    1.9161408065435235,
+    35.87276912996915,
+    6.550961503176862,
+    8.773882704193447,
+    3.5026754494690873,
+    1.3732435754883083,
+    2.94162213775708,
+    1.4433419791073654,
+    0.1552616089106005,
+    0.2586168494545029,
+    0.0,
+    0.04498302435321827,
+    4.136253976399183,
+    1.6447551293740355,
+    0.0,
+    0.0,
+    0.000568234706407618,
+    0.9566675530378848,
+    5.644435644790326,
+    1.066784387431459,
+    1.790384818936053,
+    3.4148938534749025,
+    3.9268877630822625,
+    0.6324585446633122,
+    5.051667100323887,
+    6.325176318237636,
+    3.9439893654118388,
+    2.8291234672120953,
+    19.981352830635792,
+    4.5430897927436815
+  ],
+  "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+  "source_config_sha256": "a341409dec1c0dd3ebf1e6a00bd083e05c223ad7c4263a337842147d5f3b42a0",
+  "traces": [
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i10-r0/trace.npz",
+      "sha256": "41f524d63b4347122bd2f38016097045d9b67b9b79afd60124a1a6a93c1ed852"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i10-r1/trace.npz",
+      "sha256": "601b948064e5aafd7bbf14cc6c48010160d4dd91b55dda5bda57d031caf031e0"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i11-r0/trace.npz",
+      "sha256": "3b679e8326e1135438a09594396758306e251e74005c4203ca1ef0bda0fb5b40"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i11-r1/trace.npz",
+      "sha256": "8d44ec8c797af412f21abf4ae3d2921268196733c71cd532931f18e6890c4bd1"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i12-r0/trace.npz",
+      "sha256": "3c66cf0f5cc5113343b001541cfd5ee248131c3eec9cbe4beff90f71b3869956"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i12-r1/trace.npz",
+      "sha256": "2c052dc1a3d54648edae535036644046a32feda9e05a3eefabe0d8ce3c27c9d7"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i13-r0/trace.npz",
+      "sha256": "026874c2e2a8327eeb6ff171522f9597c27de13f5b78ddb6ba6f28f62add4b00"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i13-r1/trace.npz",
+      "sha256": "6b38e06bde84208eaba79f33cb603b3c4c240ff0bfce152467e620f1360c2c61"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i14-r0/trace.npz",
+      "sha256": "85d8ed31796d801abf181f47c4cd483a3e7d63c00aaafbe2ba5da2b29a47d6dd"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t0-i14-r1/trace.npz",
+      "sha256": "731f99a5bf5712805997796bdab531fc526121d8ef65abdd770b73d30fc39234"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i10-r0/trace.npz",
+      "sha256": "61ace07af06022f592431507784015f06db3640b5ae23229ad523e50477eefc3"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i10-r1/trace.npz",
+      "sha256": "db349f12ac70b2fd9826f77911838d91355956a44d11a224968f7500cc0e5866"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i11-r0/trace.npz",
+      "sha256": "be40a0a2cd1c66b65b230f0f9ccb74c081018dd6a00d246454d730a9355e8141"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i11-r1/trace.npz",
+      "sha256": "4c8f2efaa5a485fe9192e0e02dd4d00cbf85d742137f0653dbed79a67ede4b26"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i12-r0/trace.npz",
+      "sha256": "f3a96ae12f67590c701d90879cab1e3ac4af0b39f9787f9d86101ade72a9c02f"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i12-r1/trace.npz",
+      "sha256": "824291bf8f2dabfd9fd4e8ed1396f58e7a6b8fcec38c74d2ab04b15f39cf0ff2"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i13-r0/trace.npz",
+      "sha256": "58ec897d117c3ad33e0c585e7bd91da3b3181990d9fead063a60da5426abba24"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i13-r1/trace.npz",
+      "sha256": "e7f65c3f08a650ba1c859263791349cbbd6e0d51981fa296e6cb3b5ffd8b6c12"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i14-r0/trace.npz",
+      "sha256": "78aa250ec0ab78467b61c7ffed6c76c226069c91e716f555b6eeb55b7e9663a2"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t1-i14-r1/trace.npz",
+      "sha256": "fbe540d25adabdc67df141a8d4a001762b6988ce683d0f9159f9cce690c24b1a"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i10-r0/trace.npz",
+      "sha256": "e9b7a8a13fddb6d2e595ba746d5705257e07afaa90a9a1c2a3b80e4428371eee"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i10-r1/trace.npz",
+      "sha256": "6ffa73dcf8ec135ca11cc4c409411206840b7af2bc3744743ea9794ae5c49dc5"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i11-r0/trace.npz",
+      "sha256": "e2e04199a28ecf0bbafda91533c379b80983aca9977317ea573931c6d951657c"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i11-r1/trace.npz",
+      "sha256": "dc287f77d088a6a713bf8ae905f62bb40a26aaa9c175b08faebf01f8ac92d176"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i12-r0/trace.npz",
+      "sha256": "327285ffbc0bbb9dd728f99e9bd534ed99a22adb8d4507c2a8e307201211b393"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i12-r1/trace.npz",
+      "sha256": "a846218983ce53d21581441246dfa38b8d316b6d5c0753d784afbd6ac11d56ba"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i13-r0/trace.npz",
+      "sha256": "6cb1161b9f40ca2d56ea43dc7d442d4109f9191691fca22c2cdfc341b9f6516b"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i13-r1/trace.npz",
+      "sha256": "af16426a069d9e586ad4fa564915033d1f477ba7c90d36f38ab7fd5305e2a58d"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i14-r0/trace.npz",
+      "sha256": "3cfba9adf851bf6816c37668eb4e10fb2bfa290ee0fce62ad0a97dec7fc7f497"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t2-i14-r1/trace.npz",
+      "sha256": "2f0802ab1ad2184e1946eca70d202b3a1d12abfd0d59e4e3f5a1e4b6cbb27268"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i10-r0/trace.npz",
+      "sha256": "f1e988ff985430da6a2d99d2aa31dadd70906b636c799507e98a58166bb81656"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i10-r1/trace.npz",
+      "sha256": "5e52cb5405a8aa058bd958f5cf92dc44eeac08e2ab2b1f9f246765125353e14e"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i11-r0/trace.npz",
+      "sha256": "906ba7ecb78ef480457c783f4ff749e7599fddb0584e120d0baa42670fcc922e"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i11-r1/trace.npz",
+      "sha256": "c8805bf10681faa16ccfb37b9f74b1951b4b4693ea2872db65ab7f9bb3377c4c"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i12-r0/trace.npz",
+      "sha256": "dfe018eaefb35a5f56b7f1b015a2081ebfeebe17f4327e51b281eb048ad260f8"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i12-r1/trace.npz",
+      "sha256": "26e0cdf775bae256d1841b04eb5aae7708689b08b46728edf5312e28c1625c2c"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i13-r0/trace.npz",
+      "sha256": "beb0873639bf774a27427750b198e5face007ba546707af261ade3854ead288a"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i13-r1/trace.npz",
+      "sha256": "44726d69b6b72eb31af28c95eda76bbeae02d09a7bba5bd30ada299cf5be22b6"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i14-r0/trace.npz",
+      "sha256": "5e653fa8c5b1a54b7415fc92efbdfd88321bb27572722552bd926704f61320bf"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t3-i14-r1/trace.npz",
+      "sha256": "d5c6b82794ec8f6cbde226c421f7723cb8d5817e0f8f03a48faab546af65abce"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i10-r0/trace.npz",
+      "sha256": "76c6a27b874a3f87f23065b3915716090b0662b702484b8b5f96dc094fbb8276"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i10-r1/trace.npz",
+      "sha256": "3aeb34183d529899a543b34ec13da009da3ccbb157c4a5a5b0f5ea4f42e3e287"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i11-r0/trace.npz",
+      "sha256": "64929353246064055154b36b2892a71d4bacc99500ca3a88ad3ebee55afb3686"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i11-r1/trace.npz",
+      "sha256": "5077d1ab826b9c4f54ca6b8d497492abff7e68f5c1d71b6df6f873e6aade78f6"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i12-r0/trace.npz",
+      "sha256": "07f78ba39da107eb2de4d9acba56dbed7e2133c6ccad9a95138055be60506afc"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i12-r1/trace.npz",
+      "sha256": "6de0875c2bfe0eb9b046a2e01827ae493007570242cdfc25125bdae3702bdfd1"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i13-r0/trace.npz",
+      "sha256": "a2f910ce9aec17ff16a318d7dc2c00ea63f1d200fe61f1c04ff3e0054535d37d"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i13-r1/trace.npz",
+      "sha256": "fbf2ff7395e6c6ed8fdf21ae04ad42ba48c0eba36b79e5c5e00357e1d7676adb"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i14-r0/trace.npz",
+      "sha256": "7ba021e5eb801856ccd2d12f39d8ba370656a63a7f6c0aad04df7e1e349767ae"
+    },
+    {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration/budget_calibration/L1-t4-i14-r1/trace.npz",
+      "sha256": "b1435d4ff0bbc2bb2b7b79da8274820a86a963dd434843d44ad29de4009f35cb"
+    }
+  ]
+}

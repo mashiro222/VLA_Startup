@@ -90,7 +90,7 @@ def main():
         rate = lambda key: f"{row[key]:.2f}%" if row[key] != "" else "—"
         lines.append(f"| [{row['variant']}]({row['records']}) | {row['training_decisions'] or '—'} | {row['test_episodes'] or '—'} | {rate('SR_pct')} | {rate('Safe_SR_pct')} | {row['execution_site']} |")
     lines += ["", "## 查看结果", "",
-              "- [五组方法的全 H200 重跑](../h200-repeat-20261201/README.md)：三组 B、固定 λ=0.1 和 A：全 H200、paid 账户；独立记录，不覆盖原九组。",
+              "- [五组方法的全 H200 重跑](../h200-repeat-20261201/README.md)：四组已完成，B SR47.33/60.67/48.00%、A66.67%；固定λ=0.1故障补跑。独立记录，不覆盖原九组。",
               "- [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成；其余三项自动 λ 与固定 λ=0.1 也已迁往 UCR，见带时间戳的迁移记录。",
               "- [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。",
               "- baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。",

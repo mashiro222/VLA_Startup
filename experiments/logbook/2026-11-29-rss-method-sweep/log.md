@@ -3,10 +3,10 @@ id: 2026-11-29-rss-method-sweep
 title: CBF-DSRL clip-first sigma and lambda sweep
 status: running
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 hypothesis: Mode-B noise RL with intervention-only constraints can improve safe task success and reduce CBF correction relative to a frozen pi05 plus the same CBF; compare automatic, fixed and disabled lambda.
 key_metric: Test SR/safe SR, 150 episodes; actual GPU recorded
-key_value: Five of nine final tests complete; SR baseline68/raw66/A60/C-lambda1 34/C-lambda10 56 percent; B pending
+key_value: Original five of nine complete; UCR four empty-log attempts replaced by12680–12683, pending; separate H200 B/A results available
 baseline: clip-first frozen pi05 plus CBF; SR 68%, safe SR 65.33%, 150 episodes, H200
 method: Frozen official pi05; train 32D latent noise policy; execute clip-first CBF in training and evaluation; no collision cost; three automatic-lambda sigmas, three fixed-lambda controls, frozen CBF baseline, lambda-zero policy.
 tags: [rss, cbf-dsrl, pi05, sigma, lambda, H200]
@@ -133,3 +133,7 @@ User routing: UCR C-l100/C-l1000/A/raw150 evaluations; ISyE B-s020/B-s030/B-s050
 - `2026-11-30T22:21:00-05:00` USER CHANGE / PRELAUNCH: stop ISyE and move every remaining branch to UCR. ISyE DAG103299 and smoke103300 cancelled; condor_q confirms no user jobs remain. Next submission order Bσ0.2, Bσ0.3, Bσ0.5, Cλ0.1, four independent Slurm gpu jobs, each1RTX6000Ada/6CPU/40GB/4h,nice0. Each performs train -> two development100 candidate evaluations -> selected checkpoint final150. Reuse validated UCR runtime/smoke12543 and the same50H200 calibration traces; d reconstructed perσ, no new calibration rollouts, no scientific parameters changed.34source files and config/catalog hashes checked perbranch; no prior training checkpoints in these four UCR folders. Existing PACE duplicate holds retained. Live UCR:8/8allocated,21pending including held jobs; no immediate-start promise. Exact launcher reports/migration-ucr-20261130/submit-remaining-on-ucr.py.
 
 - `2026-11-30T22:22:41-05:00` SUBMITTED remaining four experiments on UCR in user-requested order: Bσ0.2=12589, Bσ0.3=12590, Bσ0.5=12591, Cλ0.1=12592. All gpu/nice0/1GPU/6CPU/40GB/4h; no interbranch dependency; train-eval wrapper runs training then both100-episode development candidates and final150. squeue verifies all PENDING Priority and StartTimeUnknown. ISyE user queue verified empty after removal; no ISyE restarts planned. Exact commands and timestamps saved in reports/migration-ucr-20261130/remaining-ucr-submission.json. UCR deployment metadata amended to include these branches; immutable scientific configs and source manifests untouched.
+
+- 2026-12-01T10:36:21.410223-05:00 — BEFORE UCR RETRY: jobs12589–12592 are absent from squeue/scontrol, accounting disabled, eight log files are empty, no train/eval progress or checkpoint. W&B contains no new training/test metrics. Launcher prioritizes RSS_PROJECT_ROOT then SLURM_SUBMIT_DIR; --chdir alone does not guarantee the intended project root. This is a plausible startup failure, not a confirmed historical cause. Retry B sigma.2/.3/.5 and fixed lambda.1 with explicit RSS_PROJECT_ROOT, submission cwd, visible root/preflight logging and PYTHONFAULTHANDLER; identical science hashes/seeds. Preserve original attempts. gpu partition1GPU/6CPU/40GiB/4h/nice0; approved RTX6000Ada platform.
+
+- 2026-12-01T10:38:24-05:00 — UCR retry12680/12681/12682/12683 accepted and released, allPriority. No new UCR outcomes. Root-pinned launcher and submission hashes/settings recorded in reports/migration-ucr-20261130/retry-remaining-20261201.json. Separate H200 repeats produced four verified final150 tests; see reports/h200-repeat-20261201/RESULTS.md, do not merge their run identities with this sweep.

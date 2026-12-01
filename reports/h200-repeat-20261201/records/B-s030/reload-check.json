@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "train_decisions": 5012,
+  "checkpoint": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/checkpoints/latest.pt",
+  "checkpoint_sha256": "d59e7d5e7a1751bbddb2cc8a17c0093271da6ba9ae54fc519954027481dd64a2"
+}

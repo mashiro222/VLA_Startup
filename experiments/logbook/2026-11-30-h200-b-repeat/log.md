@@ -6,7 +6,7 @@ created: 2026-11-30
 updated: 2026-12-01
 hypothesis: Repeating the frozen B protocol on H200 throughout measures sensitivity to the execution platform.
 key_metric: final test safe_SR and SR
-key_value: Five all-H200 experiments queued on paid; new paid calibration16412009 running
+key_value: Four final150 complete; B SR47.33/60.67/48.00%, A66.67%; C0.1 retry16424947 queued
 baseline: pi0.5 + CBF H200 SR 68.0%, safe_SR 65.3% (150 episodes)
 method: Mode B intervention-only cost; automatic lambda sigma 0.2/0.3/0.5 plus fixed lambda0.1 and off-lambda A controls
 tags: rss,cbf,dsrl,h200,repeat
@@ -53,12 +53,20 @@ Frozen pi0.5-Arena with a learned 32-dimensional initial-noise policy and infere
 
 | Arm | Status | Test SR | Test safe_SR |
 |---|---|---:|---:|
-| B sigma 0.2, all H200 | 16410399, dependency on calibration | — | — |
-| B sigma 0.3, all H200 | 16410400, dependency on calibration | — | — |
-| B sigma 0.5, all H200 | 16410401, dependency on calibration | — | — |
-| C fixed lambda 0.1, all H200 | 16411950, no calibration dependency | — | — |
-| A lambda 0 plus CBF, all H200 | 16411951, no calibration dependency | — | — |
+| B-s020, all H200 | Complete final150 | 47.33% | 46.67% |
+| B-s030, all H200 | Complete final150 | 60.67% | 53.33% |
+| B-s050, all H200 | Complete final150 | 48.00% | 44.67% |
+| A, all H200 | Complete final150 | 66.67% | 58.00% |
+| C fixed lambda0.1, all H200 | SIGABRT during warmup; retry16424947 pending | — | — |
 
 ## Interpretation
 
-No new outcomes. Compare paired final episode identities and common-scale intervention metrics after completion. Training throughput, utilization and actual GPU provenance must be inspected when jobs begin.
+B variants do not outperform the H200 baseline (SR68.0%, safeSR65.33%). Common intervention cost decreases but so does success. A also reduces intervention and has higher SR than all B variants; these results do not yet isolate a benefit of the intervention-cost objective. All four selected the5000 checkpoint by the registered development rule. One training seed only.
+
+- 2026-12-01T10:31:56.435664-05:00 — BEFORE RETRY: fixed lambda0.1 job16411950 ended with worker SIGABRT (-6; Slurm250), after one completed warmup episode and last progress50 decisions, before parameter updates; no checkpoint. Native failure cause is not yet established, no OOM evidence. Archive attempts/16411950 before retry. Repeat identical registered config/source/seed on paid H200, inferno/nice0,1GPU/6CPU/64GiB,4h (estimated upper charge5.65USD). Enable PYTHONFAULTHANDLER=1 only for diagnostic stack capture; no learning changes.
+
+- 2026-12-01T10:31:56.435664-05:00 — Retry submitted and released as 16424947; paid/H200/inferno/nice0/4h verified.
+
+- 2026-12-01 10:35 EST — Four final150 results verified from raw episode files and W&B: B sigma.2 SR47.33/safe46.67, sigma.3 60.67/53.33, sigma.5 48.00/44.67, A66.67/58.00 percent. Paired baseline seeds/assets and dev100 per candidate verified (600test+800dev). All selected5000. B budgets1.40359/1.20826/0.870523. Training final rates2.25/1.98/2.19/1.87 decisions/sec; displayed GPU samples22/42/30/16 percent are instantaneous and insufficient to diagnose sustained utilization. No QP failures in these tests. Original frozen protocol retained; results and diagnostics archived.
+
+- 2026-12-01 10:38 EST — Calibration-only W&B sidecar had shown crashed despite Slurm0 and complete50 local episodes. Added a truthful completed terminal journal event, synchronized once online; tracking_sync_ok=true and terminal_event_seen=true. No result values changed. Four final evaluation W&B runs already finished and match local records.

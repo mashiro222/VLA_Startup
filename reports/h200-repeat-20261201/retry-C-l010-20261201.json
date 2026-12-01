@@ -1,0 +1,27 @@
+{
+  "submitted_at": "2026-12-01T10:31:56.435664-05:00",
+  "variant": "C-l010",
+  "job_id": "16424947",
+  "previous_job_id": "16411950",
+  "account": "gts-jli741-paid",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--hold",
+    "--account=gts-jli741-paid",
+    "--partition=gpu-h200",
+    "--constraint=H200",
+    "--qos=inferno",
+    "--nice=0",
+    "--time=04:00:00",
+    "--job-name=h200-C-l010-retry",
+    "--export=ALL,PYTHONFAULTHANDLER=1",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-C-l010/slurm/pipeline-%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-C-l010/slurm/pipeline-%j.err",
+    "/storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-h200-repeat.sbatch",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-C-l010",
+    "train-eval"
+  ],
+  "science_changed": false,
+  "released": true
+}

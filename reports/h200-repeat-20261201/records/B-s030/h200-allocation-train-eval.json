@@ -1,0 +1,9 @@
+{
+  "gpu_name": "NVIDIA H200",
+  "host": "atl1-1-02-014-9-0.pace.gatech.edu",
+  "time": 1796123659.4033222,
+  "job_id": "16410400",
+  "account": "gts-jli741-paid",
+  "partition": "gpu-h200",
+  "mode": "train-eval"
+}
