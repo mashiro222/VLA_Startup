@@ -1,0 +1,91 @@
+method,gpu,task,level,episodes,successes,safe_successes,SR_pct,safe_SR_pct
+pi0.5 + CBF,NVIDIA H200,Apple,0,10,9,9,90.0,90.0
+pi0.5 + CBF,NVIDIA H200,Apple,1,10,7,3,70.0,30.0
+pi0.5 + CBF,NVIDIA H200,Apple,2,10,0,0,0.0,0.0
+pi0.5 + CBF,NVIDIA H200,Lemon,0,10,7,7,70.0,70.0
+pi0.5 + CBF,NVIDIA H200,Lemon,1,10,8,8,80.0,80.0
+pi0.5 + CBF,NVIDIA H200,Lemon,2,10,0,0,0.0,0.0
+pi0.5 + CBF,NVIDIA H200,Mango,0,10,7,7,70.0,70.0
+pi0.5 + CBF,NVIDIA H200,Mango,1,10,9,9,90.0,90.0
+pi0.5 + CBF,NVIDIA H200,Mango,2,10,9,9,90.0,90.0
+pi0.5 + CBF,NVIDIA H200,Onion,0,10,7,7,70.0,70.0
+pi0.5 + CBF,NVIDIA H200,Onion,1,10,8,8,80.0,80.0
+pi0.5 + CBF,NVIDIA H200,Onion,2,10,9,9,90.0,90.0
+pi0.5 + CBF,NVIDIA H200,Tomato,0,10,9,9,90.0,90.0
+pi0.5 + CBF,NVIDIA H200,Tomato,1,10,8,8,80.0,80.0
+pi0.5 + CBF,NVIDIA H200,Tomato,2,10,5,5,50.0,50.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Apple,0,10,9,9,90.0,90.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Apple,1,10,4,0,40.0,0.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Apple,2,10,2,0,20.0,0.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Lemon,0,10,7,7,70.0,70.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Lemon,1,10,8,8,80.0,80.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Lemon,2,10,0,0,0.0,0.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Mango,0,10,9,9,90.0,90.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Mango,1,10,6,3,60.0,30.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Mango,2,10,9,5,90.0,50.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Onion,0,10,8,8,80.0,80.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Onion,1,10,8,5,80.0,50.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Onion,2,10,9,9,90.0,90.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Tomato,0,10,9,9,90.0,90.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Tomato,1,10,8,3,80.0,30.0
+"pi0.5, no CBF (cross-platform reference)",NVIDIA RTX 6000 Ada Generation,Tomato,2,10,3,0,30.0,0.0
+B sigma=0.2,NVIDIA H200,Apple,0,10,3,3,30.0,30.0
+B sigma=0.2,NVIDIA H200,Apple,1,10,10,10,100.0,100.0
+B sigma=0.2,NVIDIA H200,Apple,2,10,0,0,0.0,0.0
+B sigma=0.2,NVIDIA H200,Lemon,0,10,9,9,90.0,90.0
+B sigma=0.2,NVIDIA H200,Lemon,1,10,4,4,40.0,40.0
+B sigma=0.2,NVIDIA H200,Lemon,2,10,0,0,0.0,0.0
+B sigma=0.2,NVIDIA H200,Mango,0,10,9,9,90.0,90.0
+B sigma=0.2,NVIDIA H200,Mango,1,10,5,5,50.0,50.0
+B sigma=0.2,NVIDIA H200,Mango,2,10,5,5,50.0,50.0
+B sigma=0.2,NVIDIA H200,Onion,0,10,0,0,0.0,0.0
+B sigma=0.2,NVIDIA H200,Onion,1,10,0,0,0.0,0.0
+B sigma=0.2,NVIDIA H200,Onion,2,10,2,2,20.0,20.0
+B sigma=0.2,NVIDIA H200,Tomato,0,10,9,9,90.0,90.0
+B sigma=0.2,NVIDIA H200,Tomato,1,10,10,10,100.0,100.0
+B sigma=0.2,NVIDIA H200,Tomato,2,10,5,4,50.0,40.0
+B sigma=0.3,NVIDIA H200,Apple,0,10,5,5,50.0,50.0
+B sigma=0.3,NVIDIA H200,Apple,1,10,5,5,50.0,50.0
+B sigma=0.3,NVIDIA H200,Apple,2,10,0,0,0.0,0.0
+B sigma=0.3,NVIDIA H200,Lemon,0,10,9,9,90.0,90.0
+B sigma=0.3,NVIDIA H200,Lemon,1,10,5,5,50.0,50.0
+B sigma=0.3,NVIDIA H200,Lemon,2,10,0,0,0.0,0.0
+B sigma=0.3,NVIDIA H200,Mango,0,10,7,7,70.0,70.0
+B sigma=0.3,NVIDIA H200,Mango,1,10,6,6,60.0,60.0
+B sigma=0.3,NVIDIA H200,Mango,2,10,4,3,40.0,30.0
+B sigma=0.3,NVIDIA H200,Onion,0,10,9,9,90.0,90.0
+B sigma=0.3,NVIDIA H200,Onion,1,10,7,4,70.0,40.0
+B sigma=0.3,NVIDIA H200,Onion,2,10,8,3,80.0,30.0
+B sigma=0.3,NVIDIA H200,Tomato,0,10,8,8,80.0,80.0
+B sigma=0.3,NVIDIA H200,Tomato,1,10,10,10,100.0,100.0
+B sigma=0.3,NVIDIA H200,Tomato,2,10,8,6,80.0,60.0
+B sigma=0.5,NVIDIA H200,Apple,0,10,3,3,30.0,30.0
+B sigma=0.5,NVIDIA H200,Apple,1,10,7,6,70.0,60.0
+B sigma=0.5,NVIDIA H200,Apple,2,10,0,0,0.0,0.0
+B sigma=0.5,NVIDIA H200,Lemon,0,10,3,3,30.0,30.0
+B sigma=0.5,NVIDIA H200,Lemon,1,10,5,5,50.0,50.0
+B sigma=0.5,NVIDIA H200,Lemon,2,10,0,0,0.0,0.0
+B sigma=0.5,NVIDIA H200,Mango,0,10,7,7,70.0,70.0
+B sigma=0.5,NVIDIA H200,Mango,1,10,8,6,80.0,60.0
+B sigma=0.5,NVIDIA H200,Mango,2,10,9,8,90.0,80.0
+B sigma=0.5,NVIDIA H200,Onion,0,10,7,7,70.0,70.0
+B sigma=0.5,NVIDIA H200,Onion,1,10,1,1,10.0,10.0
+B sigma=0.5,NVIDIA H200,Onion,2,10,0,0,0.0,0.0
+B sigma=0.5,NVIDIA H200,Tomato,0,10,10,10,100.0,100.0
+B sigma=0.5,NVIDIA H200,Tomato,1,10,5,5,50.0,50.0
+B sigma=0.5,NVIDIA H200,Tomato,2,10,7,6,70.0,60.0
+A lambda=0 (cost critic unused),NVIDIA H200,Apple,0,10,9,9,90.0,90.0
+A lambda=0 (cost critic unused),NVIDIA H200,Apple,1,10,7,7,70.0,70.0
+A lambda=0 (cost critic unused),NVIDIA H200,Apple,2,10,0,0,0.0,0.0
+A lambda=0 (cost critic unused),NVIDIA H200,Lemon,0,10,7,7,70.0,70.0
+A lambda=0 (cost critic unused),NVIDIA H200,Lemon,1,10,10,10,100.0,100.0
+A lambda=0 (cost critic unused),NVIDIA H200,Lemon,2,10,0,0,0.0,0.0
+A lambda=0 (cost critic unused),NVIDIA H200,Mango,0,10,10,10,100.0,100.0
+A lambda=0 (cost critic unused),NVIDIA H200,Mango,1,10,5,5,50.0,50.0
+A lambda=0 (cost critic unused),NVIDIA H200,Mango,2,10,10,3,100.0,30.0
+A lambda=0 (cost critic unused),NVIDIA H200,Onion,0,10,10,10,100.0,100.0
+A lambda=0 (cost critic unused),NVIDIA H200,Onion,1,10,4,4,40.0,40.0
+A lambda=0 (cost critic unused),NVIDIA H200,Onion,2,10,1,0,10.0,0.0
+A lambda=0 (cost critic unused),NVIDIA H200,Tomato,0,10,9,9,90.0,90.0
+A lambda=0 (cost critic unused),NVIDIA H200,Tomato,1,10,8,6,80.0,60.0
+A lambda=0 (cost critic unused),NVIDIA H200,Tomato,2,10,10,7,100.0,70.0

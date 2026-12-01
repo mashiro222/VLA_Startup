@@ -1,0 +1,61 @@
+{
+  "generated_at_utc": "2026-12-01T16:25:37.795427+00:00",
+  "api_snapshot_sha256": "61a3407115ca8e72b6ce4548010d8d93e8ed19e7070d54db16d8cd1ca62e4b1d",
+  "journal_path": "runs/rss-h200-repeat-20261201-B-s030/tracking/events.jsonl",
+  "journal_sha256": "bf67ab5275c9f0279a7cc2f302d0cb657fa93ed418ba9b26439d9d83e1f4b744",
+  "baseline": {
+    "run_id": "837727962fe1efff",
+    "state": "finished",
+    "tables": {
+      "results/task_table": {
+        "nrows": 5,
+        "ncols": 8,
+        "sha256": "1cb0df41c05a6b27a49e6d2b772e702aa1bfa8da258e555b5c6d82b0ee872e31"
+      },
+      "results/summary_table": {
+        "nrows": 4,
+        "ncols": 11,
+        "sha256": "7c0e024e4c134cf408b7dd4d2efca0260be913b92a5b2ca6851272aaac577e68"
+      },
+      "test/episodes_table": {
+        "nrows": 150,
+        "ncols": 54,
+        "sha256": "222b298d2773b8325d717652eac8787737be21e664e760c932b5fdde9551a34f"
+      }
+    },
+    "summary": {
+      "results/SR_pct": 68,
+      "results/episodes": 150
+    },
+    "history_counts": {
+      "results/SR_pct": 0,
+      "results/episodes": 0,
+      "test/SR": 7,
+      "results/task_table": 1,
+      "results/summary_table": 1
+    }
+  },
+  "method": {
+    "run_id": "bd3b1659cfc9a5c6",
+    "state": "finished",
+    "history_rows": 247,
+    "matched_Q_records": 81,
+    "compared_keys": [
+      "cost_q",
+      "cost_critic_loss",
+      "reward_q",
+      "reward_critic_loss"
+    ],
+    "absolute_tolerance": 1e-09,
+    "differences": [],
+    "last_record_by_decision": {
+      "training/decisions": 5000,
+      "journal/sequence": 232,
+      "training/cost_q": 3684.962158203125,
+      "training/cost_critic_loss": 22532.177734375,
+      "training/reward_q": -1304.122802734375,
+      "training/reward_critic_loss": 7356.56591796875
+    },
+    "overview_summary_note": "Q/loss auto-summary currently refers to decision 4950; decision 5000 is present in cloud history and is the point reported."
+  }
+}

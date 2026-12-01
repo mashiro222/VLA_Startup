@@ -18,4 +18,6 @@ CC为Arena原有碰撞计数，safe SR还取决于碰撞发生在哪些成功回
 
 [CSV](comparison.csv) · [逐回合核验](results-verification.json) · [完整运行说明](README.md)
 
+[完整分任务表格](TABLES.md) · [分任务CSV](task-results.csv) · [训练曲线及网络核查](CURVE-REVIEW.md)
+
 后续只读核查：[训练流程、d与critic诊断、无CBF的L0对照](TRAINING-DIAGNOSIS.md)。发现cost Q明显超过有限时域真实累计cost上界，需先核查学习稳定性；同时确认raw/CBF跨平台L0差异并非观测到的CBF干预。
