@@ -1,0 +1,62 @@
+{
+  "calibration": "Fresh 50 H200 episodes; shared traces, separately recomputed d per sigma",
+  "checkpoint_verification": "full checkpoint SHA256 is enforced inside every allocated GPU phase",
+  "code_commit": "ef7650ca614c1fa3f198a186ebe48856417218db",
+  "group": "rss-h200-repeat-20261201",
+  "registered_at": "2026-12-01T04:40:06.220231+00:00",
+  "runs": [
+    {
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-calibration"
+      },
+      "config_sha256": "a341409dec1c0dd3ebf1e6a00bd083e05c223ad7c4263a337842147d5f3b42a0",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+      "variant": "calibration",
+      "wandb_id": "b9999cd7b155ec3a"
+    },
+    {
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-B-s020"
+      },
+      "config_sha256": "b3f0447f7de3c693a68782b884eb7393434bc06c0d71c1ad2aeca4ebeee7ec25",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s020",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020",
+      "variant": "B-s020",
+      "wandb_id": "1749ab24a7362da8"
+    },
+    {
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-B-s030"
+      },
+      "config_sha256": "928aefba89eb8faade6772c2d65e92a3134d38269dfe320faab1c20dfda2f069",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s030",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030",
+      "variant": "B-s030",
+      "wandb_id": "bd3b1659cfc9a5c6"
+    },
+    {
+      "changed_metadata": {
+        "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+        "group": "rss-h200-repeat-20261201",
+        "training_hardware": "H200",
+        "variant": "rss-h200-repeat-20261201-B-s050"
+      },
+      "config_sha256": "7f42e65b683c28b3a119650373e53944479ca7a23444a8dce3ad4cc8ef509191",
+      "repeat_of": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-method-20261129-B-s050",
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050",
+      "variant": "B-s050",
+      "wandb_id": "53c399353106e99a"
+    }
+  ],
+  "scientific_settings_equal": true
+}

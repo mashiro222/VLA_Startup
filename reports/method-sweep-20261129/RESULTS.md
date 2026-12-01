@@ -18,6 +18,7 @@
 
 ## 查看结果
 
+- [三组 B 的全 H200 重跑](../h200-repeat-20261201/README.md)：2026-11-30 夜间新提交；标定、训练、开发选择和正式测试全部 H200，独立记录，不覆盖原九组。
 - [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成；其余三项自动 λ 与固定 λ=0.1 也已迁往 UCR，见带时间戳的迁移记录。
 - [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。
 - baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。
