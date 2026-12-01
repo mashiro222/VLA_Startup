@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-11-30T23:43:01.171009-05:00",
+  "checked_at": "2026-12-01T00:09:52.012757-05:00",
   "jobs": [
     {
       "JobId": "16410398",
       "JobName": "h200-repeat-calibration",
-      "JobState": "PENDING",
-      "Reason": "BeginTime",
-      "Priority": "250003",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Priority": "250012",
       "Nice": "0",
       "Account": "gts-jli741",
       "QOS": "inferno",
-      "Partition": "gpu-h200,gpu-h200",
+      "Partition": "gpu-h200",
       "Features": "H200",
       "TimeLimit": "01:00:00",
       "EligibleTime": "2026-12-01T00:00:00",
-      "StartTime": "2026-12-01T00:00:00",
+      "StartTime": "2026-12-01T00:01:52",
       "Dependency": "(null)"
     },
     {
@@ -22,15 +22,15 @@
       "JobName": "h200-repeat-B-s020",
       "JobState": "PENDING",
       "Reason": "Dependency",
-      "Priority": "250003",
+      "Priority": "250010",
       "Nice": "0",
       "Account": "gts-jli741",
       "QOS": "inferno",
       "Partition": "gpu-h200,gpu-h200",
       "Features": "H200",
       "TimeLimit": "04:00:00",
-      "EligibleTime": "2026-12-01T00:00:00",
-      "StartTime": "2026-12-01T00:00:00",
+      "EligibleTime": "Unknown",
+      "StartTime": "Unknown",
       "Dependency": "afterok:16410398(unfulfilled)"
     },
     {
@@ -38,15 +38,15 @@
       "JobName": "h200-repeat-B-s030",
       "JobState": "PENDING",
       "Reason": "Dependency",
-      "Priority": "250003",
+      "Priority": "250010",
       "Nice": "0",
       "Account": "gts-jli741",
       "QOS": "inferno",
       "Partition": "gpu-h200,gpu-h200",
       "Features": "H200",
       "TimeLimit": "04:00:00",
-      "EligibleTime": "2026-12-01T00:00:00",
-      "StartTime": "2026-12-01T00:00:00",
+      "EligibleTime": "Unknown",
+      "StartTime": "Unknown",
       "Dependency": "afterok:16410398(unfulfilled)"
     },
     {
@@ -54,36 +54,31 @@
       "JobName": "h200-repeat-B-s050",
       "JobState": "PENDING",
       "Reason": "Dependency",
-      "Priority": "250003",
+      "Priority": "250010",
       "Nice": "0",
       "Account": "gts-jli741",
       "QOS": "inferno",
       "Partition": "gpu-h200,gpu-h200",
       "Features": "H200",
       "TimeLimit": "04:00:00",
-      "EligibleTime": "2026-12-01T00:00:00",
-      "StartTime": "2026-12-01T00:00:00",
+      "EligibleTime": "Unknown",
+      "StartTime": "Unknown",
       "Dependency": "afterok:16410398(unfulfilled)"
     }
   ],
-  "credit_refresh_confirmed": false,
-  "last_quota": {
-    "checked_at": "2026-11-30T23:34:00-05:00",
-    "free": {
-      "balance": 4.51,
-      "reserved": 4.35,
-      "available": 0.16
-    },
-    "paid": {
-      "balance": 29.48,
-      "reserved": 28.9,
-      "available": 0.58
-    }
-  },
+  "credit_refresh_confirmed": true,
   "cost": {
     "unit_gpu_hour_usd": 1.41324,
     "maximum_gpu_hours": 13,
     "maximum_usd": 18.37212,
     "account": "gts-jli741"
+  },
+  "billing_status": "December credit refresh verified; sufficient available credit for submitted H200 repeat. Exact account balances are not exported.",
+  "calibration_progress": {
+    "actual_gpu": "NVIDIA H200",
+    "official_checkpoint_full_hash_verification": "passed",
+    "server_initializing_at_check": true,
+    "completed_episodes_observed_at_check": 0,
+    "observed_at": "2026-12-01T00:08:15-05:00"
   }
 }

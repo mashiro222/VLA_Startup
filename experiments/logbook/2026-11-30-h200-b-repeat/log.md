@@ -3,10 +3,10 @@ id: 2026-11-30-h200-b-repeat
 title: B sigma sweep repeated entirely on PACE H200
 status: running
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 hypothesis: Repeating the frozen B protocol on H200 throughout measures sensitivity to the execution platform.
 key_metric: final test safe_SR and SR
-key_value: Four jobs submitted and released; earliest December 1 midnight; no new outcomes
+key_value: Credits refreshed; H200 calibration running since00:01:52; three B jobs waiting for calibration
 baseline: pi0.5 + CBF H200 SR 68.0%, safe_SR 65.3% (150 episodes)
 method: Mode B intervention-only cost, automatic lambda, sigma 0.2/0.3/0.5
 tags: rss,cbf,dsrl,h200,repeat
@@ -45,6 +45,7 @@ Frozen pi0.5-Arena with a learned 32-dimensional initial-noise policy and infere
 - 2026-11-30 23:41 EST — Cost estimator reports current H200 billing weight 52381 and $1.41324/GPU-hour: calibration 1 hour plus 3×4 hours costs at most approximately $18.37 against gts-jli741. Fresh registrations passed source/config/catalog/asset hash verification and scientific configuration equality checks. Four new W&B IDs; no previous outcomes or checkpoints copied.
 - 2026-11-30 23:42 EST — Submitted calibration 16410398, then B sigma 0.2/0.3/0.5 as 16410399/16410400/16410401. The optional scontrol partition-repin returned an invalid-time-limit error; inspection showed PACE already registered only H200 (the same partition listed twice). Submission helper now verifies the unique partition set and avoids an unnecessary update. No training was affected. All four validated and released; inferno/nice0, H200 constraint, midnight earliest start, dependencies correct.
 - 2026-11-30 23:43 EST — Live state: calibration BeginTime, all three B jobs Dependency; no user holds. December credit refresh remains unconfirmed. UCR 12589–12592 still Priority; global UCR queue has 26 pending entries including 6 user-held entries. Existing runs preserved.
+- `2026-12-01 00:09` 2026-12-01 00:08 EST: December credit refresh verified with pace-quota; sufficient credit for submitted H200 repeat. Exact balances are not exported. Calibration16410398 running since00:01:52 on actual NVIDIA H200 atl1-1-03-020-18-0. Full checkpoint hashes passed; preflight approximately300s, server launch00:06:58, no completed episodes at check. W&B authenticated and creating new run. Three B jobs16410399-16410401 pending Dependency; no resubmission required.
 
 ## Summary
 
