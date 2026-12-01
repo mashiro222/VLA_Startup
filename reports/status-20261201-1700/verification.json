@@ -1,0 +1,435 @@
+{
+  "checked_at": "2026-12-01T22:05:03.676366+00:00",
+  "runs": {
+    "H200-C-l010": {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-C-l010",
+      "phases": {
+        "test": {
+          "episodes": 150,
+          "SR_pct": 60.0,
+          "safe_SR_pct": 46.666666666666664,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 34,
+              "safe_successes": 34
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 33,
+              "safe_successes": 27
+            },
+            "2": {
+              "episodes": 50,
+              "successes": 23,
+              "safe_successes": 9
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "758e8d34aa1322ec63bedcca67efe701eea952043ca84fb83ee983545a72b761"
+        },
+        "dev-02500": {
+          "episodes": 100,
+          "SR_pct": 68.0,
+          "safe_SR_pct": 64.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 40,
+              "safe_successes": 40
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 28,
+              "safe_successes": 24
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "9ba7515eddeeeb83cac59896e9bfef6399655b7ca2cfb95532987e1867a1a8dd"
+        },
+        "dev-05000": {
+          "episodes": 100,
+          "SR_pct": 32.0,
+          "safe_SR_pct": 32.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 22,
+              "safe_successes": 22
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 10,
+              "safe_successes": 10
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "515a85f3a720693e514f2d907264dc93aa0b4f2005d3978b7454c3017da867e5"
+        }
+      },
+      "training-complete": {
+        "complete": true,
+        "decisions": 5002,
+        "episodes": 126,
+        "actor_updates": 4003,
+        "critic_updates": 80060
+      },
+      "evaluation-progress-test": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "selected": {
+        "milestone": 2500,
+        "actual_train_decisions": 2540,
+        "sha256": "45fe4ed3d4c2bdc409b9ab2d2f096d57517fee84d9eab0cf8931720e0ec56494"
+      },
+      "wandb": {
+        "entity": "gliu386-georgia-institute-of-technology",
+        "finished_at": "2026-12-01T19:37:10.859708+00:00",
+        "mode": "online",
+        "next_sequence": 248,
+        "offline_upload_policy": "Replay canonical journal online; do not upload overlapping offline fragments.",
+        "project": "cbf-dsrl",
+        "run_id": "9a7a9b623c5479ec",
+        "started_at": "2026-12-01T18:02:13.826798+00:00",
+        "state": "mirrored",
+        "terminal_event_seen": true,
+        "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/9a7a9b623c5479ec"
+      }
+    },
+    "H200-C-l100": {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-completion-20261201-C-l100",
+      "phases": {
+        "test": {
+          "episodes": 150,
+          "SR_pct": 55.333333333333336,
+          "safe_SR_pct": 53.333333333333336,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 32,
+              "safe_successes": 32
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 33,
+              "safe_successes": 33
+            },
+            "2": {
+              "episodes": 50,
+              "successes": 18,
+              "safe_successes": 15
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "50560067df07265b58b26729ef2648bda108f483f1eb2c64326a8fb84556a7fa"
+        },
+        "dev-02500": {
+          "episodes": 100,
+          "SR_pct": 40.0,
+          "safe_SR_pct": 39.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 17,
+              "safe_successes": 17
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 23,
+              "safe_successes": 22
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "c9397b4c29f78c8ac62db97ebf8d18e6d137e51665bcc007df10473524f21e30"
+        },
+        "dev-05000": {
+          "episodes": 100,
+          "SR_pct": 66.0,
+          "safe_SR_pct": 66.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 34,
+              "safe_successes": 34
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 32,
+              "safe_successes": 32
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "ef35513a8732e6bf475b6f111819ddae9699983f4329b3d8732b2abd46dbbd1f"
+        }
+      },
+      "training-complete": {
+        "complete": true,
+        "decisions": 5009,
+        "episodes": 126,
+        "actor_updates": 4010,
+        "critic_updates": 80200
+      },
+      "evaluation-progress-test": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "selected": {
+        "milestone": 5000,
+        "actual_train_decisions": 5009,
+        "sha256": "629db4650fd99773205060be37c54196c9eb1ef795155f8f2d563967666cf3a9"
+      },
+      "wandb": {
+        "entity": "gliu386-georgia-institute-of-technology",
+        "finished_at": "2026-12-01T19:47:03.095514+00:00",
+        "mode": "online",
+        "next_sequence": 243,
+        "offline_upload_policy": "Replay canonical journal online; do not upload overlapping offline fragments.",
+        "project": "cbf-dsrl",
+        "run_id": "e515ebfa3746b208",
+        "started_at": "2026-12-01T18:20:11.552177+00:00",
+        "state": "mirrored",
+        "terminal_event_seen": true,
+        "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/e515ebfa3746b208"
+      }
+    },
+    "UCR-C-l010": {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup/reports/migration-ucr-20261130/snapshots/20261201-1700/C-l010",
+      "phases": {
+        "test": {
+          "episodes": 150,
+          "SR_pct": 57.333333333333336,
+          "safe_SR_pct": 52.666666666666664,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 29,
+              "safe_successes": 29
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 37,
+              "safe_successes": 32
+            },
+            "2": {
+              "episodes": 50,
+              "successes": 20,
+              "safe_successes": 18
+            }
+          },
+          "gpus": [
+            "NVIDIA RTX 6000 Ada Generation"
+          ],
+          "file_sha256": "e04fdaa4a11d29f0b3ee21e3edf30809f01fc0b4df2245cf48324f08dad5b45e"
+        },
+        "dev-02500": {
+          "episodes": 100,
+          "SR_pct": 55.0,
+          "safe_SR_pct": 54.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 29,
+              "safe_successes": 29
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 26,
+              "safe_successes": 25
+            }
+          },
+          "gpus": [
+            "NVIDIA RTX 6000 Ada Generation"
+          ],
+          "file_sha256": "cfa4e662bcea9e0485cce2021001eac834e710729164328ba12113f8a9cccdf6"
+        },
+        "dev-05000": {
+          "episodes": 100,
+          "SR_pct": 71.0,
+          "safe_SR_pct": 71.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 36,
+              "safe_successes": 36
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 35,
+              "safe_successes": 35
+            }
+          },
+          "gpus": [
+            "NVIDIA RTX 6000 Ada Generation"
+          ],
+          "file_sha256": "27789780cc1dbfbb006c0fde51c3d3a12d7d5bddae00c753e935730f37b97253"
+        }
+      },
+      "training-complete": {
+        "complete": true,
+        "decisions": 5012,
+        "episodes": 120,
+        "actor_updates": 4013,
+        "critic_updates": 80260
+      },
+      "evaluation-progress-test": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "selected": {
+        "milestone": 5000,
+        "actual_train_decisions": 5012,
+        "sha256": "a228e72179b12d1130241407619717525a255c8bf75ebdfdd9fdbb7c7e86d460"
+      },
+      "wandb": {
+        "entity": "gliu386-georgia-institute-of-technology",
+        "finished_at": "2026-12-01T19:44:30.536094+00:00",
+        "mode": "online",
+        "next_sequence": 239,
+        "offline_upload_policy": "Replay canonical journal online; do not upload overlapping offline fragments.",
+        "project": "cbf-dsrl",
+        "run_id": "f249adac6f18000f",
+        "started_at": "2026-12-01T18:48:30.860570+00:00",
+        "state": "mirrored",
+        "terminal_event_seen": true,
+        "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/f249adac6f18000f"
+      }
+    },
+    "H200-LN-B-s030": {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030",
+      "phases": {
+        "dev-02500": {
+          "episodes": 100,
+          "SR_pct": 57.0,
+          "safe_SR_pct": 57.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 33,
+              "safe_successes": 33
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 24,
+              "safe_successes": 24
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "f7fadc90d20f8e3d3d9e7429289a182568a0e283934c4a2b0d1a3bc27bc9b295"
+        },
+        "dev-05000": {
+          "episodes": 100,
+          "SR_pct": 61.0,
+          "safe_SR_pct": 61.0,
+          "levels": {
+            "0": {
+              "episodes": 50,
+              "successes": 31,
+              "safe_successes": 31
+            },
+            "1": {
+              "episodes": 50,
+              "successes": 30,
+              "safe_successes": 30
+            }
+          },
+          "gpus": [
+            "NVIDIA H200"
+          ],
+          "file_sha256": "1b3ab9cbd4c15526fc3e26efa8a880a0e41282997d5570b7fa554ea577b14b64"
+        }
+      },
+      "training-complete": {
+        "complete": true,
+        "decisions": 5010,
+        "episodes": 133,
+        "actor_updates": 4011,
+        "critic_updates": 80220
+      },
+      "evaluation-progress-test": {
+        "phase": "test",
+        "completed_episodes": 70,
+        "expected_episodes": 150,
+        "partial": true
+      },
+      "selected": {
+        "milestone": 5000,
+        "actual_train_decisions": 5010,
+        "sha256": "ab5f119ccf19070c9fadc6dd0f86fa74d14f1e671a7f1d1d8a6479decc904f53"
+      },
+      "wandb": {
+        "entity": "gliu386-georgia-institute-of-technology",
+        "mode": "online",
+        "offline_upload_policy": "Replay canonical journal online; do not upload overlapping offline fragments.",
+        "project": "cbf-dsrl",
+        "run_id": "a55360bfbf7be388",
+        "started_at": "2026-12-01T20:48:03.530422+00:00",
+        "state": "mirroring",
+        "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388"
+      }
+    }
+  },
+  "decision": "Use existing Arena only; custom multi-obstacle expansion deferred by user.",
+  "critic_comparison": {
+    "original": {
+      "step": 5000,
+      "timestamp": "2026-12-01T12:17:31.872907+00:00",
+      "metrics": {
+        "actor_loss": 1308.587890625,
+        "actor_updates": 4001,
+        "alpha": 0.11847575753927231,
+        "alpha_loss": 46.27462387084961,
+        "cost_critic_loss": 22532.177734375,
+        "cost_q": 3684.962158203125,
+        "critic_updates": 80020,
+        "decisions_per_second": 1.9812827722964297,
+        "entropy": -37.69295120239258,
+        "episodes": 129,
+        "lagrange_multiplier": 0.0,
+        "reward_critic_loss": 7356.56591796875,
+        "reward_q": -1304.122802734375
+      },
+      "recorded_cost_q_max": 3684.962158203125
+    },
+    "layernorm": {
+      "step": 5000,
+      "timestamp": "2026-12-01T20:40:19.799660+00:00",
+      "metrics": {
+        "actor_loss": 263.7279357910156,
+        "actor_updates": 4001,
+        "alpha": 0.08140953630208969,
+        "alpha_loss": 5.552328109741211,
+        "cost_critic_loss": 0.7039462327957153,
+        "cost_q": 15.786410331726074,
+        "critic_updates": 80020,
+        "decisions_per_second": 1.8334797741462387,
+        "entropy": -18.21358871459961,
+        "episodes": 132,
+        "lagrange_multiplier": 0.7624585416214145,
+        "reward_critic_loss": 187.11997985839844,
+        "reward_q": -250.20870971679688
+      },
+      "recorded_cost_q_max": 15.912883758544922
+    }
+  }
+}

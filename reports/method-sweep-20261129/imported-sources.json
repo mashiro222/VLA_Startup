@@ -33,5 +33,10 @@
     "path": "reports/migration-ucr-20261130/snapshots/20261201-1414/B-s050",
     "verification": "reports/migration-ucr-20261130/verification-20261201-1414.json",
     "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-B-s050"
+  },
+  "C-l010": {
+    "path": "reports/migration-ucr-20261130/snapshots/20261201-1700/C-l010",
+    "verification": "reports/status-20261201-1700/verification.json",
+    "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-C-l010"
   }
 }

@@ -2,6 +2,8 @@
 
 Date: 2026-12-01. Status: read-only source audit and proposed experimental design; no custom scenes have been rendered, validated, or submitted as jobs. Existing registered experiments are unchanged.
 
+Decision update, 2026-12-01: the user deferred this extension because of the deadline. Continue using existing Arena tasks; the proposal below is retained for reference and is not an active implementation plan.
+
 ## RSS 2027 requirements
 
 Primary sources checked on 2026-12-01:

@@ -1,12 +1,12 @@
 ---
 id: 2026-11-30-h200-b-repeat
 title: Five method variants repeated entirely on PACE H200
-status: running
+status: done
 created: 2026-11-30
 updated: 2026-12-01
 hypothesis: Repeating the frozen B protocol on H200 throughout measures sensitivity to the execution platform.
 key_metric: final test safe_SR and SR
-key_value: Four final150 complete; B SR47.33/60.67/48.00%, A66.67%; C0.1 retry16424947 queued
+key_value: All five H200 repeats complete; B SR47.33/60.67/48%; A66.67%; fixedlambda0.1 60%
 baseline: pi0.5 + CBF H200 SR 68.0%, safe_SR 65.3% (150 episodes)
 method: Mode B intervention-only cost; automatic lambda sigma 0.2/0.3/0.5 plus fixed lambda0.1 and off-lambda A controls
 tags: rss,cbf,dsrl,h200,repeat
@@ -50,6 +50,7 @@ Frozen pi0.5-Arena with a learned 32-dimensional initial-noise policy and infere
 - `2026-12-01 00:18` 2026-12-01 00:17 EST: added C lambda0.1 job16411950 and A lambda0 job16411951; fresh configurations verified and checkpoints not copied. User specifies paid for all. Five pending training/eval jobs changed in place to gts-jli741-paid (scontrol needs explicit TimeLimit). Running free calibration16410398 could not change account; archived and cancelled after switching B dependencies to new paid calibration16412009. New calibration started00:16:59. Verified all six live jobs paid, H200, inferno, nice0. B jobs wait on16412009; A/C queue without dependencies. Allocation upper estimate21 GPU hours /29.68USD excluding superseded free attempt. Exact account balances withheld from GitHub.
 - `2026-12-01 10:58` Read-only diagnostic: at decision5000, B sigma.2/.3/.5 cost-Q batch means are613.639/3684.962/1472.734 versus finite-horizon true cost bound58.26374 (cost<=1,60decisions,gamma_c=.999). This establishes value miscalibration, not its cause; lambda uses observed episode cost, not Q. Last10 actual training costs7.39279/.62649/.54002 versus d1.40359/1.20826/.870523; final lambdas2.72494/0/.224513. A costQ4069.212 is unused by actor. B.3 has130episodes,26/task,88/150 unique training task-state pairs; onlyL1 online transitions, no demos. Raw150 versus baseline: seed/assets/weights matched, raw99/150 and safe75/150 on RTX6000Ada vs CBF102/150 and safe98/150 on H200. L0 raw42/50 vsCBF39/50,5discordant pairs,all50CBF episodes zero intervention. Cross-platform difference cannot be attributed to CBF or proven GPU-only. Evidence and detailed workflow: reports/h200-repeat-20261201/TRAINING-DIAGNOSIS.md and training-controls-audit.json. No scientific changes or new jobs.
 - `2026-12-01 11:25` Read-only table/curve audit: W&B baseline task table has 5 rows, summary has 4, episodes 150; results scalar panels are empty because these keys have summary only, not history. B-s030 cloud history has 81 Q/loss records matching local journal exactly across four metrics. Cost Q at decisions 2000/5000 is 92.09/3684.96 vs true finite-horizon upper bound 58.26; cost TD MSE rises 17.07 to 22532.18. Development SR 2500→5000 improves B-s020 28→63%, B-s030 46→62%, B-s050 45→63%, A 60→74%; this is not stable convergence and two dev points cannot establish a plateau. Verified actor and critic are nonlinear 128x3 ReLU MLPs, without hidden LayerNorm; DSRL Appendix B discusses LayerNorm stability. L1 goals all bowls, L2 Lemon plate and other tasks bowls. Full tables/plots/evidence at reports/h200-repeat-20261201/{TABLES.md,CURVE-REVIEW.md,training-curves.png,curve-verification.json}. No training source/config changes or new jobs.
+- `2026-12-01 17:08` 17:07 EST: final C-lambda0.1 H200 retry completed150 tests: SR60%,safeSR46.67%,levels68/66/46%;selected2500 afterdev68% versus32% at5000. All five requested H200 repeat variants completed. Latest comparison reports/h200-completion-20261201/ALL-RESULTS.md; separately LN B-s030 training finished,test81/150; dedicated8h debug still pendingPriority.
 
 ## Summary
 
