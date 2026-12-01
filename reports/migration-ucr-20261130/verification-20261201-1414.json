@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-12-01T14:15:02.321172-05:00",
+  "variants": {
+    "B-s020": {
+      "episodes": 150,
+      "verified": true,
+      "train_gpu": "NVIDIA RTX 6000 Ada Generation",
+      "eval_gpu": [
+        "NVIDIA RTX 6000 Ada Generation"
+      ],
+      "SR": 0.6066666666666667,
+      "safe_SR": 0.5733333333333334,
+      "selected_milestone": 5000,
+      "sha256": {
+        "catalog.json": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+        "runtime-train.json": "65885d7d80b69bce9a03ed9bbe826989385b20eef233a47d4406f898afe00d62",
+        "config.json": "0f9d204ff1143944dab6f24f8fb404114519c5298c06c74227a09fafc7f3a4af",
+        "manifest.json": "474d3ea205c9eca72bc371a440ba9e34cb4f29cb4c925ddf17707e5a47d29883",
+        "training-complete.json": "d8361c81e634ebcffc6c8285666ed1a4f9b1f16683226b1f81453243b75a9491",
+        "selection.json": "d2dd4df3827b67eac19c621e1375c141e863721ca86c7e54f4cedbfb3aafd181",
+        "test/summary.json": "01d90f1dcc5513258239f536f44d2d37cb9600a6894ef0347b7c40b52ed88d2c",
+        "dev-05000/summary.json": "24408d338f715024b7f35819569dcda01db4607d0a0d441ddca52379834a11db",
+        "dev-02500/summary.json": "49d481678e2f9a5bab9168c71c7da6bbf33764b3a1956b48c3f256a57851740f",
+        "tracking/metadata.json": "6accade2bb4564b55c744c9b45aa9d02d82dc7d8eec7e3320dc8875523515f80",
+        "tracking/test.json": "f1634c3ecdcc448fb4a6b07be2ab1534a5fa6898c5494448e5a65c39c99efd06",
+        "tracking/test.csv": "9f315f852ea2b882ea227abd4087e0281b63735a96632437704c166135b2d199",
+        "tracking/summary.json": "6f81dc90cb599f0c0d59367349c1e123d68f4afb7a62bdb871db4173a191dec5",
+        "tracking/dev-02500.json": "a6c7089c148ea84c20f757d09ded6878e0b4edb22075d758a6c57d98abe33237",
+        "tracking/dev-05000.json": "ecf0a38193b7bf2ee11951b94b7e5ba10a12d637f3291bc179f4282234caa9e2"
+      }
+    },
+    "B-s030": {
+      "episodes": 150,
+      "verified": true,
+      "train_gpu": "NVIDIA RTX 6000 Ada Generation",
+      "eval_gpu": [
+        "NVIDIA RTX 6000 Ada Generation"
+      ],
+      "SR": 0.6466666666666666,
+      "safe_SR": 0.6133333333333333,
+      "selected_milestone": 5000,
+      "sha256": {
+        "catalog.json": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+        "runtime-train.json": "1e7bd1c847cfe8a852fbb9cd23ae9eed522c5d392b2ed038a88cc6ac62aae8b1",
+        "config.json": "eba6a3e8e58b8cda7db341861a36ac7c5a730084adff74ca77fe0ba2b26d7195",
+        "manifest.json": "f43bfa381a0eb02ac64a63edc981bc79cdc499cf974e0f2e0a151ba4c47eb24e",
+        "training-complete.json": "a392420f1cba79f5867b279d5b6123f09634d289103eefba80bfe60e825464d7",
+        "selection.json": "3566b06620ace524d601bf776aef1a39dab3c2f451242c60a6bdee66594da5e1",
+        "test/summary.json": "e22ed1fbf71bbed896badd41b43d86062339dc5602b28b52016c13bc23f80308",
+        "dev-05000/summary.json": "8c55b03b3bf993fa0c1d798371a0933abf2f144a190801df6a6cff4e98f20009",
+        "dev-02500/summary.json": "9baa9374bac4c178b19f05f586490aa4d556fe49a9504cdfe476760f2b210989",
+        "tracking/metadata.json": "0a03cacdc4963e9fb8c6e1d85401c590331676cb0b15d6d0339bc9663e17faa1",
+        "tracking/test.json": "5b7c6a407933898423e36ba74e1629e1fe48ca2028760ff60b89d1ad864789c4",
+        "tracking/test.csv": "3c38fce365dabb9cb436d99c6490c9dc5c3c7cdaacb8c37349bbf1cc876ddee4",
+        "tracking/summary.json": "0212ddd71fb7697b1bc605298eb170c7ef0b31888c4028bcf86032abd2c0775f",
+        "tracking/dev-02500.json": "936f8af895ec5cd43c2570662735303d81f45b13528ac1c4e9c89d46cb55e469",
+        "tracking/dev-05000.json": "8913fdbf01981c3fc532afe9cf891983b0fafcdd34e475be7cc5a80cc5453c79"
+      }
+    },
+    "B-s050": {
+      "episodes": 150,
+      "verified": true,
+      "train_gpu": "NVIDIA RTX 6000 Ada Generation",
+      "eval_gpu": [
+        "NVIDIA RTX 6000 Ada Generation"
+      ],
+      "SR": 0.64,
+      "safe_SR": 0.6266666666666667,
+      "selected_milestone": 2500,
+      "sha256": {
+        "catalog.json": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+        "runtime-train.json": "89dc25277bbf8970a40720754f3b784cc08e1e819671e2c2b4f17f7d1ee1f93d",
+        "config.json": "0f0e53b8de7c6d85f4a157fbddea9f0fea2401659dbcc62cd31c79f62d24e9a7",
+        "manifest.json": "edf1384d1824109b08f28e5581ed516ab41697959d6cf2a027187eb914e33800",
+        "training-complete.json": "112fdef48eef94af491bf31538f440dd08783c2ace50965b60b1a316ee065242",
+        "selection.json": "31443b0a81c482c6fe8e601c0db34f7f65f8f2c783f20c6ca21c7b3a7ae0dce8",
+        "test/summary.json": "e5b1ed4a773bc7782914b4d6623881ea9b1b53f2d6bc0bf412da172febbccb3c",
+        "dev-05000/summary.json": "961002140cc97c9f16a807ecf22b977b043a9655a0d229e386a14172ff1757ad",
+        "dev-02500/summary.json": "40e1c8614f3dc800819654dacf821f94ff566af4a913ea4c0bec885098df6217",
+        "tracking/metadata.json": "3fead7fe1b7fff30fb019a06763b2c9b8bc375e3b9e437737f373d53ea3bc871",
+        "tracking/test.json": "c62cd0e7b70c395894713b51ebe2d612c2be713a90cfd592dc42a992d5b0b03a",
+        "tracking/test.csv": "969c820e666cfcec211ad04ae69c361ae2fbb23479a392a17e2f55d57a48a81a",
+        "tracking/summary.json": "bb2d05bbf450c10a3c0450b900cd1e0dc1f5e56bdba2ae436749e4a6901cc2d0",
+        "tracking/dev-02500.json": "ec31a4b4c6c8bc92663a591487e9438e6ae463e230c9d1a4d10ea48546cb6f96",
+        "tracking/dev-05000.json": "e6993b4f3fbe1493ef12fc3af5facdc30b0ecc23d31024c53adbc4547efce212"
+      }
+    }
+  }
+}

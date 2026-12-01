@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-01T14:12:48.355660-05:00",
+  "episodes": 150,
+  "paired_ids_seeds_assets_verified": true,
+  "gpu": "NVIDIA H200",
+  "raw_successes": 96,
+  "raw_safe_successes": 77,
+  "baseline_successes": 102,
+  "baseline_safe_successes": 98,
+  "L0_outcome_disagreements": 0,
+  "raw_wandb_id": "716d879766a7723b"
+}

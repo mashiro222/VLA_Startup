@@ -6,7 +6,7 @@ created: 2026-11-29
 updated: 2026-12-01
 hypothesis: Mode-B noise RL with intervention-only constraints can improve safe task success and reduce CBF correction relative to a frozen pi05 plus the same CBF; compare automatic, fixed and disabled lambda.
 key_metric: Test SR/safe SR, 150 episodes; actual GPU recorded
-key_value: Original five of nine complete; UCR four empty-log attempts replaced by12680–12683, pending; separate H200 B/A results available
+key_value: UCR B SR60.67/64.67/64%; fixed-lambda0.1 evaluation running
 baseline: clip-first frozen pi05 plus CBF; SR 68%, safe SR 65.33%, 150 episodes, H200
 method: Frozen official pi05; train 32D latent noise policy; execute clip-first CBF in training and evaluation; no collision cost; three automatic-lambda sigmas, three fixed-lambda controls, frozen CBF baseline, lambda-zero policy.
 tags: [rss, cbf-dsrl, pi05, sigma, lambda, H200]
@@ -76,6 +76,7 @@ Mode-B noise RL with intervention-only constraints can improve safe task success
 - `2026-11-30 12:14` User-authorized relocation: UCR evaluates C lambda1/C lambda10/A plus raw150; ISyE runs B sigma0.2/0.3/0.5 and C lambda0.1 train+dev+test, strictly A100 or RTX A6000. Completed clip-first CBF baseline retained. Existing source/configs/checkpoints unchanged; portable copy records original manifests and hardware amendment. File-by-file runtime transfer is metadata-limited (~85kB/s for tiny files); preparing a 2-CPU,4G,30min inferno packaging job on gts-jli741-paid to transfer a compressed bundle. No new scientific run submitted yet.
 - `2026-11-30 13:35` Record audit: latest local experiment records were not yet committed to GitHub (main a051451). Exported nine-variant records, 150 baseline episode rows, source SHA manifest and comparison CSV via scripts/export_rss_results.py; preparing Git synchronization. Full checkpoints/traces remain on experiment servers; W&B remains an online mirror. Future remote results must be retrieved and verified before Git publication.
 - `2026-11-30 23:44` 2026-11-30 23:43 EST: user requested separate all-H200 B repeats. Fresh calibration 16410398; B sigma .2/.3/.5 16410399/16410400/16410401, inferno/nice0, midnight earliest start. Original UCR jobs12589-12592 preserved and still pending Priority. See reports/h200-repeat-20261201/README.md; these are additional repeats, not replacements or new results in the original nine-arm table.
+- `2026-12-01 14:15` 2026-12-01 14:15 EST: UCR retries12680/12681/12682 completed B-s020/s030/s050, each150 formal episodes after train+two development checkpoints. Recounted SR60.67/64.67/64.00%,safeSR57.33/61.33/62.67%; L0/L1/L2=78/72/32,76/80/38,70/70/52%; selected5000/5000/2500. Training and evaluation both RTX6000Ada, no LayerNorm. Verified configs/catalogs against registration, all150 IDs/seeds/asset hashes against baseline, and row means against summaries. Archived snapshots/20261201-1414; verification-20261201-1414.json; refreshed consolidated H200-completion ALL-RESULTS.md. UCR C-lambda0.1 job12683 running, trained and evaluating development; no final result yet. Hardware differs from H200 baseline, so these are not a controlled GPU-only comparison.
 
 ## Summary
 <!-- The scannable headline. Update as key numbers land. Bold the best. -->

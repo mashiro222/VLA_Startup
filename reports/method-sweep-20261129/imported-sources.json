@@ -18,5 +18,20 @@
     "path": "reports/migration-ucr-20261130/snapshots/20261130-2215/raw150",
     "verification": "reports/migration-ucr-20261130/completed-results-verification.json",
     "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-raw150"
+  },
+  "B-s020": {
+    "path": "reports/migration-ucr-20261130/snapshots/20261201-1414/B-s020",
+    "verification": "reports/migration-ucr-20261130/verification-20261201-1414.json",
+    "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-B-s020"
+  },
+  "B-s030": {
+    "path": "reports/migration-ucr-20261130/snapshots/20261201-1414/B-s030",
+    "verification": "reports/migration-ucr-20261130/verification-20261201-1414.json",
+    "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-B-s030"
+  },
+  "B-s050": {
+    "path": "reports/migration-ucr-20261130/snapshots/20261201-1414/B-s050",
+    "verification": "reports/migration-ucr-20261130/verification-20261201-1414.json",
+    "remote_root": "/data1/guoruil/rss-cbf-dsrl-20261130/runs/rss-method-20261129-B-s050"
   }
 }

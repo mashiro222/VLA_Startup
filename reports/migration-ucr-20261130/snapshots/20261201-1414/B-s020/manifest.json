@@ -1,0 +1,209 @@
+{
+  "schema": "rss-dsrl-clip-nominal-v2",
+  "config_sha256": "0f9d204ff1143944dab6f24f8fb404114519c5298c06c74227a09fafc7f3a4af",
+  "code_commit": "a051451d1eb9c5f21f652748f9a89bf145c8b5ec",
+  "catalog_sha256": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+  "source_sha256": {
+    "src/cbf_dsrl_v2/protocol.py": "65507638ca7fd32a2d27dea52e6e4a441f9be69b5ae754087da2b9a59b4808d4",
+    "src/cbf_dsrl_v2/env.py": "9b6bbec00eeb69bdef992ec5f4e1ba5a1a7bbfe8929b7cdf2cd1c738ba50d86b",
+    "src/cbf_dsrl_v2/tracking.py": "4a284f05e6e4bec0c796fa8ac1d9097f9fae2149e4823b98b7e385087b7f9765",
+    "src/cbf_dsrl_v2/checkpointing.py": "4073b7628e1a2b2cdbd5d1d06d08470340b002edac0d3f66288f56075e1dedf7",
+    "src/cbf_dsrl_v2/learner.py": "5535ca0b68f73f5b545f6d86d61c1cfc6b91d7f95f8d99f08f7cd47811d1090a",
+    "src/cbf_dsrl_v2/__init__.py": "e8082bebf54454cebc0696cc865a7a52b403c0f2e674b9715c0be4f20a87c7d9",
+    "src/cbf_dsrl_v2/metrics.py": "3655500bc811b594b0cff6aba821fef409ff7e64b3cd3574e88103c7ba82d469",
+    "src/cbf_dsrl_v2/runner.py": "5255f7d7261646f7a6c00a43da576a3f6480092422e390ed417fd62aec219642",
+    "src/cbf_dsrl_v2/config.py": "b8bc41b92c1646ac53f6f5013468043e61838d3f307886c48f76ab7a232f0d00",
+    "src/cbf_dsrl/env.py": "add56842c0bf89173f32d8e33415e9d4a4858d3346ded092c4d59d30e0c04acf",
+    "src/cbf_dsrl/server.py": "a5d7abdacfcb8b980b20a321294bb40d5f84cb9d348a7a39393cca8052a9b6be",
+    "src/cbf_dsrl/learner.py": "6ebab00612265708bdd248d4cc871bfb0e7d256871838f86c7ea2852b02e5089",
+    "src/cbf_dsrl/__init__.py": "760af81fe9ad4283195476ecb28c9c2b2359e295d51c11b856d8aa67321627c6",
+    "src/cbf_dsrl/runner.py": "12b022efe2a0df49c2e33622dfcdf2ff0bf1c7b521994a51b1c4e34fbbe761d9",
+    "src/cbf_static/rollout.py": "bdadc40831bfb576fc249094831f9991ec0b95d132fbb0e6acb1e1aca1a42657",
+    "src/cbf_static/geometry.py": "75f5a2f9a171f7d9d29d648502484e8ab2457a9987033d42a2c3002545d694f9",
+    "src/cbf_static/audit.py": "75ac6c1e563e3e284f5c6e3b11921a427a20c8c0723a2bebee6eff44385a8b64",
+    "src/cbf_static/plan.py": "b606e5075cf7bce2e1a8cc9489b66cb0d720fc040ab10475b8f8fb0ffa4dc177",
+    "src/cbf_static/report.py": "02547dc205ea5cdf9ebdbed78aa66f5f9c7d79634138e6f441e3d0674ef6f9d5",
+    "src/cbf_static/server.py": "8b10bbc7ccbad3c8ef5db53b8df8b5fbe23d1d6c0efd8230b3cd10cbaea75de4",
+    "src/cbf_static/sequence.py": "bd0d50602c5a1750f419dd0597ad6addbb1610d5aa1e34efb9184db362242bb3",
+    "src/cbf_static/scene.py": "f959716b0e9dfaad3418d60e3da8f256393a4c8e82bc571a76f8bff616c05ade",
+    "src/cbf_static/common.py": "820382b9e7cc04481c617dbc8f32d9096438c09c475578219e7f3043f9a85298",
+    "src/cbf_static/__init__.py": "ac0bc891572626c39cbb2a116770844e64f8edd807cfcea699d6e7aa19e23cf6",
+    "src/cbf_static/metrics.py": "9c374b51a6e40108ecda2292b3a64127472f65a1053717f42a0dc27aaaae0d29",
+    "src/cbf_static/filter.py": "8bc97ebfce69abc9a2a3436f868040e0e2d16284d97c455589eea02a4faed7f2",
+    "src/cbf_static/runtime.py": "78a7e4dfbaab624b793a68acc6d763c312e9001edd99c54c05e7b08c6ddef4e7",
+    "src/arena_startup/adapter.py": "bb83ced8ceddae77ade12f96d1046bf9120ca2d62357152a5dd8916e61b8a2ab",
+    "src/arena_startup/transport.py": "79c38b8ae8d19ac6768cdd286313a11ff4323724e3c76c4a25c140fb2c16e467",
+    "src/arena_startup/runtime.py": "379927fccde8a18800a061d764d9b6e7a27696932b285351f22cfd962e44d4a9",
+    "config/cbf_static/checkpoint.json": "dfdc221c6c7986235d3c503a4b53b7a9fd8c9a3b31a8b9fe4d51e6d3d2dbaeba",
+    "slurm/rss-dsrl-v2.sbatch": "ed74a7fe86719779e716019e66b8346f52d8c51eaf227e8da13aa393be3f02f0",
+    "scripts/rss_method_sweep.py": "52631611c395b3596a410185177e98214df0354f777db8da835b5c71e9bd7318",
+    "src/cbf_dsrl_v2/deployment.py": "d852e4551eac1b319f654330484b3546b5995b47d2d2f41aff2ec358935b5880"
+  },
+  "checkpoint": {
+    "repo": "VLA-Arena/pi05-vla-arena-finetuned",
+    "revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+    "files": [
+      {
+        "path": "_CHECKPOINT_METADATA",
+        "bytes": 454,
+        "sha256": "c432ce59c88366ca26d3546c68f07898e1c42a22d1b83d8b5aaaff1c7db52ca1"
+      },
+      {
+        "path": "assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json",
+        "bytes": 1948,
+        "sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514"
+      },
+      {
+        "path": "params/_METADATA",
+        "bytes": 23497,
+        "sha256": "6d5a6eefc73215c59bea485f1e480cef98dd6f07583e41ff1ae0d6ca35effd7e"
+      },
+      {
+        "path": "params/_sharding",
+        "bytes": 18152,
+        "sha256": "0aa89c2ac0ba6f33fd71c0a934a1b0e30b2a223619ef8ed916dfdf82f0899ae1"
+      },
+      {
+        "path": "params/array_metadatas/process_0",
+        "bytes": 9070,
+        "sha256": "a2d2013a511ccb4e3a0fc6fdd05d324aa526aebb96db94d3fea723bf9f1509fe"
+      },
+      {
+        "path": "params/d/ac3b887f69d93ce3c57fcf63e3a37832",
+        "bytes": 43186,
+        "sha256": "8bd6d08cf562665f3ffddf98381c6b2e66f2e6d9e76ad5e99dab56d0ab6c9cf8"
+      },
+      {
+        "path": "params/manifest.ocdbt",
+        "bytes": 120,
+        "sha256": "75af0467616eb4673c7270a97d189dd6e4b5688599b3d417eb06c498293ef802"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/2a9e81dc6c5961907c7f5aedd7671314",
+        "bytes": 1679856000,
+        "sha256": "0bea68a84d85e32083b67f877bb1bb449184f157d47a32e359a5794ddafd5742"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/3a74b1b886f0b634e9e41e06a274cbb9",
+        "bytes": 2484952709,
+        "sha256": "b999c070736d24d0782492e91885d41f5a3b09c66b6e9617800fa99f4bb8491b"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/4dbf013ffa0c6dd24f8b1b7c6b2fc7b2",
+        "bytes": 1835021486,
+        "sha256": "fb19bb47896748a343ac88bade91c29ffa93639f8722066f27f2cb85cd8aea18"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/6c8735054d8bef939029784508a2e8cd",
+        "bytes": 2272443185,
+        "sha256": "86a82609c0b784b66f84de4ce5dfe7c982d0333a440d0085eebd6f5ad10b42c1"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/b3a517ba2330826f2b80ec574aeeca45",
+        "bytes": 297367674,
+        "sha256": "bb9c0289a6b39c8f18e8a64a3762ce47f76c1b4fab43d7d274e501b2806b4544"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/cd77ccaedf1b562d1dc098409035fb03",
+        "bytes": 1068,
+        "sha256": "0fb6346b0d487be74f6524f4dd331a2f69e89c8eb6a12c5192aca4ff052b84be"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/d7a270aa79abbd57bc4b315de46729a4",
+        "bytes": 2239768994,
+        "sha256": "15fc886b31651f89545d06cece42e766b608de5a1baf17ac768bc6d6a6bf42ad"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/e5fce47cda9934429d14b0bf959c4079",
+        "bytes": 1630485593,
+        "sha256": "4af1d7ac895316c64ac7304500e09e8c1d0f6fc12c47766d3c1374e42b573371"
+      },
+      {
+        "path": "params/ocdbt.process_0/d/e7bab3ad3aafd0283c4b7bd9a137e949",
+        "bytes": 1083,
+        "sha256": "db2f16cc58d2f6741a647e0c8b3981b5022a2f933220a6ac2e28321559bf6f1c"
+      },
+      {
+        "path": "params/ocdbt.process_0/manifest.ocdbt",
+        "bytes": 426,
+        "sha256": "8a8804a442344d894ed8e77e9a5e55dd2f395a5e8be63dd06df1bc6f42e62a1a"
+      }
+    ]
+  },
+  "calibration": {
+    "passed": true,
+    "action_scale_m": 0.011192421322018087,
+    "samples": 467,
+    "relative_rmse_held_out": 0.309825168071181,
+    "axis_samples": [
+      153,
+      111,
+      216
+    ],
+    "axis_scales_m": [
+      0.010151114051931146,
+      0.011009782936154506,
+      0.011990689378252263
+    ],
+    "reason": "accepted_approximation",
+    "note": "Empirical approximation, not a robust safety certificate; rotation and contact cause tracking errors.",
+    "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+    "source_run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/cbf-single-gpu-20261111-001/calibration",
+    "source_plan_sha256": "a28205ab9606d25727fbbce6998d575deb387215ba83a1e176c427cf3be1c918",
+    "selection": "No robot/environment contact; not grasping; rotation norm < 0.3; translation norm > 0.05",
+    "controller_nominal_scale_m": 0.05
+  },
+  "calibration_expected": 50,
+  "eval_expected_per_arm": 150,
+  "claims": "Exploratory pilot; no published reference reproduction or significance claim.",
+  "base_training_overlap": "New noise-policy train/eval initial states are disjoint. Official base was trained on L0; its exact training-state overlap is unknown.",
+  "migration": {
+    "original_root": "/storage/scratch1/1/gliu386/VLA_Startup",
+    "original_manifest_sha256": "8e4700fcdae38bae7a1801ee67ec99efe8b4344708be2a9f588564d55f9f19eb",
+    "original_source_sha256": {
+      "src/cbf_dsrl_v2/protocol.py": "65507638ca7fd32a2d27dea52e6e4a441f9be69b5ae754087da2b9a59b4808d4",
+      "src/cbf_dsrl_v2/env.py": "9b6bbec00eeb69bdef992ec5f4e1ba5a1a7bbfe8929b7cdf2cd1c738ba50d86b",
+      "src/cbf_dsrl_v2/tracking.py": "4a284f05e6e4bec0c796fa8ac1d9097f9fae2149e4823b98b7e385087b7f9765",
+      "src/cbf_dsrl_v2/checkpointing.py": "4073b7628e1a2b2cdbd5d1d06d08470340b002edac0d3f66288f56075e1dedf7",
+      "src/cbf_dsrl_v2/learner.py": "5535ca0b68f73f5b545f6d86d61c1cfc6b91d7f95f8d99f08f7cd47811d1090a",
+      "src/cbf_dsrl_v2/__init__.py": "e8082bebf54454cebc0696cc865a7a52b403c0f2e674b9715c0be4f20a87c7d9",
+      "src/cbf_dsrl_v2/metrics.py": "3655500bc811b594b0cff6aba821fef409ff7e64b3cd3574e88103c7ba82d469",
+      "src/cbf_dsrl_v2/runner.py": "ae5f87a8f8dd5056be1f756e3299a439bd498cf588d64603e095747d5d4f9ce9",
+      "src/cbf_dsrl_v2/config.py": "b8bc41b92c1646ac53f6f5013468043e61838d3f307886c48f76ab7a232f0d00",
+      "src/cbf_dsrl/env.py": "add56842c0bf89173f32d8e33415e9d4a4858d3346ded092c4d59d30e0c04acf",
+      "src/cbf_dsrl/server.py": "a5d7abdacfcb8b980b20a321294bb40d5f84cb9d348a7a39393cca8052a9b6be",
+      "src/cbf_dsrl/learner.py": "6ebab00612265708bdd248d4cc871bfb0e7d256871838f86c7ea2852b02e5089",
+      "src/cbf_dsrl/__init__.py": "760af81fe9ad4283195476ecb28c9c2b2359e295d51c11b856d8aa67321627c6",
+      "src/cbf_dsrl/runner.py": "12b022efe2a0df49c2e33622dfcdf2ff0bf1c7b521994a51b1c4e34fbbe761d9",
+      "src/cbf_static/rollout.py": "bdadc40831bfb576fc249094831f9991ec0b95d132fbb0e6acb1e1aca1a42657",
+      "src/cbf_static/geometry.py": "75f5a2f9a171f7d9d29d648502484e8ab2457a9987033d42a2c3002545d694f9",
+      "src/cbf_static/audit.py": "75ac6c1e563e3e284f5c6e3b11921a427a20c8c0723a2bebee6eff44385a8b64",
+      "src/cbf_static/plan.py": "b606e5075cf7bce2e1a8cc9489b66cb0d720fc040ab10475b8f8fb0ffa4dc177",
+      "src/cbf_static/report.py": "02547dc205ea5cdf9ebdbed78aa66f5f9c7d79634138e6f441e3d0674ef6f9d5",
+      "src/cbf_static/server.py": "8b10bbc7ccbad3c8ef5db53b8df8b5fbe23d1d6c0efd8230b3cd10cbaea75de4",
+      "src/cbf_static/sequence.py": "bd0d50602c5a1750f419dd0597ad6addbb1610d5aa1e34efb9184db362242bb3",
+      "src/cbf_static/scene.py": "f959716b0e9dfaad3418d60e3da8f256393a4c8e82bc571a76f8bff616c05ade",
+      "src/cbf_static/common.py": "820382b9e7cc04481c617dbc8f32d9096438c09c475578219e7f3043f9a85298",
+      "src/cbf_static/__init__.py": "ac0bc891572626c39cbb2a116770844e64f8edd807cfcea699d6e7aa19e23cf6",
+      "src/cbf_static/metrics.py": "9c374b51a6e40108ecda2292b3a64127472f65a1053717f42a0dc27aaaae0d29",
+      "src/cbf_static/filter.py": "8bc97ebfce69abc9a2a3436f868040e0e2d16284d97c455589eea02a4faed7f2",
+      "src/cbf_static/runtime.py": "78a7e4dfbaab624b793a68acc6d763c312e9001edd99c54c05e7b08c6ddef4e7",
+      "src/arena_startup/adapter.py": "bb83ced8ceddae77ade12f96d1046bf9120ca2d62357152a5dd8916e61b8a2ab",
+      "src/arena_startup/transport.py": "79c38b8ae8d19ac6768cdd286313a11ff4323724e3c76c4a25c140fb2c16e467",
+      "src/arena_startup/runtime.py": "379927fccde8a18800a061d764d9b6e7a27696932b285351f22cfd962e44d4a9",
+      "config/cbf_static/checkpoint.json": "dfdc221c6c7986235d3c503a4b53b7a9fd8c9a3b31a8b9fe4d51e6d3d2dbaeba",
+      "slurm/rss-dsrl-v2.sbatch": "ed74a7fe86719779e716019e66b8346f52d8c51eaf227e8da13aa393be3f02f0",
+      "scripts/rss_method_sweep.py": "52631611c395b3596a410185177e98214df0354f777db8da835b5c71e9bd7318"
+    },
+    "original_config_sha256": "0f9d204ff1143944dab6f24f8fb404114519c5298c06c74227a09fafc7f3a4af",
+    "scientific_config_unchanged": true,
+    "hardware_override": "deployment.json",
+    "changes": [
+      "scheduler allocation identity",
+      "declared GPU allowlist",
+      "absolute reference relocation",
+      "HTCondor allocated UUID to matching EGL device",
+      "omit historical PACE index regeneration"
+    ]
+  }
+}

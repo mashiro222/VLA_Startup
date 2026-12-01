@@ -1,0 +1,8 @@
+{
+  "job": "ucr-slurm:12682",
+  "torch": "2.7.1+cu126",
+  "torch_file": "/data1/guoruil/rss-cbf-dsrl-20261130/.runtime/dsrl_gpu_deps/torch/__init__.py",
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "mujoco": "3.5.0",
+  "robosuite": "1.5.1"
+}
