@@ -1,0 +1,22 @@
+{
+  "job_id": "16428230",
+  "submitted_at": "2026-12-01T16:52:34.303065+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--hold",
+    "--account=gts-jli741-paid",
+    "--partition=gpu-h200",
+    "--constraint=H200",
+    "--qos=inferno",
+    "--nice=0",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261201/slurm/debug-%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261201/slurm/debug-%j.err",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/critic-ln-debug.sbatch"
+  ],
+  "account": "gts-jli741-paid",
+  "gpu": "H200",
+  "duration": "08:00:00",
+  "estimated_upper_usd": 11.31,
+  "released": true
+}

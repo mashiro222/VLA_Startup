@@ -1,0 +1,51 @@
+---
+id: 2026-12-01-critic-layernorm
+title: H200 LayerNorm and critic stability diagnostic
+status: running
+created: 2026-12-01
+updated: 2026-12-01
+hypothesis: Hidden LayerNorm may stabilize cost-Q bootstrapping; inspect actual returns and actor gradients before extending training.
+key_metric: Cost Q vs return, gradient norms, development safe SR
+key_value: pending
+baseline: original B-s030 on H200
+method: Isolated 128x3 actor/critic LN; three fixed-replay normalization cases; original/new on-policy MC; 5000-decision B sigma0.3 with identical H200 d and UTD20, development-only evaluation.
+tags: [h200, debug, layernorm]
+code_commit: 5a0dfc2
+artifacts:
+  checkpoint: runs/rss-critic-ln-debug-20261201/checkpoints
+  logs: reports/critic-ln-debug-20261201/job.json
+  report: reports/critic-ln-debug-20261201/README.md
+---
+
+# H200 LayerNorm and critic stability diagnostic
+
+## Goal & Hypothesis
+Hidden LayerNorm may stabilize cost-Q bootstrapping; inspect actual returns and actor gradients before extending training.
+<!-- 2-4 sentences, written BEFORE running. The question, why it matters, the expected outcome,
+     and the decision that hinges on the result. Link the prior experiment if this is a follow-up. -->
+
+## Method
+
+Frozen π0.5 + noise-space constrained SAC; hidden LayerNorm diagnostic.
+
+## Settings
+
+B σ=.3, d=1.208255305998498, actor+critic LN; 128×3, UTD20, warmup1000,5000 decisions, seed7; five L1 tasks IDs10–39; dev L0/L1 IDs40–49; no formal test.
+
+Exact configs, source hashes, launcher commands, paid account, walltimes and W&B IDs are retained in the report registration/receipts and run directory. No GPU utilization or throughput is measured yet while queued.
+
+## Results log
+<!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
+     corrections are new lines. Log milestones, eval numbers WITH their breakdown, crashes+fixes,
+     decisions. This is the audit trail. -->
+
+- `2026-12-01 11:51` Preregistered code/config: actor+critic hidden LN at width128/depth3/eps1e-6, UTD20 and sigma0.3/d1.208255305998498 unchanged; original no-LN checkpoints read without conversion. Five L1 tasks, train IDs10–39, 5000 decisions/warmup1000/seed7; dev L0/L1 IDs40–49, no final test. Three short fixed-replay LN cases (300 updates x UTD20 each), 10 original and 10 LN fixed-policy MC episodes on L1 init10, seeds900/901. H200 1GPU/6CPU/64GiB, paid/inferno/nice0/8h, estimated upper bound $11.31. Job runs unit regression tests before model startup; local+W&B diagnostics retained.
+- `2026-12-01 11:59` Submitted H200 diagnostic16428230 (paid,8h,$11.31 upper bound), pending11:59EST. Separate CPU regression16428497 is running (paid,15min,$0.0041 upper bound). Scientific implementation commit5a0dfc2. No new critic or success metrics yet.
+
+## Summary
+
+Pending new results. Existing measurements remain in the consolidated results table; no improvement is claimed from a queued job.
+
+## Interpretation
+
+Numerical stability and task performance must be assessed separately. Hardware-matched reruns use the frozen original implementation; LayerNorm runs are a separate version.

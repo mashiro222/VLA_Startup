@@ -1,0 +1,12 @@
+{
+  "job_id": "16428497",
+  "submitted_at": "2026-12-01T16:57:40.614515+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261201/unit-tests-%j.log",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261201/unit-test.sbatch"
+  ],
+  "account": "gts-jli741-paid",
+  "estimated_upper_usd": 0.0041
+}
