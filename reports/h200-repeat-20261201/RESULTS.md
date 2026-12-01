@@ -17,3 +17,5 @@ B三组均未超过π0.5+CBF基准。σ=0.3在三组B中的测试SR最高，但�
 CC为Arena原有碰撞计数，safe SR还取决于碰撞发生在哪些成功回合；CC下降不等于safe SR上升。这里只包含一个训练seed。
 
 [CSV](comparison.csv) · [逐回合核验](results-verification.json) · [完整运行说明](README.md)
+
+后续只读核查：[训练流程、d与critic诊断、无CBF的L0对照](TRAINING-DIAGNOSIS.md)。发现cost Q明显超过有限时域真实累计cost上界，需先核查学习稳定性；同时确认raw/CBF跨平台L0差异并非观测到的CBF干预。
