@@ -25,3 +25,5 @@ CC为Arena原有碰撞计数，safe SR还取决于碰撞发生在哪些成功回
 2026-12-01 更新：[包含历史 UCR/A100 和新 H200 批次的完整总表](../h200-completion-20261201/ALL-RESULTS.md)。LayerNorm 调试单独记录，不混入原实现的 GPU 对照。
 
 [LayerNorm 实现与 H200 critic 调试方案（独立版本）](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-layernorm-debug/reports/critic-ln-debug-20261201/README.md)：job16428230，8小时；尚未产生新的结论。
+
+2026-12-01 12:41 EST：[新增独立 LayerNorm B-σ0.3 训练与正式150评估](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-layernorm-debug/reports/layernorm-b-s030-20261201/README.md)，job16430603，paid/H200/inferno/4h；自动λ初值0.01、d1.2083、5000决策，不依赖debug16428230。尚无新结果。
