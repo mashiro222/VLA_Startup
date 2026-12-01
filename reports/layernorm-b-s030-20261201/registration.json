@@ -1,0 +1,15 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030",
+  "wandb_id": "a55360bfbf7be388",
+  "code_commit": "a89d63da3e3eddd58abc404ed32625d723174850",
+  "config_sha256": "18061dab0181a5e54884b01ced31e832365d4098ab3de4fb356cc71c7a920668",
+  "calibration_budget": 1.208255305998498,
+  "calibration_trace_count": 50,
+  "sigma": 0.3,
+  "initial_lambda": 0.01,
+  "lambda_mode": "auto",
+  "training_decisions": 5000,
+  "formal_test_episodes": 150,
+  "depends_on_debug": false,
+  "launcher": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/rss-layernorm.sbatch"
+}

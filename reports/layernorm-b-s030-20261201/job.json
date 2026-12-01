@@ -1,0 +1,25 @@
+{
+  "job_id": "16430603",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--hold",
+    "--account=gts-jli741-paid",
+    "--partition=gpu-h200",
+    "--constraint=H200",
+    "--qos=inferno",
+    "--nice=0",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/slurm/pipeline-%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/slurm/pipeline-%j.err",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/rss-layernorm.sbatch",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030",
+    "train-eval"
+  ],
+  "submitted_at": "2026-12-01T17:40:43.318645+00:00",
+  "account": "gts-jli741-paid",
+  "gpu": "H200",
+  "duration": "04:00:00",
+  "estimated_upper_usd": 5.65,
+  "dependency": null,
+  "released": true
+}
