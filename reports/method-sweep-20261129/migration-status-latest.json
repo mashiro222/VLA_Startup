@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:16:07-05:00",
+  "updated_at": "2026-11-30T22:22:41-05:00",
   "isye": {
     "bootstrap_failed": 103152,
     "bootstrap_current": 103153,
@@ -15,7 +15,7 @@
       "C-l010"
     ],
     "root": "/home/gliu386/2026/rss-cbf-dsrl",
-    "state": "Smoke103300 running on isye-hpc0457, DAG103299. Full allocated CUDA UUID matched EGL index0 successfully despite two identical DRM PCI addresses; model/simulator validation continues. Four train/eval branches remain dependent on smoke success.",
+    "state": "Cancelled at user request; DAG103299 and smoke103300 removed; condor_q verified empty. No further ISyE execution planned.",
     "gpu_preflight": 103300,
     "previous_gpu_preflight_failures": [
       103161,
@@ -24,7 +24,13 @@
       103298
     ],
     "egl_mapping_fix": "EGL_CUDA_DEVICE_NV -> cuDeviceGetUuid; unique allocated full UUID. Five CPU regression checks and real device mapping passed; full model/simulator smoke pending.",
-    "egl_uuid_actual_gpu_mapping_passed": true
+    "egl_uuid_actual_gpu_mapping_passed": true,
+    "cancelled_jobs": [
+      103299,
+      103300
+    ],
+    "cancelled_by_user_request": true,
+    "remaining_variants_moved_to": "UCR"
   },
   "ucr": {
     "bootstrap_failed": 12522,
@@ -34,10 +40,14 @@
       "C-l100",
       "C-l1000",
       "A",
-      "raw150"
+      "raw150",
+      "B-s020",
+      "B-s030",
+      "B-s050",
+      "C-l010"
     ],
     "root": "/data1/guoruil/rss-cbf-dsrl-20261130",
-    "state": "All four final150 evaluations finished. SSH restored through PACE port42261; user queue empty. Full small result/provenance files retrieved; row-level recount and exact grid/config/seed/asset checks passed against baseline and W&B.",
+    "state": "Four completed final150 runs archived and verified. Four remaining train+dev+test branches submitted independently to UCR; all currently PENDING Priority, no scheduler start estimate. Same validated runtime and50H200 calibration trajectories, four-hour allocation per job, nice0.",
     "transfer_gate": 12541,
     "prepare_assets": 12542,
     "gpu_preflight": 12543,
@@ -63,7 +73,29 @@
       "raw150"
     ],
     "verification": "reports/migration-ucr-20261130/completed-results-verification.json",
-    "snapshot": "reports/migration-ucr-20261130/snapshots/20261130-2215"
+    "snapshot": "reports/migration-ucr-20261130/snapshots/20261130-2215",
+    "remaining_train_eval_jobs": {
+      "B-s020": 12589,
+      "B-s030": 12590,
+      "B-s050": 12591,
+      "C-l010": 12592
+    },
+    "remaining_job_resources": {
+      "gpus": 1,
+      "cpus": 6,
+      "memory": "40G",
+      "time_limit": "04:00:00",
+      "partition": "gpu",
+      "nice": 0,
+      "dependencies": null
+    },
+    "remaining_submission_receipt": "reports/migration-ucr-20261130/remaining-ucr-submission.json",
+    "queue_at_submission": {
+      "allocated_gpus": 8,
+      "total_gpus": 8,
+      "preexisting_pending_jobs_including_held": 21
+    },
+    "training_gpu": "NVIDIA RTX 6000 Ada Generation"
   },
   "science_changed": false,
   "pace_duplicate_jobs": "Ten pending duplicate jobs held as migration backups; all hold commands succeeded; see pace-migration-backup-holds.json",

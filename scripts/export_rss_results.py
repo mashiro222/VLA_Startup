@@ -57,6 +57,8 @@ def main():
         progress = read(run / "training-progress.json")
         status = "test complete" if completed else ("trained; evaluation pending" if trained else "no completed test")
         site = "PACE / H200" if completed and variant == "baseline" else ("ISyE / A100 or RTX A6000" if variant in ("B-s020", "B-s030", "B-s050", "C-l010") else "UCR / RTX 6000 Ada")
+        if not completed and variant in migration.get("ucr", {}).get("variants", []):
+            site = "UCR / RTX 6000 Ada"
         if not completed and migration:
             status += "; remote workflow submitted, see dated migration snapshot"
         wandb = read(run / "tracking/wandb-status.json").get("url", "")
@@ -88,7 +90,7 @@ def main():
         rate = lambda key: f"{row[key]:.2f}%" if row[key] != "" else "—"
         lines.append(f"| [{row['variant']}]({row['records']}) | {row['training_decisions'] or '—'} | {row['test_episodes'] or '—'} | {rate('SR_pct')} | {rate('Safe_SR_pct')} | {row['execution_site']} |")
     lines += ["", "## 查看结果", "",
-              "- [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成，自动 λ 三项与固定 λ=0.1 仍等待 ISyE。",
+              "- [2026-11-30 完成结果及分析](results-20261130.md)：UCR 四项已完成；其余三项自动 λ 与固定 λ=0.1 也已迁往 UCR，见带时间戳的迁移记录。",
               "- [九组汇总 CSV](comparison-all-nine.csv)：后续比较的统一入口，包含 W&B 链接。",
               "- baseline + CBF：[按难度](result-tables/rss-method-20261129-baseline/summary.csv)、[按任务](result-tables/rss-method-20261129-baseline/tasks.csv)、[150 回合明细](records/baseline/tracking/test.csv)。",
               "- [实验日志](../../experiments/logbook/INDEX.md)记录此前 π0.5、StellaVLA、pilot 和本轮 sweep；历史协议不同的结果不混成同一排名。",

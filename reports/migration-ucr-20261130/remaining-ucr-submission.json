@@ -1,0 +1,111 @@
+{
+  "site": "ucr",
+  "root": "/data1/guoruil/rss-cbf-dsrl-20261130",
+  "science_changed": false,
+  "reason": "User stopped ISyE and requested all remaining branches on UCR",
+  "preflight_reused": "ucr-slurm:12543",
+  "calibration": "Reuse registered50 H200 trajectories; derive d separately for each sigma",
+  "resource_rationale": "Prior A100 train57-68min plus UCR dev/test~1h;4h cap allows slower training and startup. Checkpoints retained for recovery.",
+  "jobs": [
+    {
+      "variant": "B-s020",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=rss-B-s020-train-eval",
+        "--partition=gpu",
+        "--nice=0",
+        "--gres=gpu:1",
+        "--cpus-per-task=6",
+        "--mem=40G",
+        "--time=04:00:00",
+        "--chdir=/data1/guoruil/rss-cbf-dsrl-20261130",
+        "--output=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.out",
+        "--error=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.err",
+        "/data1/guoruil/rss-cbf-dsrl-20261130/infra/run_portable.sh",
+        "train-eval",
+        "rss-method-20261129-B-s020"
+      ],
+      "returncode": 0,
+      "stdout": "12589\n",
+      "stderr": "",
+      "submitted_at": "2026-12-01T03:21:57.375776+00:00",
+      "job_id": 12589
+    },
+    {
+      "variant": "B-s030",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=rss-B-s030-train-eval",
+        "--partition=gpu",
+        "--nice=0",
+        "--gres=gpu:1",
+        "--cpus-per-task=6",
+        "--mem=40G",
+        "--time=04:00:00",
+        "--chdir=/data1/guoruil/rss-cbf-dsrl-20261130",
+        "--output=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.out",
+        "--error=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.err",
+        "/data1/guoruil/rss-cbf-dsrl-20261130/infra/run_portable.sh",
+        "train-eval",
+        "rss-method-20261129-B-s030"
+      ],
+      "returncode": 0,
+      "stdout": "12590\n",
+      "stderr": "",
+      "submitted_at": "2026-12-01T03:21:57.384098+00:00",
+      "job_id": 12590
+    },
+    {
+      "variant": "B-s050",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=rss-B-s050-train-eval",
+        "--partition=gpu",
+        "--nice=0",
+        "--gres=gpu:1",
+        "--cpus-per-task=6",
+        "--mem=40G",
+        "--time=04:00:00",
+        "--chdir=/data1/guoruil/rss-cbf-dsrl-20261130",
+        "--output=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.out",
+        "--error=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.err",
+        "/data1/guoruil/rss-cbf-dsrl-20261130/infra/run_portable.sh",
+        "train-eval",
+        "rss-method-20261129-B-s050"
+      ],
+      "returncode": 0,
+      "stdout": "12591\n",
+      "stderr": "",
+      "submitted_at": "2026-12-01T03:21:57.393587+00:00",
+      "job_id": 12591
+    },
+    {
+      "variant": "C-l010",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=rss-C-l010-train-eval",
+        "--partition=gpu",
+        "--nice=0",
+        "--gres=gpu:1",
+        "--cpus-per-task=6",
+        "--mem=40G",
+        "--time=04:00:00",
+        "--chdir=/data1/guoruil/rss-cbf-dsrl-20261130",
+        "--output=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.out",
+        "--error=/data1/guoruil/rss-cbf-dsrl-20261130/logs/%x-%j.err",
+        "/data1/guoruil/rss-cbf-dsrl-20261130/infra/run_portable.sh",
+        "train-eval",
+        "rss-method-20261129-C-l010"
+      ],
+      "returncode": 0,
+      "stdout": "12592\n",
+      "stderr": "",
+      "submitted_at": "2026-12-01T03:21:57.401268+00:00",
+      "job_id": 12592
+    }
+  ]
+}
