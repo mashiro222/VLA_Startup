@@ -41,6 +41,7 @@ Exact configs, source hashes, launcher commands, paid account, walltimes and W&B
 
 - `2026-12-01 11:51` Preregistered code/config: actor+critic hidden LN at width128/depth3/eps1e-6, UTD20 and sigma0.3/d1.208255305998498 unchanged; original no-LN checkpoints read without conversion. Five L1 tasks, train IDs10–39, 5000 decisions/warmup1000/seed7; dev L0/L1 IDs40–49, no final test. Three short fixed-replay LN cases (300 updates x UTD20 each), 10 original and 10 LN fixed-policy MC episodes on L1 init10, seeds900/901. H200 1GPU/6CPU/64GiB, paid/inferno/nice0/8h, estimated upper bound $11.31. Job runs unit regression tests before model startup; local+W&B diagnostics retained.
 - `2026-12-01 11:59` Submitted H200 diagnostic16428230 (paid,8h,$11.31 upper bound), pending11:59EST. Separate CPU regression16428497 is running (paid,15min,$0.0041 upper bound). Scientific implementation commit5a0dfc2. No new critic or success metrics yet.
+- `2026-12-01 12:04` 12:04EST: code/report pushed to codex/critic-layernorm-debug (fdfd16b); consolidated original/H200 results on main(e40332c). All registered source hashes and catalog paths verified. CPU regression16428497 is executing; at least first test completed, suite not complete. Import delay confirmed as Lustre cl_sync_io_wait, not an observed test failure. H200 diagnostic16428230 still pendingPriority; no new stability result yet.
 
 ## Summary
 

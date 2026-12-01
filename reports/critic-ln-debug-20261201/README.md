@@ -35,3 +35,5 @@ LayerNorm does not bound the output head and is not a proof of stability. A lowe
 Validation status is appended below as results arrive. Queue estimates are transient and not promised start times.
 
 2026-12-01 11:59 EST: CPU regression job16428497 started; H200 diagnostic still queued. Syntax checks passed; runtime tests pending. [CPU test receipt](unit-test-job.json).
+
+2026-12-01 12:04 EST: registered source hashes and all task paths verified. CPU tests are executing (suite incomplete); startup/import delay observed in Lustre `cl_sync_io_wait`. H200 diagnostic remains queued. No numerical stability or success improvement result yet.
