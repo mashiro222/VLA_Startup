@@ -147,6 +147,7 @@ def main():
         '- [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)',
         '- [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)',
         '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
+        '- [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)',
         '- [正在运行与早期不同协议实验](historical-and-pending.md)',
         '- [实验日志总索引](../../experiments/logbook/INDEX.md)',
         '- 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。', '']

@@ -1,0 +1,42 @@
+[
+  {
+    "run": "original",
+    "step": 5000,
+    "metrics": {
+      "actor_loss": 1308.587890625,
+      "actor_updates": 4001,
+      "alpha": 0.11847575753927231,
+      "alpha_loss": 46.27462387084961,
+      "cost_critic_loss": 22532.177734375,
+      "cost_q": 3684.962158203125,
+      "critic_updates": 80020,
+      "decisions_per_second": 1.9812827722964297,
+      "entropy": -37.69295120239258,
+      "episodes": 129,
+      "lagrange_multiplier": 0.0,
+      "reward_critic_loss": 7356.56591796875,
+      "reward_q": -1304.122802734375
+    },
+    "max_logged_cost_q": 3684.962158203125
+  },
+  {
+    "run": "layernorm",
+    "step": 5000,
+    "metrics": {
+      "actor_loss": 263.7279357910156,
+      "actor_updates": 4001,
+      "alpha": 0.08140953630208969,
+      "alpha_loss": 5.552328109741211,
+      "cost_critic_loss": 0.7039462327957153,
+      "cost_q": 15.786410331726074,
+      "critic_updates": 80020,
+      "decisions_per_second": 1.8334797741462387,
+      "entropy": -18.21358871459961,
+      "episodes": 132,
+      "lagrange_multiplier": 0.7624585416214145,
+      "reward_critic_loss": 187.11997985839844,
+      "reward_q": -250.20870971679688
+    },
+    "max_logged_cost_q": 15.912883758544922
+  }
+]

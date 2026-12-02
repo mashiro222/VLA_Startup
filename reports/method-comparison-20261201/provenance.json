@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T17:18:25.049447-05:00",
+  "as_of": "2026-12-01T21:54:25.686185-05:00",
   "checks": [
     {
       "batch": "UCR evaluation",
@@ -218,6 +218,20 @@
       "test_sha256": "3921dc0f052df5b2eb041cba1be95529f082a350b55299f46122c78dfa6125e6",
       "config": "reports/h200-completion-20261201/records/raw150/config.json",
       "config_sha256": "a7ac7d5ce7c29881d105c01baa0173bb9c9c8ce2a3ba404136cd30763fb17203",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "LN-B-s030",
+      "source": "reports/method-comparison-20261201/snapshots/LN-B-s030/tracking/test.json",
+      "test_sha256": "e9a46a1a4ae1745d3e4d22b87905a5ac8e18e178fc6a819b38068ef779fc3c07",
+      "config": "reports/method-comparison-20261201/snapshots/LN-B-s030/config.json",
+      "config_sha256": "18061dab0181a5e54884b01ced31e832365d4098ab3de4fb356cc71c7a920668",
       "exact_150_grid": true,
       "paired_assets_and_seeds": true,
       "common_sigma_action": 0.5,

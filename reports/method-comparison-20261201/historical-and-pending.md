@@ -4,8 +4,8 @@
 
 ## 尚无最终正式评测结果
 
-- **H200 B σ=0.3 + actor/critic LayerNorm**：训练完成 5010 决策，开发集选择 5000 决策 checkpoint；正式测试尚未全部完成。[W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388)，Job 16430603。最新核验进度保存在 [layernorm-progress.json](layernorm-progress.json)；若完成，其结果会另行归档并列入主表。
-- **H200 critic 专项 debug**：Job 16428230，最后核验仍为排队；此前 CPU/source/log 检查已开展，不能当成完成的 GPU 诊断。详见 [17:00 状态快照](../status-20261201-1700/README.md)。
+- **H200 B σ=0.3 + actor/critic LayerNorm 已完成**：150/150 正式测试，总 SR 54%、safe SR 47.33%，现已加入主表。[W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388)，Job 16430603 于 12 月 1 日 17:23 EST 成功结束；[结果解读](layernorm-final.md)。
+- **H200 critic 专项 debug**：Job 16428230，截至 12 月 1 日 21:49 EST 仍为 PENDING / Priority；paid / inferno / nice=0，排队约 10 小时。调度器当时预计 12 月 2 日 07:18 EST 开始，该时间可能变化。此前 CPU/source/log 检查已开展，不能当成完成的 GPU 诊断。
 - **Stella static K8**：作业失败而非仍在运行。254/750 回合完成，仅 L1 有完整 250 回合，因此不能给 L0/L2 或全套成功率；详见下表。
 - 检查点下载一致性、CUDA/连接预检、标定和开发集 checkpoint 选择不是新的正式测试分支，不重复计入主表。失败后重提同一配置的 job 也不算新的科学实验。
 

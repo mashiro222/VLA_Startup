@@ -1,0 +1,19 @@
+{
+  "checked_at_est": "2026-12-01 21:49-21:52",
+  "job_id": 16428230,
+  "state": "PENDING",
+  "reason": "Priority",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "nice": 0,
+  "time_limit": "08:00:00",
+  "higher_priority_pending_jobs": 56,
+  "scheduler_start_estimate_est": "2026-12-02T07:18:30",
+  "estimate_is_guarantee": false,
+  "sources": [
+    "scontrol show job 16428230",
+    "squeue --start -j 16428230",
+    "pace-queue.sh why 16428230"
+  ],
+  "note": "The helper later printed malformed alternative-partition ETA rows; these are not used. Existing-job squeue/scontrol estimate reported here only."
+}

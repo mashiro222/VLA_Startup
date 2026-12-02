@@ -1,6 +1,6 @@
 # 方法实验汇总：逐等级成功率与统一干预成本
 
-- 更新时间：2026-12-01T17:18:25.049447-05:00
+- 更新时间：2026-12-01T21:54:25.686185-05:00
 - 项目：CBF-DSRL / VLA-Arena static obstacles
 - 状态：已完成正式测试的实验见表；未完成实验单列。
 
@@ -26,6 +26,7 @@
 | [B：自动 λ，σ=0.5](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/53c399353106e99a) | H200 | 60% | 0.000 | 52% | 0.516 | 32% | 1.851 | 48.00% | 16410401 |
 | [C：固定 λ=0.1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/9a7a9b623c5479ec) | H200 | 68% | 0.000 | 66% | 2.031 | **46%** | 2.803 | 60.00% | 16424947 |
 | [C：固定 λ=1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/e515ebfa3746b208) | H200 | 64% | 0.000 | 66% | 0.698 | 36% | 1.323 | 55.33% | 16427948 |
+| [B：σ=0.3 + LayerNorm](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388) | H200 | 62% | 0.000 | 54% | 0.594 | **46%** | 1.540 | 54.00% | 16430603 |
 
 ## 首轮 / UCR 评测（训练 GPU 另列）
 
@@ -54,6 +55,7 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 - [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)
 - [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)
 - [原始记录 SHA256 与覆盖/配对检查](provenance.json)
+- [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)
 - [正在运行与早期不同协议实验](historical-and-pending.md)
 - [实验日志总索引](../../experiments/logbook/INDEX.md)
 - 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。
