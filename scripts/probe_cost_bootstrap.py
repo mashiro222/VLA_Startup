@@ -24,7 +24,9 @@ SOURCE = ROOT.parent / 'VLA_Startup/runs/rss-h200-repeat-20261201-B-s030'
 REPORT = ROOT / 'reports/critic-ln-debug-20261202/cost-bootstrap-probe'
 
 
-def prepare():
+def prepare(updates=10000):
+    if updates <= 0:
+        raise ValueError('Positive critic update count required')
     if RUN.exists():
         raise FileExistsError(RUN)
     policy = SOURCE / 'checkpoints/decisions-05000.pt'
@@ -33,7 +35,7 @@ def prepare():
         purpose='Fixed-actor, fixed-replay numerical cost-critic probe; no policy training/evaluation',
         source_run=str(SOURCE), policy=str(policy), resume=str(resume),
         policy_sha256=digest(policy), resume_sha256=digest(resume),
-        cases=['max', 'mean'], critic_updates_per_case=10000, batch_size=256,
+        cases=['max', 'mean'], critic_updates_per_case=updates, batch_size=256,
         initialization_seed=7, replay_seed=161803, actor_draw_seed=314159,
         diagnostic_seed=2718, device='H200', online_environment_steps=0,
         actor_updates=0, reward_critic_updates=0, lambda_updates=0,
@@ -169,6 +171,10 @@ def run():
 
 if __name__ == '__main__':
     parser=argparse.ArgumentParser();parser.add_argument('command',choices=['prepare','run'])
+    parser.add_argument('--label',choices=['probe','long'],default='probe')
+    parser.add_argument('--updates',type=int,default=10000)
     args=parser.parse_args()
-    if args.command=='prepare':prepare()
+    RUN = ROOT / f'runs/rss-cost-bootstrap-{args.label}-20261202'
+    REPORT = ROOT / f'reports/critic-ln-debug-20261202/cost-bootstrap-{args.label}'
+    if args.command=='prepare':prepare(args.updates)
     else:run()

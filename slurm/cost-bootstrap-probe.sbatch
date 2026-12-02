@@ -12,15 +12,17 @@ set -euo pipefail
 cd /storage/scratch1/1/gliu386/VLA_Startup_critic_ln
 export PYTHONPATH="$PWD/src"
 export PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-probe_run="$PWD/runs/rss-cost-bootstrap-probe-20261202"
+probe_label="${1:-probe}"
+case "$probe_label" in probe|long) ;; *) exit 2 ;; esac
+probe_run="$PWD/runs/rss-cost-bootstrap-$probe_label-20261202"
 .runtime/server/bin/python -m cbf_dsrl_v2.tracking sync "$probe_run" \
   --entity gliu386-georgia-institute-of-technology --project cbf-dsrl --mode online --follow \
   > "$probe_run/tracking.log" 2>&1 &
 tracking_pid=$!
 trap 'kill "$tracking_pid" 2>/dev/null || true' EXIT
-.runtime/arena/bin/python - <<'PY'
-import subprocess
+.runtime/arena/bin/python - "$probe_label" <<'PY'
+import subprocess,sys
 from cbf_dsrl_v2.runner import runtime_env
-subprocess.run(['.runtime/arena/bin/python','scripts/probe_cost_bootstrap.py','run'],env=runtime_env(),check=True)
+subprocess.run(['.runtime/arena/bin/python','scripts/probe_cost_bootstrap.py','run','--label',sys.argv[1]],env=runtime_env(),check=True)
 PY
 wait "$tracking_pid"
