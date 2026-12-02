@@ -1,7 +1,7 @@
 ---
 id: 2026-12-02-mean-target-A-control
 title: Matched lambda-zero control for numerical critic repair
-status: running
+status: completed
 created: 2026-12-02
 updated: 2026-12-02
 hypothesis: A control with the same repaired critics separates reward-only noise RL from the additional intervention-cost objective.

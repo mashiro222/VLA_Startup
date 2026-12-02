@@ -1,0 +1,19 @@
+{
+  "captured_utc": "2026-12-02T10:08:08.931923+00:00",
+  "source_sha256": {
+    "allocation.json": "9bb751189a7705a5d89d049f3eb06c8d64a905258f55f519d31b643c87e29349",
+    "allocation-gpu.txt": "7d04d7286fe37ff38932e6874767f3f07dded4faaff804c1a921e4902b33386b",
+    "allocation-status.json": "a87f752281533ffcebb95203f74245d6da518a9fe4027f3a54d7fa870fd27eb5",
+    "finished-evaluate.json": "fc49fbf72b4ea44eeaf8eef0ad5f20b551b326e925e886b915492da2b3d36c57",
+    "runtime-evaluate.json": "d745ab000ae49efc14ccbcfec8feca4e33e1bc60c3194ed41fe158b093cb60b2",
+    "started-evaluate.json": "4bedd0b2383d55a4067f00570314f689770da08c5676cde381c76b01d9564742",
+    "preflight-evaluate.json": "5fc6d88f81c3c7a41080b4028167b546e5a86f27428eaa04d8fc7108d525174d",
+    "worker-attempt-1.log": "57b871fc70e185c329b6ce85c710d6045045bbbf0cc8c92e4782d0dd5255b29c",
+    "unit-tests-attempt-1.log": "178edd58f011800873a0bf80dafa1609f61f926da290d0ca813b7ad1f8ea07f3",
+    "evaluation-progress-test.json": "b7df7fb3e79b5b223813ade785d1a8e918e74ec04d11eb7b98082cab96b02c70",
+    "test/L0-t0-i0-r0/episode.json": "7723c203405f7f9a776d549d69a06da9dc9a2aeca0bd70b3e760f44c546d6c1d"
+  },
+  "completed_episodes": 1,
+  "partial_episode_not_scored": true,
+  "allocation_retained": true
+}

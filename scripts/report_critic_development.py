@@ -54,7 +54,7 @@ def export(runs,out):
                      f"{r['intervention_cost_common_sigma05']:.4f} | {r['selected']} |")
     lines += ['', 'Only complete100-episode grids are included. Selection comes from the run’s predeclared safeSR/SR/CC/intervention rule; '
               'this exporter performs no selection. Single training seed; historical and repaired algorithms differ, so this is not a clean cost-objective ablation. '
-              'The matched repaired A control is reported separately when its development grids finish.']
+              'Matched repaired A and B share architecture, target aggregation, training budget and seed; only their intervention objective differs.']
     (out/'README.md').write_text('\n'.join(lines)+'\n')
     print(json.dumps([r for r in rows if r['level']=='all']))
 

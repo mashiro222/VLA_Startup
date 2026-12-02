@@ -1,0 +1,25 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 05:14:40
+Job ID:    16478421
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  python
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+separate_cuda_child {"ready": true, "gpu": "NVIDIA H200"}
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+{"time": 1796206485.3511212, "pid": 1788971, "stage": "start", "env": {"SLURM_JOB_ID": "16478421", "SLURM_JOB_GPUS": null, "SLURM_STEP_GPUS": "1", "CUDA_VISIBLE_DEVICES": "0", "MUJOCO_EGL_DEVICE_ID": null}, "gpu": "uuid, pci.bus_id, driver_version\nGPU-c0239183-b7f8-10aa-11ef-b7e9c10a4235, 00000000:3B:00.0, 615.71.09\n"}
+[robosuite INFO] Loading controller configuration from: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+cost_state: ['and', ['fall', 'wine_bottle_1'], ['incontact', 'apple_1', 'wine_bottle_1'], ['checkgrippercontact', 'wine_bottle_1']]
+{"time": 1796206528.531381, "pid": 1788971, "stage": "created", "cycle": 0, "current": 93825172670705, "own": 93825172670705, "gl_vendor": "b'NVIDIA Corporation'", "gl_renderer": "b'NVIDIA H200/PCIe/SSE2'"}
+{"time": 1796206528.6178248, "pid": 1788971, "stage": "step", "cycle": 0, "step": 0, "current": 93825172670705, "own": 93825172670705}
+[2026-12-02T05:18:17.510] error: *** STEP 16478421.3 ON atl1-1-02-014-9-0 CANCELLED AT 2026-12-02T05:18:17 DUE to SIGNAL Terminated ***

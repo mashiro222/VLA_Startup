@@ -1,0 +1,26 @@
+{
+  "job_id": "16480209",
+  "submitted_at": "2026-12-02T10:19:54.548844+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--exclude=atl1-1-02-012-16-0,atl1-1-02-014-9-0",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-A/slurm/%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-A/slurm/%j.err",
+    "slurm/rss-selected-cbf.sbatch",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-A"
+  ],
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-A",
+  "config_sha256": "271c310b650a427e94f66623ff988a4aef4b45a28fffb1db2ec04df8634c1793",
+  "selected_checkpoint": {
+    "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/checkpoints/decisions-05000.pt",
+    "sha256": "d8699794b3c515459f387869739ff8cbdd53cad1e7398a2875fda7776205d7d8",
+    "milestone": 5000,
+    "actual_train_decisions": 5022
+  },
+  "evaluation_code_commit": "fb935f4a70c296db6514beaa724a9c390cfbc8b0",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "gpu": "H200",
+  "episodes": 150
+}

@@ -1,0 +1,6 @@
+{
+  "phase": "test",
+  "completed_episodes": 1,
+  "expected_episodes": 150,
+  "partial": true
+}

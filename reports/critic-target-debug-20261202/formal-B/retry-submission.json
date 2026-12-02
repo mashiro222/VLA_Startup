@@ -1,0 +1,18 @@
+{
+  "job_id": "16479942",
+  "submitted_at": "2026-12-02T10:14:22.625943+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--exclude=atl1-1-02-012-16-0,atl1-1-02-014-9-0",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-B-s030/slurm/%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-B-s030/slurm/%j.err",
+    "slurm/rss-selected-cbf.sbatch",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-B-s030"
+  ],
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-B-s030",
+  "config_sha256": "09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663",
+  "retained_diagnostic_job": "16478421",
+  "resume_valid_completed_episodes": 1,
+  "reason": "Independent Arena+CUDA reproduction on prior allocated GPU; unchanged scientific evaluation"
+}
