@@ -1,9 +1,12 @@
 # Mean-TD-target plus critic-only LayerNorm diagnostic candidate
 
-Current status,04:50 EST: replacement job16475899 completed training and development;
-formal150 evaluation16478421 is queued. Matched repaired lambda=0 control16477376
-has completed training and is running its MC/development stages. Historical
-registration and failure records below are retained with their original timestamps.
+Current status,05:31 EST: repaired B16475899 and matched repaired A16477376
+completed training, Monte Carlo diagnostics and both development grids. Their
+fixed selected policies are now running the formal150 comparison as B16479942
+and A16480209. First B formal attempt16478421 failed in native graphics readback;
+its unchanged recovery excludes two independently diagnosed failing nodes.
+The original actor+critic LayerNorm control16475900 also completed. Historical
+registration and failure records below retain their original timestamps.
 
 ## Completed repair evidence
 

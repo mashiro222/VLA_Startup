@@ -10,11 +10,11 @@ key_value: TBD             # the current headline number; update as it lands
 baseline: Matched repaired B; existing H200 pi0.5+CBF
 method: Use only the existing development selection rule after both100-episode grids finish; no test-driven checkpoint or seed selection; shared clip-first inference CBF.
 tags: [H200, formal-evaluation, lambda-zero, matched-control]
-code_commit: <git sha or "dirty@sha">
+code_commit: fb935f4a70c296db6514beaa724a9c390cfbc8b0
 artifacts:
-  checkpoint: path/or/url
-  logs: path/or/url
-  report: path/or/url       # link to the experiment_report write-up once it exists
+  checkpoint: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/checkpoints/decisions-05000.pt
+  logs: runs/rss-critic-repair-formal-20261202-A
+  report: reports/critic-target-A-20261202/formal
 ---
 
 # Formal150 evaluation of matched repaired lambda=0 control
@@ -31,29 +31,27 @@ Compare repaired A and B under identical architecture, TD targets, budget, state
      mis-attributed. State the prior/base method this builds on. -->
 
 | Aspect | Value |
-|--------|-------|
-| Learning method / objective | e.g. pi0.5 flow-matching BC + FAST-token CE |
-| Key techniques | e.g. relative-EEF action space; own quantile norm-stats |
-| Arms ON | e.g. — (baseline) |
-| Arms OFF / ablated | e.g. contact/bbox aux head, CFG quality-meta guidance |
-| Factorial position | e.g. control cell of the 2x2 (aux × CFG) |
+|---|---|
+| Learning method / objective | Frozen pi0.5; SAC over32D initial noise; inference clip-first CBF |
+| Numerical repair | Critic-only hidden LayerNorm(eps1e-6); mean10 reward/cost TD targets; actor no LayerNorm |
+| Actor objective | Reward-min10, entropy term, intervention cost-max10 weighted by lambda |
+| Intervention arm | lambda exactly0, dual updates disabled |
+| Factorial position | Matched repaired A/B comparison; original controls preserved |
 
 ## Settings
 <!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
      Immutable: if something changes mid-run, add a line to the Results log, don't rewrite here. -->
 
 | Item | Value |
-|------|-------|
-| Model / config | |
-| Data | name, size, version/commit |
-| Hardware | GPUs x N, partition, SLURM/job ids |
-| Hyperparams | lr, batch, steps, seed, schedule |
-| Init / from | e.g. init from checkpoint X |
-| Baseline | what we compare against |
-| Launch command | `exact command` |
-| Code commit | sha / branch |
-| Throughput (measured) | s/it, samples/s, and the ETA it implies — fill in within minutes of launch |
-| Utilisation (measured) | GPU %, dataloader workers, host load vs cores. **GPU ~0% = starved, not "fine"** |
+|---|---|
+| Immutable configuration | `runs/rss-critic-repair-formal-20261202-A/config.json`, SHA `271c310b650a427e94f66623ff988a4aef4b45a28fffb1db2ec04df8634c1793`; source/checkpoint receipts in `runs/rss-critic-repair-formal-20261202-A/manifest.json` |
+| State population | Formal5tasks×L0/L1/L2×initial0–9×repeat0=150; selected solely on development40–49 |
+| Hardware | One H200,6CPU,64G; paid gts-jli741-paid, inferno,nice0; actual job IDs in timestamped log |
+| Training settings | No training in this job; reuse the immutable development-selected source checkpoint |
+| Learner |128×3 hidden MLP;10 critics;actor/alpha lr1e-4,critic lr3e-4;gamma/gamma_c0.999;tau0.005;alpha initial0.1,target entropy−16 |
+| Cost / budget | sigma0.3; d1.208255305998498 (inactive in A); control costs averaged per decision; decision costs discounted over episode |
+| Frozen source / launch | Exact command and hashes in `reports/critic-target-A-20261202/formal/`; failures/retries appended below |
+| Throughput / utilisation | Measured timestamps, Slurm elapsed times and GPU snapshots retained with each run; startup and rollouts distinguished |
 
 ## Results log
 <!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;

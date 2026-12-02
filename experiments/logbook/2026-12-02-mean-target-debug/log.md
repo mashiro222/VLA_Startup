@@ -31,28 +31,25 @@ Removing extreme-head selection from TD bootstrapping reduces numerical feedback
      mis-attributed. State the prior/base method this builds on. -->
 
 | Aspect | Value |
-|--------|-------|
-| Learning objective | Frozen pi0.5 + Mode-B noise-space constrained SAC, intervention-only cost |
-| Changed components | Reward/cost mean TD targets and critic-only LayerNorm(eps1e-6) |
-| Actor | Original no-LN128x3 Gaussian32D; actor still uses reward-min10/cost-max10 |
-| Controls | All original B sigma0.3 cost/CBF/seed/splits/optimizer settings retained |
-| Interpretation | Combined numerical repair; not a one-factor online ablation |
+|---|---|
+| Learning method / objective | Frozen pi0.5; SAC over32D initial noise; inference clip-first CBF |
+| Numerical repair | Critic-only hidden LayerNorm(eps1e-6); mean10 reward/cost TD targets; actor no LayerNorm |
+| Actor objective | Reward-min10, entropy term, intervention cost-max10 weighted by lambda |
+| Intervention arm | sigma0.3, automatic lambda initially0.01, realized-cost dual updates |
+| Factorial position | Matched repaired A/B comparison; original controls preserved |
 
 ## Settings
 
 | Item | Value |
-|------|-------|
-| Model / config | runs/rss-critic-target-ln-debug-20261202/config.json and manifest.json |
-| Data | Online five L1 tasks; train init10–39; warmup1000; no new demonstrations |
-| Hardware | Paid gts-jli741-paid, inferno,nice0,H200x1,6CPU,64G,3h maximum; submitted16474872 |
-| Hyperparams | sigma0.3,d1.208255305998498,lambda_init0.01 auto,seed7,5000decisions,UTD20,batch256 |
-| Initialization | Original seed7; frozen official pi0.5-Arena; fresh actor/critics |
-| Checkpoints | Save2500/5000 and full resumable checkpoint |
-| Development | L0/L1, five tasks, init40–49; prespecified safeSR/SR/CC/intervention selection |
-| MC diagnostic | Final5000 candidate,10 L1 training trajectories; cost and soft reward returns |
-| Formal test | None in this diagnostic |
-| Code | codex/critic-mean-target-debug at c3adbd2; exact hashes in manifest |
-| Throughput / utilization | Awaiting allocation; no measurement yet |
+|---|---|
+| Immutable configuration | `runs/rss-critic-target-ln-debug-20261202/config.json`, SHA `b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c`; source/checkpoint receipts in `runs/rss-critic-target-ln-debug-20261202/manifest.json` |
+| State population | Train five L1 tasks initial10–39; development five tasks L0/L1 initial40–49; no formal test in this job |
+| Hardware | One H200,6CPU,64G; paid gts-jli741-paid, inferno,nice0; actual job IDs in timestamped log |
+| Training settings | Seed7;5000 decisions rounded to episode end; warmup1000;batch256;UTD20;replay20k |
+| Learner |128×3 hidden MLP;10 critics;actor/alpha lr1e-4,critic lr3e-4;gamma/gamma_c0.999;tau0.005;alpha initial0.1,target entropy−16 |
+| Cost / budget | sigma0.3; d1.208255305998498 (inactive in A); control costs averaged per decision; decision costs discounted over episode |
+| Frozen source / launch | Exact command and hashes in `reports/critic-target-debug-20261202/`; failures/retries appended below |
+| Throughput / utilisation | Measured timestamps, Slurm elapsed times and GPU snapshots retained with each run; startup and rollouts distinguished |
 
 ## Results log
 <!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;

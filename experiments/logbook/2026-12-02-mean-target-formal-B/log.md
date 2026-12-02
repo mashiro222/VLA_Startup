@@ -31,12 +31,12 @@ The numerical critic repair improves held-out task performance; this evaluation 
      mis-attributed. State the prior/base method this builds on. -->
 
 | Aspect | Value |
-|--------|-------|
-| Learning method / objective | No new training; evaluate development-selected repaired constrained SAC noise policy |
-| Key techniques | Critic-only LayerNorm; mean reward/cost TD targets; actor retains reward-min/cost-max |
-| Arms ON | Learned noise actor, automatic lambda during source training, shared clip-first inference CBF |
-| Arms OFF / ablated | Collision training cost remains zero; no new calibration or selection |
-| Factorial position | Repaired B, paired with repaired lambda=0 A |
+|---|---|
+| Learning method / objective | Frozen pi0.5; SAC over32D initial noise; inference clip-first CBF |
+| Numerical repair | Critic-only hidden LayerNorm(eps1e-6); mean10 reward/cost TD targets; actor no LayerNorm |
+| Actor objective | Reward-min10, entropy term, intervention cost-max10 weighted by lambda |
+| Intervention arm | sigma0.3, automatic lambda initially0.01, realized-cost dual updates |
+| Factorial position | Matched repaired A/B comparison; original controls preserved |
 
 ## Settings
 <!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
@@ -45,16 +45,15 @@ The numerical critic repair improves held-out task performance; this evaluation 
 These fields transcribe the immutable04:25 prelaunch entry and04:36 submission receipt; the source config and selection remain unchanged.
 
 | Item | Value |
-|------|-------|
-| Model / config | Frozen official pi0.5-arena plus selected repaired noise actor; eval config SHA09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663 |
-| Data | Static obstacles,5 tasks × L0/L1/L2 × initial states0–9 × repeat0; original task/asset hashes and seeds |
-| Hardware | One H200,6CPU,64G; job16478421; paid/inferno/nice0;90min maximum |
-| Hyperparams | Source sigma0.3,d1.208255305998498; reporting sigma0.5; K5,horizon300,gamma_c0.999; stochastic evaluation |
-| Init / from | Development-selected5000 milestone, actual5058; policy SHAd8daa3e7422d107f03429e8a11cbaf2b516c736722d5cc60dbd88c5b138bbc33 |
-| Baseline | Existing matched H200 pi0.5+CBF and original B; repaired A pending |
-| Launch command | Exact argv recorded in reports/critic-target-debug-20261202/formal-B/submission.json |
-| Code commit | 5949d5a162b3598308fad89e59315a6a3157e700 |
-| Throughput / utilisation | Pending allocation; append observed values after start |
+|---|---|
+| Immutable configuration | `runs/rss-critic-repair-formal-20261202-B-s030/config.json`, SHA `09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663`; source/checkpoint receipts in `runs/rss-critic-repair-formal-20261202-B-s030/manifest.json` |
+| State population | Formal5tasks×L0/L1/L2×initial0–9×repeat0=150; selected solely on development40–49 |
+| Hardware | One H200,6CPU,64G; paid gts-jli741-paid, inferno,nice0; actual job IDs in timestamped log |
+| Training settings | No training in this job; reuse the immutable development-selected source checkpoint |
+| Learner |128×3 hidden MLP;10 critics;actor/alpha lr1e-4,critic lr3e-4;gamma/gamma_c0.999;tau0.005;alpha initial0.1,target entropy−16 |
+| Cost / budget | sigma0.3; d1.208255305998498 (inactive in A); control costs averaged per decision; decision costs discounted over episode |
+| Frozen source / launch | Exact command and hashes in `reports/critic-target-debug-20261202/formal-B/`; failures/retries appended below |
+| Throughput / utilisation | Measured timestamps, Slurm elapsed times and GPU snapshots retained with each run; startup and rollouts distinguished |
 
 ## Results log
 <!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
