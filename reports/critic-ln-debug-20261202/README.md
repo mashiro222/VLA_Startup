@@ -174,24 +174,54 @@ Primary code: [critic](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e9
 [actor](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/learned_std_normal_policy.py),
 [input bottleneck](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/encoders/networks.py).
 
+## Paired critic-only LayerNorm reward probe — complete
+
+Job **16474320** completed the same 80,260 updates per arm. Initial linear
+weights and first/last replay/action draws match the no-LayerNorm probe, and
+the two new arms also pass final RNG pairing. The actor and alpha are unchanged.
+
+| Endpoint | LN + minimum TD target | LN + mean TD target |
+|---|---:|---:|
+| Mean of min-head reward Q | -2771.681 | -321.877 |
+| Minimum min-head Q in fixed audit batch | -4689.187 | -1935.890 |
+| Last minibatch TD loss | 8221.807 | 1108.922 |
+| All-head terminal Q mean absolute error | 31.668 | 14.223 |
+| Mean ensemble spread | 170.822 | 48.361 |
+| Last gradient norm | 125592.813 | 15138.236 |
+
+The combination improves these endpoint measures over either isolated change,
+but **does not establish convergence**: terminal residuals remain, and mean-arm
+loss increases late in the probe. It warrants a monitored online diagnostic,
+not a claim of solved critic calibration or improved task success. The fixed
+actor is the original learned actor on its historical off-policy replay.
+
+Raw trajectories and pairing receipts: [reward-ln-bootstrap-long](reward-ln-bootstrap-long/).
+[W&B run](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/5960803daa39134c).
+The probe finished successfully in20m34s and the W&B mirror received its terminal
+event. [Comparison figure](reward-bootstrap-comparison.png),
+[PDF](reward-bootstrap-comparison.pdf), [endpoint CSV](reward-bootstrap-endpoints.csv),
+and [source hashes](reward-bootstrap-comparison-provenance.json) were exported
+by CPU job16474882 (33s) and visually checked.
+
 ## Work in progress
 
-- **16474320:** paired critic-only LayerNorm reward min10/mean10 probe, matched
-  80,260 updates per arm. The original no-LayerNorm actor is frozen. It also
-  verifies initial linear weights and sampled minibatches/actions against the
-  completed no-LayerNorm probe. [Registration](reward-ln-bootstrap-long/registration.json).
-- **16471464:** dedicated eight-hour debug allocation remains queued at 01:53 EST;
-  retains allocation on worker failure. Its original registered stages include
+- **16471464:** dedicated debug allocation remains queued. At02:05 EST its
+  pending time limit was reduced from8h to3h for backfill eligibility, retaining
+  job age, paid account, inferno,nice0 and scientific settings. Measured stage
+  runtimes support this limit with a repair margin; the agent's overnight work
+  window remains8h. It retains the remaining allocation on worker failure.
+  [Scheduling amendment](pending-timelimit-amendment.json). Registered stages include
   replay stress tests, fixed-policy Monte Carlo checks and an online instrumented
   LayerNorm pilot evaluated only on development states.
 - **16471291:** learned no-CBF formal ablation completed, all150 episodes audited;
   [main-worktree result](https://github.com/mashiro222/VLA_Startup/tree/main/reports/overnight-20261202/learned-no-cbf-comparison).
 
-An isolated worktree/branch `codex/critic-mean-target-debug` has registered and
-validated an opt-in **critic-only LayerNorm + mean reward/cost TD-target** online
-candidate. The actor, budget, cost definition, seed and training/development
+An isolated worktree/branch `codex/critic-mean-target-debug` submitted **16474872**
+at 02:01 EST: an opt-in **critic-only LayerNorm + mean reward/cost TD-target** online
+candidate, paid H200 for at most three hours (estimated full-time cost $4.24).
+The actor, budget, cost definition, seed and training/development
 splits retain original B settings; the actor objective still uses min reward Q
-and max cost Q. It is not submitted until the current fixed-replay LayerNorm
-probe is inspected. Old min/max defaults and checkpoints remain unchanged.
+and max cost Q. The completed fixed-replay LayerNorm probe was inspected before
+submission, including its remaining errors. Old min/max defaults and checkpoints remain unchanged.
 Numerical improvement is not a performance claim. See append-only experiment log
 for later updates and the [candidate registration](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202).

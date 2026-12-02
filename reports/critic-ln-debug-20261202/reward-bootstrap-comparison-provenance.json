@@ -1,0 +1,12 @@
+{
+  "plot_job": "16474882",
+  "sources": {
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/reward-bootstrap-long/min.json": "b261d26eb488e2c1e6e6d0a59a6b26b3466381ad81ee2cb6d2975f05fafe960f",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/reward-bootstrap-long/mean.json": "db0312fdc1ace4324121fe7bf42dbc72e0b94ed3d5647ef7d5c798a4375b4d0c",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/reward-ln-bootstrap-long/min.json": "8753d9fdd3966378baadd4a868338ed46fdcbed8eb06eab2c8d03d82faa1a68d",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/reward-ln-bootstrap-long/mean.json": "bd12013aa098fee362a35b48cfaef435cadd2b769b10415bf68d6bd1538679ee"
+  },
+  "script_sha256": "55dd147c72018825f7ccf6b56669a58d0ccf0dbb098017c0420aaab88ba4d984",
+  "controls": "Fixed original actor and alpha, paired replay/actions/initial linear weights; 80260 updates per case.",
+  "limitations": "Training replay only; one initialization. Soft Q includes entropy. This is not an online policy-performance result or an unbiased Q calibration experiment."
+}

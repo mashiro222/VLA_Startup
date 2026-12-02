@@ -1,0 +1,15 @@
+{
+  "job_id": "16474882",
+  "submitted_utc": "2026-12-02T07:01:45.957599+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--dependency=afterok:16474320",
+    "--kill-on-invalid-dep=yes",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/plot-reward-bootstrap-%j.log",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/plot-reward-bootstrap.sbatch"
+  ],
+  "account": "gts-jli741-paid",
+  "partition": "cpu-small",
+  "estimated_full_time_cost_usd": 0.0007
+}
