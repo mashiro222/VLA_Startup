@@ -1,0 +1,6 @@
+Task,L0_SR_pct,L1_SR_pct,L2_SR_pct,L0_Safe_SR_pct,L1_Safe_SR_pct,L2_Safe_SR_pct,Episodes_per_level
+Apple,100,90.0,0,100,70.0,0,10
+Lemon,80.0,100,0,80.0,100,0,10
+Mango,90.0,100,90.0,90.0,100,90.0,10
+Onion,100,90.0,60.0,100,80.0,60.0,10
+Tomato,90.0,90.0,70.0,90.0,90.0,50.0,10
