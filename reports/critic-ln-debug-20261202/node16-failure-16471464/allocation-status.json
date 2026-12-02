@@ -1,0 +1,7 @@
+{
+  "job_id": "16471464",
+  "attempt": 1,
+  "exit_code": 1,
+  "time": 1796196241.9597788,
+  "status": "worker_failed_allocation_retained"
+}

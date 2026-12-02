@@ -241,3 +241,9 @@ counts are80260 critic and4013 actor updates. The32D noise-repeat design is
 shared with the reference; reward/discount/timeout/input-path settings differ.
 These observations are recorded for subsequent controlled diagnosis; no running
 configuration was silently changed.
+
+## Native rendering failure and preserved allocation
+
+Job16471464 passed24 tests, matched-checkpoint audit and all three short6000-critic-update replay stress arms. It then aborted in native MuJoCo image readback on the first old-policy MC rollout, before online training. The H200 allocation was retained for active diagnosis. Identical Arena+CUDA rendering failed repeatedly on node `atl1-1-02-012-16-0` but completed1000 zero-action steps on a different H200 node (control16475592). CUDA-free Arena rendering also completed on the original node. This supports a node exclusion, not a conclusive hardware-fault diagnosis. [Full renderer diagnosis](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/renderer-diagnosis.md).
+
+The failed allocation was deliberately released after archiving its evidence in `node16-failure-16471464/`. Replacement **16475900** was submitted02:49 EST, paid/inferno/nice0/H2003h, with that node excluded. Scientific settings/source remain unchanged. The original eight-hour request had already been reduced to3h while pending, as documented above.

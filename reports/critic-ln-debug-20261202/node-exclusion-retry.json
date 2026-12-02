@@ -1,0 +1,19 @@
+{
+  "job_id": "16475900",
+  "previous_job": "16471464",
+  "submitted_utc": "2026-12-02T07:49:00.616632+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--exclude=atl1-1-02-012-16-0",
+    "--time=03:00:00",
+    "--output",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/slurm/node-retry-%j.log",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/critic-ln-debug.sbatch"
+  ],
+  "config_sha256": "c5e32611d1996ce99d8f8f710b5e19fed58597e2059a10ad1fc4bebb37b72126",
+  "source_and_launcher_hashes_verified": true,
+  "scientific_changes": [],
+  "estimated_max_usd": 4.24,
+  "archive": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/node16-failure-16471464"
+}

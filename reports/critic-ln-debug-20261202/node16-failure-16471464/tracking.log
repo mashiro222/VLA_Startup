@@ -1,0 +1,7 @@
+wandb: Currently logged in as: gliu386 (gliu386-georgia-institute-of-technology) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.19.11
+wandb: Run data is saved locally in /storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/tracking/wandb-spool/wandb/run-20261202_021546-42ffdd12207d3993
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run rss-critic-ln-debug-20261202
+wandb: ⭐️ View project at https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl
+wandb: 🚀 View run at https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/42ffdd12207d3993

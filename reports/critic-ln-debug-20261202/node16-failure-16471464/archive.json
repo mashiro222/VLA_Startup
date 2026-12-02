@@ -1,0 +1,33 @@
+{
+  "archived_utc": "2026-12-02T07:46:15.029886+00:00",
+  "previous_job": "16471464",
+  "node": "atl1-1-02-012-16-0",
+  "config_unchanged": true,
+  "source_unchanged": true,
+  "no_online_optimization_performed": true,
+  "alternate_node_control_job": "16475592",
+  "alternate_node_control": "1000 zero-action Arena steps with CUDA arithmetic completed on atl1-1-03-019-2-0; same script/driver/runtime",
+  "action": "Release failed node allocations and resubmit unchanged diagnostic launchers with explicit exclusion",
+  "artifacts": {
+    "manifest.json": "97eedaff5a02972c5344efa55b4e262db2dc9517825967e48cf81c4b1ca973a7",
+    "allocation-gpu.txt": "7d04d7286fe37ff38932e6874767f3f07dded4faaff804c1a921e4902b33386b",
+    "checkpoint-preflight.json": "7a9dc8ab0fb776fac393cf1c69c3dbdbc97084435f0c9fc146259eaaa3d2252d",
+    "config.json": "c5e32611d1996ce99d8f8f710b5e19fed58597e2059a10ad1fc4bebb37b72126",
+    "catalog.json": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+    "worker-attempts.jsonl": "48faffa9d2af30e7133c3b5cdfcabbdaff3a58cbe9fdf4911cbe57e6fcf2df18",
+    "worker-attempt-1.log": "1aee82af75aaac596bdcde6b5bf5bf44c901fd2ea9b7b3aa9670dea00be89f47",
+    "unit-tests-attempt-1.log": "425aa16d9fb72e4610cf8a907f78a5241729466ea137b95692d8ad4fce231b7b",
+    "manifest-before-tracking-destination.json": "0c29e3b785cc2ae0fec10d2d944630fb2737e8121d45becd48f056b3882df1c3",
+    "debug-error.json": "f8073dcf8901edff3d84f9cb83548279df92371ddad92cfaa68613aebdae7586",
+    "tracking.log": "2e26c2864315c76288aba697f6ac0d711f416320eae6c8735cb6887d956c5042",
+    "server.log": "34416e496a8f9cfbe3f45d3a33b27b96c05dac54e27c92dda5de6fda0f430c2e",
+    "allocation-status.json": "18e463dc02259e07347e40b606270becd40d30960d3292163872d4196acdedff",
+    "allocation.json": "b6486d11785b2bdc9e485582bd47e88725d8ad50e146764fe949ae519dbb4374",
+    "manifest-before-allocation-guard.json": "c1cc02e8192ec541b3fae71dcaf405cf351558248924a1df59d9633b88acce2f",
+    "diagnostics/replay-critic_LN.json": "6b663a45567a73b28b023972c36fe71d07c480f6829d2ed1eae4f45e8f518e92",
+    "diagnostics/replay-no_LN.json": "3dbb65ba5709b652b82597fac030dc41404b4b916f79797c3ef1183e03dcaba7",
+    "diagnostics/replay-actor_critic_LN.json": "6a6e54573e4fecb56cfbce9952daa24ed3dea1658a40d719feecfbad873c4e04",
+    "diagnostics/original-replay.npz": "6eb7df068b32ba3ac650c972b19ddcbf450c805c7075444bf8c9398801c24476",
+    "diagnostics/original-replay.json": "8112b55a12d583ee5855ff02fa11b94e3315d431a27bad2bfac2dfe84dec45ca"
+  }
+}

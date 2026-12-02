@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-02T07:33:56.073913+00:00",
+  "allocation_status": {
+    "job_id": "16471464",
+    "attempt": 1,
+    "exit_code": 1,
+    "time": 1796196241.9597788,
+    "status": "worker_failed_allocation_retained"
+  },
+  "scientific_changes": false,
+  "failure": "Native SIGABRT in robosuite MjRenderContext.read_pixels / mujoco.mjr_readPixels; before online optimization",
+  "next_action": "Isolated renderer/context and NVIDIA fault diagnosis inside retained allocation; no blind training retry",
+  "evidence": {
+    "worker-attempt-1.log": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/worker-attempt-1.log",
+      "sha256": "1aee82af75aaac596bdcde6b5bf5bf44c901fd2ea9b7b3aa9670dea00be89f47"
+    },
+    "unit-tests-attempt-1.log": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/unit-tests-attempt-1.log",
+      "sha256": "425aa16d9fb72e4610cf8a907f78a5241729466ea137b95692d8ad4fce231b7b"
+    },
+    "debug-error.json": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/debug-error.json",
+      "sha256": "f8073dcf8901edff3d84f9cb83548279df92371ddad92cfaa68613aebdae7586"
+    }
+  }
+}
