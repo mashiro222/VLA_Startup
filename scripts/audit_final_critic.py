@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'src'))
 from cbf_static.common import digest, save
 
 
-def audit(run, output):
+def audit(run, output, milestone=5000):
     if not os.environ.get('SLURM_JOB_ID'):
         raise RuntimeError('Run this ML diagnostic inside a Slurm allocation')
     import numpy as np
@@ -22,9 +22,9 @@ def audit(run, output):
     torch.set_num_threads(1)
     if not torch.cuda.is_available() or 'H200' not in torch.cuda.get_device_name(0):
         raise RuntimeError('H200 required')
-    resume, policy = run/'checkpoints/latest.pt', run/'checkpoints/decisions-05000.pt'
+    resume, policy = run/'checkpoints/latest.pt', run/'checkpoints'/f'decisions-{milestone:05d}.pt'
     before = {str(p): digest(p) for p in (resume, policy)}
-    expected = json.loads((run/'checkpoints/decisions-05000.json').read_text())['sha256']
+    expected = json.loads(policy.with_suffix('.json').read_text())['sha256']
     if before[str(policy)] != expected:
         raise ValueError('Policy checkpoint hash mismatch')
     agent, replay, metadata = load_audit_resume(resume, policy, device='cuda')
@@ -91,5 +91,6 @@ def audit(run, output):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--run',type=Path,required=True)
-    parser.add_argument('--out',type=Path,required=True);args=parser.parse_args()
-    audit(args.run,args.out)
+    parser.add_argument('--out',type=Path,required=True)
+    parser.add_argument('--milestone',type=int,default=5000);args=parser.parse_args()
+    audit(args.run,args.out,args.milestone)
