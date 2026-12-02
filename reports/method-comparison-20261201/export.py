@@ -14,13 +14,14 @@ from zoneinfo import ZoneInfo
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
-ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030']
+ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030', 'B-noCBF']
 LABELS = {
     'raw150': '原始 π0.5，无 CBF', 'baseline': 'π0.5 + CBF',
     'A': 'A：λ=0 + CBF', 'B-s020': 'B：自动 λ，σ=0.2',
     'B-s030': 'B：自动 λ，σ=0.3', 'B-s050': 'B：自动 λ，σ=0.5',
     'C-l010': 'C：固定 λ=0.1', 'C-l100': 'C：固定 λ=1',
     'C-l1000': 'C：固定 λ=10', 'LN-B-s030': 'B：σ=0.3 + LayerNorm',
+    'B-noCBF': 'B：σ=0.3，去掉推理 CBF',
 }
 
 
@@ -54,6 +55,12 @@ def sources():
     if (path / 'tracking/test.json').exists():
         yield 'LN-B-s030', path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
             'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388'}
+    path = ROOT / 'reports/overnight-20261202/learned-no-cbf-comparison/snapshot'
+    if (path / 'tracking/test.json').exists():
+        audit = read(path / 'execution-audit.json')
+        assert audit['passed'] and audit['episodes'] == 150 and audit['raw_commands_equal_executed']
+        yield 'B-noCBF', path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
+            'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2560b3b36ceceee2'}
 
 
 def main():
@@ -72,14 +79,19 @@ def main():
         cfg_path = directory / 'config.json'
         cfg = read(cfg_path)
         assert cfg['dsrl']['gamma_c'] == 0.999 and cfg['evaluation']['replan_steps'] == 5, cfg_path
-        contract = 'raw_native_policy_no_applied_cbf_v1' if variant == 'raw150' else 'clip_xyz_before_cbf_v2'
+        contract = {'raw150': 'raw_native_policy_no_applied_cbf_v1',
+                    'B-noCBF': 'learned_noise_native_actions_no_applied_cbf_v1'}.get(variant, 'clip_xyz_before_cbf_v2')
         assert cfg['dsrl']['execution_contract'] == contract, cfg_path
+        applied_cbf = variant not in ('raw150', 'B-noCBF')
+        if not applied_cbf:
+            assert all(x['applied_cbf'] is False and x['common_discounted_intervention_cost'] == 0 for x in rows)
         assert all(x['gpu_name'] == item['eval_gpu'] for x in rows), path
         row = dict(batch='H200' if item['eval_gpu'] == 'NVIDIA H200' else 'UCR evaluation',
                    variant=variant, experiment=LABELS[variant],
                    version='actor+critic LayerNorm' if variant.startswith('LN-') else 'no LayerNorm',
                    train_gpu=gpu(item['train_gpu']), eval_gpu=gpu(item['eval_gpu']),
                    training_sigma=cfg['dsrl']['sigma_action'], reporting_sigma=0.5,
+                   applied_CBF=applied_cbf,
                    episodes=150, overall_SR_pct=100 * mean(x['SR'] for x in rows),
                    overall_safe_SR_pct=100 * mean(x['safe_SR'] for x in rows))
         for level in range(3):
@@ -131,23 +143,25 @@ def main():
             for l in range(3):
                 value = f"{r[f'L{l}_SR_pct']:.0f}%"
                 if r[f'L{l}_SR_pct'] == best_sr[l]: value = f'**{value}**'
-                cost = '—' if r['variant'] == 'raw150' else f"{r[f'L{l}_common_cost']:.3f}"
+                cost = '—' if not r['applied_CBF'] else f"{r[f'L{l}_common_cost']:.3f}"
                 cells += [value, cost]
             overall = f"{r['overall_SR_pct']:.2f}%"
             if r['overall_SR_pct'] == best_overall: overall = f'**{overall}**'
             lines.append('| ' + ' | '.join([f"[{r['experiment']}]({r['wandb_url']})", r['train_gpu'], *cells, overall, r['job_ids']]) + ' |')
         lines += ['']
-    lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除 raw 外各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。', '',
+    lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。', '',
         '## 当前解读', '',
         '1. H200 B(σ=0.3) 的 L1/L2 成本分别为 0.777/1.271；基准为 1.286/4.124，但相应成功率 66%/40% 低于 80%/46%。',
         '2. λ=0 的 A 也明显降低了 L2 干预成本。因此，干预下降不能全部归因于 Lagrangian 约束，需与 A 比较。',
         '3. 成本应和任务成功、安全成功、轨迹长度及干预频率共同解释；失败或停滞也可能减少干预，低成本本身不是改进证据。',
         '4. 两批训练和评测都可能不同，不能把跨批差异归因于评测 GPU 一项。当前每个训练配置一个 seed，不是跨 seed 稳定性结论。', '',
+        '5. 同一个 B(σ=0.3) checkpoint 去掉推理 CBF 后，总 SR 从 60.67% 降至 54.67%，低于原始 π0.5 无 CBF 的 64%。配对结果为 9 次仅挂 CBF 成功、0 次仅去掉 CBF 成功；L0 的 50 个状态成功与步数完全一致。', '',
         '## 文件与复算', '',
         '- [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)',
         '- [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)',
         '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
         '- [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)',
+        '- [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)',
         '- [正在运行与早期不同协议实验](historical-and-pending.md)',
         '- [实验日志总索引](../../experiments/logbook/INDEX.md)',
         '- 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。', '']

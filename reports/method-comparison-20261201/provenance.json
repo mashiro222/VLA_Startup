@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T21:54:25.686185-05:00",
+  "as_of": "2026-12-02T01:47:50.568744-05:00",
   "checks": [
     {
       "batch": "UCR evaluation",
@@ -232,6 +232,20 @@
       "test_sha256": "e9a46a1a4ae1745d3e4d22b87905a5ac8e18e178fc6a819b38068ef779fc3c07",
       "config": "reports/method-comparison-20261201/snapshots/LN-B-s030/config.json",
       "config_sha256": "18061dab0181a5e54884b01ced31e832365d4098ab3de4fb356cc71c7a920668",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "B-noCBF",
+      "source": "reports/overnight-20261202/learned-no-cbf-comparison/snapshot/tracking/test.json",
+      "test_sha256": "67ed4e0b4c22d0c34441f21dedf3f991a4d96cf14fda695acf41a75d5ec2b4bb",
+      "config": "reports/overnight-20261202/learned-no-cbf-comparison/snapshot/config.json",
+      "config_sha256": "ce0e5a93a7c0029e9ce31f8e8098a702dc539b42d9b89edef6f667753c7c04fa",
       "exact_150_grid": true,
       "paired_assets_and_seeds": true,
       "common_sigma_action": 0.5,

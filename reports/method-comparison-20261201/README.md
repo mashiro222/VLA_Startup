@@ -1,6 +1,6 @@
 # 方法实验汇总：逐等级成功率与统一干预成本
 
-- 更新时间：2026-12-01T21:54:25.686185-05:00
+- 更新时间：2026-12-02T01:47:50.568744-05:00
 - 项目：CBF-DSRL / VLA-Arena static obstacles
 - 状态：已完成正式测试的实验见表；未完成实验单列。
 
@@ -27,6 +27,7 @@
 | [C：固定 λ=0.1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/9a7a9b623c5479ec) | H200 | 68% | 0.000 | 66% | 2.031 | **46%** | 2.803 | 60.00% | 16424947 |
 | [C：固定 λ=1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/e515ebfa3746b208) | H200 | 64% | 0.000 | 66% | 0.698 | 36% | 1.323 | 55.33% | 16427948 |
 | [B：σ=0.3 + LayerNorm](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388) | H200 | 62% | 0.000 | 54% | 0.594 | **46%** | 1.540 | 54.00% | 16430603 |
+| [B：σ=0.3，去掉推理 CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2560b3b36ceceee2) | H200 | 76% | — | 54% | — | 34% | — | 54.67% | 16471291 |
 
 ## 首轮 / UCR 评测（训练 GPU 另列）
 
@@ -41,7 +42,7 @@
 | [C：固定 λ=1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/083df808af64f358) | A100 | 54% | 0.000 | 34% | 2.449 | 14% | 2.608 | 34.00% | ucr-slurm:12544 |
 | [C：固定 λ=10](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/4b853d4b65c2d6dd) | A100 | 58% | 0.000 | 78% | 0.855 | 32% | 2.562 | 56.00% | ucr-slurm:12545 |
 
-UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除 raw 外各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。
+UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。
 
 ## 当前解读
 
@@ -50,12 +51,15 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 3. 成本应和任务成功、安全成功、轨迹长度及干预频率共同解释；失败或停滞也可能减少干预，低成本本身不是改进证据。
 4. 两批训练和评测都可能不同，不能把跨批差异归因于评测 GPU 一项。当前每个训练配置一个 seed，不是跨 seed 稳定性结论。
 
+5. 同一个 B(σ=0.3) checkpoint 去掉推理 CBF 后，总 SR 从 60.67% 降至 54.67%，低于原始 π0.5 无 CBF 的 64%。配对结果为 9 次仅挂 CBF 成功、0 次仅去掉 CBF 成功；L0 的 50 个状态成功与步数完全一致。
+
 ## 文件与复算
 
 - [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)
 - [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)
 - [原始记录 SHA256 与覆盖/配对检查](provenance.json)
 - [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)
+- [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)
 - [正在运行与早期不同协议实验](historical-and-pending.md)
 - [实验日志总索引](../../experiments/logbook/INDEX.md)
 - 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。
