@@ -1,0 +1,48 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 02:40:46
+Job ID:    16474872
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  python
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+{"time": 1796197249.6079614, "pid": 3666812, "stage": "start", "env": {"SLURM_JOB_ID": "16474872", "SLURM_JOB_GPUS": null, "SLURM_STEP_GPUS": "4", "CUDA_VISIBLE_DEVICES": "0", "MUJOCO_EGL_DEVICE_ID": null}, "gpu": "uuid, pci.bus_id, driver_version\nGPU-b41cb0f3-af52-68f6-fa70-da6f0e12cb2e, 00000000:9B:00.0, 615.71.09\n"}
+[robosuite INFO] Loading controller configuration from: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+cost_state: ['and', ['fall', 'wine_bottle_1'], ['incontact', 'apple_1', 'wine_bottle_1'], ['checkgrippercontact', 'wine_bottle_1']]
+{"time": 1796197251.8121371, "pid": 3666812, "stage": "created", "cycle": 0, "current": 93825173386305, "own": 93825173386305, "gl_vendor": "b'NVIDIA Corporation'", "gl_renderer": "b'NVIDIA H200/PCIe/SSE2'"}
+{"time": 1796197251.884931, "pid": 3666812, "stage": "step", "cycle": 0, "step": 0, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197252.4676867, "pid": 3666812, "stage": "step", "cycle": 0, "step": 50, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197253.0228386, "pid": 3666812, "stage": "step", "cycle": 0, "step": 100, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197253.5773504, "pid": 3666812, "stage": "step", "cycle": 0, "step": 150, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197254.1313238, "pid": 3666812, "stage": "step", "cycle": 0, "step": 200, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197254.6888487, "pid": 3666812, "stage": "step", "cycle": 0, "step": 250, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197255.2537122, "pid": 3666812, "stage": "step", "cycle": 0, "step": 300, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197255.8703332, "pid": 3666812, "stage": "step", "cycle": 0, "step": 350, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197256.5131223, "pid": 3666812, "stage": "step", "cycle": 0, "step": 400, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197257.169576, "pid": 3666812, "stage": "step", "cycle": 0, "step": 450, "current": 93825173386305, "own": 93825173386305}
+{"time": 1796197257.9404259, "pid": 3666812, "stage": "cycle_finished", "cycle": 0}
+[robosuite INFO] Loading controller configuration from: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+cost_state: ['and', ['fall', 'wine_bottle_1'], ['incontact', 'apple_1', 'wine_bottle_1'], ['checkgrippercontact', 'wine_bottle_1']]
+{"time": 1796197259.0707512, "pid": 3666812, "stage": "created", "cycle": 1, "current": 93825195076097, "own": 93825195076097, "gl_vendor": "b'NVIDIA Corporation'", "gl_renderer": "b'NVIDIA H200/PCIe/SSE2'"}
+{"time": 1796197259.1440809, "pid": 3666812, "stage": "step", "cycle": 1, "step": 0, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197259.6999228, "pid": 3666812, "stage": "step", "cycle": 1, "step": 50, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197260.2522454, "pid": 3666812, "stage": "step", "cycle": 1, "step": 100, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197260.7984886, "pid": 3666812, "stage": "step", "cycle": 1, "step": 150, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197261.3441508, "pid": 3666812, "stage": "step", "cycle": 1, "step": 200, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197261.892966, "pid": 3666812, "stage": "step", "cycle": 1, "step": 250, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197262.4407496, "pid": 3666812, "stage": "step", "cycle": 1, "step": 300, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197263.0547662, "pid": 3666812, "stage": "step", "cycle": 1, "step": 350, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197263.686962, "pid": 3666812, "stage": "step", "cycle": 1, "step": 400, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197264.340491, "pid": 3666812, "stage": "step", "cycle": 1, "step": 450, "current": 93825195076097, "own": 93825195076097}
+{"time": 1796197265.1127496, "pid": 3666812, "stage": "cycle_finished", "cycle": 1}
+{"time": 1796197265.112833, "pid": 3666812, "stage": "completed", "image_sha256": "0743cea9892e2d4e65d282d4d9a1392aa008fc6f9b843ccceba2b02b9ab94eba", "state_sha256": "8b2046c2f42bd2a82fd584ad048c51ca4696492666000c7ee0360787d1b8d618"}

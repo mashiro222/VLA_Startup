@@ -1,0 +1,14 @@
+{
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-rebind.log": "0062c7ecc1dc47b0e0599600adf145bd6f1e47b261d8d8f04dd1922c3e168e41",
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-minimal.log": "8c3c2611905e070d73c0e4655e29d2b94f0ff00af6b7ce64e4e6d184f627db3c",
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-cuda-first.log": "469bb6831e152510eab855c526cf8ac55066a797e2859521a69b2431e5bfa887",
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-no-cuda.log": "a9895153493a37b8bea00cc2f46f1aa463288de6e12b891b8996427ba3a569b4",
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-plain.log": "4b459967e23da54a289d167767f18358ec1d30f1653d9eab820ed66c040c0730",
+  "reports/critic-target-debug-20261202/renderer-probes/render-probe-minimal-cuda.log": "598a3ef6b351c4a94b5001d9a1a69a246f35545d420872f4326e2449a0aa65e8",
+  "reports/critic-target-debug-20261202/renderer-probes/nvidia-render-faults.log": "43b2812f6214d6f22b18f8974cab01c70503c3379d26575ed080a38fc1cf79ad",
+  "scripts/probe_render_no_cuda.py": "3a17a5ef87fbce026f5e2f46a1f7a5fb60e73bc88511f23516d3059f180ee02b",
+  "scripts/probe_render_minimal_cuda.py": "bbf6d06a3438656b11156c8c11b06fdab0db9027dd69ea7275dcd70201b16de7",
+  "scripts/probe_render_cuda_first.py": "bc2aabfab31abe69007b61cd331bfc2f749631ae77bd4682a122c748d9faabb8",
+  "scripts/probe_render_minimal.py": "7f5847837de1cdf5336177070d43c9658b191cb7f75cdfac2deec7d76e079a03",
+  "scripts/probe_render_context.py": "ab2dd958718ba959a5f5b0820c3075536c71d22407852681810e001170bdf646"
+}

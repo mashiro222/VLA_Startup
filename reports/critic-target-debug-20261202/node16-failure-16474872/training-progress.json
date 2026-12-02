@@ -1,0 +1,10 @@
+{
+  "phase": "training",
+  "decisions": 50,
+  "episodes": 0,
+  "decisions_per_second": 2.3211817922830726,
+  "eta_seconds": 2132.534391083289,
+  "elapsed_seconds": 21.540751425083727,
+  "metrics": {},
+  "gpu": "89, 9837, 143771"
+}

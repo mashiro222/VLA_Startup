@@ -1,0 +1,4 @@
+{
+  "traceback": "Traceback (most recent call last):\n  File \"/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/scripts/debug_critic_targets.py\", line 197, in supervise\n    if code:raise RuntimeError(f'Debug worker exit {code}')\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Debug worker exit -6\n",
+  "time": 1796196168.3912592
+}

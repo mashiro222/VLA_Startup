@@ -80,3 +80,7 @@ critic-LN/mean. The combination also reduces the endpoint loss/gradient/spread,
 but residual errors and late loss growth remain. The launch is a monitored
 online diagnostic, **not a declaration that the critic is fixed**. Its fixed-policy
 MC checks are intended to investigate the remaining calibration uncertainty.
+
+## Renderer failure and recovery at 02:49 EST
+
+The first worker passed32 in-allocation tests and checkpoint/config preflight, then aborted in native MuJoCo image readback during warmup before learning. The allocation was retained for controlled diagnosis. [Renderer checks](renderer-diagnosis.md) reproduced a node-dependent CUDA/graphics failure and passed the identical Arena+CUDA probe on another H200 node. First-attempt data are archived. Replacement job **16475899** is queued with identical scientific source/config, paid/inferno/nice0/H2003h, excluding `atl1-1-02-012-16-0`. There is no new trained-policy or development result yet.

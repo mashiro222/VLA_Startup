@@ -1,0 +1,42 @@
+{
+  "job_id": "16474872",
+  "submitted_utc": "2026-12-02T07:01:22.598548+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/slurm/debug-%j.out",
+    "slurm/critic-target-debug.sbatch"
+  ],
+  "account": "gts-jli741-paid",
+  "partition": "gpu-h200",
+  "qos": "inferno",
+  "nice": 0,
+  "gpu": "H200",
+  "walltime": "03:00:00",
+  "estimated_full_time_cost_usd": 4.24,
+  "code_commit": "eac7df9d9bc954677fd59083f47b4bcf1b324fc1",
+  "registered_source_commit": "c3adbd20438c21523d5a393bfed1d6b03bcd0f7c",
+  "config_sha256": "b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c",
+  "wandb_id": "ccd8742533949029",
+  "launch_evidence": {
+    "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/reward-ln-bootstrap-long/mean.json",
+    "sha256": "bd12013aa098fee362a35b48cfaef435cadd2b769b10415bf68d6bd1538679ee",
+    "endpoint": {
+      "critic_updates": 80260,
+      "reward_loss": 1108.92236328125,
+      "q_min_mean": -321.8774108886719,
+      "q_ensemble_mean": -295.7685546875,
+      "q_min_min": -1935.8895263671875,
+      "terminal_Q_MAE": 14.222872734069824,
+      "ensemble_spread_mean": 48.3609504699707,
+      "min_selection_penalty_mean": 27.388343811035156,
+      "entropy_backup_mean": -4.497343063354492,
+      "frozen_alpha": 0.11864612251520157,
+      "last_target_mean": -364.3131103515625,
+      "gradient_norm": 15138.236328125,
+      "elapsed_seconds": 545.734145947732,
+      "updates_per_second": 147.0679461711508
+    }
+  },
+  "interpretation": "Combined repair candidate after numerical improvement, not proven stability or better policy; residual terminal Q error and late loss growth remain; monitor online diagnostics and on-policy sampled returns."
+}

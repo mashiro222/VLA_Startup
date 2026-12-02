@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-02T07:33:55.688748+00:00",
+  "allocation_status": {
+    "job_id": "16474872",
+    "attempt": 1,
+    "exit_code": 1,
+    "time": 1796196168.9279697,
+    "status": "worker_failed_allocation_retained"
+  },
+  "scientific_changes": false,
+  "failure": "Native SIGABRT in robosuite MjRenderContext.read_pixels / mujoco.mjr_readPixels; before online optimization",
+  "next_action": "Isolated renderer/context and NVIDIA fault diagnosis inside retained allocation; no blind training retry",
+  "evidence": {
+    "worker-attempt-1.log": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/worker-attempt-1.log",
+      "sha256": "66ee2089e2bb46f3e07225a99937e00fcd76c4e853245881880bab52209112b6"
+    },
+    "unit-tests-attempt-1.log": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/unit-tests-attempt-1.log",
+      "sha256": "ff19b022b7779a2297c20216fd6a154dae624df488e7e04e4b813e68f9ac50d1"
+    },
+    "debug-error.json": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/debug-error.json",
+      "sha256": "f1fa2acf12a55bcab58d50ab334ce0b88b39695cdc75ca835c76f75f9fceb774"
+    },
+    "training-progress.json": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/training-progress.json",
+      "sha256": "ade42751570f028dd9b7744d86473f0410858a4df60efad379393352000b5d66"
+    }
+  }
+}

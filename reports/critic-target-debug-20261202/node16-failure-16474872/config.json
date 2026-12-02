@@ -1,0 +1,311 @@
+{
+  "arena_commit": "babe582ebffc82b979b77964a7e56417d02f63a4",
+  "calibration": {
+    "max_axis_scale_relative_deviation": 0.5,
+    "max_relative_rmse": 0.5,
+    "max_scale_m": 0.1,
+    "min_axis_samples": 20,
+    "min_samples": 100,
+    "min_scale_m": 0.001
+  },
+  "checkpoint": ".runtime/checkpoints/pi05_vla_arena",
+  "diagnostics": {
+    "gripper_width_tolerance_m": 0.005,
+    "intervention_fraction": 0.5,
+    "intervention_m": 0.005,
+    "near_distance_m": 0.1,
+    "radius_m": 0.03,
+    "window_seconds": 3
+  },
+  "dsrl": {
+    "baseline_only": false,
+    "batch_size": 256,
+    "branch": "B",
+    "budget_fraction": 0.5,
+    "calibration_init_indices": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "calibration_repeats": [
+      0,
+      1
+    ],
+    "calibration_source": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-calibration",
+    "checkpoint_every_episodes": 10,
+    "checkpoint_milestones": [
+      2500,
+      5000
+    ],
+    "collision_weight": 0.0,
+    "decision_cost": "mean over actually executed substeps",
+    "dev_init_indices": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "eval_init_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "eval_levels": [
+      0,
+      1,
+      2
+    ],
+    "evaluation_deterministic": false,
+    "evaluation_hardware": "H200",
+    "evaluation_repeats": [
+      0
+    ],
+    "execution_contract": "clip_xyz_before_cbf_v2",
+    "feature_contract": "server metadata: frozen image features and normalized proprio; no simulator state",
+    "gamma": 0.999,
+    "gamma_c": 0.999,
+    "group": "rss-critic-target-ln-debug-20261202",
+    "intervention_epsilon_action": 0.01,
+    "learner": {
+      "action_bound": 1.0,
+      "action_dim": 32,
+      "actor_lr": 0.0001,
+      "alpha_lr": 0.0001,
+      "critic_lr": 0.0003,
+      "ensemble_size": 10,
+      "gamma": 0.999,
+      "gamma_c": 0.999,
+      "hidden_dim": 128,
+      "hidden_layers": 3,
+      "initial_alpha": 0.1,
+      "initial_lambda": 0.01,
+      "lambda_lr": 0.01,
+      "lambda_min_episodes": 10,
+      "lambda_mode": "auto",
+      "lambda_window": 10,
+      "target_entropy": -16.0,
+      "tau": 0.005,
+      "utd": 20,
+      "actor_layer_norm": false,
+      "critic_layer_norm": true,
+      "layer_norm_eps": 1e-06,
+      "reward_target_reduction": "mean",
+      "cost_target_reduction": "mean"
+    },
+    "learner_device": "cuda",
+    "mode": "B",
+    "noise_bound": 1.0,
+    "replay_capacity": 20000,
+    "reporting_sigma_action": 0.5,
+    "seed": 7,
+    "selection": "L0/L1 development safe_SR, SR, lower CC, lower intervention; earlier milestone tie break",
+    "sigma_action": 0.3,
+    "sigma_convention": "normalized xyz action L2 difference; metric conversion is empirical",
+    "sigma_m": 0.003357726396605426,
+    "stage": "pilot",
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "timeout_semantics": "finite_horizon_terminal",
+    "train_decisions": 5000,
+    "train_init_indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "train_levels": [
+      1
+    ],
+    "training_hardware": "H200",
+    "utd": 20,
+    "variant": "rss-critic-target-ln-debug-20261202",
+    "warmup_decisions": 1000,
+    "debug_diagnostics": true,
+    "debug_development_only": true,
+    "debug_budget_reference": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/budget.json",
+      "sha256": "279a01e08533d8e7a01b2cc956890646cd35633e98406394fda9c84149fcb60b"
+    }
+  },
+  "evaluation": {
+    "episode_timeout_seconds": 3600,
+    "horizon": 300,
+    "hz": 20,
+    "num_steps": 10,
+    "policy_size": 224,
+    "policy_timeout_seconds": 1800,
+    "render_size": 256,
+    "replan_steps": 5,
+    "settle_steps": 10,
+    "startup_timeout_seconds": 1800,
+    "video_first": 1
+  },
+  "filter": {
+    "action_scale_m": 0.011192421322018087,
+    "active_tolerance": 1e-06,
+    "gamma": 0.3,
+    "gripper_radius_m": 0.05,
+    "margin_m": 0.01,
+    "mvee_tolerance": 0.001,
+    "qp_tolerance": 1e-08,
+    "scale_source": "held_out_L0_empirical_fit_20261111"
+  },
+  "norm_stats": "assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json",
+  "policy_config": "pi05_vla_arena",
+  "profiles": {
+    "calibration": {
+      "conditions": [
+        "C0"
+      ],
+      "init_states": 2,
+      "levels": [
+        0
+      ],
+      "repeats": [
+        0
+      ],
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "gamma": {
+      "conditions": [
+        "C1",
+        "C2"
+      ],
+      "gammas": [
+        0.1,
+        0.6
+      ],
+      "init_states": 50,
+      "levels": [
+        2
+      ],
+      "repeats": [
+        0,
+        1
+      ],
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "main": {
+      "conditions": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "init_states": 50,
+      "levels": [
+        1,
+        2
+      ],
+      "repeats": [
+        0,
+        1
+      ],
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "sanity": {
+      "conditions": [
+        "C0",
+        "C2"
+      ],
+      "init_states": 50,
+      "levels": [
+        0
+      ],
+      "repeats": [
+        0,
+        1
+      ],
+      "tasks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "smoke": {
+      "conditions": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "init_states": 5,
+      "levels": [
+        0,
+        1,
+        2
+      ],
+      "repeats": [
+        0
+      ],
+      "tasks": [
+        0
+      ]
+    }
+  },
+  "schema": "cbf-static-v1"
+}

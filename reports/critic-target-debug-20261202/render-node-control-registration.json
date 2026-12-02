@@ -1,0 +1,21 @@
+{
+  "registered_utc": "2026-12-02T07:38:35.194454+00:00",
+  "goal": "Distinguish a reproducible local rendering failure from node-specific GPU/driver state",
+  "protocol": "Same Arena 3.5.0/Robosuite 1.5.1 runtime, L1 apple init10, fixed zero robot commands, 2 cycles x 500 control steps; CUDA arithmetic and forced GC every50 steps; no model or learner training",
+  "control": "Plain rendering without context rebinding, same script as failed local plain probe",
+  "excluded_node": "atl1-1-02-012-16-0",
+  "source_sha256": {
+    "scripts/probe_render_context.py": "ab2dd958718ba959a5f5b0820c3075536c71d22407852681810e001170bdf646",
+    "reports/critic-target-debug-20261202/render-node-control.sbatch": "11cc2896c52e637f280dc663674da332630ccad410320b9732cb431ee19fc779"
+  },
+  "resources": {
+    "gpu": "H200",
+    "account": "gts-jli741-paid",
+    "qos": "inferno",
+    "nice": 0,
+    "cpus": 2,
+    "mem": "8G",
+    "minutes": 15
+  },
+  "formal_test": false
+}

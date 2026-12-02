@@ -1,0 +1,23 @@
+INFO:datasets:PyTorch version 2.7.1 available.
+INFO:datasets:Polars version 1.30.0 available.
+INFO:datasets:JAX version 0.5.3 available.
+INFO:root:Norm stats not found in /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/assets/pi05_vla_arena/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi, skipping.
+WARNING:root:Norm stats missing in train config (repo_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi', asset_id='VLA-Arena/VLA_Arena_L0_L_lerobot_openpi'). Falling back to checkpoint assets at /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/checkpoints/pi05_vla_arena/assets.
+WARNING:root:No norm stats at checkpoint exact fallback path: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/checkpoints/pi05_vla_arena/assets/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi
+INFO:root:Loaded norm stats from /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena
+WARNING:root:Using fallback norm stats from unique checkpoint asset match: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/checkpoints/pi05_vla_arena/assets/VLA_Arena_L0_L_lerobot_openpi/VLA_Arena/norm_stats.json
+INFO:root:Loading model...
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x15553bbca450>
+INFO:absl:Restoring checkpoint from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 882.2 MiB/s (total bytes: 6.2 GiB) (time elapsed: 7 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 7.25 seconds from /storage/scratch1/1/gliu386/VLA_Startup/.runtime/checkpoints/pi05_vla_arena/params.
+INFO:root:Norm stats not found in /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/assets/pi05_vla_arena/VLA-Arena/VLA_Arena_L0_L_lerobot_openpi, skipping.
+INFO:root:Using explicitly provided norm stats for policy.
+INFO:root:Frozen DSRL policy metadata: {'model': 'pi05_vla_arena', 'run_config_sha256': 'b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c', 'norm_sha256': '493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514', 'checkpoint_revision': '31bbab4bcdeee70c99797ef50c083d24f1def528', 'feature_schema': 'siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2', 'feature_dim': 6152, 'action_horizon': 10, 'noise_dim': 32, 'real_action_dim': 7, 'noise_bound': 1.0, 'policy_config_source_sha256': 'bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b', 'frozen_base': True, 'num_steps': 10, 'deterministic_model': True, 'jax_version': '0.5.3', 'devices': ['cuda:0'], 'determinism_environment': {'XLA_FLAGS': '--xla_gpu_deterministic_ops=true', 'CUBLAS_WORKSPACE_CONFIG': ':4096:8', 'TF_DETERMINISTIC_OPS': None}}
+INFO:websockets.server:server listening on 127.0.0.1:57011
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 48028) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 48028) closed

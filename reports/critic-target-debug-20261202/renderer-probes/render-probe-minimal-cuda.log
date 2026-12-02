@@ -1,0 +1,13 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 02:43:25
+Job ID:    16471464
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  env
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+{"time": 1796197408.1415467, "pid": 3742923, "cycle": 0, "step": 0, "mean": 56.34453837076823}
+[2026-12-02T02:46:37.102] error: *** STEP 16471464.3 ON atl1-1-02-012-16-0 FAILED (non-zero exit code or other failure mode) ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: error: atl1-1-02-012-16-0: task 0: Terminated

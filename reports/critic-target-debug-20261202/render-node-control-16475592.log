@@ -1,0 +1,60 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 02:40:08
+Job ID:    16475592
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  render-node-control
+Partition: gpu-h200
+QOS:       inferno
+---------------------------------------
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[robosuite WARNING] Could not import robosuite_models. Some robots may not be available. If you want to use these robots, please install robosuite_models from source (https://github.com/ARISE-Initiative/robosuite_models) or through pip install. (__init__.py:30)
+[robosuite WARNING] Could not load the mink-based whole-body IK. Make sure you install related import properly, otherwise you will not be able to use the default IK controller setting for GR1 robot. (__init__.py:40)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+{"time": 1796197359.4417508, "pid": 2846444, "stage": "start", "env": {"SLURM_JOB_ID": "16475592", "SLURM_JOB_GPUS": "1", "SLURM_STEP_GPUS": null, "CUDA_VISIBLE_DEVICES": "0", "MUJOCO_EGL_DEVICE_ID": null}, "gpu": "uuid, pci.bus_id, driver_version\nGPU-cef53330-5214-b247-8ee2-ea62cc683988, 00000000:3B:00.0, 615.71.09\n"}
+[robosuite INFO] Loading controller configuration from: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+cost_state: ['and', ['fall', 'wine_bottle_1'], ['incontact', 'apple_1', 'wine_bottle_1'], ['checkgrippercontact', 'wine_bottle_1']]
+{"time": 1796197403.4630656, "pid": 2846444, "stage": "created", "cycle": 0, "current": 23449863973601, "own": 23449863973601, "gl_vendor": "b'NVIDIA Corporation'", "gl_renderer": "b'NVIDIA H200/PCIe/SSE2'"}
+{"time": 1796197407.1036584, "pid": 2846444, "stage": "step", "cycle": 0, "step": 0, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197411.1410635, "pid": 2846444, "stage": "step", "cycle": 0, "step": 50, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197411.7264194, "pid": 2846444, "stage": "step", "cycle": 0, "step": 100, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197412.3117297, "pid": 2846444, "stage": "step", "cycle": 0, "step": 150, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197412.8957734, "pid": 2846444, "stage": "step", "cycle": 0, "step": 200, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197413.4824245, "pid": 2846444, "stage": "step", "cycle": 0, "step": 250, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197414.066858, "pid": 2846444, "stage": "step", "cycle": 0, "step": 300, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197414.6531234, "pid": 2846444, "stage": "step", "cycle": 0, "step": 350, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197415.2401826, "pid": 2846444, "stage": "step", "cycle": 0, "step": 400, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197415.8257477, "pid": 2846444, "stage": "step", "cycle": 0, "step": 450, "current": 23449863973601, "own": 23449863973601}
+{"time": 1796197416.8345764, "pid": 2846444, "stage": "cycle_finished", "cycle": 0}
+[robosuite INFO] Loading controller configuration from: /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/arena/lib/python3.11/site-packages/robosuite/controllers/config/robots/default_panda.json (composite_controller_factory.py:121)
+cost_state: ['and', ['fall', 'wine_bottle_1'], ['incontact', 'apple_1', 'wine_bottle_1'], ['checkgrippercontact', 'wine_bottle_1']]
+{"time": 1796197418.0717983, "pid": 2846444, "stage": "created", "cycle": 1, "current": 93825209153473, "own": 93825209153473, "gl_vendor": "b'NVIDIA Corporation'", "gl_renderer": "b'NVIDIA H200/PCIe/SSE2'"}
+{"time": 1796197418.1552274, "pid": 2846444, "stage": "step", "cycle": 1, "step": 0, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197418.735894, "pid": 2846444, "stage": "step", "cycle": 1, "step": 50, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197419.3134377, "pid": 2846444, "stage": "step", "cycle": 1, "step": 100, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197419.8939192, "pid": 2846444, "stage": "step", "cycle": 1, "step": 150, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197420.4723756, "pid": 2846444, "stage": "step", "cycle": 1, "step": 200, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197421.0547097, "pid": 2846444, "stage": "step", "cycle": 1, "step": 250, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197421.6347637, "pid": 2846444, "stage": "step", "cycle": 1, "step": 300, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197422.2156126, "pid": 2846444, "stage": "step", "cycle": 1, "step": 350, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197422.7956307, "pid": 2846444, "stage": "step", "cycle": 1, "step": 400, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197423.3748844, "pid": 2846444, "stage": "step", "cycle": 1, "step": 450, "current": 93825209153473, "own": 93825209153473}
+{"time": 1796197424.5488334, "pid": 2846444, "stage": "cycle_finished", "cycle": 1}
+{"time": 1796197424.549056, "pid": 2846444, "stage": "completed", "image_sha256": "b0eb2f1f108eefefc621387d8da46c56cfeb85ee15253df83c1f8350d1493bdb", "state_sha256": "8b2046c2f42bd2a82fd584ad048c51ca4696492666000c7ee0360787d1b8d618"}
+---------------------------------------
+Begin Slurm Epilog: Dec-02-2026 02:43:46
+Job ID:        16475592
+User ID:       gliu386
+Account:       gts-jli741-paid
+Job name:      render-node-control
+Resources:     cpu=2,gres/gpu:h200=1,mem=8G,node=1
+Rsrc Used:     cput=00:07:24,vmem=0,walltime=00:03:42,mem=2281860K,energy_used=0
+Partition:     gpu-h200
+QOS:           inferno
+Nodes:         atl1-1-03-019-2-0
+---------------------------------------
