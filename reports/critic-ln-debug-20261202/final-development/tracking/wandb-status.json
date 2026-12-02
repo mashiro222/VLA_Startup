@@ -1,0 +1,13 @@
+{
+  "entity": "gliu386-georgia-institute-of-technology",
+  "finished_at": "2026-12-02T09:52:27.165646+00:00",
+  "mode": "online",
+  "next_sequence": 311,
+  "offline_upload_policy": "Replay canonical journal online; do not upload overlapping offline fragments.",
+  "project": "cbf-dsrl",
+  "run_id": "42ffdd12207d3993",
+  "started_at": "2026-12-02T08:12:59.403088+00:00",
+  "state": "mirrored",
+  "terminal_event_seen": true,
+  "url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/42ffdd12207d3993"
+}

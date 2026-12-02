@@ -1,5 +1,21 @@
 # Critic diagnosis — December 2, 2026
 
+Completed at04:52 EST: H200 job16475900 finished successfully in1h45m23s,
+and W&B received the terminal event. Both development grids are complete;
+selected5000(actual5010) gives L0/L1 SR62/60%, overall61%, safeSR61%.
+The repeated control matches the historical same-seed run on all133 training
+episodes and200 development episodes for the registered scalar outcome/cost
+fields (absolute tolerance1e-8). This is evidence that the added instrumentation
+did not perturb those recorded outcomes, not independent-seed robustness or
+pixel/tensor identity. [Full check](full-control-reproducibility.json).
+
+The on-policy10-trajectory LayerNorm-control audit still has initial cost Q21.28
+versus realized3.44, with27.59% of sampled decision estimates above their finite
+cost bound. LayerNorm alone does not resolve the defect. The separately
+registered mean-target/critic-only-LN repair and matched A control are documented
+[on their own branch](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202).
+
+
 This is a numerical debugging record, not a new success-rate benchmark. Existing
 formal evaluation results and selected checkpoints are unchanged.
 

@@ -1,12 +1,12 @@
 ---
 id: 2026-12-01-critic-layernorm
 title: H200 LayerNorm and critic stability diagnostic
-status: running
+status: completed
 created: 2026-12-01
 updated: 2026-12-02
 hypothesis: Hidden LayerNorm may stabilize cost-Q bootstrapping; inspect actual returns and actor gradients before extending training.
 key_metric: Cost Q vs return, gradient norms, development safe SR
-key_value: pending
+key_value: "Development SR61%; MC initial costQ21.28 vs return3.44; LN alone insufficient"
 baseline: original B-s030 on H200
 method: Isolated 128x3 actor/critic LN; three fixed-replay normalization cases; original/new on-policy MC; 5000-decision B sigma0.3 with identical H200 d and UTD20, development-only evaluation.
 tags: [h200, debug, layernorm]
@@ -75,6 +75,7 @@ Exact configs, source hashes, launcher commands, paid account, walltimes and W&B
 - `2026-12-02 03:25` Recovery job16475900 completed the10 fixed-policy original-checkpoint MC trajectories on five L1 training tasks, initial state10 and repeats900/901. Initial max-costQ mean4003.56956 vs realized discounted cost mean0.326389, initial MAE4003.24317. This independently confirms severe calibration failure;10 diagnostic trajectories are not a success benchmark. The actor+critic LayerNorm online control now proceeds under its unchanged registered configuration. Recovery receipt preserved; cross-variant evidence exporter and hashed CSVs are on codex/critic-mean-target-debug.
 - `2026-12-02 04:07` Instrumented control reproducibility: effective learner configuration exactly matches previous H200 LN run. The first58 complete training episodes through2441 decisions match task/init/repeat/seed, train decision count, SR, CC, steps and discounted cost at1e-8, including post-warmup learning. This checks outcome summaries, not full pixels/trajectories; hashed evidence in online-control-reproducibility.json. Online control remains running.
 - `2026-12-02 04:36` Final fixed-policy Monte Carlo audit complete, 10 registered L1 diagnostic trajectories: LayerNorm-control initial cost Q21.2793 versus observed3.4384, initial MAE18.7980, last-action MAE9.3351, finite-horizon bound violations27.59%. These are training-state diagnostics, not benchmark success estimates. Original extreme TD reductions remain; LayerNorm alone reduces but does not resolve the Q miscalibration. Development2500 reproduces historical SR57%, safeSR57%, CC2.32, common-sigma cost0.25413358; development5000 remains running.
+- `2026-12-02 04:55` Completed job16475900,exit0,1h45m23s,W&B terminal mirrored. Development2500/5000 SR57/61%; selected5000 actual5010,L0/L1 SR62/60%,safeSR61%. Full scalar reproducibility check matches all133 training and200 development episodes against historical LN same-seed run at1e-8 tolerance; no pixel/tensor-identity or independent-seed claim. All requested original/LN critic diagnostics completed; combined repair tracked separately.
 
 ## Summary
 
