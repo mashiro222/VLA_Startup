@@ -102,8 +102,8 @@ add(r'''# CBF-DSRL 实验汇报：20k训练后的任务、安全与干预表现
 对每个控制步的平移指令（XYZ三维）定义：
 
 $$
-u_t^{nom}=\operatorname{clip}(a_t^{raw},-1,1),\qquad
-u_t^{safe}=\arg\min_{u\in\mathcal U_{CBF}(s_t),\;-1\leq u\leq1}\|u-u_t^{nom}\|_2^2.
+u_t^{nom}=\mathrm{clip}(a_t^{raw},-1,1),\qquad
+u_t^{safe}=\arg\min_{u\in\mathcal{U}_{\mathrm{CBF}}(s_t),\;-1\leq u\leq1}\|u-u_t^{nom}\|_2^2.
 $$
 
 $$
@@ -130,7 +130,7 @@ $$
 用冻结π0.5+同版CBF，在**五个L1任务、每任务init10–14、每状态两个固定seed**上采集50回合，计算：
 
 $$
-\widehat J_{base}^{(\sigma)}=\frac15\sum_{q=1}^{5}\frac1{10}\sum_{i=1}^{10}J_{c,q,i}^{(\sigma)},\qquad
+\widehat J_{base}^{(\sigma)}=\frac{1}{5}\sum_{q=1}^{5}\frac1{10}\sum_{i=1}^{10}J_{c,q,i}^{(\sigma)},\qquad
 d_\sigma=0.5\widehat J_{base}^{(\sigma)}.
 $$
 
@@ -148,7 +148,7 @@ add(r'''修复后的σ=0.3分支沿用d=1.208255305998498；不是换LN后再按
 Actor在reward和干预之间取舍：
 
 $$
-L_\pi=\mathbb E\left[\alpha\log\pi_\theta(z\mid s)-\min_iQ_i^r(s,z)+\lambda\max_iQ_i^c(s,z)\right].
+L_\pi=\mathbb{E}\left[\alpha\log\pi_\theta(z\mid s)-\min_iQ_i^r(s,z)+\lambda\max_iQ_i^c(s,z)\right].
 $$
 
 自动版本采用非负投影的Lagrange dual更新：
@@ -159,10 +159,10 @@ $$
 $$
 
 $$
-\widehat J_{c,e}=\operatorname{mean}(\text{最近10个合格完整训练回合的实际折扣cost}).
+\widehat J_{c,e}=\frac{1}{10}\sum_{m=0}^{9}J_{c,e-m}.
 $$
 
-成本高于d就增大惩罚，低于d就减小。warmup为1000个noise decisions；只有**开始于warmup结束之后**的回合进入窗口，跨过边界的回合不算。累计10个合格回合后，每完成一个新回合更新一次λ。使用实际rollout cost，不直接使用可能失真的critic预测。窗口混合五个任务，因此这是全局平均约束，不是五个独立约束。
+其中 e 是合格训练回合的编号，每项 J 表示对应回合实际记录的折扣cost。成本高于d就增大惩罚，低于d就减小。warmup为1000个noise decisions；只有**开始于warmup结束之后**的回合进入窗口，跨过边界的回合不算。累计10个合格回合后，每完成一个新回合更新一次λ。使用实际rollout cost，不直接使用可能失真的critic预测。窗口混合五个任务，因此这是全局平均约束，不是五个独立约束。
 
 分支对应：基准=冻结π0.5+CBF；A=训练noise policy但λ固定0且关闭dual；B=自动λ；C=固定λ。已完成的固定值有0.1、1、10；新修复版0.01在截点尚无完整结果。A仍有CBF和在线RL，并非原始π0.5。
 
@@ -324,10 +324,11 @@ cost Q对应有限时域折扣return，最多约58.26，并随剩余时域缩短
 3. 对照实际Monte Carlo return、终止状态Q、剩余时域上界、梯度有限性和ensemble分歧；而不是只看loss变小。
 
 $$
-y_r=r+\gamma(1-\mathrm{done})\left[\operatorname{mean}_i\bar Q_i^r(s',z')-\alpha\log\pi(z'|s')\right],
+y_r=r+\gamma(1-\mathrm{done})\left[\frac{1}{10}\sum_{i=1}^{10}\bar Q_i^r(s',z')-\alpha\log\pi(z'|s')\right],
 $$
+
 $$
-y_c=\bar c+\gamma_c(1-\mathrm{done})\operatorname{mean}_i\bar Q_i^c(s',z').
+y_c=\bar c+\gamma_c(1-\mathrm{done})\frac{1}{10}\sum_{i=1}^{10}\bar Q_i^c(s',z').
 $$
 
 固定replay的reward-terminal Q误差诊断：无LN/min约634.65，无LN/mean约43.89，critic LN/min约31.67，critic LN/mean约14.22。它支持数值修复方向，但不是四组在线训练成功率消融。单独给原算法加actor+critic LN的正式结果只有54% SR，低于旧B σ=0.3的60.67%，说明LN不是自动提升分数的开关。
