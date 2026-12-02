@@ -1,0 +1,54 @@
+{
+  "allocation": {
+    "job_id": "16477376",
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "host": "atl1-1-03-020-11-0.pace.gatech.edu",
+    "time": 1796202001.6060395
+  },
+  "runtime": {
+    "job": "16477376",
+    "torch": "2.7.1+cu126",
+    "torch_file": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/.runtime/dsrl_gpu_deps/torch/__init__.py",
+    "gpu": "NVIDIA H200",
+    "mujoco": "3.5.0",
+    "robosuite": "1.5.1"
+  },
+  "effective_config": {
+    "budget": 1.208255305998498,
+    "action_dim": 32,
+    "action_bound": 1.0,
+    "hidden_dim": 128,
+    "hidden_layers": 3,
+    "ensemble_size": 10,
+    "actor_layer_norm": false,
+    "critic_layer_norm": true,
+    "layer_norm_eps": 1e-06,
+    "reward_target_reduction": "mean",
+    "cost_target_reduction": "mean",
+    "gamma": 0.999,
+    "gamma_c": 0.999,
+    "tau": 0.005,
+    "actor_lr": 0.0001,
+    "critic_lr": 0.0003,
+    "alpha_lr": 0.0001,
+    "initial_alpha": 0.1,
+    "target_entropy": -16.0,
+    "initial_lambda": 0.0,
+    "lambda_lr": 0.01,
+    "lambda_window": 10,
+    "lambda_mode": "off",
+    "lambda_min_episodes": 10,
+    "utd": 20
+  },
+  "unit_tests": "32 passed in137.17s",
+  "preflight": {
+    "passed": true,
+    "replay_size": 5012,
+    "training_decisions": 5012,
+    "matched_training_state": true,
+    "resume_sha256": "d59e7d5e7a1751bbddb2cc8a17c0093271da6ba9ae54fc519954027481dd64a2",
+    "policy_sha256": "38fa53162e64174746ed50e0a4df6013aeb9b1c298267ac54801c6955d1616dc"
+  },
+  "wandb_id": "ad498892a40494e2"
+}
