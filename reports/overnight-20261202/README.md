@@ -2,6 +2,15 @@
 
 Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
 
+Status at03:33 EST: recovered jobs **16475899** (mean TD targets + critic-only
+LayerNorm) and **16475900** (actor+critic LayerNorm control, original TD reductions)
+are both training normally on other H200 nodes. The repair passed3000 decisions
+without the original large-Q divergence; this is an intermediate numerical result,
+not a policy-performance claim. Both still need their full development evaluation.
+The completed original-checkpoint fixed-policy audit gives mean initial cost Q
+**4003.57** versus observed discounted cost return **0.3264** across10 diagnostic
+trajectories. [MC evidence and online diagnostic tables](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/online-evidence).
+
 ## Completed no-CBF ablation
 
 Job **16471291** completed successfully in **41m58s**. All 150 registered episodes
