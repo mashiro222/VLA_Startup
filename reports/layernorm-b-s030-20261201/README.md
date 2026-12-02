@@ -13,3 +13,9 @@ Live outputs: `/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layern
 No new performance result yet. Original no-LN B-s030 SR60.67%,safeSR53.33%; frozen pi0.5+CBF SR68%,safeSR65.33%,each150 episodes. Report both reference comparisons; reduced intervention alone is not sufficient evidence of improvement.
 
 Submitted and released **job16430603** at2026-12-01 12:40:43EST. [Exact submission receipt](job.json). No scheduler dependency on debug16428230.
+
+## Final result verified 2026-12-01 21:50 EST
+
+Job16430603 completed17:23EST,exit0,elapsed3h05m54s. Training5010decisions; selected5000 on the registered development grid. Formal150: SR54%,safeSR47.33%; L0/L1/L2 SR62/54/46%; common-sigma0.5 interventioncost0/.593889/1.539832. Original B-s030 SR60.67%,baseline68%; LayerNorm has not improved overall task performance. L2 safeSR26% versus baseline46%. W&B terminal mirrored.
+
+[Complete final comparison and snapshots](https://github.com/mashiro222/VLA_Startup/blob/main/reports/method-comparison-20261201/layernorm-final.md). Fixed-replay/MC/gradient debug16428230 still pending at21:49EST.
