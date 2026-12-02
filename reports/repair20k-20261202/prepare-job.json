@@ -1,0 +1,13 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=reports/repair20k-20261202/prepare-%j.out",
+    "slurm/repair20k-prepare.sbatch"
+  ],
+  "job_id": "16493989",
+  "time": 1796229653.7598019,
+  "code_commit": "e9e90bfe4340e2bbd6b66afd6a0fafa7df18dcc7",
+  "account": "gts-jli741-paid",
+  "estimated_maximum_cost_usd": 0.0055
+}

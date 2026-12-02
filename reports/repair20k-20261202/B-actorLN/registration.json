@@ -1,0 +1,20 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B-actorLN",
+  "variant": "B-actorLN",
+  "wandb_id": "2826b3a88920680f",
+  "config_sha256": "8d4865f260794614e94bf9d3d2dcefafa6793e0dd6bc066e5b86f0ccb028ebaf",
+  "code_commit": "e9e90bfe4340e2bbd6b66afd6a0fafa7df18dcc7",
+  "continuation": [],
+  "stages": [
+    "full-state/config audit",
+    "train to20000",
+    "final critic/MC audit",
+    "development100 at5000/10000/15000/20000",
+    "select by development only",
+    "formal150",
+    "W&B tables"
+  ],
+  "account": "gts-jli741-paid",
+  "gpu": "H200",
+  "time_limit": "06:00:00"
+}

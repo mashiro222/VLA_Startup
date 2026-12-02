@@ -1,0 +1,20 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-C-l001",
+  "variant": "C-l001",
+  "wandb_id": "fd4cba0d6a09bc12",
+  "config_sha256": "d2d418edc15f45e14e082f1c6443ad7ba829843a9f7aaf7a86e9e38b1e781238",
+  "code_commit": "e9e90bfe4340e2bbd6b66afd6a0fafa7df18dcc7",
+  "continuation": [],
+  "stages": [
+    "full-state/config audit",
+    "train to20000",
+    "final critic/MC audit",
+    "development100 at5000/10000/15000/20000",
+    "select by development only",
+    "formal150",
+    "W&B tables"
+  ],
+  "account": "gts-jli741-paid",
+  "gpu": "H200",
+  "time_limit": "06:00:00"
+}

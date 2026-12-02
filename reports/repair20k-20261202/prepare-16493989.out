@@ -1,0 +1,27 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 11:41:01
+Job ID:    16493989
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  repair20k-validate
+Partition: cpu-medium
+QOS:       inferno
+---------------------------------------
+......................................                                   [100%]
+38 passed in 292.52s (0:04:52)
+{"variant": "B", "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B", "wandb_id": "00bb668956fbffdc", "prepared": true}
+{"variant": "B-actorLN", "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B-actorLN", "wandb_id": "2826b3a88920680f", "prepared": true}
+{"variant": "C-l001", "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-C-l001", "wandb_id": "fd4cba0d6a09bc12", "prepared": true}
+{"variant": "A", "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-A", "wandb_id": "f9b8385e3545a5b9", "prepared": true}
+---------------------------------------
+Begin Slurm Epilog: Dec-02-2026 11:48:03
+Job ID:        16493989
+User ID:       gliu386
+Account:       gts-jli741-paid
+Job name:      repair20k-validate
+Resources:     cpu=2,mem=32G,node=1
+Rsrc Used:     cput=00:14:14,vmem=0,walltime=00:07:07,mem=5603664K,energy_used=0
+Partition:     cpu-medium
+QOS:           inferno
+Nodes:         atl1-1-02-008-25-1
+---------------------------------------

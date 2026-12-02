@@ -1,0 +1,7 @@
+{
+  "variant": "B-actorLN",
+  "parent": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202",
+  "mode": "fresh initialization",
+  "checkpoints": [],
+  "prior_test_data_copied": false
+}

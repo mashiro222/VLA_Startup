@@ -6,11 +6,11 @@ created: 2026-12-02
 updated: 2026-12-02
 hypothesis: Additional interaction may improve the repaired policy; matched actor LayerNorm and fixed-lambda controls test architecture and constraint effects.
 key_metric: Development and formal safeSR/SR, common intervention cost, critic calibration
-key_value: registered; validation pending
+key_value: four H200 jobs submitted;38 tests and all full-state/config preflights passed
 baseline: Frozen pi0.5+CBF and repaired5k A/B
 method: Mean TD targets, critic LayerNorm; A off, B auto, B actorLN auto, C fixed0.01
 tags: [H200, continuation, LayerNorm, fixed-lambda]
-code_commit: pending
+code_commit: e9e90bfe4340e2bbd6b66afd6a0fafa7df18dcc7
 artifacts:
   report: reports/repair20k-20261202/README.md
   runs: runs/rss-repair20k-20261202-*
@@ -34,3 +34,5 @@ No20k results yet.
 
 ## Interpretation
 Training/evaluation must finish before any performance claim. Prior5k numerical repair motivates this exploratory follow-up.
+
+- 2026-12-02T11:49:02.169128-05:00: CPU16493989 completed,38tests passed; A/B full-state continuations and fresh B-actorLN/C validated. Submitted B16494186,B-actorLN16494187,C16494188,A16494189 in order, paid H2006h each, no scientific parameter changes. Awaiting Priority. Full receipts in reports/repair20k-20261202/jobs.json.

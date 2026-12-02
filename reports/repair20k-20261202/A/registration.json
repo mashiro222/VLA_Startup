@@ -1,0 +1,53 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-A",
+  "variant": "A",
+  "wandb_id": "f9b8385e3545a5b9",
+  "config_sha256": "b85feb9c4817b0b1c1c75d3b9e9eebec0e437e5dd23db8ba5014c13c424a7a3f",
+  "code_commit": "e9e90bfe4340e2bbd6b66afd6a0fafa7df18dcc7",
+  "continuation": [
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/checkpoints/latest.pt",
+      "source_sha256": "e5bcabb7cc09066cf48df2f58ac104689cd40956d5b020d18a91bcc0949a7276",
+      "destination": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-A/checkpoints/latest.pt",
+      "destination_sha256": "35ac577e73c9678689789f8a2c02168be836d9e1a2a5cb60c8c9c9c300daa8ea",
+      "original_config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+      "new_config_sha256": "b85feb9c4817b0b1c1c75d3b9e9eebec0e437e5dd23db8ba5014c13c424a7a3f",
+      "only_changed_payload_field": "metadata.config_sha256",
+      "exact_training_state_verified": true,
+      "train_decisions": 5022,
+      "episodes": 140,
+      "actor_updates": 4023,
+      "critic_updates": 80460,
+      "lagrange_multiplier": 0.0,
+      "replay_size": 5022
+    },
+    {
+      "source": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/checkpoints/decisions-05000.pt",
+      "source_sha256": "d8699794b3c515459f387869739ff8cbdd53cad1e7398a2875fda7776205d7d8",
+      "destination": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-A/checkpoints/decisions-05000.pt",
+      "destination_sha256": "d7dfcb3d17644fc97a1575b97f261017df9cc72c45fb3c4d4481956200570eff",
+      "original_config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+      "new_config_sha256": "b85feb9c4817b0b1c1c75d3b9e9eebec0e437e5dd23db8ba5014c13c424a7a3f",
+      "only_changed_payload_field": "metadata.config_sha256",
+      "exact_training_state_verified": true,
+      "train_decisions": 5022,
+      "episodes": 140,
+      "actor_updates": 4023,
+      "critic_updates": 80460,
+      "lagrange_multiplier": 0.0,
+      "replay_size": null
+    }
+  ],
+  "stages": [
+    "full-state/config audit",
+    "train to20000",
+    "final critic/MC audit",
+    "development100 at5000/10000/15000/20000",
+    "select by development only",
+    "formal150",
+    "W&B tables"
+  ],
+  "account": "gts-jli741-paid",
+  "gpu": "H200",
+  "time_limit": "06:00:00"
+}

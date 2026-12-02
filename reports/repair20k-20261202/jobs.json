@@ -1,0 +1,94 @@
+[
+  {
+    "variant": "B",
+    "job_id": "16494186",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16493989",
+      "--kill-on-invalid-dep=yes",
+      "--job-name=repair20k-B",
+      "--output=reports/repair20k-20261202/B-%j.out",
+      "slurm/repair20k.sbatch",
+      "B"
+    ],
+    "time": 1796230020.285947,
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "cpus": 6,
+    "memory": "64G",
+    "time_limit": "06:00:00",
+    "estimated_maximum_cost_usd": 8.47943508
+  },
+  {
+    "variant": "B-actorLN",
+    "job_id": "16494187",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16493989",
+      "--kill-on-invalid-dep=yes",
+      "--job-name=repair20k-B-actorLN",
+      "--output=reports/repair20k-20261202/B-actorLN-%j.out",
+      "slurm/repair20k.sbatch",
+      "B-actorLN"
+    ],
+    "time": 1796230020.3930821,
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "cpus": 6,
+    "memory": "64G",
+    "time_limit": "06:00:00",
+    "estimated_maximum_cost_usd": 8.47943508
+  },
+  {
+    "variant": "C-l001",
+    "job_id": "16494188",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16493989",
+      "--kill-on-invalid-dep=yes",
+      "--job-name=repair20k-C-l001",
+      "--output=reports/repair20k-20261202/C-l001-%j.out",
+      "slurm/repair20k.sbatch",
+      "C-l001"
+    ],
+    "time": 1796230020.4846702,
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "cpus": 6,
+    "memory": "64G",
+    "time_limit": "06:00:00",
+    "estimated_maximum_cost_usd": 8.47943508
+  },
+  {
+    "variant": "A",
+    "job_id": "16494189",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16493989",
+      "--kill-on-invalid-dep=yes",
+      "--job-name=repair20k-A",
+      "--output=reports/repair20k-20261202/A-%j.out",
+      "slurm/repair20k.sbatch",
+      "A"
+    ],
+    "time": 1796230020.5751412,
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "qos": "inferno",
+    "nice": 0,
+    "cpus": 6,
+    "memory": "64G",
+    "time_limit": "06:00:00",
+    "estimated_maximum_cost_usd": 8.47943508
+  }
+]

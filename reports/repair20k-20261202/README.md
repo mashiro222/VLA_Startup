@@ -34,3 +34,7 @@ After successful validation, for B, B-actorLN, C-l001, A:
 ## Results log
 
 - 2026-12-02T11:39:47.885295-05:00: Registered four arms, unchanged splits/seeds/d, explicit full-state continuation checks. Validation and submission pending.
+
+- 2026-12-02T11:47:00.114279-05:00: All38 regression tests passed in292.52s. CPU job16493989 is preparing immutable configs and exact full-state checkpoint copies. GPU jobs are submitted with afterok:16493989 and kill-on-invalid-dep, so no GPU starts unless preparation succeeds.
+
+- 2026-12-02T11:49:02.169128-05:00: CPU validation16493989 COMPLETED0:0 (7m07s); all four actual-config preflights passed. Exact continuation rebind preserves full A/B state. Jobs B16494186, B-actorLN16494187, C16494188, A16494189 are now pending Priority, same paid/inferno/nice0; no remaining dependency. GPU upper estimate8.48 dollars each, total33.92. CPU request was routed by Slurm to cpu-medium, billed734 units/hour for the allocation.
