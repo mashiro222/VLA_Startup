@@ -132,20 +132,66 @@ No original policy, baseline or formal-test result was changed.
 - [W&B matched-budget run](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/cda9719b3c55e215)
 - [Actual online training Q/lambda curves](training-critic-lambda.png), [PDF](training-critic-lambda.pdf), [provenance](training-critic-lambda-provenance.json)
 
+## Fixed-actor reward-target probe — complete
+
+Job **16473793** completed 80,260 updates per arm with the original no-LayerNorm
+actor frozen, the same replay, paired initialization/minibatches/noise draws,
+and fixed alpha=0.1186461225. The entropy backup remains enabled in both arms.
+Production Bellman-target equivalence, terminal masks, unchanged actor/alpha,
+and end-of-run RNG pairing passed. These results are off-policy critic fitting,
+not online policy performance.
+
+| Endpoint | Minimum TD target | Mean TD target |
+|---|---:|---:|
+| Mean of min-head reward Q | -15295.329 | -825.048 |
+| Minimum min-head Q in fixed audit batch | -29813.826 | -17996.201 |
+| Last minibatch TD loss | 538775.938 | 8345.448 |
+| All-head terminal Q mean absolute error | 634.654 | 43.893 |
+| Mean ensemble spread | 1198.089 | 146.563 |
+| Last gradient norm | 10339759 | 324222.875 |
+
+Mean reduction markedly reduces the observed failure but is **not a sufficient
+repair**: terminal predictions still miss their known immediate-reward targets
+and large outliers remain. Reward Q includes future entropy, so a raw environment
+return bound of -300 is not a valid bound on this soft Q.
+
+Raw trajectories and pairing receipts: [reward-bootstrap-long](reward-bootstrap-long/).
+[W&B run](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a73654c4b859eded).
+
+### Precise upstream LayerNorm comparison
+
+In the pinned DSRL source, the critic MLP explicitly enables hidden LayerNorm,
+with Dense → LayerNorm → ReLU ordering. The actor hidden MLP leaves that flag
+at its default false. Both image pathways can still use a **separate input
+bottleneck** with Dense → LayerNorm → tanh; the simulation launcher enables it.
+Thus saying “DSRL has no actor LayerNorm anywhere” would be incorrect. Our
+frozen-feature implementation has a different encoder/input pathway, and the
+previous actor-plus-critic hidden-LayerNorm run was an additional architecture
+change, not an exact reproduction of upstream.
+
+Primary code: [critic](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/values/state_action_value.py),
+[MLP](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/mlp.py),
+[actor](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/learned_std_normal_policy.py),
+[input bottleneck](https://github.com/nakamotoo/dsrl_pi0/blob/7f48937d4553e95244cd81c79236a3256df80597/jaxrl2/networks/encoders/networks.py).
+
 ## Work in progress
 
-- **16473793:** matched-budget fixed-actor reward-critic min10 versus mean10
-  target probe; alpha and entropy backup are held fixed. It uses no environment
-  rollouts or test data. [Registration](reward-bootstrap-long/registration.json).
-- **16471464:** dedicated eight-hour debug allocation remains queued at 01:24 EST;
+- **16474320:** paired critic-only LayerNorm reward min10/mean10 probe, matched
+  80,260 updates per arm. The original no-LayerNorm actor is frozen. It also
+  verifies initial linear weights and sampled minibatches/actions against the
+  completed no-LayerNorm probe. [Registration](reward-ln-bootstrap-long/registration.json).
+- **16471464:** dedicated eight-hour debug allocation remains queued at 01:53 EST;
   retains allocation on worker failure. Its original registered stages include
   replay stress tests, fixed-policy Monte Carlo checks and an online instrumented
   LayerNorm pilot evaluated only on development states.
 - **16471291:** learned no-CBF formal ablation completed, all150 episodes audited;
   [main-worktree result](https://github.com/mashiro222/VLA_Startup/tree/main/reports/overnight-20261202/learned-no-cbf-comparison).
 
-An isolated worktree/branch `codex/critic-mean-target-debug` is preparing an
-explicit opt-in mean-TD-target repair candidate. Old min/max defaults and old
-checkpoints remain unchanged. Its purpose is to check whether removing this
-feedback also helps online learning; numerical stability is not a performance
-claim. See append-only experiment log for later updates.
+An isolated worktree/branch `codex/critic-mean-target-debug` has registered and
+validated an opt-in **critic-only LayerNorm + mean reward/cost TD-target** online
+candidate. The actor, budget, cost definition, seed and training/development
+splits retain original B settings; the actor objective still uses min reward Q
+and max cost Q. It is not submitted until the current fixed-replay LayerNorm
+probe is inspected. Old min/max defaults and checkpoints remain unchanged.
+Numerical improvement is not a performance claim. See append-only experiment log
+for later updates and the [candidate registration](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202).

@@ -1,0 +1,19 @@
+{
+  "job_id": "16474320",
+  "submitted_utc": "2026-12-02T06:39:52.516059+00:00",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "partition": "gpu-h200",
+  "resources": "1H200/6CPU/32G/30min",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=reward-ln-bootstrap-long",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-reward-ln-bootstrap-long-20261202/slurm/probe-%j.out",
+    "slurm/reward-ln-bootstrap-probe.sbatch",
+    "long"
+  ],
+  "code_commit": "28007edb3179d86513f1c654b11f954caead9e87",
+  "wandb_id": "5960803daa39134c",
+  "updates_per_case": 80260
+}
