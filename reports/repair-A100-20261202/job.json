@@ -1,0 +1,17 @@
+{
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=reports/repair-A100-20261202/slurm-%j.out",
+    "slurm/a100-method.sbatch"
+  ],
+  "job_id": "16494308",
+  "time": 1796230406.9209425,
+  "account": "gts-jli741-paid",
+  "partition": "gpu-a100",
+  "qos": "inferno",
+  "nice": 0,
+  "time_limit": "05:00:00",
+  "estimated_maximum_cost_usd": 2.5073843,
+  "code_commit": "cb2c72656524dc971a42cd159832f3785fa631ff"
+}

@@ -13,3 +13,5 @@ One paid A100, inferno,nice0,6CPU,64GB,5h maximum. Exact launch: `sbatch --parsa
 ## Results log
 
 - PRELAUNCH: configuration and hardware guard prepared; validation and submission pending.
+
+- 2026-12-02T11:53:26.936926-05:00: Submitted 16494308, paid gpu-a100/inferno/nice0,5h maximum2.51 dollars. Pure hardware/configuration checks passed; full regressions and actual-config checks gate model startup inside the allocation. Initial ad-hoc check used scripts ahead of src and hit a Python import-shadow error; corrected command passed without changing scientific code. W&B run120672c663417f73.

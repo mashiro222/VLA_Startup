@@ -1,0 +1,16 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_a100/runs/rss-repair-A100-20261202-B-s030",
+  "wandb_id": "120672c663417f73",
+  "config_sha256": "a68f2e7ecc8678dc258abb978dfec6750fda062ad6fa11549326b063c1ce37ce",
+  "code_commit": "cb2c72656524dc971a42cd159832f3785fa631ff",
+  "matched_H200": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202",
+  "resources": {
+    "account": "gts-jli741-paid",
+    "partition": "gpu-a100",
+    "gpu": "A100",
+    "gpus": 1,
+    "cpus": 6,
+    "memory": "64G",
+    "time": "05:00:00"
+  }
+}
