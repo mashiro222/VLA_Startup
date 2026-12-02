@@ -1,0 +1,10 @@
+{
+  "job_id": "16472535",
+  "submitted_utc": "2026-12-02T05:49:43.976576+00:00",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "partition": "gpu-h200",
+  "resources": "1H200/6CPU/32G/45min",
+  "code_commit": "31a19606dbf5572e217580afa8892a6fc6196205",
+  "max_estimated_usd": 1.06
+}

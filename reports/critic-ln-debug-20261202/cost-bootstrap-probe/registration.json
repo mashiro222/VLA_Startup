@@ -1,0 +1,34 @@
+{
+  "config": {
+    "purpose": "Fixed-actor, fixed-replay numerical cost-critic probe; no policy training/evaluation",
+    "source_run": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030",
+    "policy": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/checkpoints/decisions-05000.pt",
+    "resume": "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/checkpoints/latest.pt",
+    "policy_sha256": "38fa53162e64174746ed50e0a4df6013aeb9b1c298267ac54801c6955d1616dc",
+    "resume_sha256": "d59e7d5e7a1751bbddb2cc8a17c0093271da6ba9ae54fc519954027481dd64a2",
+    "cases": [
+      "max",
+      "mean"
+    ],
+    "critic_updates_per_case": 10000,
+    "batch_size": 256,
+    "initialization_seed": 7,
+    "replay_seed": 161803,
+    "actor_draw_seed": 314159,
+    "diagnostic_seed": 2718,
+    "device": "H200",
+    "online_environment_steps": 0,
+    "actor_updates": 0,
+    "reward_critic_updates": 0,
+    "lambda_updates": 0,
+    "source_sha256": {
+      "scripts/probe_cost_bootstrap.py": "e43e77d19bded7436918241a1cffd2757dbe86d994248b5cb3da433cfe880437",
+      "src/cbf_dsrl_v2/learner.py": "743f7a4ef7196e036f138d8c2c7fcae6b401d567426981fe2ad152d0f591254f",
+      "src/cbf_dsrl_v2/diagnostics.py": "b4fbadb9306e28e0dce853389c2819f62d8de94070119df38bf4470bb29fc9b1",
+      "src/cbf_dsrl_v2/tracking.py": "4a284f05e6e4bec0c796fa8ac1d9097f9fae2149e4823b98b7e385087b7f9765"
+    },
+    "source_commit": "31a19606dbf5572e217580afa8892a6fc6196205",
+    "limitations": "Off-policy fixed dataset; examines numerical feedback, not task performance or unbiased Q calibration."
+  },
+  "wandb_id": "4f51cc7848b949a4"
+}
