@@ -64,6 +64,7 @@ Determine whether training with intervention cost improves unfiltered task succe
 -
 - `2026-12-02 00:13` Prelaunch: H200 paid/inferno/nice0, 90min limit, same150 static tests (5tasks x 3levels x IDs0-9); stochastic actor seeded per episode; selected decisions-05000.pt SHA38fa53162e64174746ed50e0a4df6013aeb9b1c298267ac54801c6955d1616dc. No training, calibration, or checkpoint reselection. Shadow QP diagnostic only; applied intervention zero by construction, not evidence of safer proposals. CPU validation gates GPU launch. Script: scripts/rss_learned_nocbf_eval.py; launcher: slurm/rss-learned-nocbf.sbatch.
 - `2026-12-02 00:18` Submitted H200 eval16471291 after CPU validation16471289; both paid/inferno/nice0, eval90min/$2.12 upper bound. Implementation d555312. CPU running00:17EST. User explicitly requested continuous active debugging for about8h; persistent goal active until approximately08:15EST, with live inspection rather than report-only automation. No-CBF outputs pending.
+- `2026-12-02 00:22` 4 no-CBF/raw execution regressions passed in112.92s; prepared config validated. H20016471291 now pendingPriority. Debug replay preflight separately passed24 tests and exact5012-transition resume matching; updated retained-allocation H200 retry16471464. Reports synced with corrected receipts; no new success result yet.
 
 ## Summary
 <!-- The scannable headline. Update as key numbers land. Bold the best. -->

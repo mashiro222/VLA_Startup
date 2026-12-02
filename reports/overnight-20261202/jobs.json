@@ -33,6 +33,20 @@
     "submitted_at": "2026-12-02T05:16:20.186626+00:00"
   },
   "critic_debug": {
+    "job_id": "16471464",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16471290",
+      "--kill-on-invalid-dep=yes",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/slurm/debug-%j.out",
+      "slurm/critic-ln-debug.sbatch"
+    ],
+    "submitted_at": "2026-12-02T05:21:06.716935+00:00",
+    "retains_allocation_on_worker_error": true,
+    "estimated_upper_usd": 11.31
+  },
+  "superseded_debug_before_start": {
     "job_id": "16471292",
     "command": [
       "sbatch",
@@ -43,5 +57,16 @@
       "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/critic-ln-debug.sbatch"
     ],
     "submitted_at": "2026-12-02T05:16:20.307785+00:00"
+  },
+  "read_only_cpu_audit": {
+    "job_id": "16471486",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/cpu-audit-%j.log",
+      "reports/critic-ln-debug-20261202/cpu-audit.sbatch"
+    ],
+    "estimated_upper_usd": 0.0164,
+    "submitted_at": "2026-12-02T05:21:57.573435+00:00"
   }
 }

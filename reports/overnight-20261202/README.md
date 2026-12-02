@@ -28,3 +28,5 @@ The former debug job16428230 failed on2026-12-01 at22:53:59 after8m50s. Cause: t
 ## Status log
 
 - 00:17 EST: both CPU jobs running; H200 jobs depend on successful tests. Prior obsolete held jobs remain held. No new evaluation or numerical critic result yet.
+
+- 00:22 EST:4 no-CBF/raw control regressions passed;24 debug regressions passed. Actual original resume contains5012 replay transitions and exactly matches selected inference checkpoint networks/state. Pending debug16471292 replaced before allocation by16471464, whose launcher retains the H200 allocation on worker errors for active agent debugging. Numerical CPU audit registered separately while H200 waits.
