@@ -2,6 +2,27 @@
 
 Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
 
+## Completed no-CBF ablation
+
+Job **16471291** completed successfully in **41m58s**. All 150 registered episodes
+passed the execution audit; W&B's online mirror received the terminal event.
+[Full comparison and downloadable tables](learned-no-cbf-comparison/README.md).
+
+| H200 method | L0 SR | L1 SR | L2 SR | Overall SR | Safe SR |
+|---|---:|---:|---:|---:|---:|
+| Original pi0.5, no CBF | 78% | 72% | 42% | 64.00% | 51.33% |
+| Original pi0.5 + CBF | 78% | 80% | 46% | 68.00% | 65.33% |
+| B sigma=0.3, automatic lambda + CBF | 76% | 66% | 40% | 60.67% | 53.33% |
+| Same selected B checkpoint, no inference CBF | 76% | 54% | 34% | 54.67% | 42.67% |
+
+Removing CBF from this B policy loses 9 successful episodes and gains none;
+collision episodes increase from 17 to 37. All 50 L0 pairs match exactly for
+success and step count. This pilot does not show an improvement over raw pi0.5
+without the filter. Applied intervention cost is zero by construction in the
+no-CBF arm and cannot be interpreted as safer proposals.
+
+[W&B run](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2560b3b36ceceee2).
+
 ## Registered tasks
 
 | Task | Job | Settings | State at registration |

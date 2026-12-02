@@ -1,0 +1,9 @@
+{
+  "job": "16471291",
+  "gpu": "NVIDIA H200",
+  "torch": "2.7.1+cu126",
+  "torch_file": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/dsrl_gpu_deps/torch/__init__.py",
+  "mujoco": "3.5.0",
+  "robosuite": "1.5.1",
+  "applied_cbf": false
+}

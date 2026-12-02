@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "raw": {
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/reports/h200-completion-20261201/records/raw150",
+      "test_sha256": "3921dc0f052df5b2eb041cba1be95529f082a350b55299f46122c78dfa6125e6",
+      "config_sha256": "a7ac7d5ce7c29881d105c01baa0173bb9c9c8ce2a3ba404136cd30763fb17203",
+      "jobs": [
+        "16427949"
+      ],
+      "wandb_id": "716d879766a7723b"
+    },
+    "base_cbf": {
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/reports/method-sweep-20261129/records/baseline",
+      "test_sha256": "8c2ab05c2ace9fbbb3577070b592b79da65699bbe212d74ed126fb120edaf400",
+      "config_sha256": "ad2c0b7890bd6a82a3e99d419762ed1c1099bcf7e90634372ab59ce4af175f41",
+      "jobs": [
+        "16349020"
+      ],
+      "wandb_id": "837727962fe1efff"
+    },
+    "learned_cbf": {
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/reports/h200-repeat-20261201/records/B-s030",
+      "test_sha256": "36395602cc597e43867cdda46dea3afa18c9fa4fbaa68f4775f7d7edcbceb2f3",
+      "config_sha256": "928aefba89eb8faade6772c2d65e92a3134d38269dfe320faab1c20dfda2f069",
+      "jobs": [
+        "16410400"
+      ],
+      "wandb_id": "bd3b1659cfc9a5c6"
+    },
+    "learned_nocbf": {
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup/reports/overnight-20261202/learned-no-cbf-comparison/snapshot",
+      "test_sha256": "67ed4e0b4c22d0c34441f21dedf3f991a4d96cf14fda695acf41a75d5ec2b4bb",
+      "config_sha256": "ce0e5a93a7c0029e9ce31f8e8098a702dc539b42d9b89edef6f667753c7c04fa",
+      "jobs": [
+        "16471291"
+      ],
+      "wandb_id": "2560b3b36ceceee2"
+    }
+  },
+  "exact150grid": true,
+  "paired_states_assets_seeds": true,
+  "same_trained_checkpoint": true,
+  "execution_audit": {
+    "passed": true,
+    "episodes": 150,
+    "raw_commands_equal_executed": true,
+    "applied_cbf": false
+  }
+}

@@ -7,11 +7,12 @@ from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'reports/overnight-20261202/learned-no-cbf-comparison'
+LIVE = ROOT / 'runs/rss-learned-no-cbf-20261202-B-s030'
 RUNS = {
-    'raw': ROOT / 'runs/rss-h200-completion-20261201-raw150',
-    'base_cbf': ROOT / 'runs/rss-method-20261129-baseline',
-    'learned_cbf': ROOT / 'runs/rss-h200-repeat-20261201-B-s030',
-    'learned_nocbf': ROOT / 'runs/rss-learned-no-cbf-20261202-B-s030',
+    'raw': ROOT / 'reports/h200-completion-20261201/records/raw150',
+    'base_cbf': ROOT / 'reports/method-sweep-20261129/records/baseline',
+    'learned_cbf': ROOT / 'reports/h200-repeat-20261201/records/B-s030',
+    'learned_nocbf': OUT / 'snapshot',
 }
 LABELS = {'raw':'Original pi0.5, no CBF','base_cbf':'Original pi0.5 + CBF',
           'learned_cbf':'B sigma=0.3, automatic lambda + CBF',
@@ -29,6 +30,17 @@ def sha(path):
 
 def main():
     final = RUNS['learned_nocbf']
+    if not (final/'tracking/test.json').exists():
+        assert read(LIVE/'finished-evaluate.json')['exit_code']==0
+        assert read(LIVE/'execution-audit.json')['passed']
+        # Capture only small, non-secret artifacts. Large traces stay on storage.
+        files=['config.json','manifest.json','runtime-evaluate.json','finished-evaluate.json',
+               'execution-audit.json','comparison.json','tracking/metadata.json','tracking/test.json']
+        for rel in files:
+            destination=final/rel;destination.parent.mkdir(parents=True,exist_ok=True)
+            payload=(LIVE/rel).read_bytes()
+            if destination.exists():assert destination.read_bytes()==payload
+            else:destination.write_bytes(payload)
     assert read(final/'finished-evaluate.json')['exit_code']==0
     audit=read(final/'execution-audit.json')
     assert audit['passed'] and audit['episodes']==150 and audit['raw_commands_equal_executed']

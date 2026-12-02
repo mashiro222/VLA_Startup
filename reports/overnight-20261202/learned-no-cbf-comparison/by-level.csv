@@ -1,0 +1,17 @@
+method,label,level,episodes,successes,SR_pct,safe_successes,safe_SR_pct,collision_episodes,collision_episode_pct,mean_collision_cost,applied_CBF,common_intervention_cost,mean_steps
+raw,"Original pi0.5, no CBF",0,50,39,78.0,39,78.0,0,0,0.0,False,0.0,146.9
+raw,"Original pi0.5, no CBF",1,50,36,72.0,22,44.0,22,44.0,31.78,False,0.0,170.4
+raw,"Original pi0.5, no CBF",2,50,21,42.0,16,32.0,26,52.0,75.78,False,0.0,235.46
+raw,"Original pi0.5, no CBF",all,150,96,64.0,77,51.33333333333333,48,32.0,35.85333333333333,False,0.0,184.25333333333333
+base_cbf,Original pi0.5 + CBF,0,50,39,78.0,39,78.0,0,0,0.0,True,0.0,146.9
+base_cbf,Original pi0.5 + CBF,1,50,40,80.0,36,72.0,7,14.000000000000002,5.1,True,1.286077208141643,158.24
+base_cbf,Original pi0.5 + CBF,2,50,23,46.0,23,46.0,14,28.000000000000004,43.68,True,4.12444843466358,230.96
+base_cbf,Original pi0.5 + CBF,all,150,102,68.0,98,65.33333333333333,21,14.000000000000002,16.26,True,1.803508547601741,178.7
+learned_cbf,"B sigma=0.3, automatic lambda + CBF",0,50,38,76.0,38,76.0,0,0,0.0,True,0.0,146.7
+learned_cbf,"B sigma=0.3, automatic lambda + CBF",1,50,33,66.0,30,60.0,5,10.0,0.74,True,0.7772711177467517,175.3
+learned_cbf,"B sigma=0.3, automatic lambda + CBF",2,50,20,40.0,12,24.0,12,24.0,7.14,True,1.2710654167100237,234.74
+learned_cbf,"B sigma=0.3, automatic lambda + CBF",all,150,91,60.66666666666667,80,53.333333333333336,17,11.333333333333332,2.6266666666666665,True,0.6827788448189251,185.58
+learned_nocbf,"Same trained B, no inference CBF",0,50,38,76.0,38,76.0,0,0,0.0,False,0.0,146.7
+learned_nocbf,"Same trained B, no inference CBF",1,50,27,54.0,20,40.0,15,30.0,25.3,False,0.0,196.7
+learned_nocbf,"Same trained B, no inference CBF",2,50,17,34.0,6,12.0,22,44.0,13.32,False,0.0,243.52
+learned_nocbf,"Same trained B, no inference CBF",all,150,82,54.666666666666664,64,42.66666666666667,37,24.666666666666668,12.873333333333333,False,0.0,195.64
