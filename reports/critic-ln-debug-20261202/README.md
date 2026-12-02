@@ -70,6 +70,31 @@ and input feature scales. It does not alter production code or train a replaceme
 policy. A fixed-checkpoint decomposition cannot establish whether using means
 would prevent divergence during training.
 
+The probe completed as **16471951**, in 4m14s. On exactly the same sampled next
+actions, replacing the cost ensemble mean with its maximum increases the current
+original target by **216.038 on average**, compared with an average immediate cost
+of **0.03859**. The analogous LayerNorm quantities are **1.7423** and **0.05469**.
+For reward targets, min10 lowers the original target by **127.174** relative to
+mean10; its entropy-backup contribution averages **-4.411**. All ten cost heads
+sometimes supply the maximum; this is not one single head always dominating.
+Feature-vector RMS is about one in both runs. These frozen-checkpoint measurements
+make extreme-reduction feedback a specific suspect, but do not establish which
+change prevents instability in training. Raw results and exact provenance are in
+[bootstrap-terms](bootstrap-terms/).
+
+The [termination audit](termination-audit.json) checks all saved training episode
+records for A, B and LayerNorm. Every failed episode reaches the 300-control-step
+horizon; there are no early failure terminations. Reward equals `-steps + success`
+for every episode, and no episode records a QP solver failure. The observed runs
+therefore do not show an early-failure reward exploit.
+
+At 00:39 EST, the debug supervisor's W&B sidecar was given explicit, previously
+verified destination arguments. The original pending launcher manifest was
+archived and its script hash updated; numerical code and scientific config did
+not change. The running no-CBF evaluation's model and simulation were left intact
+while its offline tracking process was replaced by an online mirror of the same
+canonical journal. Online status was verified for run `2560b3b36ceceee2`.
+
 ## Pending H200 work
 
 - **16471464:** dedicated eight-hour debug allocation; retains the allocation if

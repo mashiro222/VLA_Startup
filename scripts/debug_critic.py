@@ -232,7 +232,10 @@ def supervise():
     try:
         tracking_env=runtime_env(True);tracking_env.pop('WANDB_MODE',None)
         with (RUN/'tracking.log').open('a') as log:
-            sidecar=subprocess.Popen([str(ROOT/'.runtime/server/bin/python'),'-m','cbf_dsrl_v2.tracking','sync',str(RUN),'--follow'],env=tracking_env,stdout=log,stderr=subprocess.STDOUT)
+            sidecar=subprocess.Popen([str(ROOT/'.runtime/server/bin/python'),'-m','cbf_dsrl_v2.tracking','sync',str(RUN),
+                '--entity',tracking_env.get('WANDB_ENTITY','gliu386-georgia-institute-of-technology'),
+                '--project',tracking_env.get('WANDB_PROJECT','cbf-dsrl'),'--mode','online','--follow'],
+                env=tracking_env,stdout=log,stderr=subprocess.STDOUT)
         processes.append(sidecar)
         with (RUN/'server.log').open('a') as log:
             server=subprocess.Popen([str(ROOT/'.runtime/server/bin/python'),'-m','cbf_dsrl.server','--run',str(RUN),'--port',str(port)],env=runtime_env(True),stdout=log,stderr=subprocess.STDOUT)

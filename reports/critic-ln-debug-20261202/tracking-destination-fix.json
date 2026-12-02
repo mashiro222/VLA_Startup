@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-02T05:39:43.437885+00:00",
+  "job": "16471464",
+  "change": "Explicit known W&B entity/project and online mode in sidecar only; no numerical or evaluation change",
+  "previous_script_sha256": "f4bbab0081b15beae46658392604aa0c33b0d18c04d75f1de2e4b8d91f8c9857",
+  "current_script_sha256": "461dda3b08b24d9844fcbfc9aa9a8532f34282d7b83c97aa90d5b2c05207df52",
+  "archived_manifest": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/manifest-before-tracking-destination.json"
+}
