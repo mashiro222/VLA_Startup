@@ -1,0 +1,11 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 01:43:37
+Job ID:    16474320
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  env
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+{"run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202", "wandb_id": "ccd8742533949029"}
+Checkpoint/replay preflight passed
