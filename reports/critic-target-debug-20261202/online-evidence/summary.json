@@ -1,0 +1,14 @@
+[
+  {
+    "variant": "original",
+    "phase": "original",
+    "episodes": 10,
+    "complete_ten_trajectory_audit": true,
+    "initial_Q_mean": 4003.5695556640626,
+    "observed_cost_mean": 0.32638874996108186,
+    "initial_Q_return_MAE": 4003.2431669141015,
+    "upper_bound_violation_fraction": 0.997946611909651,
+    "negative_Q_fraction": 0.002053388090349076,
+    "last_Q_return_MAE": 2380.2988204956055
+  }
+]

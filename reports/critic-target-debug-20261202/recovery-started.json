@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-02T08:09:21.702827+00:00",
+  "allocation": {
+    "job_id": "16475899",
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "host": "atl1-1-03-019-2-0.pace.gatech.edu",
+    "time": 1796198206.4518518
+  },
+  "state": "RUNNING",
+  "previous_failure_archived": true,
+  "training_progress": {
+    "phase": "training",
+    "decisions": 650,
+    "episodes": 16,
+    "decisions_per_second": 3.480447404684731,
+    "eta_seconds": 1249.8393149526808,
+    "elapsed_seconds": 186.75759878603276,
+    "metrics": {},
+    "gpu": "10, 10245, 143771"
+  }
+}

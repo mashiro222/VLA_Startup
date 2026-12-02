@@ -1,0 +1,25 @@
+{
+  "exported_utc": "2026-12-02T08:24:57.236252+00:00",
+  "sources": {
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/config.json": "c5e32611d1996ce99d8f8f710b5e19fed58597e2059a10ad1fc4bebb37b72126",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t0-r0.json": "9a86b6c6869dd0f2de75fa15b301afb582deaa6151e4210380932be664f008fc",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t0-r1.json": "ab7767ad786a5091543ffb4e193ea82c1a12962d00eb9330676cc5e0a9bbfdaf",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t1-r0.json": "0993b5e2f0670c4639084eb63d2f74b38738b6c654efce55e7cf38ca57365f0c",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t1-r1.json": "bbca56c7d938e685c79504af871dfc05d72f1cfc357c81edd00f5a42d5082de3",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t2-r0.json": "68e781747ac52d0e8d25fa561d4fedb088779aeb469670eb78ebf289d3ff9020",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t2-r1.json": "0f9131c36a4594bc4962f2e07302c3082e7af1416f33602d9f0ff349c8ed7f88",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t3-r0.json": "6314649353ac361fc1ba926e05b7cb6213b16a6253d447cd7a8d984d7f9ee70b",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t3-r1.json": "e1c7d55dfee2d0fe8a55584391c28de71ae8732cfdf977488317737c0be64b19",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t4-r0.json": "ce112b1eee393261aed437cc93a06cbabeea52ce83507ce5885054ecae7f0a34",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/diagnostics/original-rollouts/t4-r1.json": "82c90a43fdffaac4df530eee50eaea5e35e1aac2f762935b15d3cd296df65dbd",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/config.json": "b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-01000.json": "946ba9fb676cafd7cd3d58065e3347ead84aa0d360f43ed96763e7f9a1633efd",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-01250.json": "a4c0dd061c893309f6233a3bccfeb574386bcff21f64e698995b0ba53086a9bc",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-01500.json": "88734c57848ae8f5b99343df8d09aec6182b63d113d3224bf4dbe2356a289a6a",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-01750.json": "5c5178989699470d796ce2b834b66f2358357d18a98dbe0b59d0e5333b365ada",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-02000.json": "d8102c2ef2da123a1a7bb5ea874a9da8ee99eebb4ae704ac06af97701b43ca0f",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-02250.json": "7ecd64463bae64caaeffaed3cc36abd1ab964604394c80ba5a6a8d781c493369",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202/diagnostics/decisions-02500.json": "6e3252b3782467a49b9d149ca3b6b3596b7d46eaa5719dd1c36eaec1406c54dc"
+  },
+  "script_sha256": "6dea40038c5570e62198ee323fd0380494b62cd79fa475cfb466616b22d464ac"
+}

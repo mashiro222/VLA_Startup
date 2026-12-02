@@ -1,0 +1,132 @@
+{
+  "job": "16475899",
+  "checked_unix": 1796199399.2689848,
+  "scope": "All25 complete warmup episodes ending strictly before1000 decisions; outcome/cost summaries vs original B-s030; not pixel-level equality",
+  "checked": [
+    {
+      "episode": "episode-00001.json",
+      "decisions": 60,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00002.json",
+      "decisions": 84,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00003.json",
+      "decisions": 120,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00004.json",
+      "decisions": 180,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00005.json",
+      "decisions": 212,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00006.json",
+      "decisions": 229,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00007.json",
+      "decisions": 289,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00008.json",
+      "decisions": 313,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00009.json",
+      "decisions": 345,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00010.json",
+      "decisions": 405,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00011.json",
+      "decisions": 465,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00012.json",
+      "decisions": 498,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00013.json",
+      "decisions": 517,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00014.json",
+      "decisions": 577,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00015.json",
+      "decisions": 610,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00016.json",
+      "decisions": 633,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00017.json",
+      "decisions": 693,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00018.json",
+      "decisions": 720,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00019.json",
+      "decisions": 749,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00020.json",
+      "decisions": 809,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00021.json",
+      "decisions": 869,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00022.json",
+      "decisions": 894,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00023.json",
+      "decisions": 915,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00024.json",
+      "decisions": 948,
+      "differences": {}
+    },
+    {
+      "episode": "episode-00025.json",
+      "decisions": 972,
+      "differences": {}
+    }
+  ]
+}
