@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-02T09:57:40.479984+00:00",
+  "scheduler_time_zone": "America/New_York",
+  "command": [
+    "sacct",
+    "-j",
+    "16471289,16471290,16471291,16471292,16471464,16471486,16471951,16472535,16473144,16473793,16474320,16474872,16474882,16475592,16475899,16475900,16477376,16478421",
+    "-X",
+    "--format=JobID,JobName%35,State,ExitCode,Elapsed,Start,End,Account,Partition,NodeList%35",
+    "-P"
+  ],
+  "known_goal_jobs": [
+    "16471289",
+    "16471290",
+    "16471291",
+    "16471292",
+    "16471464",
+    "16471486",
+    "16471951",
+    "16472535",
+    "16473144",
+    "16473793",
+    "16474320",
+    "16474872",
+    "16474882",
+    "16475592",
+    "16475899",
+    "16475900",
+    "16477376",
+    "16478421"
+  ],
+  "scope": "Overnight goal jobs only; auxiliary steps are retained in Slurm and individual reports, not counted as separate experiments."
+}

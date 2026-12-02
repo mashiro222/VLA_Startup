@@ -99,3 +99,10 @@ Two wrapper regressions passed with JUnit receipt; projected commands are audite
 against executed commands for every formal episode. Matched A job16477376 uses
 the same repaired critic architecture/targets and disables dual updates with
 lambda exactly0. Original LN control dev2500 reproduces historical SR57%.
+
+- 04:57 EST: LayerNorm-only control16475900 completed1h45m23s; all133 training
+and200 development outcome/cost summaries reproduce the historical same-seed run.
+Matched repaired A has completed5022 decisions and its10 fixed-policy MC checks,
+with finite gradients and3/5022 replay cost-bound violations (maximum excess0.594672).
+B formal150 job16478421 started04:55:23 on H200 node9; wrapper tests/model startup underway.
+[Actual overnight job history, including failures and cancelled preallocation](job-history.csv).

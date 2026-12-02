@@ -1,0 +1,19 @@
+JobID|JobName|State|ExitCode|Elapsed|Start|End|Account|Partition|NodeList
+16471289|nocbf-validation|COMPLETED|0:0|00:02:47|2026-12-02T00:16:48|2026-12-02T00:19:35|gts-jli741-paid|cpu-small|atl1-1-02-011-8-1
+16471290|critic-ln-tests|COMPLETED|0:0|00:03:56|2026-12-02T00:16:48|2026-12-02T00:20:44|gts-jli741-paid|cpu-small|atl1-1-02-011-8-1
+16471291|rss-learned-nocbf|COMPLETED|0:0|00:41:58|2026-12-02T00:31:05|2026-12-02T01:13:03|gts-jli741-paid|gpu-h200|atl1-1-02-012-23-0
+16471292|critic-ln-debug|CANCELLED by 3571051|0:0|00:00:00|None|2026-12-02T00:21:06|gts-jli741-paid|gpu-h200|None assigned
+16471464|critic-ln-debug|FAILED|1:0|00:36:10|2026-12-02T02:10:27|2026-12-02T02:46:37|gts-jli741-paid|gpu-h200|atl1-1-02-012-16-0
+16471486|critic-saved-audit|COMPLETED|0:0|00:05:01|2026-12-02T00:22:10|2026-12-02T00:27:11|gts-jli741-paid|cpu-small|atl1-1-02-018-17-1
+16471951|critic-bootstrap-audit|COMPLETED|0:0|00:04:14|2026-12-02T00:32:23|2026-12-02T00:36:37|gts-jli741-paid|cpu-small|atl1-1-02-018-14-1
+16472535|critic-bootstrap-probe|COMPLETED|0:0|00:05:06|2026-12-02T00:53:27|2026-12-02T00:58:33|gts-jli741-paid|gpu-h200|atl1-1-02-014-9-0
+16473144|critic-bootstrap-long|COMPLETED|0:0|00:18:56|2026-12-02T01:03:08|2026-12-02T01:22:04|gts-jli741-paid|gpu-h200|atl1-1-03-020-11-0
+16473793|reward-bootstrap-long|COMPLETED|0:0|00:18:22|2026-12-02T01:19:39|2026-12-02T01:38:01|gts-jli741-paid|gpu-h200|atl1-1-03-019-2-0
+16474320|reward-ln-bootstrap-long|COMPLETED|0:0|00:20:34|2026-12-02T01:40:15|2026-12-02T02:00:49|gts-jli741-paid|gpu-h200|atl1-1-03-020-18-0
+16474872|critic-target-debug|FAILED|1:0|00:34:39|2026-12-02T02:11:44|2026-12-02T02:46:23|gts-jli741-paid|gpu-h200|atl1-1-02-012-16-0
+16474882|plot-reward-bootstrap|COMPLETED|0:0|00:00:33|2026-12-02T02:02:22|2026-12-02T02:02:55|gts-jli741-paid|cpu-small|atl1-1-03-003-6-1
+16475592|render-node-control|COMPLETED|0:0|00:03:42|2026-12-02T02:40:04|2026-12-02T02:43:46|gts-jli741-paid|gpu-h200|atl1-1-03-019-2-0
+16475899|critic-target-debug|COMPLETED|0:0|01:21:01|2026-12-02T02:56:44|2026-12-02T04:17:45|gts-jli741-paid|gpu-h200|atl1-1-03-019-2-0
+16475900|critic-ln-debug|COMPLETED|0:0|01:45:23|2026-12-02T03:07:17|2026-12-02T04:52:40|gts-jli741-paid|gpu-h200|atl1-1-02-014-9-0
+16477376|critic-target-A|RUNNING|0:0|00:57:42|2026-12-02T03:59:58|Unknown|gts-jli741-paid|gpu-h200|atl1-1-03-020-11-0
+16478421|repaired-cbf-eval|RUNNING|0:0|00:02:17|2026-12-02T04:55:23|Unknown|gts-jli741-paid|gpu-h200|atl1-1-02-014-9-0
