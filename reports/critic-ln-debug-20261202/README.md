@@ -95,15 +95,57 @@ not change. The running no-CBF evaluation's model and simulation were left intac
 while its offline tracking process was replaced by an online mirror of the same
 canonical journal. Online status was verified for run `2560b3b36ceceee2`.
 
-## Pending H200 work
+## Fixed-actor causal cost-target probe — complete
 
-- **16471464:** dedicated eight-hour debug allocation; retains the allocation if
-  a worker fails and waits for an explicit repair/retry signal. Stages include
-  matched replay stress tests, fixed-policy Monte Carlo checks, and an online
-  instrumented LayerNorm pilot evaluated only on development states.
-- **16471291:** original selected B sigma 0.3 checkpoint evaluated without applying
-  inference CBF, using the unchanged 150 paired formal-test episodes. This is
-  managed and recorded in the main worktree's overnight report.
+Short job **16472535** ran 10,000 updates per arm. Its max-target arm reached
+mean Q=2.713 versus 0.390 for mean-target; this short run alone did not reproduce
+the original catastrophic failure. The registered extension **16473144** then ran
+**80,260 updates per arm**, matching the original training's critic update count,
+and completed in **18m56s**. The first 10,000 max-arm updates exactly reproduced
+the short diagnostic's recorded numerical metrics.
 
-Both were pending for priority when this report was written. Queue estimates are
-not guarantees. See append-only experiment log and jobs JSON for later updates.
+Only the TD target reducer changed. Both arms used the same fresh no-LayerNorm
+critic initialization, the original frozen final B actor, the same 5012 L1
+training-replay transitions, paired minibatches and actor noise draws, Adam and
+Polyak settings. No actor, reward critic or lambda updates occurred. Initialization,
+first/last draw hashes, final sampling RNGs and unchanged actor weights passed
+checks. The second arm verifies the pair; the first arm's `paired_rng_end_verified`
+field is false because it is the reference, not because pairing failed.
+
+| Endpoint after 80,260 critic updates | Maximum TD target | Mean TD target |
+|---|---:|---:|
+| Mean of max-head Q on fixed diagnostic replay batch | 2656.697 | 0.337 |
+| Maximum max-head Q in that batch | 4253.550 | 3.177 |
+| Fraction above state-specific cost bound (+0.05 tolerance) | 100% | 0% |
+| Last minibatch TD loss | 8395.854 | 0.000947 |
+| Last gradient norm | 197044.422 | 0.0533 |
+| Mean ensemble spread | 198.941 | 0.0629 |
+
+This isolates extreme-head target selection as sufficient to reproduce numerical
+failure **under this replay, network, optimizer and update regime**. It does not
+prove that maximum reduction always fails, that mean Q is unbiased, or that a
+replacement online policy succeeds more often. The fixed replay is off-policy.
+No original policy, baseline or formal-test result was changed.
+
+- [Registered short diagnostic and data](cost-bootstrap-probe/)
+- [Registered matched-budget diagnostic and data](cost-bootstrap-long/)
+- [W&B matched-budget run](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/cda9719b3c55e215)
+- [Actual online training Q/lambda curves](training-critic-lambda.png), [PDF](training-critic-lambda.pdf), [provenance](training-critic-lambda-provenance.json)
+
+## Work in progress
+
+- **16473793:** matched-budget fixed-actor reward-critic min10 versus mean10
+  target probe; alpha and entropy backup are held fixed. It uses no environment
+  rollouts or test data. [Registration](reward-bootstrap-long/registration.json).
+- **16471464:** dedicated eight-hour debug allocation remains queued at 01:24 EST;
+  retains allocation on worker failure. Its original registered stages include
+  replay stress tests, fixed-policy Monte Carlo checks and an online instrumented
+  LayerNorm pilot evaluated only on development states.
+- **16471291:** learned no-CBF formal ablation completed, all150 episodes audited;
+  [main-worktree result](https://github.com/mashiro222/VLA_Startup/tree/main/reports/overnight-20261202/learned-no-cbf-comparison).
+
+An isolated worktree/branch `codex/critic-mean-target-debug` is preparing an
+explicit opt-in mean-TD-target repair candidate. Old min/max defaults and old
+checkpoints remain unchanged. Its purpose is to check whether removing this
+feedback also helps online learning; numerical stability is not a performance
+claim. See append-only experiment log for later updates.
