@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "reports/method-sweep-20261129/records/baseline/tracking/test.json": "8c2ab05c2ace9fbbb3577070b592b79da65699bbe212d74ed126fb120edaf400",
+    "reports/h200-repeat-20261201/records/A/tracking/test.json": "4f4ec4dbafb2ff0aebe252c0cdc3c673ed605ae5ccf4bf6d8f8682f589f536e2",
+    "reports/h200-repeat-20261201/records/B-s030/tracking/test.json": "36395602cc597e43867cdda46dea3afa18c9fa4fbaa68f4775f7d7edcbceb2f3",
+    "reports/method-comparison-20261201/snapshots/LN-B-s030/tracking/test.json": "e9a46a1a4ae1745d3e4d22b87905a5ac8e18e178fc6a819b38068ef779fc3c07"
+  },
+  "registry_sha256": "e7ab5ced0fc83894c4ed260d9fe157c3589f24b08b4af36dffa7ccd9cf3ce9ec",
+  "script_sha256": "bb6b827eb301a0ccf386fcfb0620e4ad40c4334b19975a4b71d692d612bb3fc8",
+  "interpretation": "Descriptive post-hoc analysis of already published tests, not an extra evaluation, parameter-selection rule, or causal estimate. Outcome conditioning changes the comparison population."
+}
