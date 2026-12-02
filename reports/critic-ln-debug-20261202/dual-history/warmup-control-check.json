@@ -1,0 +1,678 @@
+{
+  "checked_utc": "2026-12-02T08:01:11.628517+00:00",
+  "reference": "B_s030",
+  "fields": [
+    "task_id",
+    "init_index",
+    "repeat",
+    "seed",
+    "SR",
+    "steps",
+    "CC",
+    "cumulative_intervention_action",
+    "clipping_steps",
+    "mean_clipping_action"
+  ],
+  "float_rtol": 1e-08,
+  "float_atol": 1e-08,
+  "scope": "Complete episodes ending strictly before1000 decisions. Compares episode summaries, not full states/pixels; sigma-dependent cost excluded. No optimization was run.",
+  "results": {
+    "A_lambda0": {
+      "matched_episodes": 25,
+      "last_decision": 972,
+      "pairs": [
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00001.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00002.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00003.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00004.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00005.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00006.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00007.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00008.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00009.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00010.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00011.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00012.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00013.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00014.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00015.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00016.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00017.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00018.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00019.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00020.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00021.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00022.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00023.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00024.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00025.json"
+        ]
+      ]
+    },
+    "B_s030": {
+      "matched_episodes": 25,
+      "last_decision": 972,
+      "pairs": [
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json"
+        ]
+      ]
+    },
+    "LN_B_s030": {
+      "matched_episodes": 25,
+      "last_decision": 972,
+      "pairs": [
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00001.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00002.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00003.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00004.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00005.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00006.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00007.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00008.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00009.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00010.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00011.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00012.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00013.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00014.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00015.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00016.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00017.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00018.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00019.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00020.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00021.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00022.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00023.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00024.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00025.json"
+        ]
+      ]
+    },
+    "B_s020": {
+      "matched_episodes": 25,
+      "last_decision": 972,
+      "pairs": [
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00001.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00002.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00003.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00004.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00005.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00006.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00007.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00008.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00009.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00010.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00011.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00012.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00013.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00014.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00015.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00016.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00017.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00018.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00019.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00020.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00021.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00022.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00023.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00024.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00025.json"
+        ]
+      ]
+    },
+    "B_s050": {
+      "matched_episodes": 25,
+      "last_decision": 972,
+      "pairs": [
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00001.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00002.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00003.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00004.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00005.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00006.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00007.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00008.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00009.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00010.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00011.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00012.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00013.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00014.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00015.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00016.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00017.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00018.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00019.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00020.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00021.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00022.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00023.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00024.json"
+        ],
+        [
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json",
+          "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00025.json"
+        ]
+      ]
+    }
+  },
+  "source_sha256": {
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00001.json": "d10e2b006c44c47294047b0b04de4afaf0d0e38bec4ebdeaf63896976bf2cd16",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00001.json": "dfa10326f08f1ca6f9fcab88c3d8b7936b408d3fea7662ce1c370d7d943343ef",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00002.json": "db977dbf8cb75d69cf4414d026c7865454b1b86752cc582f116f3476db001045",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00002.json": "05167bd356237cd0b43c3bccbd8f4d8277049e6f9f4de45f8503aaa563cd2a1e",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00003.json": "8f8fbe81fe29ea7808d783293bb89a38f3a5bf5c8a078045225c7608ffaf0c3b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00003.json": "ed1d42bdadb9be7ffabcb55fb2a45caecd6727eceafca1eb32a02529be718b35",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00004.json": "8a131e041b32c6d17ae3236bf683ebabbf96592db99f4b2e314ecd2c4cf44d8d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00004.json": "39e45b991a8079864a2783179ab497d2e2e7394a42e7fb74d90128bab9127a72",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00005.json": "c5338f542a14731741e259eba74b1ce8b31b397ada6e2f7839a8a386cb845035",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00005.json": "e491839548295eb37200c71bc3e1dcdd2f8bcab3dc96c8a82c25e3a970166b7a",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00006.json": "9fdb852c28d0c024a8997bbc4e021dbc143ae19d6c4d15311ed16b0682e5743b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00006.json": "e1d8ae06c0f7f3f685709c4c195bdd3f8f1cab47f358429c8d411635a1173f32",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00007.json": "25649aabdfa242a58f5dce10783b2c8dd1d0c382e79167dba369a8d88603fd6e",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00007.json": "9c23b15834120d9ac0cea51c7e231b42e0a78c9d47971f18a255c906bf1e720c",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00008.json": "fdb6005e14d87ad0fd1e487580fcdd6353775f9960f0d029ccb822fc57803a9d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00008.json": "ef2c947620809a7b5f273aa59d6dcdc72aef34a52c31fdc23ec05ef255833a34",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00009.json": "f762ecf588b72a139ed07fed1c1d5fc8b204c8a9e703e308cdc84c1dc7c7067d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00009.json": "c94afce5da033441c4e67351473a2cd30e713093593e4a464695428ded1e484b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00010.json": "a4b142e0f2674463173485701b8f1c7502bf5a3a545014c26679b6adc5b482c0",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00010.json": "623008079071dfe08a226af37bca05eef9a71bf2fb7928b5dde8d4577c74c293",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00011.json": "d7223fed4402401bc71e4d0b86e7dca5adbe110f24d1042706b1bcd2eca50e6a",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00011.json": "390d1f2a111432fa18bacefec37e54d72db988fbc9d88a75dab2c6e7dc248d40",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00012.json": "dff59751f3096240dc5d3472fdd8d676657b845b74ad1553783b6b449fb3c3c1",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00012.json": "5a5901efa59528b34cc3cf82a4add687e8047c5be7278f762e74859bc57bfee5",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00013.json": "e4983d77d8c150774389166c488c8c1ba3829d5d45ce93128e6de8c7cbf765cb",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00013.json": "2061677859b13e7408b43defea851f99f325c70e7edae0b142c49a12448087e1",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00014.json": "90af755da2dfd0fde7158c9dc986bef91d8b8780b4777a2602e728f6e1cef9a0",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00014.json": "0a583300e1882c6620357529c2ee161dd3f443cfc1ce0c6fbb92922c228374ef",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00015.json": "3495d8d51e6b51fb6a1dbafc806e05304507bac6a641c2b225bc7d552df06511",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00015.json": "830070cd81363ce07804b8f390b626a74fa66a27858ce8cc799d4f5424f19a2f",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00016.json": "681b8f36dd727a73b7b64b09079f667cf3573612a58f068bc702e3390a6e6e97",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00016.json": "5af51b5aa0764c2c25fbb3cb1c47de64af2bcdd2e18c57d15a9da494e975693f",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00017.json": "b959e0d7c101daa76398079932c625b1a99b7a14b2304f11f853fa51821b3332",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00017.json": "d29893a35be6110b2dc6caf5955638f57aa94a551fbf019bfc8d3415c128df6b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00018.json": "17300e0cb8de9f78b3fa65434f550bea871533799028ed95b54dc1294f0aef0a",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00018.json": "e4b7547b4e3a4473ce74cc98930a238a22f15b29dd1c9f49e8e6428fd93ce35d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00019.json": "ff95b817b15258e03700379c197be9446aed992fcc9524acd5b116ed63415998",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00019.json": "900cd01c8b12447653fadaa49131ea793a8875c5b3f9ca314acded8bd959c7ac",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00020.json": "19a65b7a883e6024999ea0117fee6803718dbc09fb74aeb2f99640f2f60d3772",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00020.json": "184e7c17a7567397b803bfb6c0d3107e5b7beecf1e2e05ef520fb832b9805770",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00021.json": "4fdebdfe6cc25fcca76902f65a152b1292ce1fb5caca2831979e96ec98c1d13a",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00021.json": "3b2e207cf083d09870d358f1c0f09480a699d7b12aa03bca81738cd26bfe1b9a",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00022.json": "181e79ac8fa52e291d36ec57eb826e694e863bb67f77685f7513b547c294c327",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00022.json": "64b80adcd2c5bf66509a348b248c4315f88535e5928d669603dd7aa2f0341cd1",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00023.json": "0cf8d4e9612ced445368d4b8daabdf25cccf30e0cbcc05bfa0f7e21d6454695f",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00023.json": "242b8d3e04fbe48be8fc1a8920ea467f829f6b23b3cf46db07f3d2998698e152",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00024.json": "2455cae2be9f5f967472469f0dea969287807593d1a0410a62f4dfdf253fe4d3",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00024.json": "97470ce782010a03ef47e9047289bfaec9292dc8c939765c1d84d8f0f559617d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s030/training/episode-00025.json": "961fd27fef8a8554199a26f3a56a16d49cd66cc3c2db135068961e04cb508a1d",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-A/training/episode-00025.json": "9321307e5d5bb03cc857259bb3e6f176aaa6d11796f54ef07f1070ba7408af7e",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00001.json": "bd381896dd2cd849098659b3cd72699cdb1ee3962ae0d2e76795c5256d38f772",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00002.json": "815e5bd7d807a35b3d7e7b6bb2b8c94bc566f10171c9fd0cec525a47298ee782",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00003.json": "f8837f8476a7784375eb4025df8eba14699bb8313899b15f31f8e45991075e3f",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00004.json": "7a3abce56d695a8e2b476dc9266df54b117451743fa0d78e11988fadf1193a41",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00005.json": "7c9c6d0069051c17f6ee1e226d7dd36c0081b8c60d1ba57620518e02d2cbb120",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00006.json": "33700e0c417e26b5874f06e42b7a859a65ddcea31aa32b0adba5c29370dc6ed3",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00007.json": "5abcc1f3b132b2021077c1c13552e5da73d862a86713e89b2505c2b324179327",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00008.json": "7c06082cb75d35e9c99e189feba3ad22cfad024498a1501579990f65403b28ff",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00009.json": "bb5894f73e55108bbb302dbeb955e381c8eab7708e7b61d71007001005991f44",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00010.json": "601c4f7f211badfd32b81366b532cbad25b82b12cc75e3072d958b2ffe8e9699",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00011.json": "e0e1268b3268d285139808e2433f3071154f17f8c8169a02396cdd6d1c310c78",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00012.json": "d514d202e6531f3e762c841a1c5ee4d8663339e7d9a5e48829ae7ea2c9a071cc",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00013.json": "5a034bd50ed0dfddf7d33010141bc5d4b858e8bec5d9d7536ceb7dbb59b916ce",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00014.json": "c38c1528d6b7530e442f341381f12bb8034684140f74dda52fd06a33fedef0b1",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00015.json": "b63844423d9c11f6ae4010bbf94c29c3fc45a48088dd1dd3169f92b0d25f8de6",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00016.json": "01d5158c26270a1fa9f1430d646cc9c8b09e31d5459a1f2c17304317f18c4503",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00017.json": "aef9d41c9c0f9106b7044176af873fa00fb96f1ae38a5053c587e64292686b83",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00018.json": "e56d544cec67f31075c9fe6a200ce39ee1852c5e6b41e1ccd81af71f4a155384",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00019.json": "60123ac10be48621171d2bf639bf65f74a2bb273b121517ab7699f3ce0f601ba",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00020.json": "3b5a75df50116eda4e092a04f70b82491df813fa0731629630b0c4f5497f44c1",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00021.json": "e01ecf04fa86b0f2df229b53799cf2d6465794f232da60a4ff450ebc627cfdab",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00022.json": "4450d9e2e1a756b0dc387de381405a8387781d47a8afd7bbfd2d88170e7c468b",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00023.json": "8465fe4e2d1f69ab07cb419eece5a7b967b22073ea5299b8509f4868b004d17c",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00024.json": "980bd0d462c343bb5c12a981bbd6b7b7ab9fee7ad133e23fefa7af82325cb092",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-layernorm-20261201-B-s030/training/episode-00025.json": "7f6ca83f5aaec9e8ed19df719b3b3ce2ec2229aaf51fa680024c8bf1853683eb",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00001.json": "df43089f76aff150890172a1df8283a9c082efc9bce52308aec1cfee6a881c02",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00002.json": "80878e7effb3a8b52b8280c0dbaf6aab3dc45dd7590c10b5969eeac982bb4b0e",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00003.json": "36c73fb3ef5f426db9ac46028e82b63a25137d30ac8871cde438406f24627431",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00004.json": "e3ee242548dfe798e05e5a6e99aa5e5cccccee27d000334b127485c75db2bd60",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00005.json": "9ec2b825d0edf959ec5431d4364b6963d66d4884726802066cb25e6cfdc64951",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00006.json": "148d03e0e666d177b47d16698e68b6917075a522b48aa7490ce99141e6afcacf",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00007.json": "0e92fb98e4c6ba2f55769afc2c5ec83cf571d824a1e52ae57dbac006a71e7ed9",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00008.json": "a3d4a7d6a15f0706945978f0ced93d29722ba3df014e15474fb8ad63e5778490",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00009.json": "490b6e620ab236ffceaf5eeb2fd717a163d92b8fb2a9b6754b860769dc353e62",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00010.json": "2df5a12c8e0bdf2f2038d34daa24bea090e969edb7ecd96f044a3870d08701bf",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00011.json": "9d75b16cbba1e5ef0179ccfcd1e4e571f189b400b287b5697915248fabdd3592",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00012.json": "037eeb678a0e523e463fea2d6c571c97892a1a0064c057d3ad2758ddda77fac6",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00013.json": "e971d70119f0e4b215b78c1e807506b1645214d428877d2235df26246f87b894",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00014.json": "7c041e55c9cffaa934c660470c0184b1091b315ed1a41863d4f00002359e34b2",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00015.json": "47a9656f2bdad31446a60c440d788071f7f689c0c86ab1a0e38e375b514d0e27",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00016.json": "47151e096e9a9188159e80ea55c3cc410b2e0744804448d1241b0c0a5f96e69c",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00017.json": "be1ce6d979162a68b5abccfafb4d00961c2ad7100907f406d5c0e27716440ecb",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00018.json": "9f9da9b26a65a80a6285dd9f2b0ce3ce5c6f01e3d91deb312a05bf7e1519fe06",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00019.json": "fa720340916a095cebfe8e8f01d38a748568c3ec20a399ad086e61eb9839e057",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00020.json": "32a81404a2deb37c04745cc3e54f7d9940324a962927b4abbc986a317f800e84",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00021.json": "ad1991f97ff299a67c0aaee799fa4d836a231b131297de30afc4e353e0075d8f",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00022.json": "a366423fc2368a9be4800af566bfb1af5471462a79b980ea00d2126bff93818c",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00023.json": "088f9190816be42d292cef2fb0349f72c6f10808afe8d50ef1b1c6b443404511",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00024.json": "2e41244377562ef7938f87ae8ee6eb108ebb6277463609400fe95e4b3670b252",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s020/training/episode-00025.json": "87d3d283bfd2333fe05dd6671f34108082df06e7556859ea491e35cad5bf6c63",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00001.json": "89a2b9413acc508b90e544f042eeef20e4be6fb6a1a4cbbcd350e214cbd9e538",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00002.json": "f864c6e325f7305fbb51c4e01baa3956046c3d0188e3bd7e6b6e8e1fe77d8197",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00003.json": "e13ec63c3775582cb61a529b26b83c1d07c246eac4c576887dbd6dfe229f3abf",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00004.json": "151bf5f92888ff17ebfc12080ae1d2cacec5031c6fdadc8baa5b5fd0def3f426",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00005.json": "bf2ee5f7add681b70a754f493b3afa5443103e5adff9be3be1fb506339d6fddf",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00006.json": "3ac89da2611b2520c563fac257f1b64fc345beb91491ce53eeb4462c8a5c3850",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00007.json": "17e2376da381095769b4a78ea9f6ca4715a844812dde1805a303f3d5401f7b1f",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00008.json": "1b3671f641e66cbdb8bd611c1e66aa2ce77c5593c946427e429e02b3f2cfca2c",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00009.json": "298014f2a620c577a688a26aaf5e814b2cade06188bd2578a913f66597c99c28",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00010.json": "e37f996764305ea5f6157197e2cb205a944e9d6b2601f02d7d33a9d61e3dd01b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00011.json": "193174a7c2d5557307ce0a998bd5351760ba09a3b2f90c15444ac4e815c541be",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00012.json": "b1fe7b51251d5fa0e9290bf406cff47ebee9bfbdd3202598bad0e66577a7b2f2",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00013.json": "e2a3d212a2f0c89bdcf1506f80055bac1ec6673b481843c9eaf8a8700de7f543",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00014.json": "0fcb142351e91ac48dfe007c6b0d23a450a1581f517e275c148bb9a4a8b9b30b",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00015.json": "9dcd3f9285c151d8be10bd18bf2a0389a7a1184b3df11ea4cdf5177244ed55d5",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00016.json": "29425bc551adb70dbf8dd3b38a8cbbb5c02afbaed983faeacca3c419f85cdfe5",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00017.json": "6df52b5714653e58877d4ce976ca096d82ec6c6303926c402d2fc8bd02bd21a1",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00018.json": "afc5cc2f3b8be5ec3bdfd3832afb465ae70663f45788f1eaf46786b15fb1dc73",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00019.json": "ed5425e2c17820768bd60e9643e1beb465e3b61d401bc8cd913d576977b56bbe",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00020.json": "96f44916316a47cff5c0b2d826a9564345fd859a0638640e38ac680798399f90",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00021.json": "dc4b70f8d6daafb7f49b2f762ab86144931265b8c23fac780444e12badbedf34",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00022.json": "d63b4aeab3efa691639cc07e7d72fdba24286d916d14d9532a4a44ad0b47fcbc",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00023.json": "6f49b645c5db586e0bd1ea2b6e31a90a4f9888905f109e5e455d97b43ec43b38",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00024.json": "6b3498363313db54e9a291f11b266ffe919c9d7db8276e4893aef96c72587464",
+    "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-h200-repeat-20261201-B-s050/training/episode-00025.json": "87207bdfd77c79ca37df80b3b44ef7bffd8bba98490f928809c7ecf1499b7497"
+  }
+}
