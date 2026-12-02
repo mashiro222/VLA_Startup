@@ -4,6 +4,7 @@ Ten fixed-policy trajectories per phase use five L1 tasks, training initial stat
 
 | Variant / phase | Episodes | Initial cost Q | Observed cost return | Initial MAE | Q above finite-horizon bound | Last-action MAE |
 |---|---:|---:|---:|---:|---:|---:|
+| LN-control / layernorm | 10/10 | 21.2793 | 3.4384 | 18.7980 | 27.59% | 9.3351 |
 | LN-control / original | 10/10 | 4003.5696 | 0.3264 | 4003.2432 | 99.79% | 2380.2988 |
 | repair / mean_targets_final5000 | 10/10 | 1.3422 | 1.8867 | 1.2976 | 0.00% | 0.0468 |
 

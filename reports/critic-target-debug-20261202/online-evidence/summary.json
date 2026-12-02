@@ -1,6 +1,18 @@
 [
   {
     "variant": "LN-control",
+    "phase": "layernorm",
+    "episodes": 10,
+    "complete_ten_trajectory_audit": true,
+    "initial_Q_mean": 21.27932071685791,
+    "observed_cost_mean": 3.438353005282499,
+    "initial_Q_return_MAE": 18.798020347495342,
+    "upper_bound_violation_fraction": 0.27593818984547464,
+    "negative_Q_fraction": 0.0,
+    "last_Q_return_MAE": 9.335065034604552
+  },
+  {
+    "variant": "LN-control",
     "phase": "original",
     "episodes": 10,
     "complete_ten_trajectory_audit": true,

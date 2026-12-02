@@ -1,0 +1,10 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 04:15:37
+Job ID:    16475900
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  python
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+Saved critic-calibration.png and .pdf
