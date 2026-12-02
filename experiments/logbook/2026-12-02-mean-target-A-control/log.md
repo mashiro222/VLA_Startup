@@ -1,0 +1,77 @@
+---
+id: 2026-12-02-mean-target-A-control
+title: Matched lambda-zero control for numerical critic repair
+status: running
+created: 2026-12-02
+updated: 2026-12-02
+hypothesis: A control with the same repaired critics separates reward-only noise RL from the additional intervention-cost objective.
+key_metric: L0/L1 development safe_SR, SR and intervention; numerical calibration
+key_value: TBD             # the current headline number; update as it lands
+baseline: Matched repaired B sigma0.3 automatic lambda; development pending
+method: Same critic-only LayerNorm and mean reward/cost TD targets as repaired B sigma0.3; original actor unchanged; lambda_mode off and lambda exactly0; inference CBF enabled.
+tags: [H200, critic-debug, matched-control]
+code_commit: <git sha or "dirty@sha">
+artifacts:
+  checkpoint: path/or/url
+  logs: path/or/url
+  report: path/or/url       # link to the experiment_report write-up once it exists
+---
+
+# Matched lambda-zero control for numerical critic repair
+
+## Goal & Hypothesis
+A control with the same repaired critics separates reward-only noise RL from the additional intervention-cost objective.
+<!-- 2-4 sentences, written BEFORE running. The question, why it matters, the expected outcome,
+     and the decision that hinges on the result. Link the prior experiment if this is a follow-up. -->
+
+## Method
+<!-- The APPROACH, recorded before running. Distinct from Settings (which is the exact knobs):
+     this is *what technique is under test*. Be explicit about which method/ablation arms are ON vs
+     OFF — this is what separates a plain baseline from "+our contribution", so a result is never
+     mis-attributed. State the prior/base method this builds on. -->
+
+| Aspect | Value |
+|--------|-------|
+| Learning method / objective | e.g. pi0.5 flow-matching BC + FAST-token CE |
+| Key techniques | e.g. relative-EEF action space; own quantile norm-stats |
+| Arms ON | e.g. — (baseline) |
+| Arms OFF / ablated | e.g. contact/bbox aux head, CFG quality-meta guidance |
+| Factorial position | e.g. control cell of the 2x2 (aux × CFG) |
+
+## Settings
+<!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
+     Immutable: if something changes mid-run, add a line to the Results log, don't rewrite here. -->
+
+| Item | Value |
+|------|-------|
+| Model / config | |
+| Data | name, size, version/commit |
+| Hardware | GPUs x N, partition, SLURM/job ids |
+| Hyperparams | lr, batch, steps, seed, schedule |
+| Init / from | e.g. init from checkpoint X |
+| Baseline | what we compare against |
+| Launch command | `exact command` |
+| Code commit | sha / branch |
+| Throughput (measured) | s/it, samples/s, and the ETA it implies — fill in within minutes of launch |
+| Utilisation (measured) | GPU %, dataloader workers, host load vs cores. **GPU ~0% = starved, not "fine"** |
+
+## Results log
+<!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
+     corrections are new lines. Log milestones, eval numbers WITH their breakdown, crashes+fixes,
+     decisions. This is the audit trail. -->
+
+- `YYYY-MM-DD HH:MM` started — <note: job id, node, initial loss>
+-
+- `2026-12-02 03:56` Prelaunch registration: repaired B completed5058 decisions, final costQ initial mean1.342 vs fixed-policy return1.887 (10 training-state MC trajectories); original checkpoint4003.57 vs0.326. Final replay costQ max9.626, critic cost gradient norm0.0577, reward gradient32.257; residual bound violations7/5058, so stability improved but not perfect calibration. Historical A shares the divergent-critic implementation, motivating this matched A rather than attributing all repair gains to cost. Copy repaired B config exactly except branch/group/variant and learner lambda_mode off, initial_lambda0. Seed7, five L1 tasks init10–39,5000 decisions,warmup1000,UTD20, saved2500/5000 milestones,10 fixed-final-policy MC episodes, both milestones dev L0/L1 init40–49, same selection rule; NO formaltest. Same paid account gts-jli741-paid,inferno,nice0,1H200,6CPU,64G,3h max,exclude node16; estimated max$4.24, available$5647.35. Shared worker and supervisor; failure retains allocation. No new branch chosen from formal-test scores.
+
+## Summary
+<!-- The scannable headline. Update as key numbers land. Bold the best. -->
+
+| Variant | {{key_metric}} | Notes | Status |
+|---------|----------------|-------|--------|
+| **this run** | TBD | | running |
+| baseline | | | done |
+
+## Interpretation
+<!-- Filled as understanding forms. What the numbers mean, surprises, root causes, next steps.
+     Keep it honest — a null/negative result recorded clearly is worth more than a buried one. -->

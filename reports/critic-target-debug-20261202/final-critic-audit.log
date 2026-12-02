@@ -1,0 +1,16 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 03:48:16
+Job ID:    16475899
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  python
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+Traceback (most recent call last):
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/scripts/audit_final_critic.py", line 88, in <module>
+    audit(args.run,args.out)
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/scripts/audit_final_critic.py", line 24, in audit
+    raise RuntimeError('H200 required')
+RuntimeError: H200 required
+srun: error: atl1-1-03-019-2-0: task 0: Exited with exit code 1

@@ -88,7 +88,7 @@ def export(runs, destination):
         script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()),indent=2)+'\n')
     lines=['# Online critic diagnostic evidence','',
            'Ten fixed-policy trajectories per phase use five L1 tasks, training initial state10, '
-           'and two fixed stochastic-policy seeds. Partial phases are explicitly labelled. '
+           'and two registered episode seeds that also seed the noise policy. Partial phases are explicitly labelled. '
            'These are noisy calibration checks, not success-rate benchmarks or independent per-decision samples.','',
            '| Variant / phase | Episodes | Initial cost Q | Observed cost return | Initial MAE | Q above finite-horizon bound | Last-action MAE |',
            '|---|---:|---:|---:|---:|---:|---:|']
@@ -104,6 +104,9 @@ def export(runs, destination):
               'Soft reward returns, when present in the source, include entropy for future actions only. '
               'The ordinary finite task-reward bound does not apply to the soft reward Q. '
               'Actor-gradient components in online-diagnostics.csv are not critic optimizer gradient norms.', '',
+              'Within the LN-control run, phase original audits the historical no-LayerNorm checkpoint; '
+              'phase layernorm audits the newly trained actor+critic LayerNorm control. '
+              'Timeline rows labelled LN-control refer to its online LayerNorm training, not the historical checkpoint.', '',
               'No policies, seeds, budgets, checkpoints, or selection decisions are modified by this exporter.']
     (destination/'README.md').write_text('\n'.join(lines)+'\n')
     print(json.dumps(summaries))

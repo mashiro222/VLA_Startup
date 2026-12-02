@@ -1,6 +1,6 @@
 [
   {
-    "variant": "original",
+    "variant": "LN-control",
     "phase": "original",
     "episodes": 10,
     "complete_ten_trajectory_audit": true,
@@ -10,5 +10,20 @@
     "upper_bound_violation_fraction": 0.997946611909651,
     "negative_Q_fraction": 0.002053388090349076,
     "last_Q_return_MAE": 2380.2988204956055
+  },
+  {
+    "variant": "repair",
+    "phase": "mean_targets_final5000",
+    "episodes": 10,
+    "complete_ten_trajectory_audit": true,
+    "initial_Q_mean": 1.3421888306736947,
+    "observed_cost_mean": 1.8867272057056534,
+    "initial_Q_return_MAE": 1.297604981954544,
+    "upper_bound_violation_fraction": 0.0,
+    "negative_Q_fraction": 0.0,
+    "last_Q_return_MAE": 0.04678423660807311,
+    "initial_reward_Q_mean": -92.56879272460938,
+    "observed_soft_reward_return_mean": -130.3889647515762,
+    "initial_reward_Q_return_MAE": 41.35264131225812
   }
 ]
