@@ -1,0 +1,10 @@
+{
+  "metrics": {
+    "initial_Q_mean": 21.27932071685791,
+    "actual_cost_mean": 3.4383530052824987,
+    "initial_Q_return_MAE": 18.798020347495346,
+    "SR": 0.4,
+    "episodes": 10
+  },
+  "limitation": "10 fixed-policy trajectories (5 tasks x 2 seeds), noisy MC comparison, not a success-rate benchmark."
+}
