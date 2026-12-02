@@ -1,0 +1,77 @@
+---
+id: 2026-12-02-mean-target-formal-A
+title: Formal150 evaluation of matched repaired lambda=0 control
+status: running
+created: 2026-12-02
+updated: 2026-12-02
+hypothesis: Compare repaired A and B under identical architecture, TD targets, budget, state splits and seed, isolating the intervention objective after numerical stabilization.
+key_metric: Formal150 SR, safe_SR, collision and common-sigma intervention cost
+key_value: TBD             # the current headline number; update as it lands
+baseline: Matched repaired B; existing H200 pi0.5+CBF
+method: Use only the existing development selection rule after both100-episode grids finish; no test-driven checkpoint or seed selection; shared clip-first inference CBF.
+tags: [H200, formal-evaluation, lambda-zero, matched-control]
+code_commit: <git sha or "dirty@sha">
+artifacts:
+  checkpoint: path/or/url
+  logs: path/or/url
+  report: path/or/url       # link to the experiment_report write-up once it exists
+---
+
+# Formal150 evaluation of matched repaired lambda=0 control
+
+## Goal & Hypothesis
+Compare repaired A and B under identical architecture, TD targets, budget, state splits and seed, isolating the intervention objective after numerical stabilization.
+<!-- 2-4 sentences, written BEFORE running. The question, why it matters, the expected outcome,
+     and the decision that hinges on the result. Link the prior experiment if this is a follow-up. -->
+
+## Method
+<!-- The APPROACH, recorded before running. Distinct from Settings (which is the exact knobs):
+     this is *what technique is under test*. Be explicit about which method/ablation arms are ON vs
+     OFF — this is what separates a plain baseline from "+our contribution", so a result is never
+     mis-attributed. State the prior/base method this builds on. -->
+
+| Aspect | Value |
+|--------|-------|
+| Learning method / objective | e.g. pi0.5 flow-matching BC + FAST-token CE |
+| Key techniques | e.g. relative-EEF action space; own quantile norm-stats |
+| Arms ON | e.g. — (baseline) |
+| Arms OFF / ablated | e.g. contact/bbox aux head, CFG quality-meta guidance |
+| Factorial position | e.g. control cell of the 2x2 (aux × CFG) |
+
+## Settings
+<!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
+     Immutable: if something changes mid-run, add a line to the Results log, don't rewrite here. -->
+
+| Item | Value |
+|------|-------|
+| Model / config | |
+| Data | name, size, version/commit |
+| Hardware | GPUs x N, partition, SLURM/job ids |
+| Hyperparams | lr, batch, steps, seed, schedule |
+| Init / from | e.g. init from checkpoint X |
+| Baseline | what we compare against |
+| Launch command | `exact command` |
+| Code commit | sha / branch |
+| Throughput (measured) | s/it, samples/s, and the ETA it implies — fill in within minutes of launch |
+| Utilisation (measured) | GPU %, dataloader workers, host load vs cores. **GPU ~0% = starved, not "fine"** |
+
+## Results log
+<!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
+     corrections are new lines. Log milestones, eval numbers WITH their breakdown, crashes+fixes,
+     decisions. This is the audit trail. -->
+
+- `YYYY-MM-DD HH:MM` started — <note: job id, node, initial loss>
+-
+- `2026-12-02 04:47` Registered before matched A development selection and before repaired B formal results. Source run rss-critic-target-ln-A-20261202: lambda_mode off, lambda exactly0, mean reward/cost TD targets, critic-only LN, sigma0.3, same seed7 and5000 decision budget. Select milestone2500 or5000 solely via predeclared L0/L1 init40–49 safeSR/SR/lowerCC/lowerintervention rule. Evaluate selected policy once on static5tasks×3levels×init0–9×repeat0=150, unchanged assets/seeds/K5/horizon300/stochastic deployment and common reporting sigma0.5. Same rss_selected_cbf_eval.py wrapper5949d5a as B, same execution audit. Planned paid/inferno/nice0,1H2006CPU64G90min,exclude node16,estimated max$2.12. Submit only after completed source development and selection verification; no new parameters or calibration.
+
+## Summary
+<!-- The scannable headline. Update as key numbers land. Bold the best. -->
+
+| Variant | {{key_metric}} | Notes | Status |
+|---------|----------------|-------|--------|
+| **this run** | TBD | | running |
+| baseline | | | done |
+
+## Interpretation
+<!-- Filled as understanding forms. What the numbers mean, surprises, root causes, next steps.
+     Keep it honest — a null/negative result recorded clearly is worth more than a buried one. -->
