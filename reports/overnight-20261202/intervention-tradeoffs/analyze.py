@@ -10,7 +10,8 @@ from statistics import mean
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[2]
-VARIANTS = ['baseline', 'A', 'B-s030', 'LN-B-s030']
+REQUIRED_VARIANTS = ['baseline', 'A', 'B-s030', 'LN-B-s030']
+VARIANTS = REQUIRED_VARIANTS + ['Repair-B-s030', 'Repair-A']
 
 
 def metrics(rows):
@@ -48,7 +49,7 @@ def main():
         assert all(r['gpu_name'] == 'NVIDIA H200' and r['common_sigma_action'] == .5 and r['applied_cbf'] for r in rows)
         runs[variant] = rows
         sources[item['source']] = hashlib.sha256(path.read_bytes()).hexdigest()
-    assert set(runs) == set(VARIANTS)
+    assert set(REQUIRED_VARIANTS).issubset(runs)
     baseline = {key(r): r for r in runs['baseline']}
     for rows in runs.values():
         for row in rows:
@@ -58,6 +59,8 @@ def main():
     grouped, paired = [], []
     for level, levels in [('L1', [1]), ('L2', [2]), ('L1+L2', [1, 2])]:
         for variant in VARIANTS:
+            if variant not in runs:
+                continue
             rows = [r for r in runs[variant] if r['level'] in levels]
             for outcome, selected in [('all', rows), ('success', [r for r in rows if r['SR']]), ('failure', [r for r in rows if not r['SR']])]:
                 if selected:
