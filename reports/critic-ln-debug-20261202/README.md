@@ -225,3 +225,19 @@ and max cost Q. The completed fixed-replay LayerNorm probe was inspected before
 submission, including its remaining errors. Old min/max defaults and checkpoints remain unchanged.
 Numerical improvement is not a performance claim. See append-only experiment log
 for later updates and the [candidate registration](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202).
+
+### 02:15 EST execution update
+
+Both H200 jobs are now running on separate allocated GPUs of
+`atl1-1-02-012-16-0`. Job16471464 started02:10:31 and its24 regression tests
+passed; job16474872 started02:11:48 and its32 tests passed. The original saved
+checkpoint/replay identity preflight passed again. Model service startup follows.
+The earlier queued state above is historical.
+
+The [additional upstream source audit](upstream-dsrl-comparison.md) verifies that
+DSRL's supplied UTD20 recipe updates actor/critic/temperature together, whereas
+our pilot uses20 critic steps and1 actor/temperature step. Original B's actual
+counts are80260 critic and4013 actor updates. The32D noise-repeat design is
+shared with the reference; reward/discount/timeout/input-path settings differ.
+These observations are recorded for subsequent controlled diagnosis; no running
+configuration was silently changed.
