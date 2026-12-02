@@ -90,6 +90,7 @@ def main():
     key = lambda x: (x['level'], x['task_id'], x['init_index'], x['repeat'])
     pairing = {key(x): tuple(x[k] for k in ('seed', 'bddl_sha256', 'init_sha256')) for x in baseline}
     result, level_rows, evidence = [], [], []
+    h200_episodes = {}
     for variant, directory, item in sources():
         path = directory / 'tracking/test.json'
         rows = read(path)['rows']
@@ -106,6 +107,10 @@ def main():
         if not applied_cbf:
             assert all(x['applied_cbf'] is False and x['common_discounted_intervention_cost'] == 0 for x in rows)
         assert all(x['gpu_name'] == item['eval_gpu'] for x in rows), path
+        if item['eval_gpu'] == 'NVIDIA H200':
+            if variant in h200_episodes:
+                raise ValueError('Ambiguous H200 comparison source: ' + variant)
+            h200_episodes[variant] = {key(x): x for x in rows}
         row = dict(batch='H200' if item['eval_gpu'] == 'NVIDIA H200' else 'UCR evaluation',
                    variant=variant, experiment=LABELS[variant],
                    version=('critic-only LayerNorm + mean TD targets' if variant.startswith('Repair-') else
@@ -144,6 +149,26 @@ def main():
             writer = csv.DictWriter(f, fieldnames=list(data[0]), lineterminator='\n')
             writer.writeheader(); writer.writerows(data)
     (OUT / 'provenance.json').write_text(json.dumps(dict(as_of=timestamp, checks=evidence), indent=2) + '\n')
+    pairs = []
+    for reference, method in [('baseline', 'Repair-B-s030'), ('B-s030', 'Repair-B-s030'),
+                              ('baseline', 'Repair-A'), ('Repair-A', 'Repair-B-s030')]:
+        if reference not in h200_episodes or method not in h200_episodes:
+            continue
+        a, b = h200_episodes[reference], h200_episodes[method]
+        for level in ['all', 0, 1, 2]:
+            keys = sorted(k for k in expected if level == 'all' or k[0] == level)
+            for metric in ['SR', 'safe_SR']:
+                pairs.append(dict(reference=reference, method=method, level=level, metric=metric,
+                    episodes=len(keys), both_success=sum(bool(a[k][metric]) and bool(b[k][metric]) for k in keys),
+                    reference_only=sum(bool(a[k][metric]) and not bool(b[k][metric]) for k in keys),
+                    method_only=sum(bool(b[k][metric]) and not bool(a[k][metric]) for k in keys),
+                    both_failure=sum(not bool(a[k][metric]) and not bool(b[k][metric]) for k in keys),
+                    delta_pp=100 * mean(b[k][metric] - a[k][metric] for k in keys)))
+    pair_fields = ['reference', 'method', 'level', 'metric', 'episodes', 'both_success',
+                   'reference_only', 'method_only', 'both_failure', 'delta_pp']
+    with (OUT / 'repair-paired-counts.csv').open('w', newline='') as f:
+        writer = csv.DictWriter(f, fieldnames=pair_fields, lineterminator='\n')
+        writer.writeheader(); writer.writerows(pairs)
     lines = ['# 方法实验汇总：逐等级成功率与统一干预成本', '',
         f'- 更新时间：{timestamp}', '- 项目：CBF-DSRL / VLA-Arena static obstacles',
         '- 状态：已完成正式测试的实验见表；未完成实验单列。', '',
@@ -181,6 +206,7 @@ def main():
         '## 文件与复算', '',
         '- [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)',
         '- [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)',
+        '- [修复版逐状态配对成功/安全成功计数](repair-paired-counts.csv)（仅纳入已完成的双方；单个训练 seed 的描述性比较，不代表跨训练 seed 的显著性）',
         '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
         '- [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)',
         '- [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)',

@@ -1,6 +1,6 @@
 # 方法实验汇总：逐等级成功率与统一干预成本
 
-- 更新时间：2026-12-02T04:41:18.283575-05:00
+- 更新时间：2026-12-02T05:01:22.361598-05:00
 - 项目：CBF-DSRL / VLA-Arena static obstacles
 - 状态：已完成正式测试的实验见表；未完成实验单列。
 
@@ -59,6 +59,7 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 
 - [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)
 - [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)
+- [修复版逐状态配对成功/安全成功计数](repair-paired-counts.csv)（仅纳入已完成的双方；单个训练 seed 的描述性比较，不代表跨训练 seed 的显著性）
 - [原始记录 SHA256 与覆盖/配对检查](provenance.json)
 - [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)
 - [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)
