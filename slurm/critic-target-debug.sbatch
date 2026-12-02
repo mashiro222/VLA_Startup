@@ -8,7 +8,7 @@
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=6
 #SBATCH --mem=64G
-#SBATCH --time=04:00:00
+#SBATCH --time=03:00:00
 #SBATCH --signal=B:TERM@120
 set -euo pipefail
 cd /storage/scratch1/1/gliu386/VLA_Startup_critic_targets

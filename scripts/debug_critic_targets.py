@@ -60,7 +60,7 @@ def prepare():
          'reference_checkpoint_sha256':manifest['reference_checkpoint_sha256'],
          'stages':['unit tests','actual resume/config/asset preflight','online B-s030 critic LN plus mean TD targets, 5000 decisions',
                    'fixed final-policy cost and soft-reward MC on 10 L1 training trajectories','2500/5000 development evaluation'],
-         'resources':{'account':'gts-jli741-paid','gpu':'H200','gpus':1,'cpus':6,'memory':'64G','time':'04:00:00'}})
+         'resources':{'account':'gts-jli741-paid','gpu':'H200','gpus':1,'cpus':6,'memory':'64G','time':'03:00:00'}})
     print(json.dumps({'run':str(RUN),'wandb_id':tracker.metadata['id']}),flush=True)
 
 

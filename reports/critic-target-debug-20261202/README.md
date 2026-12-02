@@ -36,7 +36,7 @@ single-factor online ablation. The separately registered LayerNorm diagnostic st
 - Evaluate both milestones only on L0/L1 development initial states40–49.
   Keep existing safeSR/SR/collision/intervention selection rule. No formal
   initial-states0–9 evaluation is part of this debug job.
-- Paid `gts-jli741-paid`, inferno, nice0, one H200,6CPU,64G,4h maximum.
+- Paid `gts-jli741-paid`, inferno, nice0, one H200,6CPU,64G,3h maximum.
   A worker failure retains the allocation for explicit diagnosis/retry.
 
 ## Validation
@@ -60,3 +60,7 @@ with the actor unchanged. The old registration and failed preflight remain in
 this report folder, and its local run is marked superseded before submission.
 The paired fixed-replay critic-LN probe must be inspected before launching this
 longer online candidate. This decision uses training-replay diagnostics only.
+
+Historical original/LN H200 training took42.1/45.5 minutes for5000 decisions.
+The candidate requests3h for startup, instrumented training,10 MC episodes,
+200 development episodes and a repair margin; no150-episode formal test is run.
