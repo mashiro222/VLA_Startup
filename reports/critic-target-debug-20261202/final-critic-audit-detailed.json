@@ -1,0 +1,172 @@
+{
+  "metrics": {
+    "cost_target_mean": 0.6528397798538208,
+    "cost_target_min": -0.011123391799628735,
+    "cost_target_max": 8.573840141296387,
+    "cost_target_std": 1.1112456321716309,
+    "reward_target_mean": -61.015235900878906,
+    "reward_target_min": -134.94744873046875,
+    "reward_target_max": 0.0,
+    "reward_target_std": 30.11554527282715,
+    "cost_q_replay_mean": 0.7149044871330261,
+    "cost_q_replay_min": 0.005897000432014465,
+    "cost_q_replay_max": 8.889660835266113,
+    "cost_q_replay_std": 1.1314303874969482,
+    "reward_q_replay_mean": -62.72193145751953,
+    "reward_q_replay_min": -134.6965789794922,
+    "reward_q_replay_max": -0.7295709252357483,
+    "reward_q_replay_std": 29.950546264648438,
+    "cost_ensemble_spread_mean": 0.11286407709121704,
+    "cost_ensemble_spread_min": 0.01477918028831482,
+    "cost_ensemble_spread_max": 0.502423882484436,
+    "cost_ensemble_spread_std": 0.09257758408784866,
+    "reward_ensemble_spread_mean": 3.4411540031433105,
+    "reward_ensemble_spread_min": 0.964252233505249,
+    "reward_ensemble_spread_max": 8.819737434387207,
+    "reward_ensemble_spread_std": 1.3282999992370605,
+    "cost_td_residual_mean": 0.0050614806823432446,
+    "cost_td_residual_min": -0.5192451477050781,
+    "cost_td_residual_max": 0.5621523857116699,
+    "cost_td_residual_std": 0.08155983686447144,
+    "terminal_fraction": 0.0234375,
+    "terminal_cost_target_error_max": 0.0,
+    "terminal_reward_target_error_max": 0.0,
+    "terminal_next_obs_abs_max": 0.0,
+    "cost_q_actor_mean": 0.7205394506454468,
+    "cost_q_actor_min": 0.0016635879874229431,
+    "cost_q_actor_max": 8.626405715942383,
+    "cost_q_actor_std": 1.118942379951477,
+    "reward_q_actor_mean": -63.65037155151367,
+    "reward_q_actor_min": -134.21116638183594,
+    "reward_q_actor_max": -0.7763679027557373,
+    "reward_q_actor_std": 29.665206909179688,
+    "noise_saturated_fraction": 0.0013427734375,
+    "actor_grad_reward_norm": 8.507493019104004,
+    "actor_grad_cost_norm": 0.8630224466323853,
+    "actor_grad_entropy_norm": 6.8637776374816895,
+    "actor_grad_weighted_cost_norm": 0.8347122073173523,
+    "actor_grad_total_norm": 6.314354419708252,
+    "actor_grad_reward_cost_cosine": 0.24191178381443024,
+    "cost_noise_gradient_norm_mean": 0.16530868411064148,
+    "cost_noise_gradient_norm_min": 0.005498113110661507,
+    "cost_noise_gradient_norm_max": 1.7963520288467407,
+    "cost_noise_gradient_norm_std": 0.24944376945495605,
+    "reward_critic_gradient_norm": 32.25727462768555,
+    "reward_critic_gradient_abs_max": 1.5020500421524048,
+    "reward_critic_audit_loss": 3.1039726734161377,
+    "cost_critic_gradient_norm": 0.057691581547260284,
+    "cost_critic_gradient_abs_max": 0.00484110414981842,
+    "cost_critic_audit_loss": 0.006677624769508839,
+    "replay_size": 5058,
+    "cost_q_full_replay_mean": 0.6821069080730957,
+    "cost_q_full_replay_max": 9.62621784210205,
+    "cost_q_full_replay_min": -0.00649605505168438,
+    "cost_q_finite_horizon_violation_fraction": 0.001383946223803875,
+    "cost_q_negative_fraction": 0.0007908264136022143,
+    "cost_q_finite_horizon_max_excess": 0.8788579702377319
+  },
+  "metadata": {
+    "config_sha256": "b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c",
+    "train_decisions": 5058,
+    "episodes": 136,
+    "driver_rng": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 97663388557307811125167345602289377588,
+        "inc": 261136684632268670825940853076396136793
+      },
+      "has_uint32": 0,
+      "uinteger": 652898257
+    },
+    "feature_dim": 6153,
+    "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+    "policy_metadata": {
+      "model": "pi05_vla_arena",
+      "run_config_sha256": "b73c4f05e2fb31d3da662bf63538dec98b2fb0fe004636a168420a07f272c48c",
+      "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+      "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+      "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+      "feature_dim": 6152,
+      "action_horizon": 10,
+      "noise_dim": 32,
+      "real_action_dim": 7,
+      "noise_bound": 1.0,
+      "policy_config_source_sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+      "frozen_base": true,
+      "num_steps": 10,
+      "deterministic_model": true,
+      "jax_version": "0.5.3",
+      "devices": [
+        "cuda:0"
+      ],
+      "determinism_environment": {
+        "XLA_FLAGS": "--xla_gpu_deterministic_ops=true",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "TF_DETERMINISTIC_OPS": null
+      },
+      "server_feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2",
+      "learner_feature_dim": 6153
+    },
+    "mode": "B",
+    "collision_weight": 0.0,
+    "base_frozen": true
+  },
+  "source_sha256": {
+    "runs/rss-critic-target-ln-debug-20261202/checkpoints/latest.pt": "5c443fd511e6355ac86d60fbbd3a8cd21b7be95c4ab08e0a6df755f3735940b8",
+    "runs/rss-critic-target-ln-debug-20261202/checkpoints/decisions-05000.pt": "d8daa3e7422d107f03429e8a11cbaf2b516c736722d5cc60dbd88c5b138bbc33"
+  },
+  "script_sha256": "a3d05e26e98e88d08e6a52e05c7fcb67a72232f288741003c151c180212ac7b2",
+  "job": "16475899",
+  "host": "atl1-1-03-019-2-0.pace.gatech.edu",
+  "gpu": "NVIDIA H200",
+  "read_only": true,
+  "violation_examples": [
+    {
+      "replay_index": 1981,
+      "cost_Q": 3.258836269378662,
+      "upper_bound": 2.996980905532837,
+      "excess": 0.2618553638458252
+    },
+    {
+      "replay_index": 1982,
+      "cost_Q": 2.2906289100646973,
+      "upper_bound": 1.9989608526229858,
+      "excess": 0.2916680574417114
+    },
+    {
+      "replay_index": 1983,
+      "cost_Q": 1.1197679042816162,
+      "upper_bound": 0.9999870657920837,
+      "excess": 0.11978083848953247
+    },
+    {
+      "replay_index": 3179,
+      "cost_Q": 4.24612283706665,
+      "upper_bound": 3.9939281940460205,
+      "excess": 0.2521946430206299
+    },
+    {
+      "replay_index": 3180,
+      "cost_Q": 3.483574867248535,
+      "upper_bound": 2.996980905532837,
+      "excess": 0.48659396171569824
+    },
+    {
+      "replay_index": 3181,
+      "cost_Q": 2.8778188228607178,
+      "upper_bound": 1.9989608526229858,
+      "excess": 0.8788579702377319
+    },
+    {
+      "replay_index": 3182,
+      "cost_Q": 1.0156159400939941,
+      "upper_bound": 0.9999870657920837,
+      "excess": 0.0156288743019104
+    }
+  ],
+  "full_replay_arrays": {
+    "path": "reports/critic-target-debug-20261202/final-critic-audit-detailed.npz",
+    "sha256": "479937443498d0c7f3bf5440b53d6ad03e42d96b81acb8510c9b48837ba1343f"
+  },
+  "limitation": "Fixed replay minibatch gradients and full-replay physical bounds; no optimizer step; not policy evaluation."
+}

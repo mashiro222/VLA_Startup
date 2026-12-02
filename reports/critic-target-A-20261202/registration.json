@@ -1,0 +1,30 @@
+{
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202",
+  "matched_B": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-debug-20261202",
+  "wandb_id": "ad498892a40494e2",
+  "config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+  "scientific_difference": {
+    "branch": [
+      "B",
+      "A"
+    ],
+    "lambda_mode": [
+      "auto",
+      "off"
+    ],
+    "initial_lambda": [
+      0.01,
+      0.0
+    ]
+  },
+  "reason": "Repaired B has bounded cost Q and much improved fixed-policy return calibration; old A shares divergent critics, so a matched control is needed for attribution.",
+  "formal_test_run": false,
+  "resources": {
+    "account": "gts-jli741-paid",
+    "gpu": "H200",
+    "gpus": 1,
+    "cpus": 6,
+    "memory": "64G",
+    "time": "03:00:00"
+  }
+}

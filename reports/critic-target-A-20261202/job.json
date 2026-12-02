@@ -1,0 +1,24 @@
+{
+  "job_id": "16477376",
+  "submitted_utc": "2026-12-02T08:58:24.969128+00:00",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--exclude=atl1-1-02-012-16-0",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/slurm/%j.out",
+    "--error=/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202/slurm/%j.err",
+    "slurm/critic-target-A.sbatch"
+  ],
+  "stdout": "16477376\n",
+  "stderr": "",
+  "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-ln-A-20261202",
+  "code_commit": "743e0f8a480007ee2805856d19320dde8c784925",
+  "config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "nice": 0,
+  "gpu": "H200",
+  "max_hours": 3,
+  "estimated_max_cost_usd": 4.24,
+  "formal_test": false
+}

@@ -62,7 +62,7 @@ def audit(run, output):
             obs=torch.as_tensor(replay.data['obs'][start:end],device='cuda')
             noise=torch.as_tensor(replay.data['actions'][start:end],device='cuda')
             q=agent.cost_critic(obs,noise).max(0).values.cpu().numpy()
-            controls=np.rint(obs[:,-1].cpu().numpy()*horizon)
+            controls=np.rint(obs[:,-1].cpu().numpy().astype(np.float64)*horizon)
             count=np.ceil(controls/chunk)
             bound=(1-agent.config.gamma_c**count)/(1-agent.config.gamma_c)
             values.extend(q.tolist());bounds.extend(bound.tolist())
@@ -72,12 +72,19 @@ def audit(run, output):
     results.update(replay_size=replay.size,cost_q_full_replay_mean=float(values.mean()),
         cost_q_full_replay_max=float(values.max()),cost_q_full_replay_min=float(values.min()),
         cost_q_finite_horizon_violation_fraction=float(np.mean(values>bounds+1e-3)),
-        cost_q_negative_fraction=float(np.mean(values < -1e-3)))
+        cost_q_negative_fraction=float(np.mean(values < -1e-3)),
+        cost_q_finite_horizon_max_excess=float(np.maximum(values-bounds,0).max()))
+    violation_indices=np.flatnonzero(values>bounds+1e-3)
+    examples=[dict(replay_index=int(i),cost_Q=float(values[i]),upper_bound=float(bounds[i]),
+                   excess=float(values[i]-bounds[i])) for i in violation_indices[:30]]
+    arrays=output.with_suffix('.npz')
+    np.savez_compressed(arrays,cost_q=values,finite_horizon_bound=bounds)
     after={str(p):digest(p) for p in (resume,policy)}
     if before!=after:raise RuntimeError('Source checkpoints changed during read-only audit')
     save(output, dict(metrics=results, metadata=metadata, source_sha256=before,
         script_sha256=digest(Path(__file__)), job=os.environ['SLURM_JOB_ID'],
         host=socket.gethostname(),gpu=torch.cuda.get_device_name(0),read_only=True,
+        violation_examples=examples,full_replay_arrays=dict(path=str(arrays),sha256=digest(arrays)),
         limitation='Fixed replay minibatch gradients and full-replay physical bounds; no optimizer step; not policy evaluation.'))
     print(json.dumps(results),flush=True)
 

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "config_difference": {
+    "dsrl.learner.initial_lambda": [
+      0.01,
+      0.0
+    ],
+    "dsrl.learner.lambda_mode": [
+      "auto",
+      "off"
+    ],
+    "dsrl.variant": [
+      "rss-critic-target-ln-debug-20261202",
+      "rss-critic-target-ln-A-20261202"
+    ],
+    "dsrl.group": [
+      "rss-critic-target-ln-debug-20261202",
+      "rss-critic-target-ln-A-20261202"
+    ],
+    "dsrl.branch": [
+      "B",
+      "A"
+    ]
+  },
+  "source_sha256_verified": true,
+  "worker_script": "scripts/debug_critic_zero_cost.py",
+  "shared_worker": "scripts/debug_critic_targets.py"
+}
