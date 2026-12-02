@@ -35,6 +35,10 @@ class SACConfig:
     actor_layer_norm: bool = False
     critic_layer_norm: bool = False
     layer_norm_eps: float = 1e-6
+    # Legacy defaults preserve existing checkpoints. Mean TD targets are an
+    # explicit diagnostic variant; the actor still uses reward-min/cost-max.
+    reward_target_reduction: str = 'min'
+    cost_target_reduction: str = 'max'
     gamma: float = 0.999
     gamma_c: float = 0.999
     tau: float = 0.005
@@ -51,6 +55,10 @@ class SACConfig:
     utd: int = 20
 
     def __post_init__(self):
+        if self.reward_target_reduction not in ('min', 'mean'):
+            raise ValueError('Reward target reduction must be min or mean')
+        if self.cost_target_reduction not in ('max', 'mean'):
+            raise ValueError('Cost target reduction must be max or mean')
         if type(self.actor_layer_norm) is not bool or type(self.critic_layer_norm) is not bool:
             raise ValueError('LayerNorm switches must be booleans')
         if not math.isfinite(self.layer_norm_eps) or self.layer_norm_eps <= 0:
@@ -228,11 +236,20 @@ class EnsembleCritic(nn.Module):
 
 
 def bellman_targets(rewards, costs, dones, next_reward_q, next_cost_q, next_log_prob,
-                    alpha, gamma: float, gamma_c: float):
-    """Reward is soft/min-conservative; costs have no entropy and use max."""
+                    alpha, gamma: float, gamma_c: float, *,
+                    reward_reduction: str = 'min', cost_reduction: str = 'max'):
+    """Soft reward and entropy-free cost targets with explicit ensemble rules.
+
+    The opt-in mean rules remove extreme-head selection from TD bootstrapping.
+    They do not change the policy objective, entropy convention, or cost budget.
+    """
+    if reward_reduction not in ('min', 'mean') or cost_reduction not in ('max', 'mean'):
+        raise ValueError('Unsupported Bellman target reduction')
+    qr = next_reward_q.min(dim=0).values if reward_reduction == 'min' else next_reward_q.mean(dim=0)
+    qc = next_cost_q.max(dim=0).values if cost_reduction == 'max' else next_cost_q.mean(dim=0)
     mask = 1 - dones
-    return (rewards + gamma * mask * (next_reward_q.min(dim=0).values - alpha * next_log_prob),
-            costs + gamma_c * mask * next_cost_q.max(dim=0).values)
+    return (rewards + gamma * mask * (qr - alpha * next_log_prob),
+            costs + gamma_c * mask * qc)
 
 
 def _assert_finite(value: Any, context: str):
@@ -339,7 +356,9 @@ class SACAgent:
                 yr, yc = bellman_targets(batch['rewards'], batch['costs'], batch['dones'],
                                         self.target_reward_critic(batch['next_obs'], next_action),
                                         self.target_cost_critic(batch['next_obs'], next_action),
-                                        next_log_prob, self.alpha, config.gamma, config.gamma_c)
+                                        next_log_prob, self.alpha, config.gamma, config.gamma_c,
+                                        reward_reduction=config.reward_target_reduction,
+                                        cost_reduction=config.cost_target_reduction)
             reward_loss = (self.reward_critic(batch['obs'], batch['actions']) - yr.unsqueeze(0)).square().mean()
             cost_loss = (self.cost_critic(batch['obs'], batch['actions']) - yc.unsqueeze(0)).square().mean()
             self._step(reward_loss, self.reward_optimizer, reward_parameters, 'reward_critic')

@@ -9,6 +9,26 @@ import torch
 from .learner import bellman_targets
 
 
+def soft_trajectory_returns(rewards, log_probs, alpha, gamma):
+    """Realized soft Q returns for one complete fixed-policy trajectory.
+
+    Q(s_t,a_t) excludes the entropy of a_t and includes future action entropy.
+    This is a sampled return, not the exact conditional expectation.
+    """
+    rewards=np.asarray(rewards,dtype=np.float64)
+    log_probs=np.asarray(log_probs,dtype=np.float64)
+    if rewards.ndim!=1 or rewards.size==0 or log_probs.shape!=rewards.shape:
+        raise ValueError('Need aligned nonempty one-dimensional trajectory arrays')
+    if not np.isfinite(rewards).all() or not np.isfinite(log_probs).all():
+        raise ValueError('Trajectory values must be finite')
+    if not np.isfinite(alpha) or alpha<0 or not 0<gamma<=1:
+        raise ValueError('Invalid entropy coefficient or discount')
+    values=np.empty_like(rewards);values[-1]=rewards[-1]
+    for t in range(len(rewards)-2,-1,-1):
+        values[t]=rewards[t]+gamma*(values[t+1]-alpha*log_probs[t+1])
+    return values
+
+
 def discounted_returns(costs, dones, gamma):
     """Return-to-go and valid mask; exclude unfinished tail trajectories."""
     costs=np.asarray(costs,dtype=np.float64)
@@ -48,7 +68,9 @@ def diagnose_batch(agent, batch, seed=2718):
         nr=agent.target_reward_critic(batch['next_obs'],na)
         nc=agent.target_cost_critic(batch['next_obs'],na)
         yr,yc=bellman_targets(batch['rewards'],batch['costs'],batch['dones'],nr,nc,nlp,
-                              agent.alpha,cfg.gamma,cfg.gamma_c)
+                              agent.alpha,cfg.gamma,cfg.gamma_c,
+                              reward_reduction=cfg.reward_target_reduction,
+                              cost_reduction=cfg.cost_target_reduction)
         cr=agent.cost_critic(obs,batch['actions']);rr=agent.reward_critic(obs,batch['actions'])
         stats('cost_target',yc);stats('reward_target',yr)
         stats('cost_q_replay',cr.max(0).values);stats('reward_q_replay',rr.min(0).values)

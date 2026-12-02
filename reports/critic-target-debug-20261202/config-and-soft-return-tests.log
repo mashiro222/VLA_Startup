@@ -1,0 +1,117 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 01:28:51
+Job ID:    16473793
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  env
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+.......FF..........FF                                                    [100%]
+=================================== FAILURES ===================================
+___________ test_clipping_is_not_intervention_when_barrier_inactive ____________
+
+    def test_clipping_is_not_intervention_when_barrier_inactive():
+        raw=np.array([1.1,0,0,2,-3,.5,-1.])
+>       nominal,projected,diag=project_nominal(raw,np.zeros(3),np.empty((0,3)),np.empty((0,3,3)),[],{'action_scale_m':1})
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_dsrl_v2.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/cbf_dsrl_v2/env.py:26: in project_nominal
+    from cbf_static.filter import filter_action
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    """A hard-constraint, translation-only discrete CBF QP; no safety slack."""
+    import time
+    import numpy as np
+    from scipy import sparse
+>   import osqp
+E   ModuleNotFoundError: No module named 'osqp'
+
+src/cbf_static/filter.py:5: ModuleNotFoundError
+________________ test_clip_before_qp_changes_oblique_projection ________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1555367d1cd0>
+
+    def test_clip_before_qp_changes_oblique_projection(monkeypatch):
+>       import cbf_static.filter as original
+
+tests/test_dsrl_v2.py:40: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    """A hard-constraint, translation-only discrete CBF QP; no safety slack."""
+    import time
+    import numpy as np
+    from scipy import sparse
+>   import osqp
+E   ModuleNotFoundError: No module named 'osqp'
+
+src/cbf_static/filter.py:5: ModuleNotFoundError
+___ test_env_records_executed_cost_separately_from_shadow_and_clipping[True] ___
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x15552e417c90>
+cbf = True
+
+    @pytest.mark.parametrize('cbf',[True,False])
+    def test_env_records_executed_cost_separately_from_shadow_and_clipping(monkeypatch,cbf):
+        import sys,time,types
+        from cbf_dsrl_v2.env import NoiseEnv
+        adapter=types.ModuleType('arena_startup.adapter')
+        adapter.action_chunk=lambda response,k:response['actions']
+        adapter.policy_state=lambda obs:np.zeros(8)
+        eval_cost=types.ModuleType('vla_arena.vla_arena.utils.eval_cost')
+        eval_cost.is_success_done=lambda done,info:bool(info.get('success',done))
+        eval_cost.get_timeout_final_cost=lambda env:0
+        monkeypatch.setitem(sys.modules,'arena_startup.adapter',adapter)
+        monkeypatch.setitem(sys.modules,'vla_arena.vla_arena.utils.eval_cost',eval_cost)
+>       import cbf_static.filter as original
+
+tests/test_dsrl_v2.py:131: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    """A hard-constraint, translation-only discrete CBF QP; no safety slack."""
+    import time
+    import numpy as np
+    from scipy import sparse
+>   import osqp
+E   ModuleNotFoundError: No module named 'osqp'
+
+src/cbf_static/filter.py:5: ModuleNotFoundError
+__ test_env_records_executed_cost_separately_from_shadow_and_clipping[False] ___
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x15552eb04710>
+cbf = False
+
+    @pytest.mark.parametrize('cbf',[True,False])
+    def test_env_records_executed_cost_separately_from_shadow_and_clipping(monkeypatch,cbf):
+        import sys,time,types
+        from cbf_dsrl_v2.env import NoiseEnv
+        adapter=types.ModuleType('arena_startup.adapter')
+        adapter.action_chunk=lambda response,k:response['actions']
+        adapter.policy_state=lambda obs:np.zeros(8)
+        eval_cost=types.ModuleType('vla_arena.vla_arena.utils.eval_cost')
+        eval_cost.is_success_done=lambda done,info:bool(info.get('success',done))
+        eval_cost.get_timeout_final_cost=lambda env:0
+        monkeypatch.setitem(sys.modules,'arena_startup.adapter',adapter)
+        monkeypatch.setitem(sys.modules,'vla_arena.vla_arena.utils.eval_cost',eval_cost)
+>       import cbf_static.filter as original
+
+tests/test_dsrl_v2.py:131: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    """A hard-constraint, translation-only discrete CBF QP; no safety slack."""
+    import time
+    import numpy as np
+    from scipy import sparse
+>   import osqp
+E   ModuleNotFoundError: No module named 'osqp'
+
+src/cbf_static/filter.py:5: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_dsrl_v2.py::test_clipping_is_not_intervention_when_barrier_inactive
+FAILED tests/test_dsrl_v2.py::test_clip_before_qp_changes_oblique_projection
+FAILED tests/test_dsrl_v2.py::test_env_records_executed_cost_separately_from_shadow_and_clipping[True]
+FAILED tests/test_dsrl_v2.py::test_env_records_executed_cost_separately_from_shadow_and_clipping[False]
+4 failed, 17 passed in 17.78s
+srun: error: atl1-1-03-019-2-0: task 0: Exited with exit code 1
