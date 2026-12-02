@@ -1,0 +1,13 @@
+{
+  "job": "16471951",
+  "submitted_utc": "2026-12-02T05:32:06.622727+00:00",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "partition": "cpu-small",
+  "cpus": 4,
+  "mem": "16G",
+  "time": "00:20:00",
+  "commit": "d99dbbd1533fb8b6e47a58fca8b89dd5ca5e0f2b",
+  "purpose": "Read-only target-term decomposition, no optimizer updates",
+  "script": "reports/critic-ln-debug-20261202/bootstrap-terms.sbatch"
+}
