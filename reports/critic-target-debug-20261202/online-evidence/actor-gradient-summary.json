@@ -1,0 +1,28 @@
+{
+  "source": "reports/critic-target-debug-20261202/online-evidence/online-diagnostics.csv",
+  "source_sha256": "b86655dae292d3ca3dbdcc59409dac2eff47f005119dd31d3e80fe4c0bad8cf2",
+  "rows": [
+    {
+      "variant": "LN-control",
+      "batches": 13,
+      "first_decision": 2000,
+      "last_decision": 5000,
+      "cost_reward_gradient_norm_ratio_min": 0.010955839444330758,
+      "cost_reward_gradient_norm_ratio_median": 0.033767469881019,
+      "cost_reward_gradient_norm_ratio_max": 0.06137279790854603,
+      "loss_gradient_cosine_median": 0.32527318596839905
+    },
+    {
+      "variant": "repair",
+      "batches": 13,
+      "first_decision": 2000,
+      "last_decision": 5000,
+      "cost_reward_gradient_norm_ratio_min": 0.020168024725477286,
+      "cost_reward_gradient_norm_ratio_median": 0.06134103882365861,
+      "cost_reward_gradient_norm_ratio_max": 0.1332775219396348,
+      "loss_gradient_cosine_median": 0.1710958182811737
+    }
+  ],
+  "definition": "Norm of lambda times grad(Qc) divided by norm of grad(-Qr), on registered diagnostic batches. Cosine is between loss gradients grad(-Qr) and grad(Qc), not trajectory directions.",
+  "limitations": "Sparse batches; not a percentage decomposition of the optimizer step or evidence of causal policy benefit. Adam, entropy, and gradient direction matter. No parameters are changed based on these numbers."
+}

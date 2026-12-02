@@ -10,11 +10,11 @@ key_value: TBD             # the current headline number; update as it lands
 baseline: H200 frozen pi0.5+CBF SR68.00%; original B SR60.67%
 method: Fixed repaired B sigma0.3 automatic lambda checkpoint5058 actual decisions; same clip-first CBF, stochastic policy and per-episode seeds; evaluation only.
 tags: [H200, formal-evaluation, critic-repair]
-code_commit: <git sha or "dirty@sha">
+code_commit: 5949d5a162b3598308fad89e59315a6a3157e700
 artifacts:
-  checkpoint: path/or/url
-  logs: path/or/url
-  report: path/or/url       # link to the experiment_report write-up once it exists
+  checkpoint: runs/rss-critic-target-ln-debug-20261202/checkpoints/decisions-05000.pt
+  logs: runs/rss-critic-repair-formal-20261202-B-s030/
+  report: reports/critic-target-debug-20261202/formal-B/
 ---
 
 # Formal150 evaluation of development-selected repaired B
@@ -32,28 +32,29 @@ The numerical critic repair improves held-out task performance; this evaluation 
 
 | Aspect | Value |
 |--------|-------|
-| Learning method / objective | e.g. pi0.5 flow-matching BC + FAST-token CE |
-| Key techniques | e.g. relative-EEF action space; own quantile norm-stats |
-| Arms ON | e.g. — (baseline) |
-| Arms OFF / ablated | e.g. contact/bbox aux head, CFG quality-meta guidance |
-| Factorial position | e.g. control cell of the 2x2 (aux × CFG) |
+| Learning method / objective | No new training; evaluate development-selected repaired constrained SAC noise policy |
+| Key techniques | Critic-only LayerNorm; mean reward/cost TD targets; actor retains reward-min/cost-max |
+| Arms ON | Learned noise actor, automatic lambda during source training, shared clip-first inference CBF |
+| Arms OFF / ablated | Collision training cost remains zero; no new calibration or selection |
+| Factorial position | Repaired B, paired with repaired lambda=0 A |
 
 ## Settings
 <!-- Recorded ONCE, before launch. Enough to reproduce from this table alone.
      Immutable: if something changes mid-run, add a line to the Results log, don't rewrite here. -->
 
+These fields transcribe the immutable04:25 prelaunch entry and04:36 submission receipt; the source config and selection remain unchanged.
+
 | Item | Value |
 |------|-------|
-| Model / config | |
-| Data | name, size, version/commit |
-| Hardware | GPUs x N, partition, SLURM/job ids |
-| Hyperparams | lr, batch, steps, seed, schedule |
-| Init / from | e.g. init from checkpoint X |
-| Baseline | what we compare against |
-| Launch command | `exact command` |
-| Code commit | sha / branch |
-| Throughput (measured) | s/it, samples/s, and the ETA it implies — fill in within minutes of launch |
-| Utilisation (measured) | GPU %, dataloader workers, host load vs cores. **GPU ~0% = starved, not "fine"** |
+| Model / config | Frozen official pi0.5-arena plus selected repaired noise actor; eval config SHA09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663 |
+| Data | Static obstacles,5 tasks × L0/L1/L2 × initial states0–9 × repeat0; original task/asset hashes and seeds |
+| Hardware | One H200,6CPU,64G; job16478421; paid/inferno/nice0;90min maximum |
+| Hyperparams | Source sigma0.3,d1.208255305998498; reporting sigma0.5; K5,horizon300,gamma_c0.999; stochastic evaluation |
+| Init / from | Development-selected5000 milestone, actual5058; policy SHAd8daa3e7422d107f03429e8a11cbaf2b516c736722d5cc60dbd88c5b138bbc33 |
+| Baseline | Existing matched H200 pi0.5+CBF and original B; repaired A pending |
+| Launch command | Exact argv recorded in reports/critic-target-debug-20261202/formal-B/submission.json |
+| Code commit | 5949d5a162b3598308fad89e59315a6a3157e700 |
+| Throughput / utilisation | Pending allocation; append observed values after start |
 
 ## Results log
 <!-- APPEND-ONLY. Newest at the BOTTOM. Every line timestamped. Never edit or delete a past line;
@@ -69,10 +70,10 @@ The numerical critic repair improves held-out task performance; this evaluation 
 ## Summary
 <!-- The scannable headline. Update as key numbers land. Bold the best. -->
 
-| Variant | {{key_metric}} | Notes | Status |
+| Variant | Formal150 SR | Notes | Status |
 |---------|----------------|-------|--------|
 | **this run** | TBD | | running |
-| baseline | | | done |
+| pi0.5+CBF | 68.00% | Existing matched H200 baseline | done |
 
 ## Interpretation
 <!-- Filled as understanding forms. What the numbers mean, surprises, root causes, next steps.
