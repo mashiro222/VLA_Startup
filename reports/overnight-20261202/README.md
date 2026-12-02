@@ -2,14 +2,17 @@
 
 Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
 
-Status at04:37 EST: the repaired B run **16475899 completed** training (5058
-actual decisions), fixed-policy Monte Carlo checks, and both development grids.
-The predeclared rule selected milestone5000: development L0/L1 SR84/74%,
-overall79%, safeSR78%. These are development results, not formal test results.
-The locked checkpoint is now submitted for its formal150 CBF evaluation as
-**16478421**, paid/inferno/nice0/H20090min, excluding the diagnosed renderer-failure
-node. Matched repaired lambda=0 control **16477376** is training; original
-actor+critic LayerNorm control **16475900** is finishing development evaluation.
+Status at05:28 EST: repaired B training/development **16475899** and matched
+repaired A **16477376** both completed. Each predeclared selection chose its5000-decision
+checkpoint. Development SR/safeSR is79/78% for B and85/85% for A; these are not
+formal test results. Formal150 evaluation **16479942 (B)** and **16480209 (A)**
+are running on H200, paid/inferno/nice0. The first B evaluation16478421 hit a native
+CUDA/graphics failure after one completed episode. Its allocation was retained for
+controlled probes, evidence archived, and deliberately released; the unchanged
+recovery preserves the valid episode and retries the incomplete one with the same
+seed. Both affected nodes16 and9 are excluded. The original LayerNorm diagnostic
+**16475900** completed and reproduced all133 training and200 development scalar
+outcomes of its historical same-seed control.
 
 The cost-Q defect is substantially reduced: across10 registered diagnostic
 trajectories per policy, original initial Q/observed return is4003.57/0.3264,
@@ -106,3 +109,12 @@ Matched repaired A has completed5022 decisions and its10 fixed-policy MC checks,
 with finite gradients and3/5022 replay cost-bound violations (maximum excess0.594672).
 B formal150 job16478421 started04:55:23 on H200 node9; wrapper tests/model startup underway.
 [Actual overnight job history, including failures and cancelled preallocation](job-history.csv).
+
+- 05:28 EST: A training and development completed; selection fixed at5000(actual5022),
+SR85%,safeSR85%,common-sigma cost0.722709 on development. B development cost0.619358
+is lower, with SR79%,safeSR78%; this is a potential performance/intervention tradeoff,
+not evidence from the formal test. New formal A16480209 and unchanged B recovery16479942
+are running. Node9 repeated Arena+CUDA failure independently of policy/CBF; its CUDA-free
+control passed1000steps. Exact failure cause remains unresolved; operational node
+exclusion does not establish a hardware defect. Old allocation16478421 cancelled only
+after diagnostics completed.
