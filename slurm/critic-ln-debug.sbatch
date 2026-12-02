@@ -25,9 +25,48 @@ p=Path(sys.argv[1])/'allocation.json'
 p.write_text(json.dumps(dict(job_id=os.environ['SLURM_JOB_ID'],account=os.environ['SLURM_JOB_ACCOUNT'],
     partition=os.environ['SLURM_JOB_PARTITION'],host=socket.gethostname(),time=time.time()),indent=2)+'\n')
 PY
-.runtime/arena/bin/python - <<'PY' > "$run/unit-tests.log" 2>&1
+# A diagnostic worker failure must not release this dedicated debug allocation.
+# The agent can inspect with srun --jobid=<id> --overlap and request a verified
+# rerun by creating retry-request. Successful completion releases resources.
+child=''
+stop_debug() {
+  if [[ -n "$child" ]]; then kill -TERM "$child" 2>/dev/null || true; wait "$child" || true; fi
+  exit 143
+}
+trap stop_debug TERM INT
+attempt=0
+while true; do
+  attempt=$((attempt + 1))
+  set +e
+  (
+    set -e
+    .runtime/arena/bin/python - <<'PYTEST' > "$run/unit-tests-attempt-$attempt.log" 2>&1
 import subprocess
 from cbf_dsrl_v2.runner import runtime_env
 subprocess.run(['.runtime/arena/bin/python','-m','pytest','-q','tests/test_layernorm.py','tests/test_dsrl_v2.py'],env=runtime_env(),check=True)
-PY
-exec .runtime/arena/bin/python scripts/debug_critic.py run
+PYTEST
+    exec .runtime/arena/bin/python scripts/debug_critic.py run
+  ) > "$run/worker-attempt-$attempt.log" 2>&1 &
+  child=$!
+  wait "$child"
+  code=$?
+  child=''
+  set -e
+  python - "$run" "$attempt" "$code" <<'PYSTATE'
+import json,os,sys,time
+from pathlib import Path
+run=Path(sys.argv[1]);code=int(sys.argv[3])
+state=dict(job_id=os.environ['SLURM_JOB_ID'],attempt=int(sys.argv[2]),exit_code=code,time=time.time(),
+           status='completed' if code==0 else 'worker_failed_allocation_retained')
+(run/'allocation-status.json').write_text(json.dumps(state,indent=2)+'\n')
+with (run/'worker-attempts.jsonl').open('a') as f:f.write(json.dumps(state)+'\n')
+print(json.dumps(state),flush=True)
+PYSTATE
+  if [[ "$code" == 0 ]]; then exit 0; fi
+  echo "Diagnostic failed (exit=$code); H200 allocation retained for agent debugging."
+  while [[ ! -e "$run/retry-request" ]]; do
+    if [[ -e "$run/release-allocation" ]]; then exit "$code"; fi
+    sleep 30
+  done
+  mv "$run/retry-request" "$run/retry-request-$attempt-consumed"
+done
