@@ -89,7 +89,7 @@ def main():
     baseline = read(ROOT / 'reports/method-sweep-20261129/records/baseline/tracking/test.json')['rows']
     key = lambda x: (x['level'], x['task_id'], x['init_index'], x['repeat'])
     pairing = {key(x): tuple(x[k] for k in ('seed', 'bddl_sha256', 'init_sha256')) for x in baseline}
-    result, level_rows, evidence = [], [], []
+    result, level_rows, task_rows, evidence = [], [], [], []
     h200_episodes = {}
     for variant, directory, item in sources():
         path = directory / 'tracking/test.json'
@@ -136,6 +136,19 @@ def main():
                 intervention_frequency=mean(x['intervention_frequency'] for x in selected),
                 mean_control_intervention_cost_native=mean(x['mean_control_intervention_cost'] for x in selected),
                 mean_control_steps=mean(x['steps'] for x in selected)))
+        for level in range(3):
+            for task_id in range(5):
+                cell = [x for x in rows if x['level'] == level and x['task_id'] == task_id]
+                assert len(cell) == 10 and len({x['name'] for x in cell}) == 1
+                task_rows.append(dict(batch=row['batch'], variant=variant, eval_gpu=row['eval_gpu'],
+                    level=level, task_id=task_id, task=cell[0]['name'], episodes=10,
+                    successes=sum(x['SR'] for x in cell), SR_pct=100 * mean(x['SR'] for x in cell),
+                    safe_SR_pct=100 * mean(x['safe_SR'] for x in cell),
+                    collision_episodes=sum(bool(x['collision_episode']) for x in cell),
+                    mean_CC=mean(x['CC'] for x in cell),
+                    common_discounted_intervention_cost=mean(x['common_discounted_intervention_cost'] for x in cell),
+                    intervention_frequency=mean(x['intervention_frequency'] for x in cell),
+                    mean_control_steps=mean(x['steps'] for x in cell)))
         row.update(status='completed', job_ids=','.join(sorted({str(x['job_id']) for x in rows})),
                    wandb_url=item['wandb_url'], source=str(path.relative_to(ROOT)))
         result.append(row)
@@ -144,7 +157,7 @@ def main():
             exact_150_grid=True, paired_assets_and_seeds=True, common_sigma_action=0.5,
             gamma_c=0.999, replan_steps=5, L0_cost_all_zero=True))
     result.sort(key=lambda r: (r['batch'] != 'H200', ORDER.index(r['variant'])))
-    for name, data in [('comparison.csv', result), ('per-level-metrics.csv', level_rows)]:
+    for name, data in [('comparison.csv', result), ('per-level-metrics.csv', level_rows), ('per-task-metrics.csv', task_rows)]:
         with (OUT / name).open('w', newline='') as f:
             writer = csv.DictWriter(f, fieldnames=list(data[0]), lineterminator='\n')
             writer.writeheader(); writer.writerows(data)
@@ -169,10 +182,15 @@ def main():
     with (OUT / 'repair-paired-counts.csv').open('w', newline='') as f:
         writer = csv.DictWriter(f, fieldnames=pair_fields, lineterminator='\n')
         writer.writeheader(); writer.writerows(pairs)
+    headline = '**结论：已完成的原版 H200 方法实验尚未超过 π0.5 + CBF 的 68% 总成功率。B（σ=0.3）降低了干预成本，但任务成功率也有所下降。**'
+    repaired = [r for r in result if r['batch'] == 'H200' and r['variant'].startswith('Repair-')]
+    if repaired:
+        values = '；'.join(f"{r['experiment']} 总 SR {r['overall_SR_pct']:.2f}%、安全 SR {r['overall_safe_SR_pct']:.2f}%" for r in repaired)
+        headline = '**最新完整结果：' + values + '；π0.5 + CBF 基准为 68.00% / 65.33%。这是单个训练 seed、固定150回合的初步比较。**'
     lines = ['# 方法实验汇总：逐等级成功率与统一干预成本', '',
         f'- 更新时间：{timestamp}', '- 项目：CBF-DSRL / VLA-Arena static obstacles',
         '- 状态：已完成正式测试的实验见表；未完成实验单列。', '',
-        '**结论：已完成的原版 H200 方法实验尚未超过 π0.5 + CBF 的 68% 总成功率。B（σ=0.3）降低了干预成本，但任务成功率也有所下降。**', '',
+        headline, '',
         '每行正式测试均为 5 tasks × 3 levels × 初始状态 0–9 × 1 次 = 150 回合，每个等级 50 回合；五任务等权。所有结果从逐回合记录重算，并核对相同状态、场景文件及评测 seed。', '',
         '表中 cost 是 **每回合折扣累计干预成本，再对该等级 50 回合求平均**。统一按 reporting σ=0.5 重算，γc=0.999，每 K=5 个实际执行控制步的成本取均值后累计。不是单步均值、不是 Arena collision cost，也不是 critic 的预测 Q。', '',
         r'单步成本 $c_t=1-\exp[-(\|a_{\mathrm{nom},xyz}-a_{\mathrm{safe},xyz}\|_2/0.5)^2]$，nominal action 先 clip。训练 σ 仍分别为 0.2/0.3/0.5；统一报告 σ 只是为了可比，不改训练或轨迹。', '',
@@ -205,6 +223,7 @@ def main():
         '5. 同一个 B(σ=0.3) checkpoint 去掉推理 CBF 后，总 SR 从 60.67% 降至 54.67%，低于原始 π0.5 无 CBF 的 64%。配对结果为 9 次仅挂 CBF 成功、0 次仅去掉 CBF 成功；L0 的 50 个状态成功与步数完全一致。', '',
         '## 文件与复算', '',
         '- [总表 CSV（含 W&B、GPU、Job ID、来源）](comparison.csv)',
+        '- [每个任务 × 等级的完整指标（每格10回合）](per-task-metrics.csv)',
         '- [逐等级完整指标：统一成本、训练原尺度成本、干预频率、安全成功率](per-level-metrics.csv)',
         '- [修复版逐状态配对成功/安全成功计数](repair-paired-counts.csv)（仅纳入已完成的双方；单个训练 seed 的描述性比较，不代表跨训练 seed 的显著性）',
         '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
@@ -212,9 +231,10 @@ def main():
         '- [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)',
         '- [正在运行与早期不同协议实验](historical-and-pending.md)',
         '- [实验日志总索引](../../experiments/logbook/INDEX.md)',
+        '- [数值修复与新 A/B 实验日志](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/experiments/logbook/INDEX.md)',
         '- 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。', '']
     (OUT / 'README.md').write_text('\n'.join(lines))
-    print(json.dumps({'completed_evaluations': len(result), 'level_rows': len(level_rows), 'as_of': timestamp}))
+    print(json.dumps({'completed_evaluations': len(result), 'level_rows': len(level_rows), 'task_rows': len(task_rows), 'as_of': timestamp}))
 
 
 if __name__ == '__main__':

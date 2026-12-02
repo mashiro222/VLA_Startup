@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "episodes": 150,
+  "projected_commands_equal_executed": true,
+  "applied_cbf": true
+}

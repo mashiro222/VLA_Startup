@@ -1,0 +1,22 @@
+{
+  "time_utc": "2026-12-02T10:59:30.057766+00:00",
+  "source": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-B-s030",
+  "sha256": {
+    "config.json": "09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663",
+    "manifest.json": "1fcab424f57007a77850aab13de073b9176dfc15ae31c578c9d2c61bc1584841",
+    "catalog.json": "97584949c62256a89849a4bf4340fc3363709a242b9e0d210b9be5561ea9b123",
+    "paired-episodes.json": "242eba024ca48a1664f1ab262ccba1d5e6eaa598b731f0347f8c0f9c0c033f00",
+    "comparison.json": "e5c6e1e61812edd87d1c93c69ce8b92b6c9859a634d13b4c82728c06413807d0",
+    "execution-audit.json": "c7bf64883a5170ab5136a957888075aa92e76ad6f1d948ce4c4cd4f856fc6bf9",
+    "finished-evaluate.json": "1675ac5a37607aa86e36b242d976fb7d5e53dd8f3f488c3feb262e37cfd767bb",
+    "runtime-evaluate.json": "cacbf1b8dc3c43049c0775968da510f0d3771af83ca13ba2407b4962dadd2ac3",
+    "preflight-evaluate.json": "73a57119ed7362f36eed5fa6de81dccc2fecd518b0645def68504ec3130e5730",
+    "started-evaluate.json": "57e54da454f7138fa4fd0824a7662c28abba8b1c1780698c839da4ea4d8ebd7e",
+    "allocation.json": "02a46a04bff7cdad25828eadccfee489195c714aead364601dc16af06b4e37c1",
+    "allocation-status.json": "b091b3687963ce2159a32daef207731ee825439fce9308c3b3b40cb6d877313f",
+    "tracking/test.json": "311ed4e7502fd1e56d49137f061c31d1dba17887552bf53fb0d92aaa03ee0878",
+    "tracking/metadata.json": "cc3a42bfc4e6cb355df51ff1b125a9846dbdeee92db399442fbe1e3092690324",
+    "tracking/wandb-status.json": "21a468bb6aa68e9cf0275a4a35bd8f24a784e3ef219a76fa6cd4a7ae8dbc9af3",
+    "test/summary.json": "1e945c6b67e51c116a633b4703425d02e7326464d0f39d9dac8c1c34b9bbb97f"
+  }
+}

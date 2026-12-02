@@ -2,34 +2,72 @@
 
 Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
 
-Status at05:28 EST: repaired B training/development **16475899** and matched
-repaired A **16477376** both completed. Each predeclared selection chose its5000-decision
-checkpoint. Development SR/safeSR is79/78% for B and85/85% for A; these are not
-formal test results. Formal150 evaluation **16479942 (B)** and **16480209 (A)**
-are running on H200, paid/inferno/nice0. The first B evaluation16478421 hit a native
-CUDA/graphics failure after one completed episode. Its allocation was retained for
-controlled probes, evidence archived, and deliberately released; the unchanged
-recovery preserves the valid episode and retries the incomplete one with the same
-seed. Both affected nodes16 and9 are excluded. The original LayerNorm diagnostic
-**16475900** completed and reproduced all133 training and200 development scalar
-outcomes of its historical same-seed control.
+Status at06:07 EST: all currently registered overnight jobs have reached a
+terminal state. Both repaired formal150 evaluations **completed and passed the
+full execution audit**, B16479942 and A16480209. All20 completed formal evaluations
+are in the [central result table](../method-comparison-20261201/README.md), including
+[300 task-by-level cells](../method-comparison-20261201/per-task-metrics.csv).
 
-The cost-Q defect is substantially reduced: across10 registered diagnostic
-trajectories per policy, original initial Q/observed return is4003.57/0.3264,
-LayerNorm-only21.28/3.4384, and the combined repair1.3422/1.8867. These are different
-fixed policies and training-state diagnostics, not a benchmark or a convergence
-claim. Seven of5058 repaired replay transitions still exceed their exact
-finite-horizon cost bound; residual error is recorded, not discarded.
+| H200 policy, all with CBF | L0 SR | L1 SR | L2 SR | Overall SR | Safe SR | Mean intervention cost | Episodes with CC>0 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Frozen pi0.5 baseline |78%|80%|46%|68.00%|65.33%|1.8035|21/150|
+| Original B sigma0.3 |76%|66%|40%|60.67%|53.33%|0.6828|17/150|
+| Repaired B sigma0.3, automatic lambda |78%|76%|42%|65.33%|64.67%|1.2519|15/150|
+| Repaired A, lambda0 |84%|80%|44%|69.33%|68.00%|1.8618|8/150|
 
-- [Numerical curves, MC tables and source receipts](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/online-evidence).
+Each row uses the same150 initial-state/task/level/seed combinations. Cost is the
+mean discounted episode intervention cost at common reporting sigma0.5, not
+collision cost or critic Q. Repaired B improves over original B by4.67 percentage
+points in success and11.33 in safe success, while its intervention cost increases.
+Against frozen pi0.5+CBF, repaired B reduces intervention cost30.6% and intervention
+frequency11.6%, but loses4 successes (98 versus102) and one safe success (97 versus98).
+Against matched repaired A, B reduces cost32.8% but loses6 successes and5 safe successes.
+This supports an observed performance/intervention tradeoff, not an across-metric win.
+A's gain over baseline is only2 successful episodes and4 safe successes. All are
+single-training-seed preliminary results; no seed, checkpoint or parameter was
+selected using these formal test outcomes.
+
+The largest numerical defect was substantially reduced. On10 registered diagnostic
+trajectories per frozen policy, initial cost Q / observed cost return is4003.57/0.3264
+for original B,21.28/3.4384 for actor+critic LayerNorm only, and1.3422/1.8867 for repaired B.
+These involve different policies and are calibration diagnostics, not a benchmark.
+The matched fixed-replay probe separately isolated bootstrap amplification from
+max-cost TD targets. The executed repair adds **critic-only LayerNorm and mean10 TD
+targets**, retains the original actor without hidden LayerNorm, and keeps its conservative
+reward-min/cost-max actor objective. [Exact equations and implementation differences](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/implementation-note.md).
+
+This does not establish convergence. Repaired B ended after5058 decisions/136 episodes
+with moving realized training cost2.19110 above d1.208255 and lambda0.967196 still
+increasing. Seven of5058 replay estimates still exceed the finite-horizon cost bound;
+matched A has3/5022. Original LayerNorm control reproduced all133 training and200
+development scalar outcomes of its historical same-seed run. Both repaired checkpoints
+were selected solely on the registered development states40–49 before formal testing.
+
+L2 remains the main transfer limitation. Its B SR42% is below baseline46%; Apple is2/10
+versus0/10, Lemon remains0/10, while Mango and Onion each fall9/10→7/10. B's mean L2 Arena
+CC23.7 is **lower than baseline43.68 but higher than repaired A8.68**. Six failed B
+trajectories account for1077/1185 of its L2 CC. Arena CC is accumulated benchmark
+violation cost, including terminal penalties, not a count of distinct physical collisions.
+The intervention filter covers end-effector translation; these observations do not
+prove reduced state OOD or comprehensive collision protection.
+
+- [Repaired B training and numerical evidence](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202).
+- [Matched repaired A report](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-A-20261202).
 - [Complete development grids](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/development-comparison).
-- [Repair training W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ccd8742533949029), finished and fully mirrored.
-- [Matched A W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ad498892a40494e2).
+- [B formal W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/8c71b91532f3678b) · [A formal W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a36e22b251e0822d). Both finished; each has verified4-row level/overall and5-row task tables plus CSVs.
+- [Full job history, including failed attempts and deliberate releases](job-history.csv).
 
-Compared with the historical learned B on development states, repair improves
-completion but increases mean collision count and intervention cost. Whether it
-improves over frozen pi0.5+CBF must be assessed on the registered formal test;
-no such improvement is claimed yet.
+The renderer failed on two nodes independently of policy weights/CBF. Allocations
+were retained for controlled debugging and then deliberately released; unchanged
+recovery excluded the two affected nodes and completed. The underlying driver/hardware
+cause remains unresolved. All source, failure, retry, selection and result receipts
+are preserved. The publication helper also now handles delayed W&B summary visibility
+with a read-only verification retry, without duplicating uploaded run history.
+
+The next useful training question is whether a longer matched A/B budget reaches a
+stable development tradeoff and satisfies d; the current5k budget is too short to
+claim convergence. No extended run, new d, new sigma or additional seed was selected
+or launched from the formal test results during this overnight goal.
 
 ## Completed no-CBF ablation
 
@@ -118,3 +156,11 @@ are running. Node9 repeated Arena+CUDA failure independently of policy/CBF; its 
 control passed1000steps. Exact failure cause remains unresolved; operational node
 exclusion does not establish a hardware defect. Old allocation16478421 cancelled only
 after diagnostics completed.
+
+- 06:07 EST: both fixed formal150 evaluations completed and execution-audited.
+A16480209 elapsed33m47s, B recovery16479942 elapsed39m05s. Main table now20 complete
+runs /60 level rows /300 task-level cells. Historical18 rows remain unchanged.
+B results65.33% SR,64.67% safeSR; A69.33%,68%; baseline68%,65.33%.
+W&B tables uploaded successfully; initial verification raced delayed cloud summary
+visibility and was repaired with verify-only retries. Both cloud states nowfinished,
+with exact source SHA and4/5 table-row checks passed. No active overnight worker remains.

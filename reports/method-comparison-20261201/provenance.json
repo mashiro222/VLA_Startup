@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T05:01:22.361598-05:00",
+  "as_of": "2026-12-02T06:11:31.183145-05:00",
   "checks": [
     {
       "batch": "UCR evaluation",
@@ -246,6 +246,34 @@
       "test_sha256": "67ed4e0b4c22d0c34441f21dedf3f991a4d96cf14fda695acf41a75d5ec2b4bb",
       "config": "reports/overnight-20261202/learned-no-cbf-comparison/snapshot/config.json",
       "config_sha256": "ce0e5a93a7c0029e9ce31f8e8098a702dc539b42d9b89edef6f667753c7c04fa",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "Repair-B-s030",
+      "source": "reports/method-comparison-20261201/snapshots/Repair-B-s030/tracking/test.json",
+      "test_sha256": "311ed4e7502fd1e56d49137f061c31d1dba17887552bf53fb0d92aaa03ee0878",
+      "config": "reports/method-comparison-20261201/snapshots/Repair-B-s030/config.json",
+      "config_sha256": "09b892d01c4a53d5e3edc3694035258f0a01e5d10799e71de706e4eebb38a663",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "Repair-A",
+      "source": "reports/method-comparison-20261201/snapshots/Repair-A/tracking/test.json",
+      "test_sha256": "df8ecec60b3dee42f33fdb1888926141baf2d496d133b1685c626bcaee180ef6",
+      "config": "reports/method-comparison-20261201/snapshots/Repair-A/config.json",
+      "config_sha256": "271c310b650a427e94f66623ff988a4aef4b45a28fffb1db2ec04df8634c1793",
       "exact_150_grid": true,
       "paired_assets_and_seeds": true,
       "common_sigma_action": 0.5,

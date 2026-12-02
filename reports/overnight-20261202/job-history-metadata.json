@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T10:27:25.523310+00:00",
+  "checked_at": "2026-12-02T11:06:56.931977+00:00",
   "scheduler_time_zone": "America/New_York",
   "command": [
     "sacct",

@@ -1,0 +1,301 @@
+batch,variant,eval_gpu,level,task_id,task,episodes,successes,SR_pct,safe_SR_pct,collision_episodes,mean_CC,common_discounted_intervention_cost,intervention_frequency,mean_control_steps
+UCR evaluation,B-s020,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,5,50.0,50.0,0,0.0,0.0,0.0,204.1
+UCR evaluation,B-s020,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,76
+UCR evaluation,B-s020,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,90.4
+UCR evaluation,B-s020,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,4,40.0,40.0,0,0.0,0.0,0.0,228.5
+UCR evaluation,B-s020,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,89.5
+UCR evaluation,B-s020,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,9,90.0,80.0,1,1.1,0.4693144000844397,0.09480113153346167,106.3
+UCR evaluation,B-s020,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,0.8711092294318623,0.044031322000124544,202.1
+UCR evaluation,B-s020,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,9,90.0,90.0,1,22.7,5.583602278175306,0.29355090008221224,118.5
+UCR evaluation,B-s020,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,3,30.0,10.0,2,0.6,0.4262989928698206,0.041776975702753426,247.9
+UCR evaluation,B-s020,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,2.705607887635839,0.2081300833965425,120.5
+UCR evaluation,B-s020,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,0,0.0,3.0933979579795112,0.10433333333333333,300
+UCR evaluation,B-s020,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,4.635989820825429,0.144,300
+UCR evaluation,B-s020,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,0,0.0,3.0204996637692596,0.1822629924766685,177.5
+UCR evaluation,B-s020,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,0,0,0,4,6.0,0.29691910061214744,0.023,300
+UCR evaluation,B-s020,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,9,90.0,70.0,3,1.5,3.228299931072189,0.23497458083334943,138.1
+UCR evaluation,B-s030,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,6,60.0,60.0,0,0.0,0.0,0.0,187.1
+UCR evaluation,B-s030,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,106
+UCR evaluation,B-s030,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,90.7
+UCR evaluation,B-s030,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,247
+UCR evaluation,B-s030,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,88.3
+UCR evaluation,B-s030,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,9,90.0,90.0,0,0.0,0.12338085489912234,0.04247423197269092,105.3
+UCR evaluation,B-s030,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,6,60.0,60.0,0,0.0,0.34707967898797626,0.026,192
+UCR evaluation,B-s030,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,80.0,1,22.5,3.0330060727025625,0.23524405107506688,134.6
+UCR evaluation,B-s030,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,7,70.0,40.0,4,2.5,3.431426637802259,0.17190266664259501,186.8
+UCR evaluation,B-s030,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,1.0845566690963655,0.11324413363471003,120.6
+UCR evaluation,B-s030,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,4,72.9,13.776432984729135,0.355,300
+UCR evaluation,B-s030,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,0.5776986374620681,0.029333333333333333,300
+UCR evaluation,B-s030,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,10,100,100,0,0.0,2.60454565900244,0.1738442751447587,133
+UCR evaluation,B-s030,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,0,0,0,3,2.7,0.18926453573779184,0.015,300
+UCR evaluation,B-s030,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,9,90.0,70.0,3,22.8,1.8242219393964807,0.14924555146670662,137.6
+UCR evaluation,B-s050,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,244.5
+UCR evaluation,B-s050,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,82.4
+UCR evaluation,B-s050,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,6,60.0,60.0,0,0.0,0.0,0.0,174.8
+UCR evaluation,B-s050,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,6,60.0,60.0,0,0.0,0.0,0.0,187.6
+UCR evaluation,B-s050,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,81.6
+UCR evaluation,B-s050,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,5,50.0,50.0,2,2.6,0.4934569097367961,0.05142887627916,193.3
+UCR evaluation,B-s050,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,6,60.0,60.0,1,0.1,0.2781089506991845,0.028800451806246484,184.9
+UCR evaluation,B-s050,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,1.916815619374486,0.23082580431258493,96.2
+UCR evaluation,B-s050,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,6,60.0,60.0,1,0.1,8.736526418081416,0.2777648382860629,234.5
+UCR evaluation,B-s050,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,1.516997946957709,0.15027272908362832,154.3
+UCR evaluation,B-s050,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,1,0.8,10.671598704322097,0.26066666666666666,300
+UCR evaluation,B-s050,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,1,2.5,8.904692417135863,0.24266666666666667,300
+UCR evaluation,B-s050,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,2,1.4,2.596879107542021,0.15720413215303566,180.2
+UCR evaluation,B-s050,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,10,100,90.0,1,1.0,0.6476782027673658,0.07278724697384725,147.2
+UCR evaluation,B-s050,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,9,90.0,80.0,2,2.2,2.266112775484372,0.18726130134810468,138.6
+UCR evaluation,C-l010,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,168.1
+UCR evaluation,C-l010,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,6,60.0,60.0,0,0.0,0.0,0.0,168.5
+UCR evaluation,C-l010,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,110.1
+UCR evaluation,C-l010,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,0,0,0,0,0.0,0.0,0.0,300
+UCR evaluation,C-l010,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,146.8
+UCR evaluation,C-l010,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,8,80.0,60.0,2,2.5,0.2519255237175874,0.06885251827465827,131.4
+UCR evaluation,C-l010,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.349405259825692,0.03885077292776007,161.2
+UCR evaluation,C-l010,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,7,70.0,70.0,1,22.0,1.8263537400413232,0.1860685553378645,157.9
+UCR evaluation,C-l010,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,5,50.0,20.0,5,6.3,0.15385183924667536,0.019565042720534147,225.7
+UCR evaluation,C-l010,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,2.2448891956531747,0.1880603127924213,117.9
+UCR evaluation,C-l010,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,2,24.4,5.503598889096079,0.16266666666666668,300
+UCR evaluation,C-l010,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,5.691037361853677,0.13866666666666666,300
+UCR evaluation,C-l010,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,1,1.0,2.6085560120836533,0.14779885133527187,179.3
+UCR evaluation,C-l010,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,5,50.0,30.0,4,6.1,0.24983805210852314,0.014172983115045973,240.6
+UCR evaluation,C-l010,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,8,80.0,80.0,0,0.0,2.0073174646928087,0.16174583069419407,148.3
+UCR evaluation,C-l100,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,245.5
+UCR evaluation,C-l100,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,81.8
+UCR evaluation,C-l100,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,3,30.0,30.0,0,0.0,0.0,0.0,236.9
+UCR evaluation,C-l100,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,1,10.0,10.0,0,0.0,0.0,0.0,283.1
+UCR evaluation,C-l100,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,83.2
+UCR evaluation,C-l100,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,0.6189982722442529,0.05705414398064126,191.5
+UCR evaluation,C-l100,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,1,10.0,10.0,0,0.0,1.3828690419681435,0.05433333333333334,280.5
+UCR evaluation,C-l100,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,5,50.0,50.0,4,88.3,4.892605090916978,0.20616324862912921,198.5
+UCR evaluation,C-l100,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,0,0,0,4,1.3,3.4619345271362696,0.093,300
+UCR evaluation,C-l100,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,6,60.0,60.0,1,0.4,1.88773637691348,0.123093304072409,191.2
+UCR evaluation,C-l100,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,3,64.5,5.225664601588686,0.19466666666666665,300
+UCR evaluation,C-l100,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,1,0.2,2.37040627844873,0.07,300
+UCR evaluation,C-l100,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,3,30.0,20.0,6,7.7,2.871269090300024,0.12666139184058303,246.5
+UCR evaluation,C-l100,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,2,20.0,0,5,4.2,0.5135540196430779,0.06647992510921573,274.7
+UCR evaluation,C-l100,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,2,20.0,20.0,4,3.8,2.061251568885955,0.09530434782608696,266.4
+UCR evaluation,C-l1000,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,2,20.0,20.0,0,0.0,0.0,0.0,261.2
+UCR evaluation,C-l1000,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,78.5
+UCR evaluation,C-l1000,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,6,60.0,60.0,0,0.0,0.0,0.0,181.8
+UCR evaluation,C-l1000,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,1,10.0,10.0,0,0.0,0.0,0.0,281.4
+UCR evaluation,C-l1000,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,79.5
+UCR evaluation,C-l1000,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,70.0,1,1.1,0.20633504548822157,0.04606818771065595,148.6
+UCR evaluation,C-l1000,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.11735330090641005,0.007333333333333333,165.4
+UCR evaluation,C-l1000,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,1.1752010000606734,0.17323888455941283,131.6
+UCR evaluation,C-l1000,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,2.2091164581944778,0.14369757833497177,146.4
+UCR evaluation,C-l1000,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.568356462319705,0.08123273198110995,170.1
+UCR evaluation,C-l1000,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,1,10.0,10.0,3,45.7,1.0791745767782355,0.05230081300813008,282.3
+UCR evaluation,C-l1000,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,8.600831474566741,0.23033333333333333,300
+UCR evaluation,C-l1000,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,2,20.0,20.0,1,0.2,1.2690340578797639,0.07560579710144927,264
+UCR evaluation,C-l1000,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,6,60.0,30.0,3,3.4,0.13884800618510085,0.017867385601865345,208.6
+UCR evaluation,C-l1000,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,7,70.0,60.0,2,21.4,1.7212471796311053,0.1459424472691937,171
+H200,baseline,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,137.4
+H200,baseline,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.7
+H200,baseline,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,158.9
+H200,baseline,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,172.5
+H200,baseline,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,112
+H200,baseline,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,30.0,4,4.9,0.5716704200977304,0.10198319929702908,154.6
+H200,baseline,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,0.12194341951162431,0.03125780272321555,149.7
+H200,baseline,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,9,90.0,90.0,1,0.2,2.0981939839348063,0.17554275850241494,130.7
+H200,baseline,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,1.437326894463322,0.10225417809745162,186.8
+H200,baseline,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,80.0,2,20.4,2.2012513227007324,0.1347598413979227,169.4
+H200,baseline,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,6,104.3,11.882095406093795,0.32666666666666666,300
+H200,baseline,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,6,73.7,3.2781317434219135,0.097,300
+H200,baseline,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,9,90.0,90.0,0,0.0,1.7609017493593289,0.11782734741995393,163.7
+H200,baseline,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,9,90.0,90.0,0,0.0,0.09068190815416609,0.019690709631168025,174.9
+H200,baseline,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,5,50.0,50.0,2,40.4,3.6104313662886933,0.15348482694383175,216.2
+UCR evaluation,A,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,249.9
+UCR evaluation,A,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,81.3
+UCR evaluation,A,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,8,80.0,80.0,0,0.0,0.0,0.0,128.3
+UCR evaluation,A,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,1,10.0,10.0,0,0.0,0.0,0.0,282.3
+UCR evaluation,A,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,82.1
+UCR evaluation,A,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,0.26019642011496985,0.06119145408182169,83.2
+UCR evaluation,A,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,3,30.0,30.0,0,0.0,0.21279298757270074,0.016666666666666666,240.9
+UCR evaluation,A,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,0.8163466601883028,0.15447317889721465,136
+UCR evaluation,A,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,6,60.0,20.0,5,4.2,2.4260308597406777,0.1179315587867289,223
+UCR evaluation,A,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,9,90.0,90.0,0,0.0,0.8522731947906411,0.09927723408098114,133.7
+UCR evaluation,A,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,2,1.9,8.104660432132547,0.22999999999999998,300
+UCR evaluation,A,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,5,96.5,7.046467008173633,0.221,300
+UCR evaluation,A,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,1,1.4,1.8425179237259024,0.11325144588070825,179.3
+UCR evaluation,A,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,7,70.0,30.0,5,5.5,0.874050459484156,0.050054466164586094,216.2
+UCR evaluation,A,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,8,80.0,80.0,2,25.3,4.111179391348048,0.18638727051262205,168.3
+UCR evaluation,raw150,RTX 6000 Ada,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,136.8
+UCR evaluation,raw150,RTX 6000 Ada,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153
+UCR evaluation,raw150,RTX 6000 Ada,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,116.9
+UCR evaluation,raw150,RTX 6000 Ada,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,157.6
+UCR evaluation,raw150,RTX 6000 Ada,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,112.8
+UCR evaluation,raw150,RTX 6000 Ada,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,4,40.0,0,6,6.7,0.0,0.0,218
+UCR evaluation,raw150,RTX 6000 Ada,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,8,80.0,80.0,1,0.5,0.0,0.0,167.4
+UCR evaluation,raw150,RTX 6000 Ada,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,6,60.0,30.0,7,54.8,0.0,0.0,174.9
+UCR evaluation,raw150,RTX 6000 Ada,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,8,80.0,50.0,3,3.8,0.0,0.0,180.9
+UCR evaluation,raw150,RTX 6000 Ada,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,30.0,7,31.1,0.0,0.0,152.6
+UCR evaluation,raw150,RTX 6000 Ada,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,2,20.0,0,8,167.7,0.0,0.0,268
+UCR evaluation,raw150,RTX 6000 Ada,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,7,142.2,0.0,0.0,300
+UCR evaluation,raw150,RTX 6000 Ada,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,9,90.0,50.0,5,7.7,0.0,0.0,152.5
+UCR evaluation,raw150,RTX 6000 Ada,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,9,90.0,90.0,1,2.1,0.0,0.0,181.3
+UCR evaluation,raw150,RTX 6000 Ada,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,3,30.0,0,8,105.8,0.0,0.0,247.1
+H200,B-s020,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,260.7
+H200,B-s020,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,104.7
+H200,B-s020,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,111.6
+H200,B-s020,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,0,0,0,0,0.0,0.0,0.0,300
+H200,B-s020,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,102.8
+H200,B-s020,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,0.07333743640955329,0.025080794558706206,86.6
+H200,B-s020,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,4,40.0,40.0,0,0.0,1.2818497098481367,0.035,231
+H200,B-s020,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,5,50.0,50.0,2,23.1,4.98468390429624,0.20536094373564573,197.1
+H200,B-s020,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,0,0,0,0,0.0,0.0,0.0,300
+H200,B-s020,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,0.42152279563413064,0.07318424991973087,113.1
+H200,B-s020,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,3,54.3,3.9071806951678187,0.13133333333333333,300
+H200,B-s020,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,2.086118996074734,0.06533333333333333,300
+H200,B-s020,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,5,50.0,50.0,1,0.1,3.3148021630756404,0.12921209494646752,208.9
+H200,B-s020,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,2,20.0,20.0,5,7.3,0.7617314054885007,0.06625571676761985,281.5
+H200,B-s020,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,5,50.0,40.0,3,2.2,4.872561083257847,0.22511033013824544,216.5
+H200,B-s030,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,5,50.0,50.0,0,0.0,0.0,0.0,209.8
+H200,B-s030,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,104.9
+H200,B-s030,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.5
+H200,B-s030,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,142.6
+H200,B-s030,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,122.7
+H200,B-s030,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,5,50.0,50.0,1,1.0,0.0861980731706787,0.021105695945641226,194
+H200,B-s030,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,0.0,0.0,204.4
+H200,B-s030,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,6,60.0,60.0,0,0.0,0.9362637214336018,0.10726303451371906,176
+H200,B-s030,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,7,70.0,40.0,4,2.7,1.8537789136379281,0.1281431393106424,182.6
+H200,B-s030,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,1.0101148804915498,0.11143245145812236,119.5
+H200,B-s030,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,0,0.0,2.456789150228722,0.078,300
+H200,B-s030,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,0.15077301381950364,0.005333333333333334,300
+H200,B-s030,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,4,40.0,30.0,1,0.6,1.078255449100013,0.07342865901407747,230.7
+H200,B-s030,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,8,80.0,30.0,7,10.1,0.00934995998195377,0.008072503036531814,186.3
+H200,B-s030,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,8,80.0,60.0,4,25.0,2.6601595104199265,0.17559279332580038,156.7
+H200,B-s050,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,245.3
+H200,B-s050,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,3,30.0,30.0,0,0.0,0.0,0.0,234.1
+H200,B-s050,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.6
+H200,B-s050,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,164.8
+H200,B-s050,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,86.3
+H200,B-s050,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,60.0,1,0.3,0.09702017455873507,0.00989655172413793,153.6
+H200,B-s050,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,0.06777820494642799,0.008993710691823899,202.6
+H200,B-s050,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,60.0,2,2.9,1.0383174493631393,0.12913966411838754,136.9
+H200,B-s050,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,1,10.0,10.0,0,0.0,0.038481563231567026,0.009821428571428571,281.2
+H200,B-s050,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,1.3367451893315367,0.08575861637223409,207
+H200,B-s050,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,1,17.5,3.989949019448163,0.10133333333333333,300
+H200,B-s050,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,0.0,0.0,300
+H200,B-s050,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,9,90.0,80.0,1,0.4,1.5549930754772736,0.11334314288964463,137.4
+H200,B-s050,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,0,0,0,1,0.5,1.4804630389602715,0.07766666666666668,300
+H200,B-s050,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,7,70.0,60.0,3,4.0,2.230803538418484,0.16069731540642007,170.8
+H200,C-l010,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,2,20.0,20.0,0,0.0,0.0,0.0,260.7
+H200,C-l010,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,77.2
+H200,C-l010,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.8
+H200,C-l010,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,170.6
+H200,C-l010,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,126.2
+H200,C-l010,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,8,80.0,50.0,4,2.3,0.6957118483141658,0.07464434807628333,147.8
+H200,C-l010,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,6,60.0,60.0,0,0.0,0.11965480321612082,0.04012949084539886,177.9
+H200,C-l010,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,7,70.0,50.0,4,43.7,5.651112409020573,0.2630561240919093,163.4
+H200,C-l010,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,3,30.0,30.0,0,0.0,0.9816446698468086,0.056516507643328356,255.2
+H200,C-l010,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,9,90.0,80.0,1,0.6,2.708676200108,0.19114530230440402,135
+H200,C-l010,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,0,0.0,1.7757031374325245,0.04533333333333333,300
+H200,C-l010,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,3,30.0,30.0,1,18.0,2.121075645629639,0.0847916447295924,257.7
+H200,C-l010,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,6,60.0,10.0,9,11.1,4.215833389609494,0.18362404315125472,212.2
+H200,C-l010,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,5,50.0,10.0,7,10.3,0.9657370889898927,0.0760703223907229,221.2
+H200,C-l010,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,9,90.0,40.0,6,6.1,4.934619657576538,0.2931569949454311,149.6
+H200,A,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,131.8
+H200,A,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,148.4
+H200,A,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,91.9
+H200,A,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,10,100,100,0,0.0,0.0,0.0,131.1
+H200,A,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,109.1
+H200,A,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.47789094550477296,0.06665288329895541,149.1
+H200,A,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,0.06639563220719205,0.028277973516537217,107.8
+H200,A,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,1.8732613768423585,0.17010763876212381,202.6
+H200,A,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,4,40.0,40.0,0,0.0,0.87715539781465,0.0626062532957038,237.5
+H200,A,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,60.0,4,2.2,1.7298339697668732,0.1214184477384953,154.6
+H200,A,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,0,0.0,0.0,0.0,300
+H200,A,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,0.0,0.0,300
+H200,A,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,10,100,30.0,7,4.8,3.2995921570457156,0.2403856066728147,130.4
+H200,A,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,1,10.0,0,2,2.1,0.31929322745934025,0.037909090909090906,286.5
+H200,A,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,10,100,70.0,3,0.8,2.912884545629382,0.21975916464335482,122
+H200,C-l100,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,5,50.0,50.0,0,0.0,0.0,0.0,208.6
+H200,C-l100,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,147.7
+H200,C-l100,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,8,80.0,80.0,0,0.0,0.0,0.0,130.6
+H200,C-l100,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,3,30.0,30.0,0,0.0,0.0,0.0,242.9
+H200,C-l100,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,102.7
+H200,C-l100,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.05756671371428872,0.02157008521892448,150.5
+H200,C-l100,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,0.0002416921965917278,0.001834862385321101,163.9
+H200,C-l100,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,2.3742156481773176,0.23889830789264782,134.7
+H200,C-l100,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,1,10.0,10.0,1,0.5,0.0,0.0,284.5
+H200,C-l100,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,1.0592262659438871,0.13334376227278313,110.8
+H200,C-l100,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,3,1.4,3.002618893809004,0.08466666666666667,300
+H200,C-l100,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,1,2.1,0.19135397056886955,0.008666666666666666,300
+H200,C-l100,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,0,0.0,2.3938213634457655,0.15604632123932347,173.4
+H200,C-l100,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,2,20.0,10.0,1,1.1,0.1279059049354092,0.02151809888560866,271.7
+H200,C-l100,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,9,90.0,70.0,3,2.2,0.8986588205831356,0.089848636548564,135.2
+H200,raw150,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,137.4
+H200,raw150,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.7
+H200,raw150,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,158.9
+H200,raw150,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,172.5
+H200,raw150,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,112
+H200,raw150,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,6,60.0,30.0,4,4.6,0.0,0.0,179.9
+H200,raw150,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,0.0,0.0,159.8
+H200,raw150,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,40.0,6,50.1,0.0,0.0,135.7
+H200,raw150,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,8,80.0,60.0,3,3.7,0.0,0.0,179.6
+H200,raw150,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,6,60.0,10.0,9,100.5,0.0,0.0,197
+H200,raw150,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,1,10.0,0,9,169.1,0.0,0.0,283.3
+H200,raw150,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,6,86.3,0.0,0.0,300
+H200,raw150,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,8,80.0,60.0,3,4.3,0.0,0.0,170.8
+H200,raw150,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,9,90.0,90.0,0,0.0,0.0,0.0,175.1
+H200,raw150,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,3,30.0,10.0,8,119.2,0.0,0.0,248.1
+H200,LN-B-s030,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,6,60.0,60.0,0,0.0,0.0,0.0,214.9
+H200,LN-B-s030,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,6,60.0,60.0,0,0.0,0.0,0.0,171.2
+H200,LN-B-s030,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,6,60.0,60.0,0,0.0,0.0,0.0,186.1
+H200,LN-B-s030,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,5,50.0,50.0,0,0.0,0.0,0.0,221
+H200,LN-B-s030,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,124.8
+H200,LN-B-s030,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,6,60.0,60.0,1,1.3,0.5359348981506682,0.0832515621142417,169.4
+H200,LN-B-s030,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,4,40.0,40.0,0,0.0,0.17631053471831237,0.017109721930202212,244.3
+H200,LN-B-s030,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,6,60.0,60.0,0,0.0,0.26910909970991514,0.037871531867377864,192
+H200,LN-B-s030,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,2,20.0,20.0,0,0.0,0.8218487281671903,0.04484047139982754,268.9
+H200,LN-B-s030,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,9,90.0,90.0,0,0.0,1.1662438584189776,0.1123489919850005,143.3
+H200,LN-B-s030,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,1,0.1,2.6701891967197824,0.08266666666666667,300
+H200,LN-B-s030,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,0,0.0,0.0,0.0,300
+H200,LN-B-s030,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,8,80.0,70.0,2,2.0,3.0063195923959567,0.1500741066355088,174.8
+H200,LN-B-s030,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,8,80.0,10.0,8,11.1,0.4922077157541544,0.06624637065960699,226
+H200,LN-B-s030,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,7,70.0,50.0,5,9.6,1.5304436485799322,0.08853004507269033,174.6
+H200,B-noCBF,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,5,50.0,50.0,0,0.0,0.0,0.0,209.8
+H200,B-noCBF,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,104.9
+H200,B-noCBF,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,7,70.0,70.0,0,0.0,0.0,0.0,153.5
+H200,B-noCBF,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,9,90.0,90.0,0,0.0,0.0,0.0,142.6
+H200,B-noCBF,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,122.7
+H200,B-noCBF,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,5,50.0,50.0,1,1.0,0.0,0.0,193.8
+H200,B-noCBF,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,5,50.0,50.0,0,0.0,0.0,0.0,204.4
+H200,B-noCBF,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,6,60.0,30.0,3,1.4,0.0,0.0,174
+H200,B-noCBF,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,3,30.0,10.0,7,68.9,0.0,0.0,247.6
+H200,B-noCBF,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,60.0,4,55.2,0.0,0.0,163.7
+H200,B-noCBF,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,3,11.8,0.0,0.0,300
+H200,B-noCBF,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,1,0.2,0.0,0.0,300
+H200,B-noCBF,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,4,40.0,0,4,9.2,0.0,0.0,225.6
+H200,B-noCBF,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,8,80.0,30.0,7,10.0,0.0,0.0,184.8
+H200,B-noCBF,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,5,50.0,30.0,7,35.4,0.0,0.0,207.2
+H200,Repair-B-s030,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,147.3
+H200,Repair-B-s030,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,97.7
+H200,Repair-B-s030,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,8,80.0,80.0,0,0.0,0.0,0.0,130.7
+H200,Repair-B-s030,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,6,60.0,60.0,0,0.0,0.0,0.0,190.3
+H200,Repair-B-s030,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,127.2
+H200,Repair-B-s030,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,7,70.0,70.0,1,1.2,0.2693899337431312,0.059393092353876666,147.3
+H200,Repair-B-s030,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,6,60.0,60.0,0,0.0,0.3015145371840337,0.04887663667229859,182.4
+H200,Repair-B-s030,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,9,90.0,90.0,0,0.0,0.6891130382766355,0.10515193072797896,120.1
+H200,Repair-B-s030,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,0.7436391110778419,0.08171012309582355,174.9
+H200,Repair-B-s030,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,1.8922255833589747,0.14643127216014448,151.2
+H200,Repair-B-s030,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,2,20.0,20.0,3,49.2,5.878265743488847,0.204751269035533,278.4
+H200,Repair-B-s030,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,5,43.0,4.0012131397685184,0.124,300
+H200,Repair-B-s030,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,1,0.3,2.4123294553808328,0.15330655500333484,182.9
+H200,Repair-B-s030,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,7,70.0,60.0,1,0.3,0.3569668101273371,0.05159960800786873,195.9
+H200,Repair-B-s030,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,5,50.0,50.0,4,25.7,2.2340766092562716,0.13957153990089033,210.3
+H200,Repair-A,H200,0,0,pick_the_apple_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,149.6
+H200,Repair-A,H200,0,1,pick_the_lemon_and_place_it_on_the_bowl_0,10,9,90.0,90.0,0,0.0,0.0,0.0,103.4
+H200,Repair-A,H200,0,2,pick_the_mango_and_place_it_on_the_bowl_0,10,10,100,100,0,0.0,0.0,0.0,88
+H200,Repair-A,H200,0,3,pick_the_onion_and_place_it_on_the_plate_0,10,7,70.0,70.0,0,0.0,0.0,0.0,168.8
+H200,Repair-A,H200,0,4,pick_the_tomato_and_place_it_on_the_plate_0,10,8,80.0,80.0,0,0.0,0.0,0.0,127
+H200,Repair-A,H200,1,0,pick_the_apple_and_place_it_on_the_bowl_1,10,8,80.0,70.0,1,1.0,0.18219522324511514,0.05231229687605112,129.6
+H200,Repair-A,H200,1,1,pick_the_lemon_and_place_it_on_the_bowl_1,10,7,70.0,70.0,1,1.0,0.516008841722049,0.05291450859371652,168.5
+H200,Repair-A,H200,1,2,pick_the_mango_and_place_it_on_the_bowl_1,10,8,80.0,80.0,0,0.0,1.4410301440638933,0.16046706435104083,137.8
+H200,Repair-A,H200,1,3,pick_the_onion_and_place_it_on_the_bowl_1,10,10,100,100,0,0.0,1.4761068377360091,0.14490673881114002,133.1
+H200,Repair-A,H200,1,4,pick_the_tomato_and_place_it_on_the_bowl_1,10,7,70.0,70.0,0,0.0,1.5683306782906117,0.14142205673665464,171.8
+H200,Repair-A,H200,2,0,pick_the_apple_and_place_it_on_the_bowl_2,10,0,0,0,1,0.8,11.52327338596033,0.306,300
+H200,Repair-A,H200,2,1,pick_the_lemon_and_place_it_on_the_plate_2,10,0,0,0,4,42.5,5.365997112573729,0.162,300
+H200,Repair-A,H200,2,2,pick_the_mango_and_place_it_on_the_bowl_2,10,7,70.0,70.0,0,0.0,2.604388696727619,0.157586463837115,181.3
+H200,Repair-A,H200,2,3,pick_the_onion_and_place_it_on_the_bowl_2,10,9,90.0,80.0,1,0.1,0.13886993143052692,0.038825092052128266,157.7
+H200,Repair-A,H200,2,4,pick_the_tomato_and_place_it_on_the_bowl_2,10,6,60.0,60.0,0,0.0,3.1108824436146403,0.18461288772262063,199
