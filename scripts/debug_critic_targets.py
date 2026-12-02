@@ -1,4 +1,4 @@
-"""H200 mean-TD-target repair candidate: online training and development only.
+"""H200 mean-TD-target plus critic-only LayerNorm repair candidate: online training and development only.
 
 The online pilot uses only development evaluation. All reports remain explicitly
 diagnostic; historical behavior MC returns are never called on-policy targets.
@@ -24,7 +24,7 @@ from cbf_static.common import save,digest
 from cbf_dsrl_v2.tracking import LocalTracker
 from cbf_dsrl_v2.runner import runtime_env,source_manifest
 
-GROUP='rss-critic-target-debug-20261202'
+GROUP='rss-critic-target-ln-debug-20261202'
 RUN=ROOT/'runs'/GROUP
 REPORT=ROOT/'reports/critic-target-debug-20261202'
 OLD=ORIGINAL/'runs/rss-h200-repeat-20261201-B-s030'
@@ -38,7 +38,7 @@ def prepare():
     cfg['dsrl'].update(group=GROUP,variant=GROUP,debug_diagnostics=True,
                       debug_development_only=True,
                       debug_budget_reference={'path':str(OLD/'budget.json'),'sha256':digest(OLD/'budget.json')})
-    cfg['dsrl']['learner'].update(actor_layer_norm=False,critic_layer_norm=False,
+    cfg['dsrl']['learner'].update(actor_layer_norm=False,critic_layer_norm=True,layer_norm_eps=1e-6,
         reward_target_reduction='mean',cost_target_reduction='mean')
     save(RUN/'config.json',cfg)
     save(RUN/'catalog.json',json.loads((OLD/'catalog.json').read_text()))
@@ -47,18 +47,18 @@ def prepare():
                     code_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
                     source_sha256=source_manifest(),
                     launcher_sha256={rel:digest(ROOT/rel) for rel in ['scripts/debug_critic_targets.py','slurm/critic-target-debug.sbatch','tests/test_target_reduction.py']},
-                    purpose='Mean TD targets only; original no-LN architecture and actor min/max unchanged; no formal test; original H200 d fixed',
+                    purpose='Mean TD targets plus critic-only LayerNorm; original actor and actor min/max unchanged; no formal test; original H200 d fixed',
                     reference_checkpoint_sha256=json.loads((OLD/'checkpoints/decisions-05000.json').read_text())['sha256'],
                     reference_resume_sha256=json.loads((OLD/'reload-check.json').read_text())['checkpoint_sha256'])
     save(RUN/'manifest.json',manifest)
     (RUN/'slurm').mkdir()
     tracker=LocalTracker(RUN,config=cfg,group=GROUP,name=GROUP)
-    tracker.event('prepared',method='No-LN128x3; reward/cost mean TD targets; actor reward-min10/cost-max10, soft entropy and UTD20 unchanged',
-                  changed_fields=['reward_target_reduction','cost_target_reduction'],formal_test=False)
+    tracker.event('prepared',method='128x3, critic-only LayerNorm; reward/cost mean TD targets; actor reward-min10/cost-max10, soft entropy and UTD20 unchanged',
+                  changed_fields=['critic_layer_norm','reward_target_reduction','cost_target_reduction'],formal_test=False)
     save(REPORT/'registration.json',{'run':str(RUN),'wandb_id':tracker.metadata['id'],
          'config_sha256':manifest['config_sha256'],'source_sha256':manifest['source_sha256'],
          'reference_checkpoint_sha256':manifest['reference_checkpoint_sha256'],
-         'stages':['unit tests','actual resume/config/asset preflight','online B-s030 mean TD targets, 5000 decisions',
+         'stages':['unit tests','actual resume/config/asset preflight','online B-s030 critic LN plus mean TD targets, 5000 decisions',
                    'fixed final-policy cost and soft-reward MC on 10 L1 training trajectories','2500/5000 development evaluation'],
          'resources':{'account':'gts-jli741-paid','gpu':'H200','gpus':1,'cpus':6,'memory':'64G','time':'04:00:00'}})
     print(json.dumps({'run':str(RUN),'wandb_id':tracker.metadata['id']}),flush=True)
@@ -145,7 +145,7 @@ def preflight():
     cfg,manifest=validate(RUN)
     effective=learner_config(cfg['dsrl'],json.loads((OLD/'budget.json').read_text())['budget'])
     assert effective.reward_target_reduction==effective.cost_target_reduction=='mean'
-    assert not effective.actor_layer_norm and not effective.critic_layer_norm
+    assert not effective.actor_layer_norm and effective.critic_layer_norm
     resume=OLD/'checkpoints/latest.pt';policy=OLD/'checkpoints/decisions-05000.pt'
     assert digest(resume)==manifest['reference_resume_sha256']
     assert digest(policy)==manifest['reference_checkpoint_sha256']

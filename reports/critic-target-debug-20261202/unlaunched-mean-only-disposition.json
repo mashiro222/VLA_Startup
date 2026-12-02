@@ -1,0 +1,10 @@
+{
+  "status": "superseded_before_submission",
+  "time": "2026-12-02T06:41:31.165467+00:00",
+  "reasons": [
+    "Strict config preflight found legacy field layer_norm_eps missing; no GPU training job submitted.",
+    "Fixed replay reward mean-target probe retained large terminal errors/outliers; verify critic-only LayerNorm before spending on online training."
+  ],
+  "scientific_rollouts": 0,
+  "wandb_uploaded": false
+}

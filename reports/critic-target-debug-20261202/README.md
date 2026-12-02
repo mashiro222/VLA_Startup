@@ -1,16 +1,18 @@
-# Isolated mean-TD-target diagnostic candidate
+# Mean-TD-target plus critic-only LayerNorm diagnostic candidate
 
 This is an opt-in numerical repair experiment on branch
 `codex/critic-mean-target-debug`, motivated by the paired fixed-actor cost probe
 [recorded here](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-layernorm-debug/reports/critic-ln-debug-20261202/cost-bootstrap-long).
-It changes the TD ensemble reduction for reward and cost to **mean10**. The actor
+It changes the TD ensemble reduction for reward and cost to **mean10** and adds
+hidden LayerNorm to the critics only. The actor
 still optimizes reward-min10 minus lambda times cost-max10, with the existing
 SAC entropy convention. No claim of exact upstream DSRL replication is made.
 
 The default configuration remains reward-min/cost-max so legacy checkpoints
 retain their original interpretation. Historical control worktrees are not edited.
-This candidate has no LayerNorm, matching the original B architecture to isolate
-the target change. The separately registered LayerNorm diagnostic stays unchanged.
+The actor remains the original no-LayerNorm architecture. The critic combines
+LayerNorm with mean TD targets; this is a combined repair candidate, not a
+single-factor online ablation. The separately registered LayerNorm diagnostic stays unchanged.
 
 ## Prespecified protocol
 
@@ -21,7 +23,8 @@ the target change. The separately registered LayerNorm diagnostic stays unchange
   not change, so no new environment calibration is required.
 - Five L1 tasks, training initial states10–39; seed7; 5000 noise decisions
   rounded up to finish the final episode; warmup1000, UTD20, batch256, replay20k.
-- No-LN128x3 actor/critic, ten critics, action32 with the original noise mapping.
+- Original no-LN128x3 actor and critic-only hidden LayerNorm(eps1e-6), ten critics,
+  action32 with the original noise mapping.
   All optimizer, discount, alpha and lambda settings retain original B values.
 - Save 2500/5000 milestones and full resumable checkpoints. Every250 decisions
   record TD targets, gradients, ensemble spread and cost bounds without advancing
@@ -45,3 +48,15 @@ using the production runtime. Its first ad-hoc command omitted the existing OSQP
 overlay and failed four QP tests; the failure log is preserved and the corrected
 command passed without installing or changing dependencies. Job/manifest receipts are added only after
 actual preparation/submission; no online result exists at registration.
+
+## Prelaunch revision at 01:40 EST
+
+The mean-target-only draft was never submitted for training and generated no
+rollouts. Actual-config preflight caught missing explicit `layer_norm_eps` in the
+legacy source config. Independently, completed no-LN reward-probe results still
+showed terminal Q error43.89 and extreme outliers with mean targets. The online
+candidate was therefore revised to critic-only LayerNorm plus mean TD targets,
+with the actor unchanged. The old registration and failed preflight remain in
+this report folder, and its local run is marked superseded before submission.
+The paired fixed-replay critic-LN probe must be inspected before launching this
+longer online candidate. This decision uses training-replay diagnostics only.

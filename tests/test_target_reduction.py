@@ -21,11 +21,11 @@ def test_terminal_mask_and_soft_reward_are_preserved():
     torch.testing.assert_close(mean[1],torch.tensor([2.75,.75]))
 
 
-@pytest.mark.parametrize('reduction', ['legacy','mean'])
+@pytest.mark.parametrize('reduction', ['legacy','mean','mean_critic_ln'])
 def test_actual_update_uses_registered_target_rules_and_resume(tmp_path,reduction):
     kwargs={} if reduction=='legacy' else dict(reward_target_reduction='mean',cost_target_reduction='mean')
     cfg=SACConfig(budget=1.,action_dim=2,hidden_dim=4,hidden_layers=1,ensemble_size=3,
-                  gamma=.5,gamma_c=.5,utd=1,**kwargs)
+                  gamma=.5,gamma_c=.5,utd=1,critic_layer_norm=(reduction=='mean_critic_ln'),**kwargs)
     agent=SACAgent(3,cfg,seed=7)
     with torch.no_grad():
         for name,values in [('reward_critic',[1.,3.,5.]),('target_reward_critic',[1.,3.,5.]),

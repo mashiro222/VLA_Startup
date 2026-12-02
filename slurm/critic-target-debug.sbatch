@@ -16,7 +16,7 @@ export PYTHONPATH="$PWD/src"
 export PYTHONUNBUFFERED=1 PYTHONFAULTHANDLER=1
 export WANDB_ENTITY=gliu386-georgia-institute-of-technology WANDB_PROJECT=cbf-dsrl
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-run="$PWD/runs/rss-critic-target-debug-20261202"
+run="$PWD/runs/rss-critic-target-ln-debug-20261202"
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv > "$run/allocation-gpu.txt"
 python - "$run" <<'PY'
 import json,os,socket,sys,time

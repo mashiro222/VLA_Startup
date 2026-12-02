@@ -1,0 +1,30 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-02-2026 01:33:46
+Job ID:    16473793
+User ID:   gliu386
+Account:   gts-jli741-paid
+Job name:  env
+Partition: gpu-h200
+QOS:       
+---------------------------------------
+{"run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-target-debug-20261202", "wandb_id": "56563cacb160982c"}
+Traceback (most recent call last):
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/scripts/debug_critic_targets.py", line 216, in <module>
+    elif args.command=='preflight':preflight()
+                                   ^^^^^^^^^^^
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/scripts/debug_critic_targets.py", line 145, in preflight
+    cfg,manifest=validate(RUN)
+                 ^^^^^^^^^^^^^
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/src/cbf_dsrl_v2/runner.py", line 105, in validate
+    validate_settings(cfg['dsrl'])
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/src/cbf_dsrl_v2/config.py", line 37, in validate_settings
+    learner_config(dsrl, 1.0)
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/src/cbf_dsrl_v2/config.py", line 13, in learner_config
+    raise ValueError('Missing explicit learner parameters: ' + str(allowed - set(requested)))
+ValueError: Missing explicit learner parameters: {'layer_norm_eps'}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/python/cpython-3.11.17-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['.runtime/arena/bin/python', 'scripts/debug_critic_targets.py', 'preflight']' returned non-zero exit status 1.
+srun: error: atl1-1-03-019-2-0: task 0: Exited with exit code 1
