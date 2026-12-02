@@ -1,0 +1,47 @@
+{
+  "eval_validation": {
+    "job_id": "16471289",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup/reports/overnight-20261202/eval-tests-%j.log",
+      "/storage/scratch1/1/gliu386/VLA_Startup/reports/overnight-20261202/validate-eval.sbatch"
+    ],
+    "submitted_at": "2026-12-02T05:16:19.962008+00:00"
+  },
+  "debug_validation": {
+    "job_id": "16471290",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/tests-%j.log",
+      "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/unit-test.sbatch"
+    ],
+    "submitted_at": "2026-12-02T05:16:20.080675+00:00"
+  },
+  "learned_no_cbf": {
+    "job_id": "16471291",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16471289",
+      "--kill-on-invalid-dep=yes",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-learned-no-cbf-20261202-B-s030/slurm/eval-%j.out",
+      "/storage/scratch1/1/gliu386/VLA_Startup/slurm/rss-learned-nocbf.sbatch",
+      "/storage/scratch1/1/gliu386/VLA_Startup/runs/rss-learned-no-cbf-20261202-B-s030"
+    ],
+    "submitted_at": "2026-12-02T05:16:20.186626+00:00"
+  },
+  "critic_debug": {
+    "job_id": "16471292",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16471290",
+      "--kill-on-invalid-dep=yes",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/slurm/debug-%j.out",
+      "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/slurm/critic-ln-debug.sbatch"
+    ],
+    "submitted_at": "2026-12-02T05:16:20.307785+00:00"
+  }
+}

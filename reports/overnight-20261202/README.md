@@ -1,0 +1,30 @@
+# Overnight experiment and critic debugging — 2026-12-02
+
+Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
+
+## Registered tasks
+
+| Task | Job | Settings | State at registration |
+|---|---|---|---|
+| No-CBF wrapper regression / frozen setup checks | 16471289 | CPU, paid, 15min | Running |
+| B sigma0.3 automatic lambda, inference CBF OFF | 16471291 | H200, paid/inferno/nice0, 90min | After successful validation |
+| Replay regression + actual checkpoint equality | 16471290 | CPU, paid, 15min | Running |
+| Critic diagnostic retry | 16471292 | H200, paid/inferno/nice0, 8h | After successful validation |
+
+No-CBF reuses original no-LayerNorm B's development-selected 5000-decision checkpoint, trained for 5012 actual decisions. There is no retraining, recalibration, or new selection. Evaluation remains 5 tasks × 3 levels × initial states0–9, one repeat, with the same stochastic policy seed per episode. The environment's normal controller clipping remains active; a shadow QP is recorded but never applied. Zero applied intervention is therefore a construction, not evidence that proposals are safe.
+
+Matched existing H200 SR: raw pi0.5 78/72/42% (overall64%); this B with CBF 76/66/40% (overall60.67%). Both must be compared to the new arm using task success, collision and safe success, with paired outcome counts.
+
+The former debug job16428230 failed on2026-12-01 at22:53:59 after8m50s. Cause: the audit opened an inference-only checkpoint without replay. Retry uses the full training resume, requiring identical metadata, networks, update counters, entropy state and lambda to the frozen inference checkpoint before any VLA server startup. The failed run is preserved.
+
+## Live sources
+
+- No-CBF run: `../../runs/rss-learned-no-cbf-20261202-B-s030/`
+- Debug run: `/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/`
+- Debug branch: `codex/critic-layernorm-debug`, fix715d245.
+- No-CBF implementation: d555312, with SHA256 manifest alongside this report.
+- Submission receipt: [jobs.json](jobs.json).
+
+## Status log
+
+- 00:17 EST: both CPU jobs running; H200 jobs depend on successful tests. Prior obsolete held jobs remain held. No new evaluation or numerical critic result yet.
