@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-02T17:13:00.073386-05:00",
+  "failed_job": "16494188",
+  "failed_attempt": 1,
+  "last_progress_decisions": 50,
+  "worker_exit": -6,
+  "stack": "robosuite read_pixels -> render -> env.step",
+  "cause": "native rendering abort; root cause not established",
+  "failure_archive": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-C-l001/failed-attempts/job-16494188-attempt-1",
+  "scientific_config_changed": false,
+  "restart": "same-seed restart if no latest checkpoint; otherwise full-state resume",
+  "continuation_plan": "restart retained allocation now; afterany continuation6h to finish if time limit intervenes",
+  "idle_issue": "worker exited12:14; allocation retained without training until17:15 inspection"
+}

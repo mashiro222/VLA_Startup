@@ -1,0 +1,28 @@
+{
+  "job_id": "16507607",
+  "previous_job": "16494188",
+  "time": 1796249627.7252235,
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=gts-jli741-paid",
+    "--partition=gpu-h200",
+    "--constraint=H200",
+    "--qos=inferno",
+    "--nice=0",
+    "--gres=gpu:1",
+    "--cpus-per-task=6",
+    "--mem=64G",
+    "--time=06:00:00",
+    "--signal=B:TERM@120",
+    "--exclude=atl1-1-02-012-16-0,atl1-1-02-014-9-0,atl1-1-02-014-2-0",
+    "--dependency=afterany:16494188",
+    "--job-name=repair20k-C-l001-retry",
+    "--output=reports/repair20k-20261202/C-l001-retry-%j.out",
+    "reports/repair20k-20261202/retry-C-l001.sh"
+  ],
+  "maximum_cost_usd": 8.47943508,
+  "account": "gts-jli741-paid",
+  "scientific_config_changed": false,
+  "reason": "Native renderer abort before first saved checkpoint; restart in current allocation and dependency continuation if time expires."
+}
