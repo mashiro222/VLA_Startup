@@ -1,0 +1,148 @@
+{
+  "metrics": {
+    "cost_target_mean": 0.6502660512924194,
+    "cost_target_min": -0.006205949932336807,
+    "cost_target_max": 4.063546180725098,
+    "cost_target_std": 1.0306191444396973,
+    "reward_target_mean": -52.32964324951172,
+    "reward_target_min": -124.42135620117188,
+    "reward_target_max": 0.0,
+    "reward_target_std": 26.62941551208496,
+    "cost_q_replay_mean": 0.7033210396766663,
+    "cost_q_replay_min": 0.008551746606826782,
+    "cost_q_replay_max": 4.062015533447266,
+    "cost_q_replay_std": 1.0434143543243408,
+    "reward_q_replay_mean": -53.871124267578125,
+    "reward_q_replay_min": -125.70361328125,
+    "reward_q_replay_max": -0.6153162717819214,
+    "reward_q_replay_std": 26.302066802978516,
+    "cost_ensemble_spread_mean": 0.1057383120059967,
+    "cost_ensemble_spread_min": 0.019719745963811874,
+    "cost_ensemble_spread_max": 0.45205044746398926,
+    "cost_ensemble_spread_std": 0.09700953215360641,
+    "reward_ensemble_spread_mean": 3.0161824226379395,
+    "reward_ensemble_spread_min": 0.7880432605743408,
+    "reward_ensemble_spread_max": 7.5701446533203125,
+    "reward_ensemble_spread_std": 1.2958102226257324,
+    "cost_td_residual_mean": -0.0012869503116235137,
+    "cost_td_residual_min": -0.822171688079834,
+    "cost_td_residual_max": 0.46573925018310547,
+    "cost_td_residual_std": 0.1021890640258789,
+    "terminal_fraction": 0.02734375,
+    "terminal_cost_target_error_max": 0.0,
+    "terminal_reward_target_error_max": 0.0,
+    "terminal_next_obs_abs_max": 0.0,
+    "cost_q_actor_mean": 0.7269384264945984,
+    "cost_q_actor_min": 0.012289803475141525,
+    "cost_q_actor_max": 4.349789619445801,
+    "cost_q_actor_std": 1.0381393432617188,
+    "reward_q_actor_mean": -54.28509521484375,
+    "reward_q_actor_min": -125.112548828125,
+    "reward_q_actor_max": -0.9339988827705383,
+    "reward_q_actor_std": 25.865760803222656,
+    "noise_saturated_fraction": 0.0018310546875,
+    "actor_grad_reward_norm": 12.915696144104004,
+    "actor_grad_cost_norm": 1.1216408014297485,
+    "actor_grad_entropy_norm": 7.71683406829834,
+    "actor_grad_weighted_cost_norm": 0.0,
+    "actor_grad_total_norm": 13.147416114807129,
+    "actor_grad_reward_cost_cosine": -0.02563425712287426,
+    "cost_noise_gradient_norm_mean": 0.1608947515487671,
+    "cost_noise_gradient_norm_min": 0.003195704659447074,
+    "cost_noise_gradient_norm_max": 1.8085227012634277,
+    "cost_noise_gradient_norm_std": 0.24584797024726868,
+    "reward_critic_gradient_norm": 27.75741958618164,
+    "reward_critic_gradient_abs_max": 1.300397276878357,
+    "reward_critic_audit_loss": 2.758878469467163,
+    "cost_critic_gradient_norm": 0.07721533626317978,
+    "cost_critic_gradient_abs_max": 0.006245457101613283,
+    "cost_critic_audit_loss": 0.010444262064993382,
+    "replay_size": 5022,
+    "cost_q_full_replay_mean": 0.6978132293256588,
+    "cost_q_full_replay_max": 6.180886268615723,
+    "cost_q_full_replay_min": 0.0013923272490501404,
+    "cost_q_finite_horizon_violation_fraction": 0.0005973715651135006,
+    "cost_q_negative_fraction": 0.0,
+    "cost_q_finite_horizon_max_excess": 0.5946717987060834
+  },
+  "metadata": {
+    "config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+    "train_decisions": 5022,
+    "episodes": 140,
+    "driver_rng": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 194304811598493210066645018286662001770,
+        "inc": 261136684632268670825940853076396136793
+      },
+      "has_uint32": 0,
+      "uinteger": 4112304569
+    },
+    "feature_dim": 6153,
+    "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+    "policy_metadata": {
+      "model": "pi05_vla_arena",
+      "run_config_sha256": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+      "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+      "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+      "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+      "feature_dim": 6152,
+      "action_horizon": 10,
+      "noise_dim": 32,
+      "real_action_dim": 7,
+      "noise_bound": 1.0,
+      "policy_config_source_sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+      "frozen_base": true,
+      "num_steps": 10,
+      "deterministic_model": true,
+      "jax_version": "0.5.3",
+      "devices": [
+        "cuda:0"
+      ],
+      "determinism_environment": {
+        "XLA_FLAGS": "--xla_gpu_deterministic_ops=true",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "TF_DETERMINISTIC_OPS": null
+      },
+      "server_feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2",
+      "learner_feature_dim": 6153
+    },
+    "mode": "B",
+    "collision_weight": 0.0,
+    "base_frozen": true
+  },
+  "source_sha256": {
+    "runs/rss-critic-target-ln-A-20261202/checkpoints/latest.pt": "e5bcabb7cc09066cf48df2f58ac104689cd40956d5b020d18a91bcc0949a7276",
+    "runs/rss-critic-target-ln-A-20261202/checkpoints/decisions-05000.pt": "d8699794b3c515459f387869739ff8cbdd53cad1e7398a2875fda7776205d7d8"
+  },
+  "script_sha256": "09a4e60876d168c2c210c1b26abdde747493a3fa7dd1c9ab2dece77386368b22",
+  "job": "16477376",
+  "host": "atl1-1-03-020-11-0.pace.gatech.edu",
+  "gpu": "NVIDIA H200",
+  "read_only": true,
+  "violation_examples": [
+    {
+      "replay_index": 2146,
+      "cost_Q": 3.049957752227783,
+      "upper_bound": 2.9970009999999965,
+      "excess": 0.05295675222778673
+    },
+    {
+      "replay_index": 2147,
+      "cost_Q": 2.5936717987060547,
+      "upper_bound": 1.9989999999999712,
+      "excess": 0.5946717987060834
+    },
+    {
+      "replay_index": 2148,
+      "cost_Q": 1.0505995750427246,
+      "upper_bound": 1.0,
+      "excess": 0.05059957504272461
+    }
+  ],
+  "full_replay_arrays": {
+    "path": "reports/critic-target-A-20261202/final-critic-audit.npz",
+    "sha256": "9c373618abc9d03bd9c8b475c0fc9879858b991d5fd9c71a36b0a9757ac44a7b"
+  },
+  "limitation": "Fixed replay minibatch gradients and full-replay physical bounds; no optimizer step; not policy evaluation."
+}

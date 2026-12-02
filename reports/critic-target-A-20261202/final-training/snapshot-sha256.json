@@ -1,0 +1,18 @@
+{
+  "training-complete.json": "46a3d1d354caa6e76a94dcb37c9fb0119a3a4b8e8d705b05e2de2b0a468d96e1",
+  "effective-learner-config.json": "f025a9d586de4f62f1811cd30a22cec9693f3d482885e03bcac64b7cfba091ab",
+  "config.json": "72dd6a03dfb764b1c6dc09f3bb6727290ce758c61694a48ab9cdd823a3dcc861",
+  "checkpoints/decisions-05000.json": "81f078da609696e18f9c189890264ec65e06dc4e47fa43188eed7ee9c58ea8a8",
+  "diagnostics/decisions-05000.json": "2f907b4ca31b5b92590d91ca8577203e23e148732c1b8b4e8e0167ae95a62de6",
+  "diagnostics/mean_targets_final5000-onpolicy-summary.json": "43989660bb6cc3e9ce8babb6137ab4f15ddb914212c18b741a2aa3686dfb8f20",
+  "diagnostics/mean_targets_final5000-rollouts/t0-r0.json": "8c294be76365a48e349d421c7ff7c7e74b3373860a2320d432ff4d5207f906da",
+  "diagnostics/mean_targets_final5000-rollouts/t0-r1.json": "d132911f5804d7f44340b91f30794e091cb60f0af5058cdf89ed128fc7fc56ad",
+  "diagnostics/mean_targets_final5000-rollouts/t1-r0.json": "ae08bd404bf50f2d82d36b2c8a666e0af7e6db99f4458e27297b6d5f2d059545",
+  "diagnostics/mean_targets_final5000-rollouts/t1-r1.json": "c986fe4c32b98e32cd9042999c90b847919d14d6185220d4c6fe528062eab458",
+  "diagnostics/mean_targets_final5000-rollouts/t2-r0.json": "377347233d335b88186ca752661c408e2f46e21d38aaad16c9e6ccc4d79b9a9f",
+  "diagnostics/mean_targets_final5000-rollouts/t2-r1.json": "c0af7ab3aff2f6b7ecb8e20b32905937f159f8527f10f3409780e640ae53a473",
+  "diagnostics/mean_targets_final5000-rollouts/t3-r0.json": "7886c627c7581d1d67f99a4ef57784bdcdf5363a75c143e2fa65ce51b9f00f00",
+  "diagnostics/mean_targets_final5000-rollouts/t3-r1.json": "74927f20bae47faa90df1a824232ebdf0739a699db8cfea84f7211acbd1d3175",
+  "diagnostics/mean_targets_final5000-rollouts/t4-r0.json": "9001a6ad8a862151f12b16390f30bd2b96948f72c4a62a8df411c2aaa2849e84",
+  "diagnostics/mean_targets_final5000-rollouts/t4-r1.json": "4ba7b4a51a52c5ce5b43f4a94cd2ea2709f82eacef089dd04150fc7686092031"
+}

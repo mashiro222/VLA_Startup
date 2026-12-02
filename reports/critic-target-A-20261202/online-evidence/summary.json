@@ -1,0 +1,17 @@
+[
+  {
+    "variant": "repair-A",
+    "phase": "mean_targets_final5000",
+    "episodes": 10,
+    "complete_ten_trajectory_audit": true,
+    "initial_Q_mean": 1.5840034365653992,
+    "observed_cost_mean": 1.0299983409990237,
+    "initial_Q_return_MAE": 0.5687736793388444,
+    "upper_bound_violation_fraction": 0.0,
+    "negative_Q_fraction": 0.0,
+    "last_Q_return_MAE": 0.02633337527513504,
+    "initial_reward_Q_mean": -87.57241287231446,
+    "observed_soft_reward_return_mean": -123.67296347399602,
+    "initial_reward_Q_return_MAE": 40.091882685689704
+  }
+]
