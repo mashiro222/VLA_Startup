@@ -68,5 +68,13 @@
     ],
     "estimated_upper_usd": 0.0164,
     "submitted_at": "2026-12-02T05:21:57.573435+00:00"
+  },
+  "read_only_bootstrap_audit": {
+    "job_id": "16471951",
+    "account": "gts-jli741-paid",
+    "partition": "cpu-small",
+    "resources": "4CPU/16G/20min",
+    "script": "/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/bootstrap-terms.sbatch",
+    "code_commit": "d99dbbd"
   }
 }
