@@ -1,0 +1,11 @@
+{
+  "job_id": "16471486",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/reports/critic-ln-debug-20261202/cpu-audit-%j.log",
+    "reports/critic-ln-debug-20261202/cpu-audit.sbatch"
+  ],
+  "estimated_upper_usd": 0.0164,
+  "submitted_at": "2026-12-02T05:21:57.573435+00:00"
+}

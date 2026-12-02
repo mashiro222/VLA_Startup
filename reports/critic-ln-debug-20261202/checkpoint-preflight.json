@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "replay_size": 5012,
+  "training_decisions": 5012,
+  "matched_training_state": true,
+  "resume_sha256": "d59e7d5e7a1751bbddb2cc8a17c0093271da6ba9ae54fc519954027481dd64a2",
+  "policy_sha256": "38fa53162e64174746ed50e0a4df6013aeb9b1c298267ac54801c6955d1616dc"
+}

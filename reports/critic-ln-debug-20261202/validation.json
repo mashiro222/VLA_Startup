@@ -1,0 +1,7 @@
+{
+  "cpu_job": "16471290",
+  "passed_tests": 24,
+  "pytest_seconds": 180.11,
+  "real_checkpoint_replay_matching": true,
+  "launcher_shell_syntax_passed": true
+}

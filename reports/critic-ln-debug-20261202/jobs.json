@@ -10,6 +10,20 @@
     "submitted_at": "2026-12-02T05:16:20.080675+00:00"
   },
   "critic_debug": {
+    "job_id": "16471464",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--dependency=afterok:16471290",
+      "--kill-on-invalid-dep=yes",
+      "--output=/storage/scratch1/1/gliu386/VLA_Startup_critic_ln/runs/rss-critic-ln-debug-20261202/slurm/debug-%j.out",
+      "slurm/critic-ln-debug.sbatch"
+    ],
+    "submitted_at": "2026-12-02T05:21:06.716935+00:00",
+    "retains_allocation_on_worker_error": true,
+    "estimated_upper_usd": 11.31
+  },
+  "superseded_before_start": {
     "job_id": "16471292",
     "command": [
       "sbatch",
