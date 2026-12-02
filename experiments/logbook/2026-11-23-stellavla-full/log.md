@@ -106,3 +106,5 @@ Stella has substantially lower task success under this common protocol than its 
      Keep it honest — a null/negative result recorded clearly is worth more than a buried one. -->
 
 - 2026-12-02T17:28:47.418177-05:00: Retrospective fixed static150 subset (five tasks,L0/L1/L2,init0–9,repeat0), not a new run. Complete150, exact seeds/BDDL/init-file hashes/prompts matched current baseline. L0 SR41/50 safe41/50;L1 SR39/50 safe24/50;L2 SR38/50 safe14/50;totalSR118/150=78.6667%,safe79/150=52.6667%. ExistingK5,H100,noCBF; currentmethodH200. Report reports/stellavla-static150-subset-20261202/README.md.
+
+- 2026-12-02T22:44:00.317257+00:00 — 来源审计：static L2 slot0的五条context demonstration均标为vla_arena_l1，demo_ep_idx=1034/32/118/65/10；L2 cell/frame路径不能当作demo来源。实际150 prompt与manifest逐项一致，含Lemon L1 bowl→L2 plate目标变化。论文L0权重训练与推理上下文应区分。本次未运行新实验，未审计demo/init轨迹重合。详见[审计报告](../../../reports/training-generalization-audit-20261202/README.md)。

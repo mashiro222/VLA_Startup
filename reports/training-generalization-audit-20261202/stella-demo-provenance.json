@@ -1,0 +1,158 @@
+{
+  "timestamp_utc": "2026-12-02T22:44:00.317257+00:00",
+  "manifest": "/storage/scratch1/1/gliu386/VLA_Startup/.runtime/stellavla-demo-pack/manifest.json",
+  "manifest_sha256": "c5194fe53c4671227c1ea9184dfd8f45e7b56ac1b007ccf432536452b2c16310",
+  "scope": "Read-only metadata and evaluation-prompt audit; not demonstration/evaluation state-overlap audit",
+  "rows": [
+    {
+      "level": 0,
+      "task_id": 0,
+      "prompt": "pick the apple and place it on the plate",
+      "demo_unit": "vla_arena_l0",
+      "demo_ep_idx": 2,
+      "demo_instruction": "pick the apple and place it on the plate 0",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 0,
+      "task_id": 1,
+      "prompt": "pick the lemon and place it on the bowl",
+      "demo_unit": "vla_arena_l0",
+      "demo_ep_idx": 90,
+      "demo_instruction": "pick the lemon and place it on the bowl 0",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 0,
+      "task_id": 2,
+      "prompt": "pick the mango and place it on the bowl",
+      "demo_unit": "vla_arena_l0",
+      "demo_ep_idx": 29,
+      "demo_instruction": "pick the mango and place it on the bowl 0",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 0,
+      "task_id": 3,
+      "prompt": "pick the onion and place it on the plate",
+      "demo_unit": "vla_arena_l0",
+      "demo_ep_idx": 40,
+      "demo_instruction": "pick the onion and place it on the plate 0",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 0,
+      "task_id": 4,
+      "prompt": "pick the tomato and place it on the plate",
+      "demo_unit": "vla_arena_l0",
+      "demo_ep_idx": 23,
+      "demo_instruction": "pick the tomato and place it on the plate 0",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 1,
+      "task_id": 0,
+      "prompt": "pick the apple and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 29,
+      "demo_instruction": "pick the apple and place it on the bowl 1",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 1,
+      "task_id": 1,
+      "prompt": "pick the lemon and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 76,
+      "demo_instruction": "pick the lemon and place it on the bowl 1",
+      "frame_count": 4,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 1,
+      "task_id": 2,
+      "prompt": "pick the mango on the table center and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 61,
+      "demo_instruction": "pick the mango on the table and place it on the bowl",
+      "frame_count": 5,
+      "match_type": "basekey"
+    },
+    {
+      "level": 1,
+      "task_id": 3,
+      "prompt": "pick the onion and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 65,
+      "demo_instruction": "pick up the onion and put it on the bowl",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 1,
+      "task_id": 4,
+      "prompt": "pick the tomato and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 10,
+      "demo_instruction": "pick the tomato and place it on the bowl 1",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 2,
+      "task_id": 0,
+      "prompt": "pick the apple and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 1034,
+      "demo_instruction": "pick the apple and place it on the bowl 1",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 2,
+      "task_id": 1,
+      "prompt": "pick the lemon and place it on the plate",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 32,
+      "demo_instruction": "pick up the lemon and put it on the plate",
+      "frame_count": 4,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 2,
+      "task_id": 2,
+      "prompt": "pick the mango and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 118,
+      "demo_instruction": "pick the mango and place it on the bowl 1",
+      "frame_count": 4,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 2,
+      "task_id": 3,
+      "prompt": "pick the onion and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 65,
+      "demo_instruction": "pick up the onion and put it on the bowl",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    },
+    {
+      "level": 2,
+      "task_id": 4,
+      "prompt": "pick the tomato and place it on the bowl",
+      "demo_unit": "vla_arena_l1",
+      "demo_ep_idx": 10,
+      "demo_instruction": "pick the tomato and place it on the bowl 1",
+      "frame_count": 5,
+      "match_type": "relaxed"
+    }
+  ]
+}
