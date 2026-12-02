@@ -91,7 +91,8 @@ def run():
     tracker.event('started', job=os.environ['SLURM_JOB_ID'], gpu=torch.cuda.get_device_name(0))
     save(RUN / 'runtime.json', dict(job=os.environ['SLURM_JOB_ID'], gpu=torch.cuda.get_device_name(0),
                                    torch=torch.__version__, replay_size=replay.size,
-                                   learner_config=old.config.__dict__))
+                                   source_learner_config=old.config.__dict__,
+                                   effective_learner_config={**old.config.__dict__,'critic_layer_norm':True}))
     # Diagnostics use a fixed, separate minibatch and never advance training RNGs.
     diagnostic_indices = np.random.default_rng(cfg['diagnostic_seed']).integers(replay.size, size=256)
     diagnostic = {k:torch.as_tensor(v[diagnostic_indices], device='cuda') for k,v in replay.data.items()}
