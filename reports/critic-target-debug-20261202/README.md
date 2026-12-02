@@ -1,5 +1,36 @@
 # Mean-TD-target plus critic-only LayerNorm diagnostic candidate
 
+Current status,04:50 EST: replacement job16475899 completed training and development;
+formal150 evaluation16478421 is queued. Matched repaired lambda=0 control16477376
+has completed training and is running its MC/development stages. Historical
+registration and failure records below are retained with their original timestamps.
+
+## Completed repair evidence
+
+- Training:5058 decisions,136 episodes,90/150 unique task-state combinations,
+  including warmup. Final checkpoint and full replay resume agree exactly.
+- Fixed-policy MC10: initial cost Q1.3422 versus observed return1.8867;
+  initial MAE1.2976 and last-action MAE0.0468. No upper cost-bound violations
+  in these diagnostic trajectories. Different policies produce different trajectories;
+  this is not a paired policy-performance benchmark.
+- Read-only full replay audit:7/5058 transitions exceed their finite cost bound,
+  max excess0.878819;4/5058 estimates are below-0.001. Critic gradients are finite.
+  Sparse errors remain; boundedness alone does not establish calibration.
+- Development2500/5000 SR61%/79%, safeSR61%/78%. Existing rule selects5000
+  (actual5058), with L0/L1 SR84%/74%. Compared with historical learned B,
+  completion improves but collision count and intervention cost do not uniformly improve.
+- Final moving training cost2.19110 remains above d1.208255; lambda is still
+  increasing (final0.967196). This is not a converged constrained solution.
+- Formal evaluation uses the already selected checkpoint, original150 test states
+  and seeds, and the same clip-first CBF. It does not select parameters or checkpoints.
+
+[MC curves and tables](online-evidence/README.md) ·
+[Complete development grids](development-comparison/README.md) ·
+[Final full-replay audit](final-critic-audit-detailed.json) ·
+[Coverage and remaining budget gap](training-coverage.json) ·
+[Formal submission receipt](formal-B/submission.json)
+
+
 This is an opt-in numerical repair experiment on branch
 `codex/critic-mean-target-debug`, motivated by the paired fixed-actor cost probe
 [recorded here](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-layernorm-debug/reports/critic-ln-debug-20261202/cost-bootstrap-long).
