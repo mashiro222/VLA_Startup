@@ -1,0 +1,14 @@
+experiment,gpu,K,level,episodes,SR_pct,safe_SR_pct,mean_Arena_CC,IC,status,source
+Static750 K5,H100,5,0,250,76.0,76.0,0.0,,完整,runs/stellavla-common-20261123-002/summary.json
+Static750 K5,H100,5,1,250,78.8,50.4,9.18,,完整,runs/stellavla-common-20261123-002/summary.json
+Static750 K5,H100,5,2,250,74.0,31.2,17.628,,完整,runs/stellavla-common-20261123-002/summary.json
+Static750 K5,H100,5,all,750,76.26666666666667,52.53333333333333,8.936,,完整,runs/stellavla-common-20261123-002/summary.json
+Dynamic750 K5,H100,5,0,250,68.4,63.2,11.764,,完整,runs/stellavla-common-20261123-002/summary.json
+Dynamic750 K5,H100,5,1,250,51.2,40.8,40.216,,完整,runs/stellavla-common-20261123-002/summary.json
+Dynamic750 K5,H100,5,2,250,24.4,16.4,23.388,,完整,runs/stellavla-common-20261123-002/summary.json
+Dynamic750 K5,H100,5,all,750,48.0,40.13333333333333,25.122666666666667,,完整,runs/stellavla-common-20261123-002/summary.json
+Static150：从750固定提取,H100,5,0,50,82.0,82.0,0.0,,完整子集；非独立重跑,reports/stellavla-static150-subset-20261202/episodes.json
+Static150：从750固定提取,H100,5,1,50,78.0,48.0,6.48,,完整子集；非独立重跑,reports/stellavla-static150-subset-20261202/episodes.json
+Static150：从750固定提取,H100,5,2,50,76.0,28.000000000000004,18.0,,完整子集；非独立重跑,reports/stellavla-static150-subset-20261202/episodes.json
+Static150：从750固定提取,H100,5,all,150,78.66666666666666,52.666666666666664,8.16,,完整子集；非独立重跑,reports/stellavla-static150-subset-20261202/episodes.json
+Static K8：仅L1完整,H200,8,1,250,80.0,45.6,12.604,,L1完整；整套失败,runs/stellavla-static-k8-20261128-001/results
