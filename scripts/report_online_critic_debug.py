@@ -23,7 +23,7 @@ def export(runs, destination):
     sources, trajectories, summaries, timeline = {}, [], [], []
     for variant, run in runs:
         config = read(run / 'config.json', sources)
-        gamma = config['dsrl']['learner'].get('gamma_c', .999)
+        gamma = config['dsrl']['learner']['gamma_c']
         horizon = config['evaluation']['horizon']
         # Production NoiseEnv groups at most replan_steps control steps per decision.
         chunk = config['evaluation']['replan_steps']
@@ -81,7 +81,7 @@ def export(runs, destination):
         if rows:
             keys=list(dict.fromkeys(k for row in rows for k in row))
             with (destination/filename).open('w') as stream:
-                writer=csv.DictWriter(stream,fieldnames=keys);writer.writeheader();writer.writerows(rows)
+                writer=csv.DictWriter(stream,fieldnames=keys,lineterminator='\n');writer.writeheader();writer.writerows(rows)
     (destination/'summary.json').write_text(json.dumps(summaries,indent=2)+'\n')
     (destination/'provenance.json').write_text(json.dumps(dict(
         exported_utc=datetime.now(timezone.utc).isoformat(), sources=sources,
