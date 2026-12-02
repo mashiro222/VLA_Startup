@@ -25,6 +25,8 @@ def discounted_returns(costs, dones, gamma):
 
 
 def sample_without_advancing(replay, batch_size, device):
+    if replay is None or replay.size == 0:
+        raise ValueError("Diagnostic requires a nonempty replay from a full resume checkpoint")
     state=copy.deepcopy(replay.rng.bit_generator.state)
     try:return replay.sample(batch_size,device)
     finally:replay.rng.bit_generator.state=state
@@ -78,3 +80,24 @@ def diagnose_batch(agent, batch, seed=2718):
     action_grad=torch.autograd.grad(qc.sum(),action)[0]
     stats('cost_noise_gradient_norm',action_grad.norm(dim=-1))
     return result
+
+
+def load_audit_resume(resume_path, policy_path, device='cpu'):
+    """Require replay and exact equality with the selected policy training state."""
+    from .learner import SACAgent
+    agent, replay, metadata = SACAgent.load(resume_path, device=device, restore_rng=False)
+    if replay is None or replay.size == 0:
+        raise ValueError('Audit requires a full resume checkpoint with nonempty replay')
+    policy = torch.load(policy_path, map_location='cpu', weights_only=False)
+    if metadata != policy['metadata']:
+        raise ValueError('Resume and policy checkpoint metadata differ')
+    for name, expected in policy['networks'].items():
+        actual = getattr(agent, name).state_dict()
+        if actual.keys() != expected.keys() or any(not torch.equal(actual[k].cpu(), expected[k]) for k in expected):
+            raise ValueError('Resume and policy network mismatch: ' + name)
+    for key in ('critic_updates', 'actor_updates', 'episodes', 'lagrange_multiplier'):
+        if getattr(agent, key) != policy[key]:
+            raise ValueError('Resume and policy training state mismatch: ' + key)
+    if not torch.equal(agent.log_alpha.detach().cpu(), policy['log_alpha']):
+        raise ValueError('Resume and policy entropy state mismatch')
+    return agent, replay, metadata

@@ -25,9 +25,9 @@ from cbf_static.common import save,digest
 from cbf_dsrl_v2.tracking import LocalTracker
 from cbf_dsrl_v2.runner import runtime_env,source_manifest
 
-GROUP='rss-critic-ln-debug-20261201'
+GROUP='rss-critic-ln-debug-20261202'
 RUN=ROOT/'runs'/GROUP
-REPORT=ROOT/'reports/critic-ln-debug-20261201'
+REPORT=ROOT/'reports/critic-ln-debug-20261202'
 OLD=ORIGINAL/'runs/rss-h200-repeat-20261201-B-s030'
 
 
@@ -48,7 +48,8 @@ def prepare():
                     source_sha256=source_manifest(),
                     launcher_sha256={rel:digest(ROOT/rel) for rel in ['scripts/debug_critic.py','slurm/critic-ln-debug.sbatch','tests/test_layernorm.py']},
                     purpose='LayerNorm diagnosis; no formal test; existing H200 d held fixed',
-                    reference_checkpoint_sha256=json.loads((OLD/'checkpoints/decisions-05000.json').read_text())['sha256'])
+                    reference_checkpoint_sha256=json.loads((OLD/'checkpoints/decisions-05000.json').read_text())['sha256'],
+                    reference_resume_sha256=json.loads((OLD/'reload-check.json').read_text())['checkpoint_sha256'])
     save(RUN/'manifest.json',manifest)
     (RUN/'slurm').mkdir()
     tracker=LocalTracker(RUN,config=cfg,group=GROUP,name=GROUP)
@@ -66,12 +67,13 @@ def prepare():
 def checkpoint_audit(tracker):
     import numpy as np
     import torch
-    from cbf_dsrl_v2.learner import SACAgent
-    from cbf_dsrl_v2.diagnostics import diagnose_batch,sample_without_advancing,discounted_returns
+    from cbf_dsrl_v2.diagnostics import diagnose_batch,sample_without_advancing,discounted_returns,load_audit_resume
     path=OLD/'checkpoints/decisions-05000.pt'
     manifest=json.loads((RUN/'manifest.json').read_text())
     assert digest(path)==manifest['reference_checkpoint_sha256']
-    agent,replay,metadata=SACAgent.load(path,device='cuda',restore_rng=False)
+    resume=OLD/'checkpoints/latest.pt'
+    assert digest(resume)==manifest['reference_resume_sha256']
+    agent,replay,metadata=load_audit_resume(resume,path,device='cuda')
     batch=sample_without_advancing(replay,256,agent.device)
     result=diagnose_batch(agent,batch)
     size=replay.size
@@ -98,7 +100,7 @@ def checkpoint_audit(tracker):
                   maximum_true_initial_cost=58.2637378)
     save(RUN/'diagnostics/original-replay.json',{'metrics':result,
          'limitation':'Behavior returns use a changing historical policy; not unbiased targets for current Q. Bound violation is policy-independent.',
-         'checkpoint':str(path),'training_decisions':metadata['train_decisions']})
+         'checkpoint':str(path),'resume_checkpoint':str(resume),'matched_training_state':True,'training_decisions':metadata['train_decisions']})
     np.savez_compressed(RUN/'diagnostics/original-replay.npz',q=prediction,behavior_return=returns,
                         valid_return=valid,state_bound=bound,cost=data['costs'],done=data['dones'])
     tracker.log(result,step=0,phase='saved_critic_audit')
@@ -196,6 +198,21 @@ def worker(port):
     save(RUN/'debug-complete.json',{'complete':True,'formal_test_run':False,'time':time.time()})
 
 
+def preflight():
+    import torch
+    from cbf_dsrl_v2.diagnostics import load_audit_resume
+    torch.set_num_threads(1)
+    manifest=json.loads((RUN/'manifest.json').read_text())
+    resume=OLD/'checkpoints/latest.pt';policy=OLD/'checkpoints/decisions-05000.pt'
+    assert digest(resume)==manifest['reference_resume_sha256']
+    assert digest(policy)==manifest['reference_checkpoint_sha256']
+    agent,replay,metadata=load_audit_resume(resume,policy,device='cpu')
+    save(RUN/'checkpoint-preflight.json',dict(passed=True,replay_size=replay.size,
+         training_decisions=metadata['train_decisions'],matched_training_state=True,
+         resume_sha256=manifest['reference_resume_sha256'],policy_sha256=manifest['reference_checkpoint_sha256']))
+    print('Checkpoint/replay preflight passed',flush=True)
+
+
 def supervise():
     if not os.environ.get('SLURM_JOB_ID'):raise RuntimeError('Slurm allocation required')
     manifest=json.loads((RUN/'manifest.json').read_text())
@@ -204,6 +221,7 @@ def supervise():
     cfg=json.loads((RUN/'config.json').read_text())
     for shard in manifest['checkpoint']['files']:
         assert digest(ROOT/cfg['checkpoint']/shard['path'])==shard['sha256']
+    subprocess.run([str(ROOT/'.runtime/arena/bin/python'),str(Path(__file__).resolve()),'preflight'],env=runtime_env(),check=True)
     with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
     processes=[]
     def stop(*_):
@@ -245,8 +263,9 @@ def supervise():
 
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('command',choices=['prepare','run','worker']);parser.add_argument('--port',type=int)
+    parser=argparse.ArgumentParser();parser.add_argument('command',choices=['prepare','run','worker','preflight']);parser.add_argument('--port',type=int)
     args=parser.parse_args()
     if args.command=='prepare':prepare()
     elif args.command=='worker':worker(args.port)
+    elif args.command=='preflight':preflight()
     else:supervise()

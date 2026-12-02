@@ -3,7 +3,7 @@ id: 2026-12-01-critic-layernorm
 title: H200 LayerNorm and critic stability diagnostic
 status: running
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-02
 hypothesis: Hidden LayerNorm may stabilize cost-Q bootstrapping; inspect actual returns and actor gradients before extending training.
 key_metric: Cost Q vs return, gradient norms, development safe SR
 key_value: pending
@@ -45,6 +45,7 @@ Exact configs, source hashes, launcher commands, paid account, walltimes and W&B
 - `2026-12-01 12:05` CPU regression job16428497 completed:23 passed in396.62s. Independent critic LN, old checkpoint behavior, exact resume and diagnostic RNG preservation verified. H200 diagnostic remains pending; no online performance result yet.
 - `2026-12-01 17:08` 17:07 EST: dedicated8h H200 job16428230 remains PENDING Priority,paid/inferno/nice0. Queue helper reports67higher-priority jobs and0/96free H200s; no reliable start estimate. No extra jobs submitted. Separate onlineLN experiment finished5010decisions: loggedcostQ15.79 versus3684.96original,loss0.704 versus22532.18. This is training-journal evidence of reduced inflation; matched replay,gradient andMC diagnostics are still pending.
 - `2026-12-01 21:54` 21:49EST: dedicated H20016428230 still PENDING Priority after about10h; paid gts-jli741-paid/inferno/nice0. Helper reports56 higher-priority pending jobs; squeue/scontrol tentatively estimate Dec2 07:18:30EST. Estimate may change. Separate LN formal test completed150: SR54%,safeSR47.33%; reduced Q inflation did not improve policy performance. Fixed-replay/MC/gradient diagnostic remains unrun.
+- `2026-12-02 00:14` 2026-12-02 inspection: job16428230 FAILED after8m50s at2026-12-01 22:53:59EST; diagnostic used decisions-05000.pt, an inference checkpoint with no replay. No critic audit/stress/online diagnostic completed. Fix loads latest.pt full resume, requires exact network/metadata/update/alpha/lambda equality to decisions-05000.pt, and checks this on CPU before model startup. Missing/empty replay and mismatched networks are regression-tested. Retry in fresh rss-critic-ln-debug-20261202, preserving failed outputs; same H200 paid/inferno/nice0,8h plan. CPU validation gates retry.
 
 ## Summary
 

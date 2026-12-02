@@ -6,7 +6,7 @@
 | Status | Experiment | Key metric | Result | Baseline | Updated |
 |--------|------------|-----------|--------|----------|---------|
 | ✅ done | [Independent H200 LayerNorm B sigma0.3 train and full evaluation](2026-12-01-layernorm-b-s030/log.md) | Test SR and safe SR; Q diagnostics; intervention metrics | 150/150 test; SR54%, safeSR47.33%; L0/L1/L2 SR62/54/46%; no improvement over original B or CBF baseline | original H200 B-s030 SR60.67%, safeSR53.33%; pi0.5+CBF SR68%, safeSR65.33% | 2026-12-01 |
-| ▶ running | [H200 LayerNorm and critic stability diagnostic](2026-12-01-critic-layernorm/log.md) | Cost Q vs return, gradient norms, development safe SR | pending | original B-s030 on H200 | 2026-12-01 |
+| ▶ running | [H200 LayerNorm and critic stability diagnostic](2026-12-01-critic-layernorm/log.md) | Cost Q vs return, gradient norms, development safe SR | pending | original B-s030 on H200 | 2026-12-02 |
 | ✅ done | [ISyE authenticated connection and GPU hardware preflight](2026-11-30-isye-hardware-preflight/log.md) | Hardware preflight exit code | PASS; RTX A6000 48GB; exit0;2s | TBD | 2026-11-30 |
 | ▶ running | [Five method variants repeated entirely on PACE H200](2026-11-30-h200-b-repeat/log.md) | final test safe_SR and SR | Four final150 complete; B SR47.33/60.67/48.00%, A66.67%; C0.1 retry16424947 queued | pi0.5 + CBF H200 SR 68.0%, safe_SR 65.3% (150 episodes) | 2026-12-01 |
 | ▶ running | [CBF-DSRL clip-first sigma and lambda sweep](2026-11-29-rss-method-sweep/log.md) | Test SR/safe SR, 150 episodes; actual GPU recorded | Original five of nine complete; UCR four empty-log attempts replaced by12680–12683, pending; separate H200 B/A results available | clip-first frozen pi05 plus CBF; SR 68%, safe SR 65.33%, 150 episodes, H200 | 2026-12-01 |

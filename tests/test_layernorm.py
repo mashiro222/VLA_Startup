@@ -96,3 +96,19 @@ def test_discounted_returns_excludes_incomplete_tail():
     values,valid=discounted_returns([.1,.2,.3,.4],[False,True,False,False],.9)
     np.testing.assert_allclose(values[:2],[.28,.2])
     assert valid.tolist()==[True,True,False,False]
+
+
+def test_audit_requires_replay_and_exact_matching_policy(tmp_path):
+    from cbf_dsrl_v2.diagnostics import load_audit_resume,sample_without_advancing
+    a=SACAgent(6,config(),seed=7);r=ReplayBuffer(16,6,3,seed=8)
+    r.add(np.zeros(6),np.zeros(3),0.,.1,np.zeros(6),True)
+    policy=tmp_path/'policy.pt';resume=tmp_path/'resume.pt'
+    a.save(policy,metadata={'train_decisions':1})
+    a.save(resume,replay=r,metadata={'train_decisions':1})
+    _,restored,metadata=load_audit_resume(resume,policy)
+    assert restored.size==1 and metadata['train_decisions']==1
+    with pytest.raises(ValueError,match='full resume'):load_audit_resume(policy,policy)
+    with pytest.raises(ValueError,match='nonempty replay'):sample_without_advancing(None,8,'cpu')
+    with torch.no_grad():next(a.actor.parameters()).add_(1.)
+    a.save(resume,replay=r,metadata={'train_decisions':1})
+    with pytest.raises(ValueError,match='network mismatch'):load_audit_resume(resume,policy)
