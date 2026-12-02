@@ -5,7 +5,7 @@
 
 | Status | Experiment | Key metric | Result | Baseline | Updated |
 |--------|------------|-----------|--------|----------|---------|
-| ○ planned | [Mean TD targets plus critic-only LayerNorm repair](2026-12-02-mean-target-debug/log.md) | Cost Q bounds, soft reward Q versus sampled returns, development safe SR/SR | preflight passed; online job not submitted | Original no-LN B sigma0.3 auto lambda H200, fixed training/dev protocol | 2026-12-02 |
+| queued queued | [Mean TD targets plus critic-only LayerNorm repair](2026-12-02-mean-target-debug/log.md) | Cost Q bounds, soft reward Q versus sampled returns, development safe SR/SR | submitted16474872; online results pending | Original no-LN B sigma0.3 auto lambda H200, fixed training/dev protocol | 2026-12-02 |
 | ✅ done | [Independent H200 LayerNorm B sigma0.3 train and full evaluation](2026-12-01-layernorm-b-s030/log.md) | Test SR and safe SR; Q diagnostics; intervention metrics | 150/150 test; SR54%, safeSR47.33%; L0/L1/L2 SR62/54/46%; no improvement over original B or CBF baseline | original H200 B-s030 SR60.67%, safeSR53.33%; pi0.5+CBF SR68%, safeSR65.33% | 2026-12-01 |
 | ▶ running | [H200 LayerNorm and critic stability diagnostic](2026-12-01-critic-layernorm/log.md) | Cost Q vs return, gradient norms, development safe SR | pending | original B-s030 on H200 | 2026-12-02 |
 | ✅ done | [ISyE authenticated connection and GPU hardware preflight](2026-11-30-isye-hardware-preflight/log.md) | Hardware preflight exit code | PASS; RTX A6000 48GB; exit0;2s | TBD | 2026-11-30 |

@@ -64,3 +64,19 @@ longer online candidate. This decision uses training-replay diagnostics only.
 Historical original/LN H200 training took42.1/45.5 minutes for5000 decisions.
 The candidate requests3h for startup, instrumented training,10 MC episodes,
 200 development episodes and a repair margin; no150-episode formal test is run.
+
+## Submission after paired probe inspection
+
+Submitted **16474872** at 02:01 EST, December2, paid account `gts-jli741-paid`,
+inferno, nice0, H200, maximum3h; estimated full-time cost $4.24.
+The exact launch decision, source/config hashes and numerical evidence are in
+[job.json](job.json). W&B destination is
+[ccd8742533949029](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ccd8742533949029);
+it becomes available after the job starts and its journal synchronizes.
+
+Completed paired fixed-replay reward probes give terminal Q MAE634.654 for
+no-LN/min,43.893 for no-LN/mean,31.668 for critic-LN/min and14.223 for
+critic-LN/mean. The combination also reduces the endpoint loss/gradient/spread,
+but residual errors and late loss growth remain. The launch is a monitored
+online diagnostic, **not a declaration that the critic is fixed**. Its fixed-policy
+MC checks are intended to investigate the remaining calibration uncertainty.
