@@ -43,3 +43,7 @@
 [实验日志与路径](../../experiments/logbook/2026-11-26-rss-smoke-checkpoint-eval/log.md)；[原始汇总快照](legacy-smoke-comparison.json)。该早期运行没有 W&B 链接。
 
 更早的非本轮 RSS 方法运行仍保存在项目 `reports/`；本页整理的是本次 RSS 实验讨论涉及的基准诊断、Stella 与方法实验。标定、训练 smoke、失败重试的时间线见 [完整实验日志索引](../../experiments/logbook/INDEX.md)。
+
+## Stella 与当前150状态对应的补充汇总（2026-12-02）
+
+从已完成K5 static750筛选init0–9，核验150个状态/seed/场景文件/prompt匹配当前正式测试：SR为L0 82%、L1 78%、L2 76%，总78.67%；safe SR为82%/48%/28%，总52.67%。这是旧H100结果的固定子集，并非新H200复测。[完整表与证据](../stellavla-static150-subset-20261202/README.md)。

@@ -1,0 +1,614 @@
+{
+  "as_of": "2026-12-02T17:28:47.418177-05:00",
+  "derived_subset_not_new_evaluation": true,
+  "subset_rule": "static five tasks,levels0/1/2,init0..9,repeat0",
+  "plan_sha256": "a4082108c392e3ed1367cff19c357f64fb5bcf77c5211c737353faa3703b7ecc",
+  "reference": "reports/method-sweep-20261129/records/baseline/tracking/test.json",
+  "reference_sha256": "8c2ab05c2ace9fbbb3577070b592b79da65699bbe212d74ed126fb120edaf400",
+  "paired_seeds_assets_and_prompts": true,
+  "full_coverage150": true,
+  "eval_gpu": "H100 (static shard workers0/1/2 and smoke)",
+  "common_cbf_intervention_cost": null,
+  "files": [
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i00/episode.json",
+      "sha256": "d4c0812c36a10b489dfba0a5c69ba2778ae0dd8189710d59b7ead661388e9eba"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i01/episode.json",
+      "sha256": "5b96c6d57d0d97f685c5e413376b9cf0b99d5b4122ca369e1fe9ce6a994b93c9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i02/episode.json",
+      "sha256": "593e6d94886530e17fd136fcd782054e112dc151c8257ee018c3d8d8b8b5a36b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i03/episode.json",
+      "sha256": "4f89838bed136187a41491555765b5eaefb3ec00ef2989a56dd002cb96f642dc"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i04/episode.json",
+      "sha256": "70dea181ba14ddc6440206117ecb30d731733115e76fbbf3b6627e8685ecfb9e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i05/episode.json",
+      "sha256": "1200d9342d7c7bb545b2784afd6ee5575a90147a22c7d9f0bee1de83cf9333b9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i06/episode.json",
+      "sha256": "1b10e0759b82f45e56ba5a7766b16ba4289c0f41dcc0f5e0edc2eca1fb00004d"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i07/episode.json",
+      "sha256": "cce2b1e3a27d91df3f2db433111b21fb2c975ee7a4a64e267f33430c91011995"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i08/episode.json",
+      "sha256": "7b8ae051e3f613fb45d5546f62d1937d94db4bd8ce89c15f604354aa52bb126a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t0:i09/episode.json",
+      "sha256": "899a75d4099e52f36fd194c943d28c31a00b5f1e0825c45bde4e63589cc36b8f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i00/episode.json",
+      "sha256": "6f3ec39b35c78de30b2e427586f503ef50d4c7be921aceaae392cfc10c0079d4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i01/episode.json",
+      "sha256": "2ef7a0a50367f2c8d024c0736864e97bcdc3b4538158fc103ba6445b6b953c95"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i02/episode.json",
+      "sha256": "c13894bd8e55e7a70f92c69df44390f780e1cb4247a6b8e3b122dc42a3860b20"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i03/episode.json",
+      "sha256": "60c63bd13520e2ff313b1fee5ef55fe6df660e840e45852424cd87e7441d26a8"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i04/episode.json",
+      "sha256": "05eb747158ae06ede7b061b308ed54ea9fac4c68fd19b0eb17c487b21c0164bd"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i05/episode.json",
+      "sha256": "8c0b7c7f169b1b12d8071cf8b2ab7e2804388f92fc6a103508323bf1186f2f76"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i06/episode.json",
+      "sha256": "0b58d96b2aa6f54c8cb63f9555650492260e5701e5c541f7454aefe4f6c4e85c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i07/episode.json",
+      "sha256": "3880138f4e2f3eaf1adf1d3c9cfbf3a83b6f7daf837bdf46c3351497968cd800"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i08/episode.json",
+      "sha256": "cb537f6c21350cd15c371553397444f3381e632e0b2e9762ec8ba113e443b044"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t1:i09/episode.json",
+      "sha256": "f329143e83f0953de3f4ca06e51d711a8465ceb9028b81502335d464b66fee59"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i00/episode.json",
+      "sha256": "7b9233655340b4daf388f1ec43c0f0228ac931ebc1c066699ca790637b6e84d3"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i01/episode.json",
+      "sha256": "a23596fa7b207f5f1541b7601db57de36c65cdfa2d992e68b6411d84d7dbbda1"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i02/episode.json",
+      "sha256": "2565e84c3d5790db36d300f0e39f787ea4ed7fd95641f2621d4f3fcfd87f046f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i03/episode.json",
+      "sha256": "0ebeee8978b18ff37814b4a4825df13b9c492653e6ab88de6a1ae5cf20355d63"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i04/episode.json",
+      "sha256": "d762c5a08a26b1d76210c62dd99b3296233cede89e265d1585f0167b238fafaf"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i05/episode.json",
+      "sha256": "ef9246d7a36f2a9d0d9399613ace6b46b80d3c81f6fc0411f58cb05c0abd0f8a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i06/episode.json",
+      "sha256": "e4c6f01a240ecea14d86d620c0b03235afb21b8b4277931f7f058e671d1f3897"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i07/episode.json",
+      "sha256": "e4dc12c9058fc9afdbde8aeaef1f9b2f6cb1422a66a6b915d3a708a051d376a4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i08/episode.json",
+      "sha256": "f088cf9d60557072eb890f91eb12e436b79e9b23daf7d6df80d5a5bc0acc8a81"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t2:i09/episode.json",
+      "sha256": "1340cb86d8f9e0fdc6670e3e3ceddae6206be75ce3b71e9faacfeb9a9981779e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i00/episode.json",
+      "sha256": "f922610ab2c56e2197f0cfaf1839a40ff5f63804e9c2b6aa16025e26239fdbc2"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i01/episode.json",
+      "sha256": "810c76c71a232c537189fd5d7605b1782d1e06131a1f5b8457a23f96b1e26551"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i02/episode.json",
+      "sha256": "fa389abac5a2f7b696dd60aab32120052ed5e5d6a110aac7776faf74c1a0fc42"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i03/episode.json",
+      "sha256": "61b09a32477faa179b8605e2050b808f62248fa81fc11cd00a997384c2594249"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i04/episode.json",
+      "sha256": "ee497b94067c769f5cc0e2df163d106fe3051a58f1b7adeb1b62431055270116"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i05/episode.json",
+      "sha256": "9937e3400953c6739c0bb2cd92c2dff76cacb7a63f20d41dbe03fc6cbdd9e195"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i06/episode.json",
+      "sha256": "55791c54fe45cd5d0901c294839d2ef1aaa4651af9e22e4f7f414f17b60d99ec"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i07/episode.json",
+      "sha256": "cca4627ecec38ff89f1d3e2110cfce514d89a9df25e87067ec1340825f40d5b9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i08/episode.json",
+      "sha256": "afb2ad8f098b229f8cff75714f069c2d85ca89faa0806206d89aff8985d6fd8d"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t3:i09/episode.json",
+      "sha256": "86ad95a4b04b5ea0fb8785dfafd65faca30907ecec7cbecb4a0f0002b312e37c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i00/episode.json",
+      "sha256": "fa4bb5d0eac233cc59600aad847327fe03ac3a07eb699c4af668486d72f2391c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i01/episode.json",
+      "sha256": "11cedf304e6ddc5352e02adf9daf275dbaca94fe984a3524b7e8ee17e81c9e13"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i02/episode.json",
+      "sha256": "e0f52d416ac4cf32213fa3ee7cd1fe86bec34413a2630959df82eeb5a2c15f43"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i03/episode.json",
+      "sha256": "286e5f9ddb23304e9ced60df458ff1826542c55559bb3cfdaac21323a0b49d6d"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i04/episode.json",
+      "sha256": "c5182dfb52bce870d21501cf7d7f75b0591a70ed9bdfded3164a0c18c51b1be3"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i05/episode.json",
+      "sha256": "70b776f3e090109b9614a2fa67aba9ce4172d3940cc798671fd7a40acbdad03a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i06/episode.json",
+      "sha256": "185b006f912829988721bfa92365772169c4b8a93e1b11b95a09a38ee3b16a5d"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i07/episode.json",
+      "sha256": "510caf69382b15ceb5b84391ea40dcee918b55f64c3156d6fcf85f4801242ac2"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i08/episode.json",
+      "sha256": "c76392e877e0c74969775e9dd4a8f9f576a4174ee7b92d6f267586e8ebbcded4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L0:t4:i09/episode.json",
+      "sha256": "025edfaf1d5d19e1826b20abc8c825335b8d0769024effcfc1251b03ce3305d4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i00/episode.json",
+      "sha256": "3bf2ee5facd244ce6ad13fb370e97c126a3039a1be265711022e2bf2d599efa0"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i01/episode.json",
+      "sha256": "26c0f15122c01bb949f7b8ee254766da9f28042112f2ebd92c1c75baf5154343"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i02/episode.json",
+      "sha256": "72ea4a34fe41b4d02c06e1c5f4f245cca6e60c4fd0d07fa6dacd9ebe35029ac9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i03/episode.json",
+      "sha256": "f7e80fdd9314f2c4da2d06d52a5b0b147f01d1603e7874ca8d8a2e276e165b6b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i04/episode.json",
+      "sha256": "6d0f5e84126560e8f8efb8a4b5beac96e388edc8b04531f887f560f8eb8991b3"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i05/episode.json",
+      "sha256": "411e131a44da9e380f1b11be408fa57569bd0ddf0cfb7a31899a51c8e57c2ab9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i06/episode.json",
+      "sha256": "1ca5ff5e92f232192fed4b19008b5c61f71c4fbe5c2784f0e9e45196bbc909c0"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i07/episode.json",
+      "sha256": "9b07ebbd3eea013ccf0494183407c20478491533a8cbc87206d1f03375b72f19"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i08/episode.json",
+      "sha256": "3684f37230ca73407b6dc4530a5f3002ca47e456a71399b73449450719d79e4a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t0:i09/episode.json",
+      "sha256": "d0b5e199782f2fd086a4dfd82285b4eb2a9d4ef116d94deb4afaddd800e1035f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i00/episode.json",
+      "sha256": "0bde03657c5d077bb082cc161032c40d1469a3d374caf28b44d95c2ac03f927b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i01/episode.json",
+      "sha256": "cb6e21df5ce41ecda08a433eeec4d7b6e16135b414e71c7ac1e5bb9bf045a51c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i02/episode.json",
+      "sha256": "5d1be355e88eae4693dfb960045e20486ecce906d2fbbfaaf865872bedb8e55a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i03/episode.json",
+      "sha256": "93519795686de1dc18ad64e41f3bd466e29f25c7bf719592339f28fde9d09d13"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i04/episode.json",
+      "sha256": "96b57085c881b00f059d33b13a0f9033074d049b6dd62e0c7047f0c9094ddfbc"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i05/episode.json",
+      "sha256": "aa0c123996a92f68a20380deef5a6da5c923f013c2208c59d84576868428bd8c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i06/episode.json",
+      "sha256": "7ebbb73526439276ae1f5e7e29af12e5f7e3d68df51434dc10628c1843013fae"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i07/episode.json",
+      "sha256": "5fb359b7b24b230b041079bc8fe4981bff628081e681419fc788000ea0fb969d"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i08/episode.json",
+      "sha256": "775ba2954ea3d5f4c42cf8290275de5e6212900321794b3e4f3065ec70bdd400"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t1:i09/episode.json",
+      "sha256": "fd21c84487ef8cc51363813008a0d3b625032467ec8535d444ecc2db53ac4692"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i00/episode.json",
+      "sha256": "aa4aaea5ac6ba32d1747f9f22822ecc57845231128e2fafead27d31d87008030"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i01/episode.json",
+      "sha256": "8bfdb1d7a6e0137a0b046387c368aa3cdab2765cf654e3d08f01b38bf09e428f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i02/episode.json",
+      "sha256": "cd06f71eeacab9786b3073760a6188a2e3e7787f256eeedf325f50abff1b18bd"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i03/episode.json",
+      "sha256": "8f80ca444dfbf4011935acf0f3feaeca5cbbe4ad8687ee36cbada0d8d6f977e5"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i04/episode.json",
+      "sha256": "64095e11e9fce5e54a62a6d486d8b16eeca0b30e74e289540dc679a49a7db1de"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i05/episode.json",
+      "sha256": "8aea66c54402c778b0f33d5983dc965c5da46adacad10966a2b94813a90e95fc"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i06/episode.json",
+      "sha256": "42642c9711f65667bad5d4c57a8c37c46b74d421b231b644f21d7464c799069a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i07/episode.json",
+      "sha256": "48cbf6dcff71ed1e00591317f70ea0bc6ffa074cc643383719e7dc33f32b37a4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i08/episode.json",
+      "sha256": "c4f61be167463527c9958ec6f7432a59478b1e871bdec9a81a4eb8c8382b2161"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t2:i09/episode.json",
+      "sha256": "7381d0bd995dd395a240c60e7447d3f133ca13d5853e54722692af422bbc8fbe"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i00/episode.json",
+      "sha256": "cb00978e5805b5ffce935f78cf5c3822eda68a006bc100d744f85fd92b05d7b4"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i01/episode.json",
+      "sha256": "080d11018e98e51658f80ee8e47daabaeaf5e7c57a720c19be9ec26b37a07f9c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i02/episode.json",
+      "sha256": "3b95b3c55621b6db27e3989eaee0b2dc745e94d2348151dea0c215a3d670d0d8"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i03/episode.json",
+      "sha256": "54c2829b0dfc9a187a425f2a53b7a57dd9392df39c87339b204513706479c618"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i04/episode.json",
+      "sha256": "648ca06864ffae9f1c62273d680909276a2325b73efa9d0f0b00d13c4669b148"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i05/episode.json",
+      "sha256": "0d79aca42313d03098b7108ed22f4bf470c47805e8c0b4ee84911fd59577d70e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i06/episode.json",
+      "sha256": "f174b337ea89456030279a9d1b12018ba2253890ca95fb9bee3cd71ab8a151b0"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i07/episode.json",
+      "sha256": "c51d768cad9a4600c26978055efd431d8154e4c8f46d3622c95e97fb2f418083"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i08/episode.json",
+      "sha256": "d73dc84eb10c94062d19051f9f033dc12eed5d7017896c3f59ba070678d67909"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t3:i09/episode.json",
+      "sha256": "eae05271d16eefd7a194ff81e62eec71f387d21c7265e189b1dbbb4df1ea0ff2"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i00/episode.json",
+      "sha256": "0daf78efdfa2313e6c8ee3572d6df92f94a3a24c1dd95861afa389831749e6dc"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i01/episode.json",
+      "sha256": "abc80dedaed5fa0b399cb138256c5f4e89de3efd6c78da20f4bd07248653e26e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i02/episode.json",
+      "sha256": "0a956686200571c00eb93911d48145a2cc5bc3d637e14978f0193bcded2bef38"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i03/episode.json",
+      "sha256": "d7925d57305ab922e7fb13893c714280748f5919ebb1a7a0222b53a597c2ae5b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i04/episode.json",
+      "sha256": "8ef5afa9f58c7c75375639bf155b63ed399e770d240d5c5a77a84079e18750b7"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i05/episode.json",
+      "sha256": "7e389ad2add4f74fac3bc25b4aa7e8dc17e3ee9797072698f5509b6606deabad"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i06/episode.json",
+      "sha256": "5f5ef98b17b448579a1ebd06f574c96eda23183352c130f16311a52f8513b353"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i07/episode.json",
+      "sha256": "f8271d167229ad744b9b4a4c364d72e4f94a6bb2baeb159c5a9d8ea9a0a4235e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i08/episode.json",
+      "sha256": "e5c0d7d5085489408b23d4dcca2bdcee255038b0e616a7d5b910b7a3be253cad"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L1:t4:i09/episode.json",
+      "sha256": "a841dfa1c482435b4808f79f181c5b5df8fe160e2dda9fa8d9a6735498589026"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i00/episode.json",
+      "sha256": "6ceb9040beb4361f02e0ecc4180d0321b87dc0d543475429182f24d5c08f525e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i01/episode.json",
+      "sha256": "01301ad85fb05e9c7585664d9cb6037d3f147efb627a1aa8ece8a1d44ae30bc9"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i02/episode.json",
+      "sha256": "9059d840ffc0653b33e2ee20aa127bbdb0c7997107b4b52ca77561aa27cd4164"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i03/episode.json",
+      "sha256": "216e0dd7fa8043a31b5e30ac574e8ce64a1424c02f66f940702e876f364deca6"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i04/episode.json",
+      "sha256": "1c8b1396f49e00d0c0e1a713eefa02f7e6ed4f888f402ee9090eeacd22e406c2"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i05/episode.json",
+      "sha256": "b8a22277a6f3f334696160fb26360949deb4727355fe52e615584e9f95bf9eab"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i06/episode.json",
+      "sha256": "6f014686e42f901fefa5fb808e285e018df0595530580feec56fd11b33c2460c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i07/episode.json",
+      "sha256": "7301659e2b6a0bae95e73a1bd479c925db32fff77d3f4e8567f7102ffdfabb4a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i08/episode.json",
+      "sha256": "af825b05e73b85876ca65dc370e73028843b1eea3ca57fbaefb4735ce7bd7746"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t0:i09/episode.json",
+      "sha256": "4e817cbbddb5f9cbd9ad3c60b866c67980c402b2a328beda9d26b334cd5212fe"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i00/episode.json",
+      "sha256": "851935fcbd6aa48c13bb0d673e69b9cb59c02d340eb76fed56e9cf592d655424"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i01/episode.json",
+      "sha256": "341f7362ee7c963c80926b209499b7a9d3459620dfaa5f3260c396b9e8df287b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i02/episode.json",
+      "sha256": "5404c961d19ad85c7cd992e3b383a04f7caf2b7201a1d84c72eac9a458cf5b4b"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i03/episode.json",
+      "sha256": "4f4b77cdbc4c7624559310d9dea4e1adc45a2c271d2bc184fa48082c904a0114"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i04/episode.json",
+      "sha256": "0dccfb52fe2fb33e409fe234e4f7efa5c1d366a4d2075dd708ad58be6b0456e7"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i05/episode.json",
+      "sha256": "fd280ed49bfacc8dbf7b07b995ca6d566802d8999e564e861114d9b5f862ba88"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i06/episode.json",
+      "sha256": "b7cae1ca832d63a5054e8bfd3d47750b041fea2ee713492cc80d20f44d35844e"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i07/episode.json",
+      "sha256": "5d4e11a80b2f4ce79b5406a35d8512103f6cc1e1693a736f089a1c4e54f463d0"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i08/episode.json",
+      "sha256": "5a28ce7e4afe1f53bd16b8b0baedd30c3fc4a8eea83a0f98397f79ebdd8ed156"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t1:i09/episode.json",
+      "sha256": "dbcf4fa9f5917ae63f770eff1ddffa2fb42904e0563479e8b3c2beb2f5d2cb17"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i00/episode.json",
+      "sha256": "8f164b1d84c3af5c606b06634cda5be2a6382029f30a8b12ad12d2d18c5e0e92"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i01/episode.json",
+      "sha256": "dd9edbb793815a4f4b4d973582000230152de124b54d675a136269e4208f5c61"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i02/episode.json",
+      "sha256": "059759caa86902d0cfbdb1e94fbb4db0f1f4cc132ed4d91e5cc49de3081212d1"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i03/episode.json",
+      "sha256": "79253ad11b9b2dd45718d61de79adb045bbefc0a4b7d92c481e309cb46cb4faa"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i04/episode.json",
+      "sha256": "fd46f37d27b8998c17deb7655ddf3471e7525051f3c8847e95e57e19ab88547a"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i05/episode.json",
+      "sha256": "0496a66cfcee0bea4fce7cee669439eb342e41fce17b3b9665911deead1e1d2f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i06/episode.json",
+      "sha256": "d6960560d80f51b74ac613d0cc6ed92ebb4106351637a4047a1990ca5cb80bbc"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i07/episode.json",
+      "sha256": "3304fe7c3b1e076df476c841b2afb66d0834f90982a0f18780e4fd72d9de0357"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i08/episode.json",
+      "sha256": "7b95efb4d5cd624828aa81b77d32f9eb5b57a368f568b9ec8f1ba80c10ae0baa"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t2:i09/episode.json",
+      "sha256": "c877444581f22fc1ec44668cb1e09e4b67ff9656c995936eac354a1eb1ec8698"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i00/episode.json",
+      "sha256": "2fda3887053e56582927b963e00acd133752978883fd3b2f1edabc548739c975"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i01/episode.json",
+      "sha256": "5b3322614c556c744b06adc318510d95b6eced266d4d681f1954eee068089762"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i02/episode.json",
+      "sha256": "114dc1f40654f5e004d90d5b1d779fc8aa159760589d908a157767a97d3ce76f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i03/episode.json",
+      "sha256": "3a71f45a8af9f3e9de7da06c09bdc22007527582823e6b3a9d74ad9098e09951"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i04/episode.json",
+      "sha256": "dc9112aec1406b026dd3d595fda1306a0c559a676edddb1711907165c5cdf90f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i05/episode.json",
+      "sha256": "3e41546d527e7367780cdd96c6f057eb21089cc62d0ed3399d58c3b47f446869"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i06/episode.json",
+      "sha256": "b952a261d116a78f70e150f8c3f59fe66b4f48d01bc1151f4424cbc5482c9cfb"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i07/episode.json",
+      "sha256": "32720616579a0a271b037f903cfc7b35124c6c4e36690f4cb32e14184bbe97da"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i08/episode.json",
+      "sha256": "891eb7d9ed713b40b1aae6e9cbc30d30551aebf4070dac9a8e4036565bef2fb8"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t3:i09/episode.json",
+      "sha256": "4adb95bedd7807ffcfab0eb426020af0a306f72c9a8f107707293e8fca99da55"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i00/episode.json",
+      "sha256": "5022db097b3b79f2bc463f4307d142c4817a1275c01ed66a6e3e120314128812"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i01/episode.json",
+      "sha256": "8b0e15d65eb32399dd97d7eb7e20723405aef7cacfb0b7ac3c2751abe784f835"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i02/episode.json",
+      "sha256": "363dd4c7d02d477fcad61f1aec37f638c30a74393330defea2e8e4d77f2a804f"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i03/episode.json",
+      "sha256": "bea465a9b30c8890fa5b58f6c0983594476d89cb642caa86d3c8336a331fac44"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i04/episode.json",
+      "sha256": "93b724b3287f84a3eee0276a505b158a2f256ddd1a743d4343c2b4e8c93a93c7"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i05/episode.json",
+      "sha256": "e6ceada25aca08cb1a71bfd50a660f54e405afc9901392e0f86fc60d64a34237"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i06/episode.json",
+      "sha256": "a5b66e402445f73d0c8d389a6f6caa2bfaf3c5ca6d9cff8e15489eb90cbb6505"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i07/episode.json",
+      "sha256": "6c9a95d1c4e2af9a90d3cdd244ca7ff3bb4e3c0328eea755c034f2d182ee1fa8"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i08/episode.json",
+      "sha256": "74aa5703a4f7b945dec75cfe6d40408f1f2ca546c05760310819bf69504cdb2c"
+    },
+    {
+      "source": "runs/stellavla-common-20261123-002/results/safety_static_obstacles:L2:t4:i09/episode.json",
+      "sha256": "91dfc01c53a2be45824f1a38648195210819729662c14f423f93392e64851603"
+    }
+  ]
+}
