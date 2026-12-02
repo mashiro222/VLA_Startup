@@ -2,14 +2,31 @@
 
 Active goal window: approximately 00:15–08:15 EST. The agent actively inspects results and fixes verified implementation errors; this is not an unattended report-only workflow.
 
-Status at03:33 EST: recovered jobs **16475899** (mean TD targets + critic-only
-LayerNorm) and **16475900** (actor+critic LayerNorm control, original TD reductions)
-are both training normally on other H200 nodes. The repair passed3000 decisions
-without the original large-Q divergence; this is an intermediate numerical result,
-not a policy-performance claim. Both still need their full development evaluation.
-The completed original-checkpoint fixed-policy audit gives mean initial cost Q
-**4003.57** versus observed discounted cost return **0.3264** across10 diagnostic
-trajectories. [MC evidence and online diagnostic tables](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/online-evidence).
+Status at04:37 EST: the repaired B run **16475899 completed** training (5058
+actual decisions), fixed-policy Monte Carlo checks, and both development grids.
+The predeclared rule selected milestone5000: development L0/L1 SR84/74%,
+overall79%, safeSR78%. These are development results, not formal test results.
+The locked checkpoint is now submitted for its formal150 CBF evaluation as
+**16478421**, paid/inferno/nice0/H20090min, excluding the diagnosed renderer-failure
+node. Matched repaired lambda=0 control **16477376** is training; original
+actor+critic LayerNorm control **16475900** is finishing development evaluation.
+
+The cost-Q defect is substantially reduced: across10 registered diagnostic
+trajectories per policy, original initial Q/observed return is4003.57/0.3264,
+LayerNorm-only21.28/3.4384, and the combined repair1.3422/1.8867. These are different
+fixed policies and training-state diagnostics, not a benchmark or a convergence
+claim. Seven of5058 repaired replay transitions still exceed their exact
+finite-horizon cost bound; residual error is recorded, not discarded.
+
+- [Numerical curves, MC tables and source receipts](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/online-evidence).
+- [Complete development grids](https://github.com/mashiro222/VLA_Startup/tree/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/development-comparison).
+- [Repair training W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ccd8742533949029), finished and fully mirrored.
+- [Matched A W&B](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ad498892a40494e2).
+
+Compared with the historical learned B on development states, repair improves
+completion but increases mean collision count and intervention cost. Whether it
+improves over frozen pi0.5+CBF must be assessed on the registered formal test;
+no such improvement is claimed yet.
 
 ## Completed no-CBF ablation
 
@@ -74,3 +91,11 @@ The former debug job16428230 failed on2026-12-01 at22:53:59 after8m50s. Cause: t
 [Intervention versus completion analysis](intervention-tradeoffs/README.md) now separates all episodes from descriptive both-success pairs. Lower intervention in isolation is insufficient evidence of improvement; no test-based parameter or checkpoint selection was performed.
 
 - 02:59 EST: the renderer failure was isolated with controls: Arena+CUDA fails repeatedly on node16, Arena without CUDA succeeds there, and the identical Arena+CUDA script passes1000 steps on another H200 node (16475592, completed3m42s). Failure evidence and probes are [published](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/reports/critic-target-debug-20261202/renderer-diagnosis.md). Old allocations were deliberately released after archiving. Unchanged scientific runs were resubmitted as16475899 (mean targets + critic-only LN) and16475900 (original LN diagnostic), paid/inferno/nice0/H2003h, excluding node16; both are pending for priority. No online training result yet.
+
+- 04:37 EST: repaired B completed; selected5000 checkpoint SHA
+`d8daa3e7422d107f03429e8a11cbaf2b516c736722d5cc60dbd88c5b138bbc33`.
+Formal150 job16478421 submitted without retraining, recalibration or reselection.
+Two wrapper regressions passed with JUnit receipt; projected commands are audited
+against executed commands for every formal episode. Matched A job16477376 uses
+the same repaired critic architecture/targets and disables dual updates with
+lambda exactly0. Original LN control dev2500 reproduces historical SR57%.
