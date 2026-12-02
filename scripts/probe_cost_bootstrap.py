@@ -131,7 +131,7 @@ def run():
             with torch.no_grad():
                 for target_p, source_p in zip(agent.target_cost_critic.parameters(), parameters):
                     target_p.lerp_(source_p, old.config.tau)
-            if step in (1, 25, 100) or step % 500 == 0:
+            if step in (1, 25, 100, cfg['critic_updates_per_case']) or step % 500 == 0:
                 with torch.no_grad():
                     q = agent.cost_critic(diagnostic['obs'], diagnostic['actions'])
                     dg = torch.Generator(device='cuda').manual_seed(cfg['diagnostic_seed'])
