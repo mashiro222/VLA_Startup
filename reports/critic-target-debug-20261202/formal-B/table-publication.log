@@ -1,0 +1,414 @@
+{
+  "by_level": [
+    [
+      "L0",
+      50,
+      39,
+      78.0,
+      39,
+      78.0,
+      0.0,
+      0.0,
+      0.0,
+      138.64,
+      "NVIDIA H200"
+    ],
+    [
+      "L1",
+      50,
+      38,
+      76.0,
+      38,
+      76.0,
+      2.0,
+      8.831261100202445,
+      0.7791764407281234,
+      155.18,
+      "NVIDIA H200"
+    ],
+    [
+      "L2",
+      50,
+      21,
+      42.0,
+      20,
+      40.0,
+      28.000000000000004,
+      13.46457943895254,
+      2.9765703516043613,
+      233.5,
+      "NVIDIA H200"
+    ],
+    [
+      "Overall",
+      150,
+      98,
+      65.33333333333333,
+      97,
+      64.66666666666666,
+      10.0,
+      7.431946846384994,
+      1.2519155974441616,
+      175.77333333333334,
+      "NVIDIA H200"
+    ]
+  ],
+  "by_task": [
+    [
+      "Apple",
+      80.0,
+      70.0,
+      20.0,
+      80.0,
+      70.0,
+      20.0,
+      10
+    ],
+    [
+      "Lemon",
+      90.0,
+      60.0,
+      0,
+      90.0,
+      60.0,
+      0,
+      10
+    ],
+    [
+      "Mango",
+      80.0,
+      90.0,
+      70.0,
+      80.0,
+      90.0,
+      70.0,
+      10
+    ],
+    [
+      "Onion",
+      60.0,
+      80.0,
+      70.0,
+      60.0,
+      80.0,
+      60.0,
+      10
+    ],
+    [
+      "Tomato",
+      80.0,
+      80.0,
+      50.0,
+      80.0,
+      80.0,
+      50.0,
+      10
+    ]
+  ]
+}
+wandb: Currently logged in as: gliu386 (gliu386-georgia-institute-of-technology) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: creating run
+wandb: Tracking run with wandb version 0.19.11
+wandb: Run data is saved locally in /storage/scratch1/1/gliu386/VLA_Startup_critic_targets/reports/method-sweep-20261129/result-tables/rss-critic-repair-formal-20261202-B-s030/wandb/run-20261202_055930-8c71b91532f3678b
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Resuming run rss-critic-repair-formal-20261202-B-s030
+wandb: ⭐️ View project at https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl
+wandb: 🚀 View run at https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/8c71b91532f3678b
+wandb:                                                                                
+wandb: 
+wandb: Run summary:
+wandb:                                                  applied_cbf True
+wandb:                                       execution_audit_passed True
+wandb:                                                journal/event finish
+wandb:                                             journal/sequence 7
+wandb:                                          local_run_directory /storage/scratch1/1/...
+wandb:                                            results/L0_SR_pct 78
+wandb:                                            results/L1_SR_pct 76
+wandb:                                            results/L2_SR_pct 42
+wandb:                                               results/SR_pct 65.33333
+wandb:                                          results/Safe_SR_pct 64.66667
+wandb:                                             results/episodes 150
+wandb:                                 results/tables_source_sha256 311ed4e7502fd1e56d49...
+wandb:                                                       status completed
+wandb:                                                      test/CC 7.98
+wandb:                                                      test/SR 0.65333
+wandb:                                           test/by_level/0/CC 0
+wandb:                                           test/by_level/0/SR 0.78
+wandb:                                     test/by_level/0/episodes 50
+wandb:                                           test/by_level/1/CC 0.24
+wandb:                                           test/by_level/1/SR 0.76
+wandb:                                     test/by_level/1/episodes 50
+wandb:                                           test/by_level/2/CC 23.7
+wandb:                                           test/by_level/2/SR 0.42
+wandb:                                     test/by_level/2/episodes 50
+wandb:                                  test/by_task_level/L0-t0/CC 0
+wandb:                                  test/by_task_level/L0-t0/SR 0.8
+wandb:                  test/by_task_level/L0-t0/clipping_frequency 0.46245
+wandb:                   test/by_task_level/L0-t0/collision_episode 0
+wandb: test/by_task_level/L0-t0/common_discounted_intervention_cost 0
+wandb:                     test/by_task_level/L0-t0/control_seconds 7.365
+wandb:      test/by_task_level/L0-t0/cumulative_intervention_action 0
+wandb:                 test/by_task_level/L0-t0/intervention_events 0
+wandb:              test/by_task_level/L0-t0/intervention_frequency 0
+wandb:                  test/by_task_level/L0-t0/intervention_steps 0
+wandb:      test/by_task_level/L0-t0/mean_control_intervention_cost 0
+wandb:            test/by_task_level/L0-t0/mean_intervention_action 0
+wandb:                             test/by_task_level/L0-t0/safe_SR 0.8
+wandb:                     test/by_task_level/L0-t0/solver_failures 0
+wandb:                               test/by_task_level/L0-t0/steps 147.3
+wandb:                                  test/by_task_level/L0-t1/CC 0
+wandb:                                  test/by_task_level/L0-t1/SR 0.9
+wandb:                  test/by_task_level/L0-t1/clipping_frequency 0.47825
+wandb:                   test/by_task_level/L0-t1/collision_episode 0
+wandb: test/by_task_level/L0-t1/common_discounted_intervention_cost 0
+wandb:                     test/by_task_level/L0-t1/control_seconds 4.885
+wandb:      test/by_task_level/L0-t1/cumulative_intervention_action 0
+wandb:                 test/by_task_level/L0-t1/intervention_events 0
+wandb:              test/by_task_level/L0-t1/intervention_frequency 0
+wandb:                  test/by_task_level/L0-t1/intervention_steps 0
+wandb:      test/by_task_level/L0-t1/mean_control_intervention_cost 0
+wandb:            test/by_task_level/L0-t1/mean_intervention_action 0
+wandb:                             test/by_task_level/L0-t1/safe_SR 0.9
+wandb:                     test/by_task_level/L0-t1/solver_failures 0
+wandb:                               test/by_task_level/L0-t1/steps 97.7
+wandb:                                  test/by_task_level/L0-t2/CC 0
+wandb:                                  test/by_task_level/L0-t2/SR 0.8
+wandb:                  test/by_task_level/L0-t2/clipping_frequency 0.48505
+wandb:                   test/by_task_level/L0-t2/collision_episode 0
+wandb: test/by_task_level/L0-t2/common_discounted_intervention_cost 0
+wandb:                     test/by_task_level/L0-t2/control_seconds 6.535
+wandb:      test/by_task_level/L0-t2/cumulative_intervention_action 0
+wandb:                 test/by_task_level/L0-t2/intervention_events 0
+wandb:              test/by_task_level/L0-t2/intervention_frequency 0
+wandb:                  test/by_task_level/L0-t2/intervention_steps 0
+wandb:      test/by_task_level/L0-t2/mean_control_intervention_cost 0
+wandb:            test/by_task_level/L0-t2/mean_intervention_action 0
+wandb:                             test/by_task_level/L0-t2/safe_SR 0.8
+wandb:                     test/by_task_level/L0-t2/solver_failures 0
+wandb:                               test/by_task_level/L0-t2/steps 130.7
+wandb:                                  test/by_task_level/L0-t3/CC 0
+wandb:                                  test/by_task_level/L0-t3/SR 0.6
+wandb:                  test/by_task_level/L0-t3/clipping_frequency 0.45
+wandb:                   test/by_task_level/L0-t3/collision_episode 0
+wandb: test/by_task_level/L0-t3/common_discounted_intervention_cost 0
+wandb:                     test/by_task_level/L0-t3/control_seconds 9.515
+wandb:      test/by_task_level/L0-t3/cumulative_intervention_action 0
+wandb:                 test/by_task_level/L0-t3/intervention_events 0
+wandb:              test/by_task_level/L0-t3/intervention_frequency 0
+wandb:                  test/by_task_level/L0-t3/intervention_steps 0
+wandb:      test/by_task_level/L0-t3/mean_control_intervention_cost 0
+wandb:            test/by_task_level/L0-t3/mean_intervention_action 0
+wandb:                             test/by_task_level/L0-t3/safe_SR 0.6
+wandb:                     test/by_task_level/L0-t3/solver_failures 0
+wandb:                               test/by_task_level/L0-t3/steps 190.3
+wandb:                                  test/by_task_level/L0-t4/CC 0
+wandb:                                  test/by_task_level/L0-t4/SR 0.8
+wandb:                  test/by_task_level/L0-t4/clipping_frequency 0.32711
+wandb:                   test/by_task_level/L0-t4/collision_episode 0
+wandb: test/by_task_level/L0-t4/common_discounted_intervention_cost 0
+wandb:                     test/by_task_level/L0-t4/control_seconds 6.36
+wandb:      test/by_task_level/L0-t4/cumulative_intervention_action 0
+wandb:                 test/by_task_level/L0-t4/intervention_events 0
+wandb:              test/by_task_level/L0-t4/intervention_frequency 0
+wandb:                  test/by_task_level/L0-t4/intervention_steps 0
+wandb:      test/by_task_level/L0-t4/mean_control_intervention_cost 0
+wandb:            test/by_task_level/L0-t4/mean_intervention_action 0
+wandb:                             test/by_task_level/L0-t4/safe_SR 0.8
+wandb:                     test/by_task_level/L0-t4/solver_failures 0
+wandb:                               test/by_task_level/L0-t4/steps 127.2
+wandb:                                  test/by_task_level/L1-t0/CC 1.2
+wandb:                                  test/by_task_level/L1-t0/SR 0.7
+wandb:                  test/by_task_level/L1-t0/clipping_frequency 0.42081
+wandb:                   test/by_task_level/L1-t0/collision_episode 0.1
+wandb: test/by_task_level/L1-t0/common_discounted_intervention_cost 0.26939
+wandb:                     test/by_task_level/L1-t0/control_seconds 7.365
+wandb:      test/by_task_level/L1-t0/cumulative_intervention_action 1.45118
+wandb:                 test/by_task_level/L1-t0/intervention_events 1.4
+wandb:              test/by_task_level/L1-t0/intervention_frequency 0.05939
+wandb:                  test/by_task_level/L1-t0/intervention_steps 7.2
+wandb:      test/by_task_level/L1-t0/mean_control_intervention_cost 0.01962
+wandb:            test/by_task_level/L1-t0/mean_intervention_action 0.01114
+wandb:                             test/by_task_level/L1-t0/safe_SR 0.7
+wandb:                     test/by_task_level/L1-t0/solver_failures 0
+wandb:                               test/by_task_level/L1-t0/steps 147.3
+wandb:                                  test/by_task_level/L1-t1/CC 0
+wandb:                                  test/by_task_level/L1-t1/SR 0.6
+wandb:                  test/by_task_level/L1-t1/clipping_frequency 0.37405
+wandb:                   test/by_task_level/L1-t1/collision_episode 0
+wandb: test/by_task_level/L1-t1/common_discounted_intervention_cost 0.30151
+wandb:                     test/by_task_level/L1-t1/control_seconds 9.12
+wandb:      test/by_task_level/L1-t1/cumulative_intervention_action 1.48695
+wandb:                 test/by_task_level/L1-t1/intervention_events 0.6
+wandb:              test/by_task_level/L1-t1/intervention_frequency 0.04888
+wandb:                  test/by_task_level/L1-t1/intervention_steps 5.7
+wandb:      test/by_task_level/L1-t1/mean_control_intervention_cost 0.02396
+wandb:            test/by_task_level/L1-t1/mean_intervention_action 0.01246
+wandb:                             test/by_task_level/L1-t1/safe_SR 0.6
+wandb:                     test/by_task_level/L1-t1/solver_failures 0
+wandb:                               test/by_task_level/L1-t1/steps 182.4
+wandb:                                  test/by_task_level/L1-t2/CC 0
+wandb:                                  test/by_task_level/L1-t2/SR 0.9
+wandb:                  test/by_task_level/L1-t2/clipping_frequency 0.43965
+wandb:                   test/by_task_level/L1-t2/collision_episode 0
+wandb: test/by_task_level/L1-t2/common_discounted_intervention_cost 0.68911
+wandb:                     test/by_task_level/L1-t2/control_seconds 6.005
+wandb:      test/by_task_level/L1-t2/cumulative_intervention_action 3.32844
+wandb:                 test/by_task_level/L1-t2/intervention_events 1.7
+wandb:              test/by_task_level/L1-t2/intervention_frequency 0.10515
+wandb:                  test/by_task_level/L1-t2/intervention_steps 11.3
+wandb:      test/by_task_level/L1-t2/mean_control_intervention_cost 0.05423
+wandb:            test/by_task_level/L1-t2/mean_intervention_action 0.03084
+wandb:                             test/by_task_level/L1-t2/safe_SR 0.9
+wandb:                     test/by_task_level/L1-t2/solver_failures 0
+wandb:                               test/by_task_level/L1-t2/steps 120.1
+wandb:                                  test/by_task_level/L1-t3/CC 0
+wandb:                                  test/by_task_level/L1-t3/SR 0.8
+wandb:                  test/by_task_level/L1-t3/clipping_frequency 0.52157
+wandb:                   test/by_task_level/L1-t3/collision_episode 0
+wandb: test/by_task_level/L1-t3/common_discounted_intervention_cost 0.74364
+wandb:                     test/by_task_level/L1-t3/control_seconds 8.745
+wandb:      test/by_task_level/L1-t3/cumulative_intervention_action 3.59167
+wandb:                 test/by_task_level/L1-t3/intervention_events 1
+wandb:              test/by_task_level/L1-t3/intervention_frequency 0.08171
+wandb:                  test/by_task_level/L1-t3/intervention_steps 11.9
+wandb:      test/by_task_level/L1-t3/mean_control_intervention_cost 0.04628
+wandb:            test/by_task_level/L1-t3/mean_intervention_action 0.02526
+wandb:                             test/by_task_level/L1-t3/safe_SR 0.8
+wandb:                     test/by_task_level/L1-t3/solver_failures 0
+wandb:                               test/by_task_level/L1-t3/steps 174.9
+wandb:                                  test/by_task_level/L1-t4/CC 0
+wandb:                                  test/by_task_level/L1-t4/SR 0.8
+wandb:                  test/by_task_level/L1-t4/clipping_frequency 0.48699
+wandb:                   test/by_task_level/L1-t4/collision_episode 0
+wandb: test/by_task_level/L1-t4/common_discounted_intervention_cost 1.89223
+wandb:                     test/by_task_level/L1-t4/control_seconds 7.56
+wandb:      test/by_task_level/L1-t4/cumulative_intervention_action 8.35519
+wandb:                 test/by_task_level/L1-t4/intervention_events 2.2
+wandb:              test/by_task_level/L1-t4/intervention_frequency 0.14643
+wandb:                  test/by_task_level/L1-t4/intervention_steps 20.4
+wandb:      test/by_task_level/L1-t4/mean_control_intervention_cost 0.10337
+wandb:            test/by_task_level/L1-t4/mean_intervention_action 0.06234
+wandb:                             test/by_task_level/L1-t4/safe_SR 0.8
+wandb:                     test/by_task_level/L1-t4/solver_failures 0
+wandb:                               test/by_task_level/L1-t4/steps 151.2
+wandb:                                  test/by_task_level/L2-t0/CC 49.2
+wandb:                                  test/by_task_level/L2-t0/SR 0.2
+wandb:                  test/by_task_level/L2-t0/clipping_frequency 0.20122
+wandb:                   test/by_task_level/L2-t0/collision_episode 0.3
+wandb: test/by_task_level/L2-t0/common_discounted_intervention_cost 5.87827
+wandb:                     test/by_task_level/L2-t0/control_seconds 13.92
+wandb:      test/by_task_level/L2-t0/cumulative_intervention_action 27.07229
+wandb:                 test/by_task_level/L2-t0/intervention_events 7.3
+wandb:              test/by_task_level/L2-t0/intervention_frequency 0.20475
+wandb:                  test/by_task_level/L2-t0/intervention_steps 59.7
+wandb:      test/by_task_level/L2-t0/mean_control_intervention_cost 0.13877
+wandb:            test/by_task_level/L2-t0/mean_intervention_action 0.09316
+wandb:                             test/by_task_level/L2-t0/safe_SR 0.2
+wandb:                     test/by_task_level/L2-t0/solver_failures 0
+wandb:                               test/by_task_level/L2-t0/steps 278.4
+wandb:                                  test/by_task_level/L2-t1/CC 43
+wandb:                                  test/by_task_level/L2-t1/SR 0
+wandb:                  test/by_task_level/L2-t1/clipping_frequency 0.25233
+wandb:                   test/by_task_level/L2-t1/collision_episode 0.5
+wandb: test/by_task_level/L2-t1/common_discounted_intervention_cost 4.00121
+wandb:                     test/by_task_level/L2-t1/control_seconds 15
+wandb:      test/by_task_level/L2-t1/cumulative_intervention_action 18.46982
+wandb:                 test/by_task_level/L2-t1/intervention_events 4.2
+wandb:              test/by_task_level/L2-t1/intervention_frequency 0.124
+wandb:                  test/by_task_level/L2-t1/intervention_steps 37.2
+wandb:      test/by_task_level/L2-t1/mean_control_intervention_cost 0.08972
+wandb:            test/by_task_level/L2-t1/mean_intervention_action 0.06157
+wandb:                             test/by_task_level/L2-t1/safe_SR 0
+wandb:                     test/by_task_level/L2-t1/solver_failures 0
+wandb:                               test/by_task_level/L2-t1/steps 300
+wandb:                                  test/by_task_level/L2-t2/CC 0.3
+wandb:                                  test/by_task_level/L2-t2/SR 0.7
+wandb:                  test/by_task_level/L2-t2/clipping_frequency 0.46297
+wandb:                   test/by_task_level/L2-t2/collision_episode 0.1
+wandb: test/by_task_level/L2-t2/common_discounted_intervention_cost 2.41233
+wandb:                     test/by_task_level/L2-t2/control_seconds 9.145
+wandb:      test/by_task_level/L2-t2/cumulative_intervention_action 10.81361
+wandb:                 test/by_task_level/L2-t2/intervention_events 2.5
+wandb:              test/by_task_level/L2-t2/intervention_frequency 0.15331
+wandb:                  test/by_task_level/L2-t2/intervention_steps 22.1
+wandb:      test/by_task_level/L2-t2/mean_control_intervention_cost 0.11141
+wandb:            test/by_task_level/L2-t2/mean_intervention_action 0.07334
+wandb:                             test/by_task_level/L2-t2/safe_SR 0.7
+wandb:                     test/by_task_level/L2-t2/solver_failures 0
+wandb:                               test/by_task_level/L2-t2/steps 182.9
+wandb:                                  test/by_task_level/L2-t3/CC 0.3
+wandb:                                  test/by_task_level/L2-t3/SR 0.7
+wandb:                  test/by_task_level/L2-t3/clipping_frequency 0.32303
+wandb:                   test/by_task_level/L2-t3/collision_episode 0.1
+wandb: test/by_task_level/L2-t3/common_discounted_intervention_cost 0.35697
+wandb:                     test/by_task_level/L2-t3/control_seconds 9.795
+wandb:      test/by_task_level/L2-t3/cumulative_intervention_action 1.94276
+wandb:                 test/by_task_level/L2-t3/intervention_events 1.5
+wandb:              test/by_task_level/L2-t3/intervention_frequency 0.0516
+wandb:                  test/by_task_level/L2-t3/intervention_steps 9
+wandb:      test/by_task_level/L2-t3/mean_control_intervention_cost 0.01885
+wandb:            test/by_task_level/L2-t3/mean_intervention_action 0.01075
+wandb:                             test/by_task_level/L2-t3/safe_SR 0.6
+wandb:                     test/by_task_level/L2-t3/solver_failures 0
+wandb:                               test/by_task_level/L2-t3/steps 195.9
+wandb:                                  test/by_task_level/L2-t4/CC 25.7
+wandb:                                  test/by_task_level/L2-t4/SR 0.5
+wandb:                  test/by_task_level/L2-t4/clipping_frequency 0.35822
+wandb:                   test/by_task_level/L2-t4/collision_episode 0.4
+wandb: test/by_task_level/L2-t4/common_discounted_intervention_cost 2.23408
+wandb:                     test/by_task_level/L2-t4/control_seconds 10.515
+wandb:      test/by_task_level/L2-t4/cumulative_intervention_action 10.18236
+wandb:                 test/by_task_level/L2-t4/intervention_events 3.3
+wandb:              test/by_task_level/L2-t4/intervention_frequency 0.13957
+wandb:                  test/by_task_level/L2-t4/intervention_steps 26.2
+wandb:      test/by_task_level/L2-t4/mean_control_intervention_cost 0.08951
+wandb:            test/by_task_level/L2-t4/mean_intervention_action 0.05456
+wandb:                             test/by_task_level/L2-t4/safe_SR 0.5
+wandb:                     test/by_task_level/L2-t4/solver_failures 0
+wandb:                               test/by_task_level/L2-t4/steps 210.3
+wandb:                                      test/clipping_frequency 0.40291
+wandb:                                       test/collision_episode 0.1
+wandb:                     test/common_discounted_intervention_cost 1.25192
+wandb:                                                test/complete True
+wandb:                                         test/control_seconds 8.78867
+wandb:                          test/cumulative_intervention_action 5.77962
+wandb:                            test/discounted_intervention_cost 1.7597
+wandb:                                                test/episodes 150
+wandb:                                     test/intervention_events 1.71333
+wandb:                                  test/intervention_frequency 0.07432
+wandb:                                      test/intervention_steps 14.04667
+wandb:                          test/mean_control_intervention_cost 0.04638
+wandb:                                test/mean_intervention_action 0.02903
+wandb:                                                 test/safe_SR 0.64667
+wandb:                                         test/solver_failures 0
+wandb:                                                   test/steps 175.77333
+wandb:                  test/success_conditioned/clipping_frequency 0.49371
+wandb:                   test/success_conditioned/collision_episode 0.0102
+wandb: test/success_conditioned/common_discounted_intervention_cost 0.68465
+wandb:                     test/success_conditioned/control_seconds 5.49286
+wandb:                               test/success_conditioned/count 98
+wandb:      test/success_conditioned/cumulative_intervention_action 3.13791
+wandb:                 test/success_conditioned/intervention_events 1.02041
+wandb:              test/success_conditioned/intervention_frequency 0.07063
+wandb:                  test/success_conditioned/intervention_steps 8.56122
+wandb:      test/success_conditioned/mean_control_intervention_cost 0.04252
+wandb:            test/success_conditioned/mean_intervention_action 0.0254
+wandb:                             test/success_conditioned/safe_SR 0.9898
+wandb:                     test/success_conditioned/solver_failures 0
+wandb:                               test/success_conditioned/steps 109.85714
+wandb:                                            test/timeout_rate 0.34667
+wandb:                                          test_coverage_check exact_planned_grid
+wandb:                                              tracking_schema cbf-dsrl-tracking-v1...
+wandb: 
+wandb: 🚀 View run rss-critic-repair-formal-20261202-B-s030 at: https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/8c71b91532f3678b
+wandb: ⭐️ View project at: https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl
+wandb: Synced 5 W&B file(s), 2 media file(s), 4 artifact file(s) and 2 other file(s)
+wandb: Find logs at: ./reports/method-sweep-20261129/result-tables/rss-critic-repair-formal-20261202-B-s030/wandb/run-20261202_055930-8c71b91532f3678b/logs
+Traceback (most recent call last):
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/reports/method-sweep-20261129/publish_result_tables.py", line 66, in <module>
+    receipt['uploaded_tables']={k:summary[k] for k in ['results/summary_table','results/task_table']}
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/reports/method-sweep-20261129/publish_result_tables.py", line 66, in <dictcomp>
+    receipt['uploaded_tables']={k:summary[k] for k in ['results/summary_table','results/task_table']}
+                                  ~~~~~~~^^^
+KeyError: 'results/summary_table'

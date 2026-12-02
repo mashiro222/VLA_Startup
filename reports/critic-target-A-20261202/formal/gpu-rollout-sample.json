@@ -1,0 +1,20 @@
+{
+  "job_id": "16480209",
+  "time_utc": "2026-12-02T10:40:13.774610+00:00",
+  "command": [
+    "srun",
+    "--jobid=16480209",
+    "--overlap",
+    "-n1",
+    "-c1",
+    "--mem=1G",
+    "timeout",
+    "30s",
+    "nvidia-smi",
+    "--query-gpu=name,uuid,pci.bus_id,memory.used,utilization.gpu",
+    "--format=csv"
+  ],
+  "exit_code": 0,
+  "stdout": "---------------------------------------\nBegin Slurm Prolog: Dec-02-2026 05:40:13\nJob ID:    16480209\nUser ID:   gliu386\nAccount:   gts-jli741-paid\nJob name:  timeout\nPartition: gpu-h200\nQOS:       \n---------------------------------------\nname, uuid, pci.bus_id, memory.used [MiB], utilization.gpu [%]\nNVIDIA H200, GPU-748207af-6539-3f5f-d264-911646f90a4c, 00000000:DB:00.0, 10365 MiB, 77 %\n",
+  "stderr": ""
+}

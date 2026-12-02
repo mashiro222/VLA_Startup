@@ -4,7 +4,8 @@ import argparse,base64,csv,hashlib,json,netrc,statistics,time,urllib.request
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[2]
-p=argparse.ArgumentParser();p.add_argument('run');p.add_argument('--upload',action='store_true');a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('run');p.add_argument('--upload',action='store_true');p.add_argument('--verify-only',action='store_true');a=p.parse_args()
+if a.upload and a.verify_only:p.error('--upload and --verify-only are mutually exclusive')
 run=ROOT/'runs'/a.run
 source=run/'tracking/test.json';payload=json.loads(source.read_text());rows=payload['rows']
 grid={(int(r['level']),int(r['task_id']),int(r['init_index']),int(r['repeat'])) for r in rows}
@@ -40,6 +41,8 @@ receipt={'source':str(source),'source_sha256':hashlib.sha256(source.read_bytes()
     'intervention_steps':'mean across episodes of fraction of control steps intervened',
     'cost_sigma_action':0.5,'historical_data_changed':False}}
 print(json.dumps({'by_level':levels,'by_task':task_rows},indent=2),flush=True)
+receipt['verification_status']='local_tables_complete'
+(out/'publication-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
 if a.upload:
     import wandb
     rid=metadata['id']
@@ -54,16 +57,32 @@ if a.upload:
             'results/tables_source_sha256':receipt['source_sha256']})
         for f in out.glob('*.csv'):wrun.save(str(f),base_path=str(out),policy='now')
         receipt['wandb_url']=wrun.url
+    receipt['verification_status']='upload_finished_verification_pending'
+    (out/'publication-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+if a.upload or a.verify_only:
+    rid=metadata['id']
+    receipt['wandb_url']='https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/'+rid
     auth=netrc.netrc().authenticators('api.wandb.ai')
     query='query { project(name:"cbf-dsrl", entityName:"gliu386-georgia-institute-of-technology") { run(name:"'+rid+'") { state summaryMetrics } } }'
-    for attempt in range(6):
+    for attempt in range(24):
         request=urllib.request.Request('https://api.wandb.ai/graphql',data=json.dumps({'query':query}).encode(),
             headers={'Content-Type':'application/json','Authorization':'Basic '+base64.b64encode((auth[0]+':'+auth[2]).encode()).decode()})
         with urllib.request.urlopen(request,timeout=60) as response:cloud=json.load(response)
         record=cloud['data']['project']['run'];summary=json.loads(record['summaryMetrics'])
-        if all(k in summary for k in ['results/summary_table','results/task_table']):break
+        if (all(k in summary for k in ['results/summary_table','results/task_table'])
+                and summary.get('results/tables_source_sha256')==receipt['source_sha256']):break
         time.sleep(5)
-    receipt['uploaded_tables']={k:summary[k] for k in ['results/summary_table','results/task_table']}
+    required=['results/summary_table','results/task_table']
+    if not all(k in summary for k in required) or summary.get('results/tables_source_sha256')!=receipt['source_sha256']:
+        receipt['verification_status']='cloud_verification_pending'
+        (out/'publication-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+        raise SystemExit('Table upload completed, but cloud summary is not current yet; rerun with --verify-only (do not upload again).')
+    assert summary['results/summary_table']['nrows']==4 and summary['results/task_table']['nrows']==5
+    assert summary['results/episodes']==150
+    assert abs(summary['results/SR_pct']-levels[-1][3])<1e-9
+    assert abs(summary['results/Safe_SR_pct']-levels[-1][5])<1e-9
+    receipt['verification_status']='verified'
+    receipt['uploaded_tables']={k:summary[k] for k in required}
     receipt['verified_cloud_state']=record['state']
     print(json.dumps({'url':receipt['wandb_url'],'tables':receipt['uploaded_tables']}),flush=True)
 (out/'publication-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')

@@ -1,12 +1,12 @@
 ---
 id: 2026-12-02-mean-target-formal-B
 title: Formal150 evaluation of development-selected repaired B
-status: running
+status: completed
 created: 2026-12-02
 updated: 2026-12-02
 hypothesis: The numerical critic repair improves held-out task performance; this evaluation checks generalization of the development-selected policy without further tuning.
 key_metric: Formal150 SR, safe_SR, collision and common-sigma intervention cost
-key_value: TBD             # the current headline number; update as it lands
+key_value: "Formal150 SR65.33%, safeSR64.67%; L0/L1/L2 SR78/76/42%"
 baseline: H200 frozen pi0.5+CBF SR68.00%; original B SR60.67%
 method: Fixed repaired B sigma0.3 automatic lambda checkpoint5058 actual decisions; same clip-first CBF, stochastic policy and per-episode seeds; evaluation only.
 tags: [H200, formal-evaluation, critic-repair]
@@ -69,6 +69,7 @@ These fields transcribe the immutable04:25 prelaunch entry and04:36 submission r
 - `2026-12-02 05:14` Independent registered Arena+tinyCUDA probe also SIGABRTs on assigned node9 GPU-c0239183-b7f8-10aa-11ef-b7e9c10a4235,PCI3b,driver615.71.09; matching graphics Xid31. Next controlled probe isolates CUDA arithmetic in a separate process while the existing no-CUDA Arena probe renders2x500 steps. Keep allocation16478421 only for diagnosis; formal worker is stopped. Submit unchanged formal run on another H200, excluding node9 andnode16, continuing only valid completed episodes. No actor/filter/simulator/backend/seed/config change; all first-attempt files archived.
 - `2026-12-02 05:18` Separate-process CUDA probe16478421.3 initialized both CUDA and EGL, then made no reported progress beyond first rendered step for over2min. This is not a passing isolation workaround. Stop only that auxiliary step (not allocation), preserve log, and run the already registered no-CUDA rendering control2x500 with240s external timeout. No driver reset or other users processes touched.
 - `2026-12-02 05:25` Node9 bounded controls complete: same-process CUDA probe failed250; separate-process CUDA/render stalled, terminated3m39; no-CUDA control passed1000steps19s. Released obsolete job16478421 by job ID after preserving evidence. Unchanged recovery16479942 now RUNNING on atl1-1-03-020-11-0; completed episode retained and incomplete episode retried with same seed. No scientific settings changed.
+- `2026-12-02 06:09` Completed recovery16479942,0:0,39m05s,150/150 execution audit. SR65.33%,safeSR64.67%; L0/L1/L2 SR78/76/42%; common intervention cost1.251916 vs baseline1.803509 (30.6% lower), collision-positive episodes15 vs21. Paired successes98 vs102:76both,26baseline-only,22B-only,26bothfail. Repaired A104successes/102safe; B98/97, so no across-metric improvement. B training cost remains above d; no convergence claim. W&B finished and4-row summary/5-row task tables verified after delayed-cloud-summary retry. Full report reports/critic-target-debug-20261202/formal-comparison/README.md.
 
 ## Summary
 <!-- The scannable headline. Update as key numbers land. Bold the best. -->

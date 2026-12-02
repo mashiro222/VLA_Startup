@@ -3,8 +3,10 @@
 Training, ten diagnostic Monte Carlo trajectories, and two development grids
 completed on H200 in job16477376 (1h18m24s). W&B training run
 [ad498892a40494e2](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/ad498892a40494e2)
-finished and mirrored its terminal event. Formal150 evaluation16480209 is running;
-no formal success claim is made from the development results below.
+finished and mirrored its terminal event. Formal150 evaluation16480209 completed33m47s, execution audit passed150/150.
+Formal SR69.33%,safeSR68%; L0/L1/L2 SR84/80/44%. Frozen pi0.5+CBF is68%/65.33%;
+the difference is only2 successes and4 safe successes on this single-seed test.
+[Full paired comparison](../critic-target-debug-20261202/formal-comparison/README.md).
 
 This is the matched control for repaired B: both use the same frozen pi0.5,
 original no-LayerNorm128×3 actor, critic-only LayerNorm, mean10 reward/cost TD
@@ -19,7 +21,7 @@ Training ended after5022 decisions and140 episodes, with80460 critic updates
 and4023 actor updates. Milestones2500 and5000 were both tested on the prescribed
 L0/L1 development states40–49, five tasks, one repeat (100 episodes each).
 
-| Development milestone | SR | Safe SR | Mean collision count | Common-sigma0.5 intervention cost |
+| Development milestone | SR | Safe SR | Mean Arena collision cost (CC) | Common-sigma0.5 intervention cost |
 |---|---:|---:|---:|---:|
 |2500|69%|67%|4.28|0.583596|
 |5000, selected|85%|85%|6.25|0.722709|
@@ -28,8 +30,8 @@ The selected5000 checkpoint has actual5022 decisions and SHA256
 `d8699794b3c515459f387869739ff8cbdd53cad1e7398a2875fda7776205d7d8`.
 The existing safeSR/SR/collision/intervention rule selected it before formal testing.
 The higher collision count can coexist with high safe success: failed episodes
-may accumulate repeated contacts. These are episode-averaged counts, not a
-collision-episode percentage. Full receipts are in [final-development](final-development).
+may accumulate repeated contacts. These are episode-averaged Arena violation costs, including terminal penalties,
+not distinct collision-event counts or a collision-episode percentage. Full receipts are in [final-development](final-development).
 
 Read-only final replay audit finds3/5022 cost-Q estimates above their finite-horizon
 bound (maximum excess0.594672), none below-0.001, finite reward/cost critic gradient

@@ -1,12 +1,11 @@
 # Mean-TD-target plus critic-only LayerNorm diagnostic candidate
 
-Current status,05:31 EST: repaired B16475899 and matched repaired A16477376
-completed training, Monte Carlo diagnostics and both development grids. Their
-fixed selected policies are now running the formal150 comparison as B16479942
-and A16480209. First B formal attempt16478421 failed in native graphics readback;
-its unchanged recovery excludes two independently diagnosed failing nodes.
-The original actor+critic LayerNorm control16475900 also completed. Historical
-registration and failure records below retain their original timestamps.
+Current status,06:07 EST: repaired B and matched repaired A both completed training,
+MC checks, development selection and formal150 evaluation. Formal B SR65.33%,safeSR64.67%;
+A69.33%,68%; frozen pi0.5+CBF68%,65.33%. B lowers common intervention cost30.6% relative
+to baseline but loses4 successful episodes; it has not established an overall win.
+[Full formal comparison](formal-comparison/README.md). Both W&B journals and compact
+tables are verified. Historical registrations and failures below are preserved.
 
 ## Completed repair evidence
 
@@ -27,6 +26,7 @@ registration and failure records below retain their original timestamps.
 - Formal evaluation uses the already selected checkpoint, original150 test states
   and seeds, and the same clip-first CBF. It does not select parameters or checkpoints.
 
+[Exact implemented equations and differences](implementation-note.md) ·
 [MC curves and tables](online-evidence/README.md) ·
 [Complete development grids](development-comparison/README.md) ·
 [Final full-replay audit](final-critic-audit-detailed.json) ·

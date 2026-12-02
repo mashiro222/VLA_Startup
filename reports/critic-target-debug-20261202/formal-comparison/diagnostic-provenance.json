@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "baseline": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/reports/method-sweep-20261129/records/baseline/tracking/test.json",
+      "sha256": "8c2ab05c2ace9fbbb3577070b592b79da65699bbe212d74ed126fb120edaf400"
+    },
+    "B-s030": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/reports/h200-repeat-20261201/records/B-s030/tracking/test.json",
+      "sha256": "36395602cc597e43867cdda46dea3afa18c9fa4fbaa68f4775f7d7edcbceb2f3"
+    },
+    "Repair-B-s030": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/reports/method-comparison-20261201/snapshots/Repair-B-s030/tracking/test.json",
+      "sha256": "311ed4e7502fd1e56d49137f061c31d1dba17887552bf53fb0d92aaa03ee0878"
+    },
+    "Repair-A": {
+      "path": "/storage/scratch1/1/gliu386/VLA_Startup/reports/method-comparison-20261201/snapshots/Repair-A/tracking/test.json",
+      "sha256": "df8ecec60b3dee42f33fdb1888926141baf2d496d133b1685c626bcaee180ef6"
+    }
+  },
+  "common_reporting_sigma": 0.5,
+  "cost_reduction_B_vs_baseline": 0.30584437811014176,
+  "cost_reduction_B_vs_A": 0.3275798348487251,
+  "intervention_frequency_reduction_B_vs_baseline": 0.1155724548952457,
+  "largest_six_B_L2_CC": 1077.0,
+  "all_B_L2_CC": 1185.0,
+  "max_CC_vs_positive_cost_steps_discrepancy": 10.0,
+  "interpretation": "Descriptive post-hoc diagnosis of the fixed complete formal test; no checkpoint, seed, parameter, or next experiment selected from these outcomes."
+}

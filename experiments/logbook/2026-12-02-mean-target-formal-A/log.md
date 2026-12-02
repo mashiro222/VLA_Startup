@@ -1,12 +1,12 @@
 ---
 id: 2026-12-02-mean-target-formal-A
 title: Formal150 evaluation of matched repaired lambda=0 control
-status: running
+status: completed
 created: 2026-12-02
 updated: 2026-12-02
 hypothesis: Compare repaired A and B under identical architecture, TD targets, budget, state splits and seed, isolating the intervention objective after numerical stabilization.
 key_metric: Formal150 SR, safe_SR, collision and common-sigma intervention cost
-key_value: TBD             # the current headline number; update as it lands
+key_value: "Formal150 SR69.33%, safeSR68%; L0/L1/L2 SR84/80/44%"
 baseline: Matched repaired B; existing H200 pi0.5+CBF
 method: Use only the existing development selection rule after both100-episode grids finish; no test-driven checkpoint or seed selection; shared clip-first inference CBF.
 tags: [H200, formal-evaluation, lambda-zero, matched-control]
@@ -63,14 +63,15 @@ Compare repaired A and B under identical architecture, TD targets, budget, state
 - `2026-12-02 04:47` Registered before matched A development selection and before repaired B formal results. Source run rss-critic-target-ln-A-20261202: lambda_mode off, lambda exactly0, mean reward/cost TD targets, critic-only LN, sigma0.3, same seed7 and5000 decision budget. Select milestone2500 or5000 solely via predeclared L0/L1 init40–49 safeSR/SR/lowerCC/lowerintervention rule. Evaluate selected policy once on static5tasks×3levels×init0–9×repeat0=150, unchanged assets/seeds/K5/horizon300/stochastic deployment and common reporting sigma0.5. Same rss_selected_cbf_eval.py wrapper5949d5a as B, same execution audit. Planned paid/inferno/nice0,1H2006CPU64G90min,exclude node16,estimated max$2.12. Submit only after completed source development and selection verification; no new parameters or calibration.
 - `2026-12-02 05:19` Source development completed before any repaired formal150 result. Candidate2500 SR69%,safe67%; candidate5000(actual5022) SR85%,safe85%,L0/L1 SR90/80%,CC6.25,common cost0.722709. Existing rule selects5000, policy SHAd8699794b3c515459f387869739ff8cbdd53cad1e7398a2875fda7776205d7d8. Freeze this selection and submit unchanged150-state protocol. Exclude node9 as well as16 following independently reproduced native CUDA/graphics failure; same H200 hardware model, runtime and scientific settings.
 - `2026-12-02 05:25` Submitted16480209 paid/inferno/nice0 H2006CPU64G90min after verifying selected5000 checkpoint; now RUNNING atl1-1-03-019-2-0. ConfigSHA271c310b650a427e94f66623ff988a4aef4b45a28fffb1db2ec04df8634c1793. W&B a36e22b251e0822d. Full submission receipt saved in reports/critic-target-A-20261202/formal/submission.json.
+- `2026-12-02 06:09` Completed16480209,0:0,33m47s,150/150 execution audit. SR69.33%,safeSR68%; L0/L1/L2 SR84/80/44%; common cost1.861806; collision-positive episodes8/150. Baseline102successes/98safe versus A104/102, small single-seed gaps. W&B finished and4-row summary/5-row task tables source-SHA verified. Completed records, CSVs and publication receipt archived. No formal-test-based tuning or reselection.
 
 ## Summary
 <!-- The scannable headline. Update as key numbers land. Bold the best. -->
 
-| Variant | {{key_metric}} | Notes | Status |
-|---------|----------------|-------|--------|
-| **this run** | TBD | | running |
-| baseline | | | done |
+| Variant | Formal result | Notes | Status |
+|---|---|---|---|
+| This run |Formal150 SR69.33%, safeSR68%; L0/L1/L2 SR84/80/44%|Full execution audit passed|completed|
+| pi0.5+CBF |SR68%,safeSR65.33%|Same150 states/seeds|completed|
 
 ## Interpretation
 <!-- Filled as understanding forms. What the numbers mean, surprises, root causes, next steps.

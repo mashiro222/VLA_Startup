@@ -1,0 +1,51 @@
+{
+  "source": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-critic-repair-formal-20261202-A/tracking/test.json",
+  "source_sha256": "df8ecec60b3dee42f33fdb1888926141baf2d496d133b1685c626bcaee180ef6",
+  "created_unix": 1796209340.5159342,
+  "rows_verified": 150,
+  "summary": {
+    "Level": "Overall",
+    "Episodes": 150,
+    "Successes": 104,
+    "SR_pct": 69.33333333333334,
+    "Safe_successes": 102,
+    "Safe_SR_pct": 68.0,
+    "Collision_episodes_pct": 5.333333333333334,
+    "CBF_intervention_steps_pct": 9.340314059869781,
+    "Mean_discounted_intervention_cost": 1.8618055530243016,
+    "Mean_steps": 167.70666666666668,
+    "GPU": "NVIDIA H200"
+  },
+  "conventions": {
+    "percent_columns": "0..100; raw test/* ratios stay0..1",
+    "safe_success": "task success and zero counted collisions",
+    "intervention_steps": "mean across episodes of fraction of control steps intervened",
+    "cost_sigma_action": 0.5,
+    "historical_data_changed": false
+  },
+  "verification_status": "verified",
+  "wandb_url": "https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a36e22b251e0822d",
+  "uploaded_tables": {
+    "results/summary_table": {
+      "_latest_artifact_path": "wandb-client-artifact://tya7a45k45rjfgy05zsqxjbku6y9q1rwlb7125oy76gt4cnknwsq50gq6iq9nrudrczlnunhneor15wq0zkfhwa30nzhlshztaqjy910wssp0bbou0hjvqcnz9dxqszj:latest/results/summary_table.table.json",
+      "_type": "table-file",
+      "artifact_path": "wandb-client-artifact://0rykjm5g76k6dt1dtd2z63osrlm10anqdaycy3xk5fgndnxe4o3p5ynqhc3mxkc8yconz7ab7x6pvabyrbajn6wvmcus0ol7ssrz2rhon2jhzmj2wejzf6g2ew3nbnvk/results/summary_table.table.json",
+      "ncols": 11,
+      "nrows": 4,
+      "path": "media/table/results/summary_table_7_e2a8525a7423409049c8.table.json",
+      "sha256": "e2a8525a7423409049c8b067283072fb726daae40fca52f3fa3d25def5e28878",
+      "size": 629
+    },
+    "results/task_table": {
+      "_latest_artifact_path": "wandb-client-artifact://jfv3dsuulzt7r9q2zs5yaqyg3k2pcyktwecqkehg6n3syfj6un48mic6ojpp36eewf05t6yu008trejnf0vprpuzgpxz5b7ktus5pepgben0ys8lqfz5ma2v58ppodek:latest/results/task_table.table.json",
+      "_type": "table-file",
+      "artifact_path": "wandb-client-artifact://6dpjx64b2f5socydklg5ofkvyv33dk7tj7p7gb7e1pnhzoo0h6lv85q26q8u8nkhzn46e0fzevi8wak7i2uxee5udkiqeuv6360c14fafc4v2qtlzyfln5yt6ah26fej/results/task_table.table.json",
+      "ncols": 8,
+      "nrows": 5,
+      "path": "media/table/results/task_table_7_628caed596aff7230f6b.table.json",
+      "sha256": "628caed596aff7230f6b273da147cf1737f092c93357e61de07a504cfedf32d4",
+      "size": 386
+    }
+  },
+  "verified_cloud_state": "finished"
+}
