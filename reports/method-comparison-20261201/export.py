@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
-ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030', 'B-noCBF']
+ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030', 'B-noCBF', 'Repair-B-s030', 'Repair-A']
 LABELS = {
     'raw150': '原始 π0.5，无 CBF', 'baseline': 'π0.5 + CBF',
     'A': 'A：λ=0 + CBF', 'B-s020': 'B：自动 λ，σ=0.2',
@@ -22,6 +22,8 @@ LABELS = {
     'C-l010': 'C：固定 λ=0.1', 'C-l100': 'C：固定 λ=1',
     'C-l1000': 'C：固定 λ=10', 'LN-B-s030': 'B：σ=0.3 + LayerNorm',
     'B-noCBF': 'B：σ=0.3，去掉推理 CBF',
+    'Repair-B-s030': '修复 B：σ=0.3，自动 λ + CBF',
+    'Repair-A': '修复 A：λ=0 + CBF',
 }
 
 
@@ -61,6 +63,24 @@ def sources():
         assert audit['passed'] and audit['episodes'] == 150 and audit['raw_commands_equal_executed']
         yield 'B-noCBF', path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
             'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2560b3b36ceceee2'}
+    for variant in ('Repair-B-s030', 'Repair-A'):
+        path = OUT / 'snapshots' / variant
+        if not (path / 'tracking/test.json').exists():
+            continue
+        audit = read(path / 'execution-audit.json')
+        assert audit['passed'] and audit['episodes'] == 150
+        assert audit['projected_commands_equal_executed'] and audit['applied_cbf']
+        assert read(path / 'finished-evaluate.json')['exit_code'] == 0
+        cfg = read(path / 'config.json')
+        assert cfg['dsrl']['learner']['reward_target_reduction'] == 'mean'
+        assert cfg['dsrl']['learner']['cost_target_reduction'] == 'mean'
+        assert cfg['dsrl']['learner']['lambda_mode'] == ('auto' if variant == 'Repair-B-s030' else 'off')
+        selected = cfg['selected_cbf_evaluation']['selected_checkpoint']
+        rows = read(path / 'tracking/test.json')['rows']
+        assert all(r['policy_identity'] == 'noise:' + selected['sha256'] and r['applied_cbf'] for r in rows)
+        run_id = read(path / 'tracking/metadata.json')['id']
+        yield variant, path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
+            'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/' + run_id}
 
 
 def main():
@@ -88,7 +108,8 @@ def main():
         assert all(x['gpu_name'] == item['eval_gpu'] for x in rows), path
         row = dict(batch='H200' if item['eval_gpu'] == 'NVIDIA H200' else 'UCR evaluation',
                    variant=variant, experiment=LABELS[variant],
-                   version='actor+critic LayerNorm' if variant.startswith('LN-') else 'no LayerNorm',
+                   version=('critic-only LayerNorm + mean TD targets' if variant.startswith('Repair-') else
+                            'actor+critic LayerNorm' if variant.startswith('LN-') else 'no LayerNorm'),
                    train_gpu=gpu(item['train_gpu']), eval_gpu=gpu(item['eval_gpu']),
                    training_sigma=cfg['dsrl']['sigma_action'], reporting_sigma=0.5,
                    applied_CBF=applied_cbf,
@@ -149,7 +170,8 @@ def main():
             if r['overall_SR_pct'] == best_overall: overall = f'**{overall}**'
             lines.append('| ' + ' | '.join([f"[{r['experiment']}]({r['wandb_url']})", r['train_gpu'], *cells, overall, r['job_ids']]) + ' |')
         lines += ['']
-    lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。', '',
+    lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。原版 A/C 训练成本 σ=0.5；修复 A 与修复 B 均为 σ=0.3。', '',
+        '修复版使用 critic-only LayerNorm 和 mean TD targets，actor 目标仍使用 reward-min/cost-max。修复 A/B 相互配对；与旧版的比较同时包含数值实现变化，不能全部归因为干预 cost。修复版只在正式150回合完整且执行审计通过后加入表格。', '',
         '## 当前解读', '',
         '1. H200 B(σ=0.3) 的 L1/L2 成本分别为 0.777/1.271；基准为 1.286/4.124，但相应成功率 66%/40% 低于 80%/46%。',
         '2. λ=0 的 A 也明显降低了 L2 干预成本。因此，干预下降不能全部归因于 Lagrangian 约束，需与 A 比较。',

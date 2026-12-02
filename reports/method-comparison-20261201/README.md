@@ -1,6 +1,6 @@
 # 方法实验汇总：逐等级成功率与统一干预成本
 
-- 更新时间：2026-12-02T01:47:50.568744-05:00
+- 更新时间：2026-12-02T04:41:18.283575-05:00
 - 项目：CBF-DSRL / VLA-Arena static obstacles
 - 状态：已完成正式测试的实验见表；未完成实验单列。
 
@@ -42,7 +42,9 @@
 | [C：固定 λ=1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/083df808af64f358) | A100 | 54% | 0.000 | 34% | 2.449 | 14% | 2.608 | 34.00% | ucr-slurm:12544 |
 | [C：固定 λ=10](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/4b853d4b65c2d6dd) | A100 | 58% | 0.000 | 78% | 0.855 | 32% | 2.562 | 56.00% | ucr-slurm:12545 |
 
-UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。A/C 训练成本 σ=0.5。
+UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。原版 A/C 训练成本 σ=0.5；修复 A 与修复 B 均为 σ=0.3。
+
+修复版使用 critic-only LayerNorm 和 mean TD targets，actor 目标仍使用 reward-min/cost-max。修复 A/B 相互配对；与旧版的比较同时包含数值实现变化，不能全部归因为干预 cost。修复版只在正式150回合完整且执行审计通过后加入表格。
 
 ## 当前解读
 
