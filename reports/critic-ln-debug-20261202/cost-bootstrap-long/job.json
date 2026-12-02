@@ -1,0 +1,12 @@
+{
+  "job_id": "16473144",
+  "submitted_utc": "2026-12-02T06:03:50.890635+00:00",
+  "account": "gts-jli741-paid",
+  "qos": "inferno",
+  "partition": "gpu-h200",
+  "resources": "1H200/6CPU/32G/30min",
+  "command": "sbatch --job-name=critic-bootstrap-long --time=00:30:00 --output=.../slurm/probe-%j.out slurm/cost-bootstrap-probe.sbatch long",
+  "code_commit": "db89ded",
+  "wandb_id": "cda9719b3c55e215",
+  "updates_per_case": 80260
+}
