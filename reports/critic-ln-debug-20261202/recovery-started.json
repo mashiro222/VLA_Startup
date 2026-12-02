@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-02T08:09:22.134698+00:00",
+  "allocation": {
+    "job_id": "16475900",
+    "account": "gts-jli741-paid",
+    "partition": "gpu-h200",
+    "host": "atl1-1-02-014-9-0.pace.gatech.edu",
+    "time": 1796198841.3682501
+  },
+  "state": "RUNNING",
+  "previous_failure_archived": true
+}
