@@ -70,3 +70,8 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 - [实验日志总索引](../../experiments/logbook/INDEX.md)
 - [数值修复与新 A/B 实验日志](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/experiments/logbook/INDEX.md)
 - 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。
+
+
+## Registered follow-ups on December2
+
+[Four20k repaired H200 runs and one5k A100 replication](../repair-followups-20261202/README.md). These are pending/running experiments, excluded from completed-result averages until all required evaluation records pass validation.
