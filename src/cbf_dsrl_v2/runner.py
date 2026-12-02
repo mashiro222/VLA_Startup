@@ -270,7 +270,7 @@ def evaluate_train(run,port,phase):
     from .learner import SACAgent,ReplayBuffer
     cfg,m=validate(run);d=cfg['dsrl'];catalog=json.loads((run/'catalog.json').read_text())
     if not torch.cuda.is_available() or torch.cuda.device_count()!=1:raise RuntimeError('Exactly one CUDA learner GPU required')
-    if phase!='train' and 'H200' not in torch.cuda.get_device_name(0):raise RuntimeError('All calibration/development/test evaluation requires H200')
+    require_registered_gpu(torch.cuda.get_device_name(0),d,phase)
     if mujoco.__version__!='3.5.0' or robosuite.__version__!='1.5.1':raise RuntimeError('Simulator versions changed')
     torch.set_num_threads(1)
     save(run/f'runtime-{phase}.json',{'job':os.environ['SLURM_JOB_ID'],'torch':torch.__version__,
@@ -394,6 +394,14 @@ def gpu_snapshot():
     return p.stdout.strip()
 
 
+def require_registered_gpu(name, dsrl, phase):
+    """Explicit hardware-controlled follow-ups; historical default stays H200."""
+    key = 'training_hardware' if phase == 'train' else 'evaluation_hardware'
+    expected = dsrl.get(key, 'H200')
+    if expected not in ('H200', 'A100') or expected not in name:
+        raise RuntimeError(f'{phase} requires registered {expected}; got {name}')
+
+
 def run_job(run,phase):
     if not os.environ.get('SLURM_JOB_ID'):raise RuntimeError('GPU execution requires Slurm')
     cfg,m=validate(run)
@@ -406,7 +414,7 @@ def run_job(run,phase):
     if cuda.cuDeviceGetCount(ctypes.byref(count)) or count.value!=1:raise RuntimeError('Expected exactly one allocated GPU')
     name=ctypes.create_string_buffer(256)
     if cuda.cuDeviceGetName(name,len(name),0):raise RuntimeError('Cannot inspect allocated GPU')
-    if phase!='train' and 'H200' not in name.value.decode():raise RuntimeError('Evaluation/calibration must use H200')
+    require_registered_gpu(name.value.decode(),cfg['dsrl'],phase)
     for shard in m['checkpoint']['files']:
         if digest(ROOT/cfg['checkpoint']/shard['path'])!=shard['sha256']:raise ValueError('Official checkpoint content changed')
     save(run/f'preflight-{phase}.json',{'passed':True,'gpu_name':name.value.decode(),'job':os.environ['SLURM_JOB_ID'],'full_checkpoint_sha256_verified':True})

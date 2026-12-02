@@ -20,15 +20,16 @@ def audit(run, output, milestone=5000):
     from cbf_dsrl_v2.learner import bellman_targets
 
     torch.set_num_threads(1)
-    if not torch.cuda.is_available() or 'H200' not in torch.cuda.get_device_name(0):
-        raise RuntimeError('H200 required')
+    config = json.loads((run/'config.json').read_text())
+    from cbf_dsrl_v2.runner import require_registered_gpu
+    if not torch.cuda.is_available(): raise RuntimeError('CUDA required')
+    require_registered_gpu(torch.cuda.get_device_name(0),config['dsrl'],'train')
     resume, policy = run/'checkpoints/latest.pt', run/'checkpoints'/f'decisions-{milestone:05d}.pt'
     before = {str(p): digest(p) for p in (resume, policy)}
     expected = json.loads(policy.with_suffix('.json').read_text())['sha256']
     if before[str(policy)] != expected:
         raise ValueError('Policy checkpoint hash mismatch')
     agent, replay, metadata = load_audit_resume(resume, policy, device='cuda')
-    config = json.loads((run/'config.json').read_text())
     indices = np.random.default_rng(2718).integers(replay.size, size=256)
     batch = {k:torch.as_tensor(v[indices], device='cuda') for k,v in replay.data.items()}
     results = diagnose_batch(agent, batch)
