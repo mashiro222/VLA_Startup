@@ -1,0 +1,227 @@
+{
+  "as_of": "2026-12-02T17:20:18.856936-05:00",
+  "runs": [
+    {
+      "variant": "B",
+      "job_id": "16494186",
+      "scheduler": {
+        "state": "COMPLETED",
+        "elapsed": "04:24:24",
+        "exit_code": "0:0"
+      },
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 20000,
+        "episodes": 675,
+        "decisions_per_second": 1.5990249837634425,
+        "eta_seconds": 0.0,
+        "elapsed_seconds": 9344.4443656113,
+        "metrics": {
+          "reward_critic_loss": 4.191394329071045,
+          "cost_critic_loss": 0.0038318901788443327,
+          "actor_loss": 71.82172393798828,
+          "alpha_loss": -3.05057954788208,
+          "alpha": 0.02114708162844181,
+          "lagrange_multiplier": 1.744021447521493,
+          "entropy": -15.2089204788208,
+          "reward_q": -70.14488220214844,
+          "cost_q": 0.7770591378211975,
+          "critic_updates": 380020,
+          "actor_updates": 19001
+        },
+        "gpu": "19, 11519, 143771"
+      },
+      "training-complete.json": {
+        "complete": true,
+        "decisions": 20002,
+        "episodes": 676,
+        "actor_updates": 19003,
+        "critic_updates": 380060
+      },
+      "evaluation-progress-test.json": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "allocation-status.json": {
+        "job_id": "16494186",
+        "attempt": 1,
+        "exit_code": 0,
+        "time": 1796246850.4468985,
+        "status": "completed"
+      }
+    },
+    {
+      "variant": "B-actorLN",
+      "job_id": "16494187",
+      "scheduler": {
+        "state": "COMPLETED",
+        "elapsed": "04:41:18",
+        "exit_code": "0:0"
+      },
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B-actorLN",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 20000,
+        "episodes": 703,
+        "decisions_per_second": 1.8094556159185025,
+        "eta_seconds": 0.0,
+        "elapsed_seconds": 11053.048123453278,
+        "metrics": {
+          "reward_critic_loss": 2.2291371822357178,
+          "cost_critic_loss": 0.0026675648987293243,
+          "actor_loss": 59.24778366088867,
+          "alpha_loss": -16.857402801513672,
+          "alpha": 0.017834272235631943,
+          "lagrange_multiplier": 0.0,
+          "entropy": -11.813455581665039,
+          "reward_q": -59.03708267211914,
+          "cost_q": 0.4994073212146759,
+          "critic_updates": 380020,
+          "actor_updates": 19001
+        },
+        "gpu": "35, 11529, 143771"
+      },
+      "training-complete.json": {
+        "complete": true,
+        "decisions": 20019,
+        "episodes": 704,
+        "actor_updates": 19020,
+        "critic_updates": 380400
+      },
+      "evaluation-progress-test.json": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "allocation-status.json": {
+        "job_id": "16494187",
+        "attempt": 1,
+        "exit_code": 0,
+        "time": 1796247866.8351197,
+        "status": "completed"
+      }
+    },
+    {
+      "variant": "C-l001",
+      "job_id": "16494188",
+      "scheduler": {
+        "state": "RUNNING",
+        "elapsed": "05:17:09",
+        "exit_code": "0:0"
+      },
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-C-l001",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 50,
+        "episodes": 1,
+        "decisions_per_second": 1.8312220002456194,
+        "eta_seconds": 10894.364526706282,
+        "elapsed_seconds": 27.304171746131033,
+        "metrics": {},
+        "gpu": "29, 10061, 143771"
+      },
+      "allocation-status.json": {
+        "job_id": "16494188",
+        "attempt": 1,
+        "exit_code": 1,
+        "time": 1796231670.7941291,
+        "status": "worker_failed_allocation_retained"
+      },
+      "recovery": "attempt2 triggered17:13; startup verification running; progress file remains stale until new worker progresses",
+      "continuation_job": "16507607"
+    },
+    {
+      "variant": "A",
+      "job_id": "16494189",
+      "scheduler": {
+        "state": "COMPLETED",
+        "elapsed": "05:15:39",
+        "exit_code": "0:0"
+      },
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-A",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 20000,
+        "episodes": 671,
+        "decisions_per_second": 1.2175360755566371,
+        "eta_seconds": 0.0,
+        "elapsed_seconds": 12301.894211350009,
+        "metrics": {
+          "reward_critic_loss": 3.3177249431610107,
+          "cost_critic_loss": 0.004482925869524479,
+          "actor_loss": 74.79315185546875,
+          "alpha_loss": -7.030677318572998,
+          "alpha": 0.01993103325366974,
+          "lagrange_multiplier": 0.0,
+          "entropy": -14.20437240600586,
+          "reward_q": -74.5100326538086,
+          "cost_q": 0.922649085521698,
+          "critic_updates": 380020,
+          "actor_updates": 19001
+        },
+        "gpu": "3, 11685, 143771"
+      },
+      "training-complete.json": {
+        "complete": true,
+        "decisions": 20000,
+        "episodes": 672,
+        "actor_updates": 19001,
+        "critic_updates": 380020
+      },
+      "evaluation-progress-test.json": {
+        "phase": "test",
+        "completed_episodes": 150,
+        "expected_episodes": 150,
+        "partial": false
+      },
+      "allocation-status.json": {
+        "job_id": "16494189",
+        "attempt": 1,
+        "exit_code": 0,
+        "time": 1796249928.314834,
+        "status": "completed"
+      }
+    },
+    {
+      "variant": "B-A100-5k",
+      "job_id": "16494308",
+      "scheduler": {
+        "state": "RUNNING",
+        "elapsed": "00:36:11",
+        "exit_code": "0:0"
+      },
+      "run": "/storage/scratch1/1/gliu386/VLA_Startup_a100/runs/rss-repair-A100-20261202-B-s030",
+      "training-progress.json": {
+        "phase": "training",
+        "decisions": 2900,
+        "episodes": 73,
+        "decisions_per_second": 2.0025983534227616,
+        "eta_seconds": 1048.6376344067014,
+        "elapsed_seconds": 1448.1186379902065,
+        "metrics": {
+          "reward_critic_loss": 2.642568349838257,
+          "cost_critic_loss": 1.1328117847442627,
+          "actor_loss": 52.62125778198242,
+          "alpha_loss": -73.4439697265625,
+          "alpha": 0.08328764885663986,
+          "lagrange_multiplier": 0.06830530385146222,
+          "entropy": 13.550666809082031,
+          "reward_q": -53.65032196044922,
+          "cost_q": 1.4588310718536377,
+          "critic_updates": 38020,
+          "actor_updates": 1901
+        },
+        "gpu": "62, 11271, 81920"
+      }
+    }
+  ],
+  "retry_job": {
+    "state": "PENDING",
+    "elapsed": "00:00:00",
+    "exit_code": "0:0"
+  }
+}

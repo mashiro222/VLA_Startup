@@ -1,10 +1,10 @@
 # 方法实验汇总：逐等级成功率与统一干预成本
 
-- 更新时间：2026-12-02T06:11:31.183145-05:00
+- 更新时间：2026-12-02T17:18:46.508982-05:00
 - 项目：CBF-DSRL / VLA-Arena static obstacles
 - 状态：已完成正式测试的实验见表；未完成实验单列。
 
-**最新完整结果：修复 B：σ=0.3，自动 λ + CBF 总 SR 65.33%、安全 SR 64.67%；修复 A：λ=0 + CBF 总 SR 69.33%、安全 SR 68.00%；π0.5 + CBF 基准为 68.00% / 65.33%。这是单个训练 seed、固定150回合的初步比较。**
+新完成 H200 20k：B（critic LN）SR 79.33%、safe SR 77.33%、cost 1.025；A（λ=0）76.67%/73.33%/2.221。B 的 actor+critic LN 版本 SR 同为79.33%，safe SR 74.00%、cost1.627；按开发集选中的 checkpoint 为15k。详见[本批报告](../repair-followups-20261202/README.md)。
 
 每行正式测试均为 5 tasks × 3 levels × 初始状态 0–9 × 1 次 = 150 回合，每个等级 50 回合；五任务等权。所有结果从逐回合记录重算，并核对相同状态、场景文件及评测 seed。
 
@@ -19,17 +19,20 @@
 | 实验 / W&B | 训练 GPU | L0 SR | L0 cost | L1 SR | L1 cost | L2 SR | L2 cost | 总 SR | 评测 Job |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | [原始 π0.5，无 CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/716d879766a7723b) | — | 78% | — | 72% | — | 42% | — | 64.00% | 16427949 |
-| [π0.5 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/837727962fe1efff) | — | 78% | 0.000 | **80%** | 1.286 | **46%** | 4.124 | 68.00% | 16349020 |
-| [A：λ=0 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/771aec88668d3008) | H200 | **90%** | 0.000 | 68% | 1.005 | 42% | 1.306 | 66.67% | 16411951 |
+| [π0.5 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/837727962fe1efff) | — | 78% | 0.000 | 80% | 1.286 | 46% | 4.124 | 68.00% | 16349020 |
+| [A：λ=0 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/771aec88668d3008) | H200 | 90% | 0.000 | 68% | 1.005 | 42% | 1.306 | 66.67% | 16411951 |
 | [B：自动 λ，σ=0.2](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/1749ab24a7362da8) | H200 | 60% | 0.000 | 58% | 1.352 | 24% | 2.988 | 47.33% | 16410399 |
 | [B：自动 λ，σ=0.3](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/bd3b1659cfc9a5c6) | H200 | 76% | 0.000 | 66% | 0.777 | 40% | 1.271 | 60.67% | 16410400 |
 | [B：自动 λ，σ=0.5](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/53c399353106e99a) | H200 | 60% | 0.000 | 52% | 0.516 | 32% | 1.851 | 48.00% | 16410401 |
-| [C：固定 λ=0.1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/9a7a9b623c5479ec) | H200 | 68% | 0.000 | 66% | 2.031 | **46%** | 2.803 | 60.00% | 16424947 |
+| [C：固定 λ=0.1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/9a7a9b623c5479ec) | H200 | 68% | 0.000 | 66% | 2.031 | 46% | 2.803 | 60.00% | 16424947 |
 | [C：固定 λ=1](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/e515ebfa3746b208) | H200 | 64% | 0.000 | 66% | 0.698 | 36% | 1.323 | 55.33% | 16427948 |
-| [B：σ=0.3 + LayerNorm](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388) | H200 | 62% | 0.000 | 54% | 0.594 | **46%** | 1.540 | 54.00% | 16430603 |
+| [B：σ=0.3 + LayerNorm](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a55360bfbf7be388) | H200 | 62% | 0.000 | 54% | 0.594 | 46% | 1.540 | 54.00% | 16430603 |
 | [B：σ=0.3，去掉推理 CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2560b3b36ceceee2) | H200 | 76% | — | 54% | — | 34% | — | 54.67% | 16471291 |
 | [修复 B：σ=0.3，自动 λ + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/8c71b91532f3678b) | H200 | 78% | 0.000 | 76% | 0.779 | 42% | 2.977 | 65.33% | 16478421,16479942 |
-| [修复 A：λ=0 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a36e22b251e0822d) | H200 | 84% | 0.000 | **80%** | 1.037 | 44% | 4.549 | **69.33%** | 16480209 |
+| [修复 A：λ=0 + CBF](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/a36e22b251e0822d) | H200 | 84% | 0.000 | 80% | 1.037 | 44% | 4.549 | 69.33% | 16480209 |
+| [修复 B 20k：critic LN，自动 λ](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/00bb668956fbffdc) | H200 | 84% | 0.000 | **98%** | 0.877 | **56%** | 2.198 | **79.33%** | 16494186 |
+| [修复 B 20k：actor+critic LN，自动 λ](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/2826b3a88920680f) | H200 | **94%** | 0.000 | 94% | 0.523 | 50% | 4.359 | **79.33%** | 16494187 |
+| [修复 A 20k：critic LN，λ=0](https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/f9b8385e3545a5b9) | H200 | 92% | 0.000 | 94% | 1.194 | 44% | 5.470 | 76.67% | 16494189 |
 
 ## 首轮 / UCR 评测（训练 GPU 另列）
 
@@ -50,6 +53,10 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 
 ## 当前解读
 
+新20k结果：B 相比冻结 π0.5+CBF 的 SR 提高11.33个百分点、safe SR提高12个百分点、cost降低43.17%；相比20k A，SR高2.67个百分点、safe SR高4个百分点、cost低53.86%。单个训练seed不能确定跨seed稳定性。B干预频率8.48%，baseline8.40%，A10.99%；不能声称相比baseline干预频率降低。
+
+以下为历史5k实验的分析，不能混同于上述新20k结果：
+
 1. H200 B(σ=0.3) 的 L1/L2 成本分别为 0.777/1.271；基准为 1.286/4.124，但相应成功率 66%/40% 低于 80%/46%。
 2. λ=0 的 A 也明显降低了 L2 干预成本。因此，干预下降不能全部归因于 Lagrangian 约束，需与 A 比较。
 3. 成本应和任务成功、安全成功、轨迹长度及干预频率共同解释；失败或停滞也可能减少干预，低成本本身不是改进证据。
@@ -66,12 +73,8 @@ UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1
 - [原始记录 SHA256 与覆盖/配对检查](provenance.json)
 - [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)
 - [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)
-- [正在运行与早期不同协议实验](historical-and-pending.md)
+- [新20k与A100实验状态和结果](../repair-followups-20261202/README.md)
+- [早期协议实验与历史排队快照](historical-and-pending.md)
 - [实验日志总索引](../../experiments/logbook/INDEX.md)
 - [数值修复与新 A/B 实验日志](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/experiments/logbook/INDEX.md)
 - 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。
-
-
-## Registered follow-ups on December2
-
-[Four20k repaired H200 runs and one5k A100 replication](../repair-followups-20261202/README.md). These are pending/running experiments, excluded from completed-result averages until all required evaluation records pass validation.

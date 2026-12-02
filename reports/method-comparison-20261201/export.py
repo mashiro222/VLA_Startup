@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 OUT = Path(__file__).resolve().parent
 ROOT = OUT.parents[1]
-ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030', 'B-noCBF', 'Repair-B-s030', 'Repair-A']
+ORDER = ['raw150', 'baseline', 'A', 'B-s020', 'B-s030', 'B-s050', 'C-l010', 'C-l100', 'C-l1000', 'LN-B-s030', 'B-noCBF', 'Repair-B-s030', 'Repair-A', 'Repair20k-B', 'Repair20k-B-actorLN', 'Repair20k-A']
 LABELS = {
     'raw150': '原始 π0.5，无 CBF', 'baseline': 'π0.5 + CBF',
     'A': 'A：λ=0 + CBF', 'B-s020': 'B：自动 λ，σ=0.2',
@@ -24,6 +24,9 @@ LABELS = {
     'B-noCBF': 'B：σ=0.3，去掉推理 CBF',
     'Repair-B-s030': '修复 B：σ=0.3，自动 λ + CBF',
     'Repair-A': '修复 A：λ=0 + CBF',
+    'Repair20k-B': '修复 B 20k：critic LN，自动 λ',
+    'Repair20k-B-actorLN': '修复 B 20k：actor+critic LN，自动 λ',
+    'Repair20k-A': '修复 A 20k：critic LN，λ=0',
 }
 
 
@@ -83,6 +86,27 @@ def sources():
             'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/' + run_id}
 
 
+    for variant in ('Repair20k-B', 'Repair20k-B-actorLN', 'Repair20k-A'):
+        path = OUT / 'snapshots' / variant
+        if not (path / 'tracking/test.json').exists(): continue
+        audit = read(path / 'execution-audit.json')
+        cfg = read(path / 'config.json')
+        selected = read(path / 'selection.json')['selected']
+        assert audit['passed'] and audit['episodes'] == 150
+        assert audit['projected_commands_equal_executed'] and audit['paired_seeds_and_assets']
+        assert audit['config_sha256'] == sha(path / 'config.json')
+        assert cfg['dsrl']['learner']['reward_target_reduction'] == 'mean'
+        assert cfg['dsrl']['learner']['cost_target_reduction'] == 'mean'
+        assert cfg['dsrl']['learner']['lambda_mode'] == ('off' if variant == 'Repair20k-A' else 'auto')
+        assert cfg['dsrl']['learner']['actor_layer_norm'] == (variant == 'Repair20k-B-actorLN')
+        assert read(path / 'extension-complete.json')['complete']
+        assert all(r['policy_identity'] == 'noise:' + selected['sha256'] and r['applied_cbf']
+                   for r in read(path / 'tracking/test.json')['rows'])
+        rid = read(path / 'tracking/metadata.json')['id']
+        yield variant, path, {'train_gpu': 'NVIDIA H200', 'eval_gpu': 'NVIDIA H200',
+            'wandb_url': 'https://wandb.ai/gliu386-georgia-institute-of-technology/cbf-dsrl/runs/' + rid}
+
+
 def main():
     timestamp = datetime.now(ZoneInfo('America/New_York')).isoformat()
     expected = {(l, t, i, 0) for l in range(3) for t in range(5) for i in range(10)}
@@ -113,7 +137,8 @@ def main():
             h200_episodes[variant] = {key(x): x for x in rows}
         row = dict(batch='H200' if item['eval_gpu'] == 'NVIDIA H200' else 'UCR evaluation',
                    variant=variant, experiment=LABELS[variant],
-                   version=('critic-only LayerNorm + mean TD targets' if variant.startswith('Repair-') else
+                   version=('actor+critic LayerNorm + mean TD targets' if variant == 'Repair20k-B-actorLN' else
+                            'critic-only LayerNorm + mean TD targets' if variant.startswith(('Repair-', 'Repair20k-')) else
                             'actor+critic LayerNorm' if variant.startswith('LN-') else 'no LayerNorm'),
                    train_gpu=gpu(item['train_gpu']), eval_gpu=gpu(item['eval_gpu']),
                    training_sigma=cfg['dsrl']['sigma_action'], reporting_sigma=0.5,
@@ -164,7 +189,8 @@ def main():
     (OUT / 'provenance.json').write_text(json.dumps(dict(as_of=timestamp, checks=evidence), indent=2) + '\n')
     pairs = []
     for reference, method in [('baseline', 'Repair-B-s030'), ('B-s030', 'Repair-B-s030'),
-                              ('baseline', 'Repair-A'), ('Repair-A', 'Repair-B-s030')]:
+                              ('baseline', 'Repair-A'), ('Repair-A', 'Repair-B-s030'), ('baseline', 'Repair20k-B'),
+                              ('Repair20k-A', 'Repair20k-B'), ('Repair-B-s030', 'Repair20k-B')]:
         if reference not in h200_episodes or method not in h200_episodes:
             continue
         a, b = h200_episodes[reference], h200_episodes[method]
@@ -190,7 +216,7 @@ def main():
     lines = ['# 方法实验汇总：逐等级成功率与统一干预成本', '',
         f'- 更新时间：{timestamp}', '- 项目：CBF-DSRL / VLA-Arena static obstacles',
         '- 状态：已完成正式测试的实验见表；未完成实验单列。', '',
-        headline, '',
+        ('新完成 H200 20k：B（critic LN）SR 79.33%、safe SR 77.33%、cost 1.025；A（λ=0）76.67%/73.33%/2.221。B 的 actor+critic LN 版本 SR 同为79.33%，safe SR 74.00%、cost1.627；按开发集选中的 checkpoint 为15k。详见[本批报告](../repair-followups-20261202/README.md)。' if any(r['variant']=='Repair20k-B' for r in result) else headline), '',
         '每行正式测试均为 5 tasks × 3 levels × 初始状态 0–9 × 1 次 = 150 回合，每个等级 50 回合；五任务等权。所有结果从逐回合记录重算，并核对相同状态、场景文件及评测 seed。', '',
         '表中 cost 是 **每回合折扣累计干预成本，再对该等级 50 回合求平均**。统一按 reporting σ=0.5 重算，γc=0.999，每 K=5 个实际执行控制步的成本取均值后累计。不是单步均值、不是 Arena collision cost，也不是 critic 的预测 Q。', '',
         r'单步成本 $c_t=1-\exp[-(\|a_{\mathrm{nom},xyz}-a_{\mathrm{safe},xyz}\|_2/0.5)^2]$，nominal action 先 clip。训练 σ 仍分别为 0.2/0.3/0.5；统一报告 σ 只是为了可比，不改训练或轨迹。', '',
@@ -216,6 +242,8 @@ def main():
     lines += ['UCR 的评测卡为 **RTX 6000 Ada 48GB**，并非 RTX A6000。原始 A、C(λ=1/10) 在 A100 训练，再于 UCR 评测。固定 λ=10 按用户决定不重跑 H200。除原始 π0.5 无 CBF、B 去掉推理 CBF 两行外，各行均在推理时挂 CBF。原版 A/C 训练成本 σ=0.5；修复 A 与修复 B 均为 σ=0.3。', '',
         '修复版使用 critic-only LayerNorm 和 mean TD targets，actor 目标仍使用 reward-min/cost-max。修复 A/B 相互配对；与旧版的比较同时包含数值实现变化，不能全部归因为干预 cost。修复版只在正式150回合完整且执行审计通过后加入表格。', '',
         '## 当前解读', '',
+        '新20k结果：B 相比冻结 π0.5+CBF 的 SR 提高11.33个百分点、safe SR提高12个百分点、cost降低43.17%；相比20k A，SR高2.67个百分点、safe SR高4个百分点、cost低53.86%。单个训练seed不能确定跨seed稳定性。B干预频率8.48%，baseline8.40%，A10.99%；不能声称相比baseline干预频率降低。', '',
+        '以下为历史5k实验的分析，不能混同于上述新20k结果：', '',
         '1. H200 B(σ=0.3) 的 L1/L2 成本分别为 0.777/1.271；基准为 1.286/4.124，但相应成功率 66%/40% 低于 80%/46%。',
         '2. λ=0 的 A 也明显降低了 L2 干预成本。因此，干预下降不能全部归因于 Lagrangian 约束，需与 A 比较。',
         '3. 成本应和任务成功、安全成功、轨迹长度及干预频率共同解释；失败或停滞也可能减少干预，低成本本身不是改进证据。',
@@ -229,7 +257,8 @@ def main():
         '- [原始记录 SHA256 与覆盖/配对检查](provenance.json)',
         '- [LayerNorm 完成结果与数值稳定性分析](layernorm-final.md)',
         '- [B 去掉推理 CBF：完整配对表与审计](../overnight-20261202/learned-no-cbf-comparison/README.md)',
-        '- [正在运行与早期不同协议实验](historical-and-pending.md)',
+        '- [新20k与A100实验状态和结果](../repair-followups-20261202/README.md)',
+        '- [早期协议实验与历史排队快照](historical-and-pending.md)',
         '- [实验日志总索引](../../experiments/logbook/INDEX.md)',
         '- [数值修复与新 A/B 实验日志](https://github.com/mashiro222/VLA_Startup/blob/codex/critic-mean-target-debug/experiments/logbook/INDEX.md)',
         '- 复算：`python3 reports/method-comparison-20261201/export.py`（只读小型 JSON，不启动 GPU）。', '']

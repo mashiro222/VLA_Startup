@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T06:11:31.183145-05:00",
+  "as_of": "2026-12-02T17:18:46.508982-05:00",
   "checks": [
     {
       "batch": "UCR evaluation",
@@ -274,6 +274,48 @@
       "test_sha256": "df8ecec60b3dee42f33fdb1888926141baf2d496d133b1685c626bcaee180ef6",
       "config": "reports/method-comparison-20261201/snapshots/Repair-A/config.json",
       "config_sha256": "271c310b650a427e94f66623ff988a4aef4b45a28fffb1db2ec04df8634c1793",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "Repair20k-B",
+      "source": "reports/method-comparison-20261201/snapshots/Repair20k-B/tracking/test.json",
+      "test_sha256": "82877ad76652fbe22c08ae4825ff9ea53a72988a35cd95fe886cfa1039bc590d",
+      "config": "reports/method-comparison-20261201/snapshots/Repair20k-B/config.json",
+      "config_sha256": "dd1eb791f01a4e69b849b300ccd6d498d0dccca3e6b190130e3fbe047715b541",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "Repair20k-B-actorLN",
+      "source": "reports/method-comparison-20261201/snapshots/Repair20k-B-actorLN/tracking/test.json",
+      "test_sha256": "d71d8859a2e0ed3ee7a44cb1e0cd14197931d0875aab0de007060104c6e8ffe7",
+      "config": "reports/method-comparison-20261201/snapshots/Repair20k-B-actorLN/config.json",
+      "config_sha256": "8d4865f260794614e94bf9d3d2dcefafa6793e0dd6bc066e5b86f0ccb028ebaf",
+      "exact_150_grid": true,
+      "paired_assets_and_seeds": true,
+      "common_sigma_action": 0.5,
+      "gamma_c": 0.999,
+      "replan_steps": 5,
+      "L0_cost_all_zero": true
+    },
+    {
+      "batch": "H200",
+      "variant": "Repair20k-A",
+      "source": "reports/method-comparison-20261201/snapshots/Repair20k-A/tracking/test.json",
+      "test_sha256": "930d0857ac329774cc8cc5780f803d0a60b40d8b49bab2bbf6b653b5b0fa064f",
+      "config": "reports/method-comparison-20261201/snapshots/Repair20k-A/config.json",
+      "config_sha256": "b85feb9c4817b0b1c1c75d3b9e9eebec0e437e5dd23db8ba5014c13c424a7a3f",
       "exact_150_grid": true,
       "paired_assets_and_seeds": true,
       "common_sigma_action": 0.5,

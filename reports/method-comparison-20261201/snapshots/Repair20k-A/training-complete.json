@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "decisions": 20000,
+  "episodes": 672,
+  "actor_updates": 19001,
+  "critic_updates": 380020
+}

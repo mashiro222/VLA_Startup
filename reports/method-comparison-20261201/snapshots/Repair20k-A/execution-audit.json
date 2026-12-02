@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "episodes": 150,
+  "exact_grid": true,
+  "paired_seeds_and_assets": true,
+  "config_sha256": "b85feb9c4817b0b1c1c75d3b9e9eebec0e437e5dd23db8ba5014c13c424a7a3f",
+  "selected_sha256": "7344fe335884b794360a7dfc521de19d4efa6e3a4778c54bac17b3eec576c8a9",
+  "selected_milestone": 20000,
+  "projected_commands_equal_executed": true,
+  "applied_cbf": true,
+  "reporting_sigma": 0.5,
+  "time": 1796249797.8603783
+}

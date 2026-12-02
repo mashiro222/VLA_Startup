@@ -1,0 +1,262 @@
+{
+  "metrics": {
+    "cost_target_mean": 0.5500651597976685,
+    "cost_target_min": -0.01168389804661274,
+    "cost_target_max": 9.976551055908203,
+    "cost_target_std": 0.9529817700386047,
+    "reward_target_mean": -69.60167694091797,
+    "reward_target_min": -183.8004608154297,
+    "reward_target_max": 0.0,
+    "reward_target_std": 42.3522834777832,
+    "cost_q_replay_mean": 0.6058236360549927,
+    "cost_q_replay_min": 0.009060285985469818,
+    "cost_q_replay_max": 10.00057315826416,
+    "cost_q_replay_std": 0.9709755778312683,
+    "reward_q_replay_mean": -72.04678344726562,
+    "reward_q_replay_min": -185.7537384033203,
+    "reward_q_replay_max": -1.3252167701721191,
+    "reward_q_replay_std": 42.80483627319336,
+    "cost_ensemble_spread_mean": 0.09563184529542923,
+    "cost_ensemble_spread_min": 0.016684506088495255,
+    "cost_ensemble_spread_max": 0.294086217880249,
+    "cost_ensemble_spread_std": 0.06815172731876373,
+    "reward_ensemble_spread_mean": 4.2519025802612305,
+    "reward_ensemble_spread_min": 1.1916007995605469,
+    "reward_ensemble_spread_max": 20.09857177734375,
+    "reward_ensemble_spread_std": 2.2419044971466064,
+    "cost_td_residual_mean": 0.006357258651405573,
+    "cost_td_residual_min": -0.2539719343185425,
+    "cost_td_residual_max": 0.2598573565483093,
+    "cost_td_residual_std": 0.05136716738343239,
+    "terminal_fraction": 0.046875,
+    "terminal_cost_target_error_max": 0.0,
+    "terminal_reward_target_error_max": 0.0,
+    "terminal_next_obs_abs_max": 0.0,
+    "cost_q_actor_mean": 0.6536492109298706,
+    "cost_q_actor_min": 0.00700041651725769,
+    "cost_q_actor_max": 9.52405834197998,
+    "cost_q_actor_std": 0.9783660173416138,
+    "reward_q_actor_mean": -72.97151184082031,
+    "reward_q_actor_min": -185.89524841308594,
+    "reward_q_actor_max": -0.5912172794342041,
+    "reward_q_actor_std": 42.82993698120117,
+    "noise_saturated_fraction": 0.0032958984375,
+    "actor_grad_reward_norm": 20.270090103149414,
+    "actor_grad_cost_norm": 0.9498746991157532,
+    "actor_grad_entropy_norm": 4.487610340118408,
+    "actor_grad_weighted_cost_norm": 1.6587042808532715,
+    "actor_grad_total_norm": 19.82587242126465,
+    "actor_grad_reward_cost_cosine": -0.24976961314678192,
+    "cost_noise_gradient_norm_mean": 0.2515847682952881,
+    "cost_noise_gradient_norm_min": 0.002473555039614439,
+    "cost_noise_gradient_norm_max": 1.5209434032440186,
+    "cost_noise_gradient_norm_std": 0.27705395221710205,
+    "reward_critic_gradient_norm": 66.17229461669922,
+    "reward_critic_gradient_abs_max": 11.222943305969238,
+    "reward_critic_audit_loss": 3.654547929763794,
+    "cost_critic_gradient_norm": 0.03521407023072243,
+    "cost_critic_gradient_abs_max": 0.0034828349016606808,
+    "cost_critic_audit_loss": 0.002679000608623028,
+    "replay_size": 20000,
+    "cost_q_full_replay_mean": 0.7073964352828916,
+    "cost_q_full_replay_max": 14.676758766174316,
+    "cost_q_full_replay_min": 0.0022084712982177734,
+    "cost_q_finite_horizon_violation_fraction": 0.0011,
+    "cost_q_negative_fraction": 0.0,
+    "cost_q_finite_horizon_max_excess": 3.7843591493835484
+  },
+  "metadata": {
+    "config_sha256": "dd1eb791f01a4e69b849b300ccd6d498d0dccca3e6b190130e3fbe047715b541",
+    "train_decisions": 20002,
+    "episodes": 676,
+    "driver_rng": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 186740178149945425003512449992034897022,
+        "inc": 261136684632268670825940853076396136793
+      },
+      "has_uint32": 0,
+      "uinteger": 3482427985
+    },
+    "feature_dim": 6153,
+    "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+    "policy_metadata": {
+      "model": "pi05_vla_arena",
+      "run_config_sha256": "dd1eb791f01a4e69b849b300ccd6d498d0dccca3e6b190130e3fbe047715b541",
+      "norm_sha256": "493863de57fd3bf73359be2c4f75128e652e35c304e941986ad55f4d26dce514",
+      "checkpoint_revision": "31bbab4bcdeee70c99797ef50c083d24f1def528",
+      "feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2 + remaining_control_budget_v1",
+      "feature_dim": 6152,
+      "action_horizon": 10,
+      "noise_dim": 32,
+      "real_action_dim": 7,
+      "noise_bound": 1.0,
+      "policy_config_source_sha256": "bb3a50c7e4fee60b5fc5747ed03c1b8f8c6b66b58727eccfc43cb62d4a47164b",
+      "frozen_base": true,
+      "num_steps": 10,
+      "deterministic_model": true,
+      "jax_version": "0.5.3",
+      "devices": [
+        "cuda:0"
+      ],
+      "determinism_environment": {
+        "XLA_FLAGS": "--xla_gpu_deterministic_ops=true",
+        "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+        "TF_DETERMINISTIC_OPS": null
+      },
+      "server_feature_schema": "siglip-front-wrist+masked-prompt-mean-layernorm+official-normalized-proprio8-v2",
+      "learner_feature_dim": 6153
+    },
+    "mode": "B",
+    "collision_weight": 0.0,
+    "base_frozen": true
+  },
+  "source_sha256": {
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B/checkpoints/latest.pt": "e2b244ec182cda334e5642d99334fb5165f4783408098ed6f7a590404d4832e8",
+    "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B/checkpoints/decisions-20000.pt": "c23db7fecc52d661a4901f7f14eb6080cfbdb5557d65eb4147f339daca87f8ec"
+  },
+  "script_sha256": "bb78ba93ef41ed86a7f619dd7c1f136e4bbae83312732e412cdcf1a9d0300196",
+  "job": "16494186",
+  "host": "atl1-1-02-012-2-0.pace.gatech.edu",
+  "gpu": "NVIDIA H200",
+  "read_only": true,
+  "violation_examples": [
+    {
+      "replay_index": 1979,
+      "cost_Q": 5.522236347198486,
+      "upper_bound": 4.9900099950009835,
+      "excess": 0.5322263521975028
+    },
+    {
+      "replay_index": 1980,
+      "cost_Q": 5.314479351043701,
+      "upper_bound": 3.9940039989999585,
+      "excess": 1.3204753520437427
+    },
+    {
+      "replay_index": 1981,
+      "cost_Q": 5.497742176055908,
+      "upper_bound": 2.9970009999999965,
+      "excess": 2.5007411760559117
+    },
+    {
+      "replay_index": 1982,
+      "cost_Q": 4.06685733795166,
+      "upper_bound": 1.9989999999999712,
+      "excess": 2.067857337951689
+    },
+    {
+      "replay_index": 1983,
+      "cost_Q": 1.1053383350372314,
+      "upper_bound": 1.0,
+      "excess": 0.10533833503723145
+    },
+    {
+      "replay_index": 3177,
+      "cost_Q": 6.7724432945251465,
+      "upper_bound": 5.985019985005996,
+      "excess": 0.7874233095191503
+    },
+    {
+      "replay_index": 3178,
+      "cost_Q": 6.918453693389893,
+      "upper_bound": 4.9900099950009835,
+      "excess": 1.928443698388909
+    },
+    {
+      "replay_index": 3179,
+      "cost_Q": 6.463347434997559,
+      "upper_bound": 3.9940039989999585,
+      "excess": 2.4693434359976
+    },
+    {
+      "replay_index": 3180,
+      "cost_Q": 4.102626323699951,
+      "upper_bound": 2.9970009999999965,
+      "excess": 1.1056253236999547
+    },
+    {
+      "replay_index": 3181,
+      "cost_Q": 3.2469887733459473,
+      "upper_bound": 1.9989999999999712,
+      "excess": 1.247988773345976
+    },
+    {
+      "replay_index": 5320,
+      "cost_Q": 7.252540111541748,
+      "upper_bound": 6.979034965020941,
+      "excess": 0.27350514652080715
+    },
+    {
+      "replay_index": 5321,
+      "cost_Q": 7.151486873626709,
+      "upper_bound": 5.985019985005996,
+      "excess": 1.1664668886207128
+    },
+    {
+      "replay_index": 5322,
+      "cost_Q": 6.8393073081970215,
+      "upper_bound": 4.9900099950009835,
+      "excess": 1.849297313196038
+    },
+    {
+      "replay_index": 5323,
+      "cost_Q": 6.911557674407959,
+      "upper_bound": 3.9940039989999585,
+      "excess": 2.9175536754080005
+    },
+    {
+      "replay_index": 5324,
+      "cost_Q": 6.781360149383545,
+      "upper_bound": 2.9970009999999965,
+      "excess": 3.7843591493835484
+    },
+    {
+      "replay_index": 5325,
+      "cost_Q": 4.644859313964844,
+      "upper_bound": 1.9989999999999712,
+      "excess": 2.6458593139648725
+    },
+    {
+      "replay_index": 16406,
+      "cost_Q": 6.029743671417236,
+      "upper_bound": 5.985019985005996,
+      "excess": 0.04472368641124014
+    },
+    {
+      "replay_index": 16407,
+      "cost_Q": 5.563872814178467,
+      "upper_bound": 4.9900099950009835,
+      "excess": 0.5738628191774833
+    },
+    {
+      "replay_index": 16408,
+      "cost_Q": 5.154778480529785,
+      "upper_bound": 3.9940039989999585,
+      "excess": 1.1607744815298267
+    },
+    {
+      "replay_index": 16409,
+      "cost_Q": 3.4422342777252197,
+      "upper_bound": 2.9970009999999965,
+      "excess": 0.44523327772522325
+    },
+    {
+      "replay_index": 16410,
+      "cost_Q": 2.671431064605713,
+      "upper_bound": 1.9989999999999712,
+      "excess": 0.6724310646057416
+    },
+    {
+      "replay_index": 16411,
+      "cost_Q": 1.2520194053649902,
+      "upper_bound": 1.0,
+      "excess": 0.25201940536499023
+    }
+  ],
+  "full_replay_arrays": {
+    "path": "/storage/scratch1/1/gliu386/VLA_Startup_critic_targets/runs/rss-repair20k-20261202-B/diagnostics/final-critic-audit.npz",
+    "sha256": "2b41acf0e8d42d3121cc74b9f72f90674291f595234f20b788aac815773a190a"
+  },
+  "limitation": "Fixed replay minibatch gradients and full-replay physical bounds; no optimizer step; not policy evaluation."
+}
